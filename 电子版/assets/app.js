@@ -47,10 +47,10 @@
   }
   function volName(v) { return (CAT[v] || {}).name || v; }
   function pdfUrl(v, p) {
-    var c = CAT[v]; if (!c) return '#';
-    return '../' + encodeURIComponent(c.pdf) + '#page=' + (Number(p) + c.offset);
+    var c = CAT[v]; if (!c || !c.pdf) return ''; /* pdf-public-unavailable */
+    return 'https://mazingyu.github.io/shiwan-ge-weishenme-1980s/' + encodeURIComponent(c.pdf) + '#page=' + (Number(p) + c.offset);
   }
-  function openPdf(v, p) { window.open(pdfUrl(v, p), '_blank'); }
+  function openPdf(v, p) { var u=pdfUrl(v,p); if (u) window.open(u, '_blank'); }
   // 长期开着的标签页可能还停留在旧数据上：回到页面时核对构建指纹
   var checking = false, stampAtLoad = M.stamp || '';
   function checkUpdate() {
@@ -148,12 +148,26 @@
       }
     }
   }
+  /* printed-order-labels v1 */
+  function readingRank(d,n) { return d.toc.findIndex(function(t){ return t[0] === n; })+1; }
+  function orderLabel(d,n) { return '原书顺序 第 '+readingRank(d,n)+'/'+d.toc.length+' 篇 · 电子编号 '+String(n).padStart(3,'0'); }
+  function inputStableId(d, raw) {
+    var m = String(raw).trim().match(/^(#?)([0-9]+)$/);
+    if (!m) return null;
+    var number = Number(m[2]); if (!Number.isInteger(number) || number < 1 || number > d.toc.length) return null;
+    return m[1] === '#' ? number : d.toc[number-1][0];
+  }
+  function goFromInput(raw) {
+    var n=inputStableId(volCache[state.v], raw);
+    if (n != null) go(n);
+    else { $('page-no').value = readingRank(volCache[state.v],state.n); toast('请输入本册顺序号，或用 # 加电子编号'); }
+  }
   function currentArticle(data) { return data.articles[state.n - 1] || null; }
   function articleAtPage(data, p) {
     var aid = (data.pageMap || [])[p];
     if (aid >= 0) return aid + 1;
-    for (var i = data.articles.length - 1; i >= 0; i--) {
-      if (data.articles[i].page <= p) return i + 1;
+    for (var i = data.toc.length - 1; i >= 0; i--) {
+      if (data.toc[i][2] <= p) return data.toc[i][0];
     }
     return 1;
   }
@@ -171,7 +185,7 @@
   }
   function progressHtml(a, v) {
     var items = (a.progress || []).map(function (cid) { return conceptMap[cid]; }).filter(Boolean);
-    var sub = C.subjects[(CAT[v] || {}).subject];
+    var sub = a.topicProgress ? null : C.subjects[(CAT[v] || {}).subject];
     var own = (a.notes || []).length;
     var total = own + items.length + ((sub && !state.kids) ? 1 : 0);
     var html = '<div class="progress-card"><div class="note-head"><span>当代科学进展 · 按主题补注</span>' +
@@ -203,8 +217,8 @@
   }
   function notesHtml(data, a) {
     if (!a) return '';
-    var html = '<div class="note-card"><div class="note-head"><span>知识导读 <span class="who">第 ' +
-      a.n + ' 篇 · ' + esc(a.title) + '</span></span><span class="badge' + (a.easy ? '' : ' warn') + '">' +
+    var html = '<div class="note-card"><div class="note-head"><span>知识导读 <span class="who">' +
+      orderLabel(data,a.n) + ' · ' + esc(a.title) + '</span></span><span class="badge' + (a.easy ? '' : ' warn') + '">' +
       (a.easy ? '低频友好' : '低频提示') + '</span></div>' +
       '<p class="guide-text">' + esc(a.summary) + '</p>' +
       '<div class="kv"><span class="k">核心概念</span><span class="tags">' +
@@ -214,7 +228,7 @@
       a.links.forEach(function (l, i) {
         html += '<div class="link-row" data-i="' + i + '"><span class="lt">' + esc(l.t) +
           '</span><span class="lm">另见《' + esc(volName(l.v)) + '》· ' +
-          (l.n ? '第 ' + l.n + ' 篇' : '第 ' + l.p + ' 页') + ' · 关联「' + esc(l.c) + '」</span></div>';
+          (l.n ? '电子编号 ' + String(l.n).padStart(3,'0') : '第 ' + l.p + ' 页') + ' · 关联「' + esc(l.c) + '」</span></div>';
       });
       html += '</div>';
     }
@@ -243,9 +257,9 @@
     return '<div class="illus-head"><span>本篇插图 · ' + list.length + ' 幅</span>' +
       '<span>按印刷页归集</span></div><div class="illus-grid">' +
       list.map(function (x) {
-        var cap = cleanCaption(x.caption);
+        var cap = x.reviewedCaption ? x.caption : cleanCaption(x.caption);
         return '<figure><img loading="lazy" src="' + esc(x.src) + '" alt="' + esc(cap || '插图') + '">' +
-          '<figcaption>' + (cap ? '图注（识别）：' + esc(cap) + '<br>' : '') +
+          '<figcaption>' + (cap ? (x.reviewedCaption?'':'图注（识别）：') + esc(cap) + '<br>' : '') +
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
   }
@@ -261,10 +275,23 @@
     if (!pyOn) out += rareHtml(a);
     return out;
   }
+  var readKey = '', readText = '';
+  var readBound = false;
   function render() {
     var v = state.v, data = volCache[v];
     if (!data) return;
     var cat = CAT[v], a = currentArticle(data);
+    var nextReadKey = a ? v + ':' + a.n : '';
+    if (window.SWHY_READ) {
+      if (!readBound) {
+        window.SWHY_READ.install($('reader-speech'), function () { return readText; });
+        readBound = true;
+      }
+      if (readKey !== nextReadKey) window.SWHY_READ.stop();
+    }
+    readKey = nextReadKey;
+    var safeNote = a && (a.notes || []).find(function(n){ return n.kind === 'safety' && n.speakOnly; });
+    readText = safeNote ? (safeNote.text || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
     $('vol-name').textContent = cat.name;
     var sel = $('vol-select');
     if (!sel.options.length) {
@@ -276,34 +303,80 @@
       });
       sel.onchange = function () {
         var v = sel.value;
-        if (M.builtIds.indexOf(v) >= 0) switchVol(v, 1, 1);
+        if (M.builtIds.indexOf(v) >= 0) switchVol(v, 1);
         else { window.open('export/' + volFile(v).split('/').pop().replace('.js', '') + '/index.html', '_blank');
                sel.value = state.v; toast('该册尚未电子化，已打开它的目录（可跳扫描原页）'); }
       };
     }
     sel.value = v;
-    document.title = '十万个为什么 · ' + cat.name + ' · 第 ' + state.n + ' 篇';
+    document.title = '十万个为什么 · ' + cat.name + ' · ' + orderLabel(data,state.n);
     renderToc(data, ($('search').value || '').trim());
-    $('page-title').textContent = a ? '第 ' + a.n + ' 篇 · ' + a.title : cat.name;
+    $('page-title').textContent = a ? orderLabel(data,a.n) + ' · ' + a.title : cat.name;
     $('article-title').textContent = a ? a.title : '';
     $('article-title').style.display = a ? '' : 'none';
-    $('page-no').value = state.n;
+    $('page-no').value = readingRank(data,state.n);
     $('page-total').textContent = ' / ' + data.articles.length;
     var i = M.builtIds.indexOf(v), nb = M.builtIds.length;
-    $('btn-prev').disabled = $('btn-prev2').disabled = (state.n <= 1 && i <= 0);
-    $('btn-next').disabled = $('btn-next2').disabled = (state.n >= data.articles.length && i >= nb - 1);
+    var readingPosition = data.toc.findIndex(function(t){return t[0]===state.n;});
+    $('btn-prev').disabled = $('btn-prev2').disabled = (readingPosition <= 0 && i <= 0);
+    $('btn-next').disabled = $('btn-next2').disabled = (readingPosition >= data.toc.length-1 && i >= nb - 1);
     $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
     var content = $('content');
+    if (safeNote) content.setAttribute('data-safe-narration', readText);
+    else content.removeAttribute('data-safe-narration');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
+    if (a && Array.isArray(a.originalFootnotes)) {
+      a.originalFootnotes.forEach(function (note) {
+        var aside = document.createElement('aside');
+        aside.className = 'paper-footnote rare-hint';
+        aside.textContent = '原书脚注：' + note;
+        content.appendChild(aside);
+      });
+    }
+    if (window.SWHY_KIDS_ANSWER) {
+      var kidsAnswer = $('reader-kids-answer'), extraNote = $('reader-new-note'), lens = $('reader-deep-question');
+      kidsAnswer.hidden = true;
+      extraNote.hidden = true;
+      if (lens) lens.hidden = true;
+      if (a) window.SWHY_KIDS_ANSWER.load(v, a.n).then(function (data) {
+        if (readKey !== nextReadKey || !data) return;
+        if (data.answer) {
+          kidsAnswer.querySelector('p').textContent = data.answer;
+          kidsAnswer.hidden = false;
+        }
+        if (data.images && data.images.length && !content.querySelector('.swhy-added-fig')) {
+          var paras = Array.prototype.filter.call(content.children, function (el) { return el.tagName === 'P'; });
+          var placed = {};
+          data.images.forEach(function (picture) {
+            var anchor = placed[picture.after] || paras[picture.after - 1];
+            if (anchor && new URL(picture.src).origin === location.origin) {
+              var fig = document.createElement('figure'), img = document.createElement('img'), caption = document.createElement('figcaption');
+              fig.className = 'swhy-added-fig'; img.src = picture.src; img.alt = picture.alt; img.loading = 'lazy';
+              if (picture.width && picture.height) { img.width = picture.width; img.height = picture.height; }
+              caption.innerHTML = mediaCaption(picture); fig.append(img, caption); anchor.after(fig); placed[picture.after] = fig;
+            }
+          });
+        }
+        if (lens && data.lens) { lens.querySelector('p').textContent = data.lens; lens.hidden = false; }
+        if (data.note && data.note.text) {
+          var h = document.createElement('h2'), p = document.createElement('p'), link = document.createElement('a');
+          h.textContent = '新增补注'; p.textContent = data.note.text; extraNote.replaceChildren(h,p);
+          if (data.note.source.indexOf('https://') === 0) {
+            link.href = data.note.source; link.textContent = data.note.label; extraNote.append(link);
+          }
+          extraNote.hidden = false;
+        }
+      });
+    }
     if (a && window.SWHY_ASSIST) SWHY_ASSIST.decorate(content, a.anchors || []);
     var imgs = illusOf(a);
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
     var pages = a ? '印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') : '';
-    $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· 第 ' + state.n + ' 篇 · ' + pages + '</span>' +
-      (a ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
-    $('bottom-label').textContent = a ? '第 ' + a.n + ' / ' + data.articles.length + ' 篇' : cat.name;
+    $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· ' + orderLabel(data,state.n) + ' · ' + pages + '</span>' +
+      (a && pdfUrl(v, a.page) ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
+    $('bottom-label').textContent = a ? orderLabel(data,a.n) : cat.name;
     $('side-foot').textContent = '文本由扫描件识别生成 · 可对照原页 · 版本 ' + (M.stamp || '—');
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
     $('btn-pinyin').className = 'tool' + ((state.py || state.kids) ? ' on' : '');
@@ -327,19 +400,27 @@
   }
   function go(n) {
     var d = volCache[state.v]; if (!d) return;
-    n = +n || 1;
+    n = Number(n); if (!Number.isFinite(n)) n = 1;
     var ids = M.builtIds, i = ids.indexOf(state.v);
     if (n < 1 && i > 0) { switchVol(ids[i - 1], 1, 0); return; }   // 上一篇跨到上一册末篇
-    if (n > d.articles.length && i < ids.length - 1) { switchVol(ids[i + 1], 1, 1); return; }
+    if (n > d.articles.length && i < ids.length - 1) { switchVol(ids[i + 1], 1); return; }
     state.n = Math.max(1, Math.min(d.articles.length, n));
     progressOpen = false;
     writeHash(); render(); $('main').scrollTop = 0;
+  }
+  // Stable article identifiers may be appended when the source scanner missed a
+  // heading. Next/previous follow actual TOC reading order, not ID arithmetic.
+  function goRelative(delta) {
+    var d=volCache[state.v]; if(!d)return;
+    var pos=d.toc.findIndex(function(t){return t[0]===state.n;})+delta;
+    if(pos>=0 && pos<d.toc.length){go(d.toc[pos][0]);return;}
+    go(delta<0?0:d.articles.length+1);
   }
   function switchVol(v, p, nOverride) {
     if (M.builtIds.indexOf(v) < 0) { openPdf(v, p); return; }
     state.v = v; writeHash();
     getVol(v).then(function (d) {
-      state.n = nOverride === 0 ? d.articles.length :
+      state.n = nOverride === 0 ? d.toc[d.toc.length-1][0] :
                 (nOverride != null ? nOverride : articleAtPage(d, +p || 1));
       progressOpen = false;
       writeHash(); render(); $('main').scrollTop = 0;
@@ -376,13 +457,13 @@
       renderToc(d, q);
       list.insertAdjacentHTML('beforeend', '<div class="global-head">全库检索 · ' + hits.length + ' 条（含未上线册的篇名）</div>');
       list.insertAdjacentHTML('beforeend', hits.map(function (h, i) {
-        return '<div class="global-item" data-v="' + esc(h.r[0]) + '" data-p="' + h.r[1] + '">' +
+        return '<div class="global-item" data-v="' + esc(h.r[0]) + '" data-p="' + h.r[1] + '" data-n="' + (h.r[4] || '') + '">' +
           esc(h.r[2]) + '<span class="meta">《' + esc(volName(h.r[0])) + '》· 第 ' + h.r[1] + ' 页' +
           (M.builtIds.indexOf(h.r[0]) < 0 ? ' · 跳转扫描原页' : '') + '</span>' +
           (h.s ? '<span class="snip">…' + h.s + '…</span>' : '') + '</div>';
       }).join('') || '<div class="global-head">没有找到相关内容</div>');
       Array.prototype.forEach.call(list.querySelectorAll('.global-item'), function (el) {
-        el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p); };
+        el.onclick = function () { switchVol(el.dataset.v, +el.dataset.p, el.dataset.n ? +el.dataset.n : null); };
       });
     }).catch(function () {
       var h = list.querySelector('.global-head:last-child'); if (h) h.textContent = '检索数据加载失败';
@@ -390,23 +471,50 @@
   }
 
   /* ---------- 打印本篇 ---------- */
+  // Same escaped, inert markup for both reader and print; never pass through source HTML.
+  function mediaCaption(item) {
+    var parts=item.captionParts; if (!Array.isArray(parts)||!parts.length) return esc(item.caption||'');
+    return parts.map(function (x) {
+      if (x.href && /^https?:\/\//i.test(x.href)) return '<a href="'+esc(x.href)+'">'+esc(x.text||'')+'</a>';
+      return esc(x.text||'');
+    }).join('');
+  }
   function printArticle() {
     var d = volCache[state.v], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
-    var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · 第 ' + a.n +
-      ' 篇 · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理</div>' +
+    var v = state.v, num = a.n;
+    if (a.publicSafeView || a.publicArchiveOnly || !window.SWHY_KIDS_ANSWER) return compose([]);
+    return window.SWHY_KIDS_ANSWER.load(v,num).then(function (data) {
+      var cur = currentArticle(volCache[state.v]);
+      if (state.v!==v || !cur || cur.n!==num) return;
+      if (!data) { toast('本篇尚未读入，请稍后再试打印'); return; }
+      return compose(data.images || [], data);
+    });
+    function compose(approvedPictures, cards) { /* print-approved-science; print-paragraph-anchored */
+    var html = '<div class="meta">十万个为什么 · 《' + esc(volName(state.v)) + '》 · ' + orderLabel(d,a.n) +
+      ' · 印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') + ' · 电子版整理</div>' +
       '<h1>' + esc(a.title) + '</h1>' +
       '<h2>正文</h2>';
+    var directory = new URL('assets/supplement-figures/',location.href), shown = new Set(), byParagraph = new Map();
+    approvedPictures.forEach(function (item) {
+      var u = new URL(item.src,location.href), filename = u.pathname.slice(directory.pathname.length);
+      if (u.origin!==directory.origin || !u.pathname.startsWith(directory.pathname) ||
+          !/^[A-Za-z0-9._-]+$/.test(filename) || u.search || u.hash || shown.has(u.href)) return;
+      var n=Number(item.after); if (!Number.isInteger(n)||n<1||n>a.paras.length) return;
+      shown.add(u.href);
+      var markup='<figure class="pfig"><img src="'+esc(u.href)+'" alt="'+esc(item.alt||'')+'"><figcaption>'+mediaCaption(item)+'</figcaption></figure>';
+      byParagraph.set(n,(byParagraph.get(n)||'')+markup);
+    });
     a.paras.forEach(function (txt, i) {
-      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>';
+      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>' + (byParagraph.get(i+1)||'');
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);
     if (imgs.length) {
       html += '<h2>本篇插图</h2>' + imgs.map(function (x) {
-        var cap = cleanCaption(x.caption);
+        var cap = x.reviewedCaption ? x.caption : cleanCaption(x.caption);
         return '<div class="pfig"><img src="' + esc(x.src) + '"><div>' +
-          (cap ? '图注（识别）：' + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
+          (cap ? (x.reviewedCaption?'':'图注（识别）：') + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
     html += '<h2>知识导读</h2><div class="pi">' + esc(a.summary) + '</div>' +
@@ -421,6 +529,14 @@
         var c = conceptMap[cid]; return c ? '<div class="pi">' + esc(c.note.year) + ' ' +
           esc(c.note.title) + '：' + esc(c.note.text) + '（来源：' + esc(c.note.source) + '）</div>' : '';
       }).join('');
+
+    if (cards && cards.answer) html += '<section><h2>讲给孩子听</h2><p>'+esc(cards.answer)+'</p></section>';
+    if (cards && cards.lens) html += '<section><h2>想深一层</h2><p>'+esc(cards.lens)+'</p></section>';
+    if (a.publicSafeView) { /* print-safe-edition */
+      var e=a.publicEdition;
+      (e.images||[]).forEach(function(f){html+='<figure class="pfig"><img src="'+esc(f.src)+'" alt=""><figcaption>'+esc(f.caption)+'</figcaption></figure>';});
+      html+='<section><h2>讲给孩子听</h2><p>'+esc(e.kid)+'</p></section><section><h2>想深一层</h2><p>'+esc(e.lens)+'</p></section>';
+    }
     $('print-area').innerHTML = html;
     // 等插图加载完再打印，保证「另存为 PDF」时不丢图
     var pics = [].slice.call($('print-area').querySelectorAll('img'));
@@ -431,6 +547,7 @@
       i.onload = i.onerror = function () { if (--left <= 0) setTimeout(doPrint, 60); };
     });
     setTimeout(doPrint, 3000);
+    }
   }
 
   /* ---------- 事件 ---------- */
@@ -488,10 +605,10 @@
   }
   function bind() {
     buildTools();
-    $('btn-prev').onclick = $('btn-prev2').onclick = function () { go(state.n - 1); };
-    $('btn-next').onclick = $('btn-next2').onclick = function () { go(state.n + 1); };
-    $('page-no').onchange = function () { go(+this.value); };
-    $('page-no').onkeydown = function (e) { if (e.key === 'Enter') { go(+this.value); this.blur(); } };
+    $('btn-prev').onclick = $('btn-prev2').onclick = function () { goRelative(-1); };
+    $('btn-next').onclick = $('btn-next2').onclick = function () { goRelative(1); };
+    $('page-no').onchange = function () { goFromInput(this.value); };
+    $('page-no').onkeydown = function (e) { if (e.key === 'Enter') { goFromInput(this.value); this.blur(); } };
     $('btn-toc').onclick = function () { setToc(!state.toc); };
     $('btn-pinyin').onclick = function () { state.py = state.py ? 0 : 1; writeHash(); render(); };
     $('btn-notes').onclick = function () { state.notes = state.notes ? 0 : 1; writeHash(); render(); };
@@ -523,8 +640,8 @@
     document.addEventListener('keydown', function (e) {
       if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
       if (e.key === '/') { e.preventDefault(); $('search').focus(); $('search').select(); }
-      else if (e.key === 'ArrowLeft') go(state.n - 1);
-      else if (e.key === 'ArrowRight') go(state.n + 1);
+      else if (e.key === 'ArrowLeft') goRelative(-1);
+      else if (e.key === 'ArrowRight') goRelative(1);
       else if (e.key === 'p' || e.key === 'P') $('btn-pinyin').click();
     });
     // 窄屏下侧栏是浮层，点正文即可收起

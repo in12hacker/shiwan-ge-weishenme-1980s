@@ -1,89 +1,6 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>那么韧？而刀那么锋利？ · 化学（上）</title><link rel="icon" href="data:,"><style>
-/* Kaiti SC 把「鳍」(U+9CCD) 画成带四点魚旁的旧字形，单独用宋体兜底该码位 */
-@font-face{font-family:"SWHYGlyphFix";src:local("Songti SC"),local("STSong"),local("SimSun");unicode-range:U+9CCD;}
-@page { size: A4; margin: 18mm 16mm 16mm; }
-* { box-sizing: border-box; }
-.links a { color: inherit; text-decoration: none; }
-.links a[href]:hover { color: #0f7a60; text-decoration: underline; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0 auto; max-width: 860px; padding: 30px 36px 60px;
-  font-family: "SWHYGlyphFix","Kaiti SC","STKaiti","KaiTi","楷体",serif; color: #20262a; background: #fff; }
-.top { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  display: flex; justify-content: space-between; border-bottom: 1px solid #e3e9e6; padding-bottom: 10px; }
-h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-weight: 600;
-  text-align: center; margin: 30px 0 26px; line-height: 1.6; }
-.card { font-family: -apple-system,"PingFang SC",sans-serif; background: #f7fbf9; border: 1px solid #e2efe9;
-  border-left: 4px solid #0f7a60; border-radius: 4px; padding: 14px 18px; margin: 0 0 18px; font-size: 13px; line-height: 1.8; }
-.card h2 { font-size: 13px; color: #0b604c; margin: 0 0 8px; display: flex; justify-content: space-between; }
-.badge { background: #e2f2ea; color: #0b604c; border-radius: 3px; padding: 2px 8px; font-size: 11px; }
-.tag { display: inline-block; background: #eaf3f0; color: #357266; border-radius: 3px; padding: 1px 8px; margin: 0 4px 4px 0; font-size: 11.5px; }
-.links { border-top: 1px solid #e4eee9; margin-top: 10px; padding-top: 8px; }
-.links div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; }
-.links small { color: #8b9995; white-space: nowrap; }
-.prog { font-family: -apple-system,"PingFang SC",sans-serif; background: #fbfaf6; border: 1px solid #efe9d9;
-  border-left: 4px solid #c9a227; border-radius: 4px; padding: 14px 18px; margin: 0 0 22px; font-size: 12.5px; }
-.prog h2 { font-size: 13px; color: #8a6c17; margin: 0 0 8px; }
-.prog p { margin: 6px 0; line-height: 1.8; }
-.prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
-.prog .src { color: #a09a83; font-size: 11px; }
-.body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
-.author { text-align: right; font-size: .7em; color: #6a7470; }
-ruby { ruby-position: over; -webkit-ruby-position: before; }
-rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
-body.pinyin-off rt { display: none; }
-.rare-hint { display: none; margin: 1.1em 0 0; font-size: 14px; line-height: 2; color: #777; }
-body.pinyin-off .rare-hint { display: block; }
-.rare-item { display: inline-block; margin-right: 1.1em; color: #333; }
-.rare-item small { font-size: 12px; color: #777; margin-left: .25em; }
-@media print { .rare-hint { display: none !important; } }
-body.pinyin-on .body { line-height: 2.5; }
-.figs { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e9e6; }
-.figs h2 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px; color: #7d8b88; margin: 0 0 12px; }
-.figs figure { margin: 0 0 14px; text-align: center; break-inside: avoid; page-break-inside: avoid; }
-.figs img { max-width: 72%; max-height: 380px; object-fit: contain; }
-.figs figcaption { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #8b9995; margin-top: 6px; }
-.foot { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #a3aeaa;
-  border-top: 1px solid #e3e9e6; margin-top: 32px; padding-top: 10px; display: flex; justify-content: space-between; }
-.foot a { color: #6a8b80; text-decoration: none; }
-.ctrl { position: fixed; top: 12px; right: 16px; font-family: -apple-system,"PingFang SC",sans-serif; }
-.ctrl button { border: 1px solid #dce4e0; background: #fff; border-radius: 4px; padding: 6px 12px;
-  font-size: 12px; color: #4b5654; cursor: pointer; margin-left: 6px; }
-.ctrl button:hover { border-color: #0f7a60; color: #0f7a60; }
-.toc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 14px; }
-.toc div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 4px; border-bottom: 1px solid #f0f3f1; }
-.toc a { color: #1f5f50; text-decoration: none; }
-.toc a:hover { text-decoration: underline; }
-.toc small { color: #9aa8a4; white-space: nowrap; }
-.vol { margin: 26px 0 8px; padding: 8px 12px; background: #f1f7f4; border-left: 4px solid #0f7a60;
-  font-family: -apple-system,"PingFang SC",sans-serif; font-size: 15px; font-weight: 600; color: #0b604c;
-  display: flex; justify-content: space-between; }
-.vol small { font-weight: 400; color: #7d8b88; }
-.navbar { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  line-height: 2; margin: 10px 0 18px; }
-.navbar a { color: #1f5f50; text-decoration: none; margin-right: 10px; white-space: nowrap; display: inline-block; }
-.navbar a:hover { text-decoration: underline; }
-.pending { color: #9aa8a4; }
-.pending a { color: #6a8b80; }
-@media print {
-  body { padding: 0; max-width: none; }
-  .ctrl { display: none; }
-  .card, .prog, .figs figure { break-inside: avoid; page-break-inside: avoid; }
-  h1 { break-after: avoid; page-break-after: avoid; }
-  rt { color: #333; }
-  .foot a { color: #333; }
-}
-
-.booktoc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px;
-  columns: 2; column-gap: 30px; margin: 0 0 34px; }
-.booktoc a { display: block; color: #1f5f50; text-decoration: none; padding: 3px 0; break-inside: avoid; }
-.booktoc a:hover { text-decoration: underline; }
-.article { border-top: 1px solid #dfe7e3; padding-top: 24px; margin-top: 46px; }
-.article h1 { margin-top: 10px; }
-.article .card, .article .prog { margin-top: 22px; }
-.article .foot { margin-top: 22px; }
-@media print { .article { break-before: page; page-break-before: always; } }
-</style><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script></head><body class="pinyin-on">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>锅、勺、刀都是铁做的，为什么锅那么脆？勺那么韧？而刀那么锋利？ · 化学（上）</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../assets/book-shared-style.css"><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script><link rel="stylesheet" href="../../assets/read-aloud.css"><script src="../../assets/read-aloud.js" defer></script>
+<link rel="stylesheet" href="../../assets/kids-answer.css">
+</head><body class="pinyin-on">
 <div class="ctrl">
 
   <button id="py">隐藏拼音</button><button onclick="window.print()">打印 / 另存为 PDF</button>
@@ -97,26 +14,28 @@ body.pinyin-on .body { line-height: 2.5; }
   document.getElementById('py').onclick=function(){set(!on);};
 })();
 </script>
-<div class="top"><span>十万个为什么 · 化学（上） · 第 55 篇</span><span>印刷页 115</span></div><h1>那么韧？而刀那么锋利？</h1>
+<div class="top"><span>十万个为什么 · 化学（上） · 原书顺序 第 56/136 篇 · 电子编号 055</span><span>印刷页 115</span></div><h1>锅、勺、刀都是铁做的，为什么锅那么脆？勺那么韧？而刀那么锋利？</h1>
+<div class="swhy-speech" data-static-read><button type="button">听朗读</button><span role="status" aria-live="polite"></span></div>
 <div class="body">
 <p data-anchors="{&quot;a&quot;:[&quot;可是&quot;],&quot;b&quot;:[&quot;切菜&quot;,&quot;炒菜&quot;]}"><ruby>炒<rt>chǎo</rt></ruby><wbr><ruby>菜<rt>cài</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>锅<rt>guō</rt></ruby><wbr>、<ruby>勺<rt>sháo</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>切<rt>qiè</rt></ruby><wbr><ruby>菜<rt>cài</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>刀<rt>dāo</rt></ruby><wbr>，<ruby>都<rt>dōu</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。<ruby>可<rt>kě</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>却<rt>què</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>相<rt>xiāng</rt></ruby><wbr><ruby>同<rt>tóng</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[&quot;所以&quot;],&quot;b&quot;:[&quot;生铁&quot;,&quot;熔化成&quot;,&quot;锅子&quot;]}"><ruby>做<rt>zuò</rt></ruby><wbr><ruby>锅<rt>guō</rt></ruby><wbr><ruby>子<rt>zi</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>，<ruby>叫<rt>jiào</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr>“<ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>”。<ruby>当<rt>dāng</rt></ruby><wbr><ruby>然<rt>rán</rt></ruby><wbr>，<ruby>它<rt>tā</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>脾<rt>pí</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>你<rt>nǐ</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>晓<rt>xiǎo</rt></ruby><wbr><ruby>得<rt>de</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>——<ruby>一<rt>yī</rt></ruby><wbr><ruby>敲<rt>qiāo</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>碎<rt>suì</rt></ruby><wbr>，<ruby>非<rt>fēi</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>脆<rt>cuì</rt></ruby><wbr>。<ruby>这<rt>zhè</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr>，<ruby>就<rt>jiù</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>打<rt>dǎ</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>办<rt>bàn</rt></ruby><wbr><ruby>法<rt>fǎ</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>打<rt>dǎ</rt></ruby><wbr><ruby>个<rt>gè</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>锅<rt>guō</rt></ruby><wbr>。<ruby>在<rt>zài</rt></ruby><wbr><ruby>工<rt>gōng</rt></ruby><wbr><ruby>业<rt>yè</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr>，<ruby>都<rt>dōu</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>把<rt>bǎ</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>熔<rt>róng</rt></ruby><wbr><ruby>化<rt>huà</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr>，<ruby>倒<rt>dào</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>模<rt>mú</rt></ruby><wbr><ruby>子<rt>zi</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>铸<rt>zhù</rt></ruby><wbr><ruby>造<rt>zào</rt></ruby><wbr>，<ruby>所<rt>suǒ</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>又<rt>yòu</rt></ruby><wbr><ruby>把<rt>bǎ</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>叫<rt>jiào</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr>“<ruby>铸<rt>zhù</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>”。</p>
+<figure class="swhy-added-fig swhy-evidence" data-new-illustration data-mechanism-reviewed data-after-paragraph="2"><div class="swhy-evidence-piece"><div class="swhy-mechanism-art"><img src="../../assets/supplement-figures/review-chem055-generated-0336.webp" width="1536" height="1024" loading="lazy" alt="厚铸铁锅、勺和圆头餐刀在家用品中的外形对照。不能凭外形判断准确的合金、韧性或硬度。"></div><p><strong>厚铸铁锅、勺和圆头餐刀在家用品中的外形对照。不能凭外形判断准确的合金、韧性或硬度。</strong> 文生图，结构经核对。<a href="https://doi.org/10.1007/s40962-024-01413-6">查阅科学参考</a>。</p></div><div class="swhy-evidence-piece"><div class="swhy-mechanism-art"><img src="../../assets/supplement-figures/review-chem055-parent-0336.webp" width="3900" height="1850" loading="lazy" alt="真实铸铁锅例。不是对比图同一件实物，照片不提供成分、温度或硬度数据。"></div><p><strong>真实铸铁锅例。不是对比图同一件实物，照片不提供成分、温度或硬度数据。</strong> <a href="https://commons.wikimedia.org/wiki/File:Cast-Iron-Pan.jpg">Evan-Amos</a>，<a href="https://creativecommons.org/publicdomain/mark/1.0/">公版</a>。实拍，仅缩放和转码，未裁剪。 保留科学原图的真实分辨率与比例，不作插值放大。 <a href="../../assets/supplement-figures/review-chem055-parent-0336.webp">放大照片</a></p></div><figcaption>新增科普图｜本题科学图证据｜锅、勺、刀都是铁做的，为什么锅那么脆？勺那么韧？而刀那么锋利</figcaption></figure>
 <p data-anchors="{&quot;a&quot;:[&quot;它的脾气与生铁大不相同——韧而不脆&quot;],&quot;b&quot;:[&quot;锻铁&quot;,&quot;熟铁&quot;,&quot;锤子&quot;]}"><ruby>炒<rt>chǎo</rt></ruby><wbr><ruby>菜<rt>cài</rt></ruby><wbr><ruby>勺<rt>sháo</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr>“<ruby>熟<rt>shú</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>”<ruby>做<rt>zuò</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。<ruby>它<rt>tā</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>脾<rt>pí</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>与<rt>yǔ</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>相<rt>xiāng</rt></ruby><wbr><ruby>同<rt>tóng</rt></ruby><wbr>——<ruby>韧<rt>rèn</rt></ruby><wbr><ruby>而<rt>ér</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>脆<rt>cuì</rt></ruby><wbr>。<ruby>人<rt>rén</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>锤<rt>chuí</rt></ruby><wbr><ruby>子<rt>zi</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>锻<rt>duàn</rt></ruby><wbr><ruby>打<rt>dǎ</rt></ruby><wbr>，<ruby>把<rt>bǎ</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>各<rt>gè</rt></ruby><wbr><ruby>种<rt>zhǒng</rt></ruby><wbr><ruby>各<rt>gè</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>东<rt>dōng</rt></ruby><wbr><ruby>西<rt>xī</rt></ruby><wbr>，<ruby>怪<rt>guài</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>得<rt>dé</rt></ruby><wbr><ruby>又<rt>yòu</rt></ruby><wbr><ruby>叫<rt>jiào</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr>“<ruby>锻<rt>duàn</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>”。</p>
+<figure class="swhy-added-fig" data-new-illustration data-after-paragraph="3"><img src="../../assets/supplement-figures/cover-first-0336.webp" width="624" height="618" loading="lazy" alt="厨房桌上摆着一口厚实的铸铁锅和一把薄薄的金属锅铲。"><figcaption>新增示意图｜锅和锅铲看着都像铁，做法、厚薄和材料性能并不一样。今天的炊具也不只用书里说的这几种材料。</figcaption></figure>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;锻锤&quot;,&quot;切菜&quot;,&quot;延展性&quot;]}"><ruby>切<rt>qiè</rt></ruby><wbr><ruby>菜<rt>cài</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>刀<rt>dāo</rt></ruby><wbr><ruby>却<rt>què</rt></ruby><wbr><ruby>不<rt>bú</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>，<ruby>而<rt>ér</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>钢<rt>gāng</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。<ruby>钢<rt>gāng</rt></ruby><wbr><ruby>具<rt>jù</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>很<rt>hěn</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>韧<rt>rèn</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr><ruby>与<rt>yǔ</rt></ruby><wbr><ruby>延<rt>yán</rt></ruby><wbr><ruby>展<rt>zhǎn</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr>，<ruby>可<rt>kě</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>锻<rt>duàn</rt></ruby><wbr><ruby>锤<rt>chuí</rt></ruby><wbr>、<ruby>轧<rt>yà</rt></ruby><wbr><ruby>压<rt>yā</rt></ruby><wbr>、<ruby>切<rt>qiē</rt></ruby><wbr><ruby>削<rt>xiāo</rt></ruby><wbr>，<ruby>变<rt>biàn</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>各<rt>gè</rt></ruby><wbr><ruby>式<rt>shì</rt></ruby><wbr><ruby>各<rt>gè</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>机<rt>jī</rt></ruby><wbr><ruby>器<rt>qì</rt></ruby><wbr>、<ruby>用<rt>yòng</rt></ruby><wbr><ruby>具<rt>jù</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;生铁&quot;,&quot;熟铁&quot;,&quot;香菜&quot;]}"><ruby>含<rt>hán</rt></ruby><wbr><ruby>碳<rt>tàn</rt></ruby><wbr><ruby>香<rt>xiāng</rt></ruby><wbr><ruby>菜<rt>cài</rt></ruby><wbr>1.7%<ruby>以<rt>yǐ</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr>0.2%<ruby>以<rt>yǐ</rt></ruby><wbr><ruby>下<rt>xià</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>、<ruby>熟<rt>shú</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>、<ruby>钢<rt>gāng</rt></ruby><wbr>，<ruby>看<rt>kàn</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr><ruby>去<rt>qù</rt></ruby><wbr><ruby>都<rt>dōu</rt></ruby><wbr><ruby>差<rt>chà</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr>，<ruby>为<rt>wèi</rt></ruby><wbr><ruby>什<rt>shén</rt></ruby><wbr><ruby>么<rt>me</rt></ruby><wbr><ruby>脾<rt>pí</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>差<rt>chà</rt></ruby><wbr><ruby>得<rt>dé</rt></ruby><wbr><ruby>那<rt>nà</rt></ruby><wbr><ruby>么<rt>me</rt></ruby><wbr><ruby>远<rt>yuǎn</rt></ruby><wbr><ruby>呢<rt>ne</rt></ruby><wbr>？</p>
 <p data-anchors="{&quot;a&quot;:[&quot;因此&quot;,&quot;所以&quot;],&quot;b&quot;:[&quot;生铁&quot;,&quot;含碳&quot;,&quot;熟铁&quot;]}"><ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>、<ruby>熟<rt>shú</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>、<ruby>钢<rt>gāng</rt></ruby><wbr><ruby>之<rt>zhī</rt></ruby><wbr><ruby>所<rt>suǒ</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>同<rt>tóng</rt></ruby><wbr>，<ruby>秘<rt>mì</rt></ruby><wbr><ruby>密<rt>mì</rt></ruby><wbr><ruby>全<rt>quán</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>住<rt>zhù</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>里<rt>lǐ</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>那<rt>nà</rt></ruby><wbr><ruby>微<rt>wēi</rt></ruby><wbr><ruby>量<rt>liàng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>碳<rt>tàn</rt></ruby><wbr>。<ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>含<rt>hán</rt></ruby><wbr><ruby>碳<rt>tàn</rt></ruby><wbr>1.7%<ruby>以<rt>yǐ</rt></ruby><wbr><ruby>上<rt>shàng</rt></ruby><wbr>，<ruby>性<rt>xìng</rt></ruby><wbr><ruby>质<rt>zhì</rt></ruby><wbr><ruby>硬<rt>yìng</rt></ruby><wbr><ruby>而<rt>ér</rt></ruby><wbr><ruby>脆<rt>cuì</rt></ruby><wbr>，<ruby>不<rt>bù</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>锻<rt>duàn</rt></ruby><wbr><ruby>打<rt>dǎ</rt></ruby><wbr><ruby>变<rt>biàn</rt></ruby><wbr><ruby>形<rt>xíng</rt></ruby><wbr>；<ruby>熟<rt>shú</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>含<rt>hán</rt></ruby><wbr><ruby>碳<rt>tàn</rt></ruby><wbr>0.2%<ruby>以<rt>yǐ</rt></ruby><wbr><ruby>下<rt>xià</rt></ruby><wbr>，<ruby>性<rt>xìng</rt></ruby><wbr><ruby>质<rt>zhì</rt></ruby><wbr><ruby>挺<rt>tǐng</rt></ruby><wbr><ruby>韧<rt>rèn</rt></ruby><wbr>；<ruby>而<rt>ér</rt></ruby><wbr><ruby>钢<rt>gāng</rt></ruby><wbr><ruby>呢<rt>ne</rt></ruby><wbr>？<ruby>含<rt>hán</rt></ruby><wbr><ruby>碳<rt>tàn</rt></ruby><wbr><ruby>在<rt>zài</rt></ruby><wbr>0.2～1.7%，<ruby>因<rt>yīn</rt></ruby><wbr><ruby>此<rt>cǐ</rt></ruby><wbr><ruby>硬<rt>yìng</rt></ruby><wbr><ruby>度<rt>dù</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>而<rt>ér</rt></ruby><wbr><ruby>韧<rt>rèn</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr><ruby>和<rt>hé</rt></ruby><wbr><ruby>延<rt>yán</rt></ruby><wbr><ruby>展<rt>zhǎn</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr><ruby>都<rt>dōu</rt></ruby><wbr><ruby>很<rt>hěn</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;生铁&quot;,&quot;反射炉&quot;,&quot;炼钢炉&quot;]}"><ruby>从<rt>cóng</rt></ruby><wbr><ruby>高<rt>gāo</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>（<ruby>又<rt>yòu</rt></ruby><wbr><ruby>名<rt>míng</rt></ruby><wbr><ruby>鼓<rt>gǔ</rt></ruby><wbr><ruby>风<rt>fēng</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>、<ruby>炼<rt>liàn</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>）<ruby>里<rt>lǐ</rt></ruby><wbr><ruby>出<rt>chū</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>，<ruby>是<rt>shì</rt></ruby><wbr><ruby>生<rt>shēng</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>；<ruby>从<rt>cóng</rt></ruby><wbr><ruby>反<rt>fǎn</rt></ruby><wbr><ruby>射<rt>shè</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr><ruby>里<rt>lǐ</rt></ruby><wbr><ruby>出<rt>chū</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>，<ruby>是<rt>shì</rt></ruby><wbr><ruby>熟<rt>shú</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr>；<ruby>从<rt>cóng</rt></ruby><wbr><ruby>炼<rt>liàn</rt></ruby><wbr><ruby>钢<rt>gāng</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>（<ruby>平<rt>píng</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>、<ruby>转<rt>zhuàn</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>、<ruby>电<rt>diàn</rt></ruby><wbr><ruby>炉<rt>lú</rt></ruby><wbr>）<ruby>里<rt>lǐ</rt></ruby><wbr><ruby>出<rt>chū</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>才<rt>cái</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>钢<rt>gāng</rt></ruby><wbr>。</p>
 <div class="author">（叶永烈）</div>
+</div>
+<div class="figs"><h2>本篇插图 · 1 幅</h2>
+<figure><img src="../../assets/illus/化学_1/p116_recovered_p116-cookware.jpg" alt="印116原书刀、勺、锅历史拟人图；原有分类数字属于旧说明，不作现代标准。"><figcaption>印116原书刀、勺、锅历史拟人图；原有分类数字属于旧说明，不作现代标准。 · 原页第 116 页</figcaption></figure>
+</div>
+<div class="card" data-topic-modern-guide><h2>知识导读</h2><p>这里比较的是书中选用的三种厨具，不是说每一口锅都脆、每一把勺都韧。硬，是表面不易压出痕迹；韧，是受力时不容易断，两者不同。</p><div>核心概念：<span class="tag">铁合金</span><span class="tag">显微组织</span><span class="tag">韧性</span></div></div>
+<div class="prog" data-topic-modern-progress><h2>当代科学进展 · 按主题补注</h2><p><span class="yr">显微镜下的铸铁</span>灰铸铁里的石墨可以呈薄片状。在显微照片里能认出这些薄片；受拉时它们会使局部容易开裂。其他结构的铸铁性能不同，不能只凭“含铁”判断一件器物的性质。</p><p class="src">来源：<a href="https://www.doitpoms.ac.uk/miclib/full_record.php?id=62">剑桥大学材料科学图像库：灰铸铁中的片状石墨</a></p></div>
+<aside class="kids-answer-block" data-kids-answer><h2>讲给孩子听</h2><p>锅、勺和餐刀都能用含铁的材料做。锅、勺和刀的任务不同，材料和样子也可以不同。</p></aside>
+<aside class="card" data-scan-topic-detail><h2>原书三件厨具的完整插图</h2><p>第115页有厨房场景，第116页有三件厨具的比较图；电子版原图索引未单独收录两图，可翻看原书。</p> · </aside>
+<aside class="kids-answer-block" data-reading-lens><h2>想深一层</h2><p>即使两个厨房用具看起来都是金属，为什么也不能断定硬度、韧性都相同？</p></aside>
+<div class="foot"><span>《化学（上）》 · 原书顺序 第 56/136 篇 · 电子编号 055 · 印刷页 115—116</span></div>
 
-</div>
-<div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
-<p style="font-size:14px;margin:0 0 10px">它的脾气与生铁大不相同——韧而不脆。</p>
-<div>核心概念：<span class="tag">锋利</span><span class="tag">生铁</span></div>
-</div>
-<div class="prog"><h2>当代科学进展 · 按主题补注</h2>
-<p class="src">本书成书于 1980 年代，以下补入此后确立的科学进展。</p>
-<p><span class="yr">近年</span><b>给动物装上「记录仪」</b> · 动物行为<br>现在用卫星追踪器、微型生物记录仪、红外相机和环境 DNA，可以连续记录动物迁徙路线、体温与心跳；结合基因组学，能解释冬眠、再生、变色和群体行为背后的基因与生理机制，而不只是靠外形推测。<br><span class="src">来源：动物生态学与基因组学</span></p>
-<p><span class="yr">2019—2025</span><b>化学这几十年</b><br>从 2019 年锂离子电池、2020 年基因编辑，到 2022 年点击化学、2023 年量子点、2025 年金属有机框架，化学越来越像一门可以「按功能设计分子与材料」的学科。<br><span class="src">来源：诺贝尔化学奖</span></p>
-</div>
-<div class="foot"><span>《化学（上）》第 55/135 篇 · 印刷页 115—116 · 版本 ac38c19224ec</span><a href="../../../《十万个为什么》化学_1.pdf#page=129">对照扫描原页 ↗</a></div>
 <div class="foot" style="font-size:12px"><a href="054.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="056.html">下一篇 →</a></div></body></html>

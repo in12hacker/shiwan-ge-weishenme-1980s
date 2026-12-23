@@ -1,0 +1,5 @@
+.swhy-speech{margin:0 0 1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;font:1rem/1.5 system-ui,sans-serif}
+.swhy-speech button{cursor:pointer;min-height:44px;padding:.55rem 1rem;border:1px solid #155546;border-radius:.7rem;background:#e8f4ec;color:#15483c;font:inherit;font-weight:650}
+.swhy-speech button:focus-visible{outline:2px solid #155546;outline-offset:3px}
+.swhy-speech [role=status]{color:#4e564e}
+@media print{.swhy-speech{display:none!important}}

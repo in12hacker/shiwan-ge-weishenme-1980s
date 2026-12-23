@@ -1,89 +1,6 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云母片为什么能撕成薄片？ · 化学（上）</title><link rel="icon" href="data:,"><style>
-/* Kaiti SC 把「鳍」(U+9CCD) 画成带四点魚旁的旧字形，单独用宋体兜底该码位 */
-@font-face{font-family:"SWHYGlyphFix";src:local("Songti SC"),local("STSong"),local("SimSun");unicode-range:U+9CCD;}
-@page { size: A4; margin: 18mm 16mm 16mm; }
-* { box-sizing: border-box; }
-.links a { color: inherit; text-decoration: none; }
-.links a[href]:hover { color: #0f7a60; text-decoration: underline; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0 auto; max-width: 860px; padding: 30px 36px 60px;
-  font-family: "SWHYGlyphFix","Kaiti SC","STKaiti","KaiTi","楷体",serif; color: #20262a; background: #fff; }
-.top { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  display: flex; justify-content: space-between; border-bottom: 1px solid #e3e9e6; padding-bottom: 10px; }
-h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-weight: 600;
-  text-align: center; margin: 30px 0 26px; line-height: 1.6; }
-.card { font-family: -apple-system,"PingFang SC",sans-serif; background: #f7fbf9; border: 1px solid #e2efe9;
-  border-left: 4px solid #0f7a60; border-radius: 4px; padding: 14px 18px; margin: 0 0 18px; font-size: 13px; line-height: 1.8; }
-.card h2 { font-size: 13px; color: #0b604c; margin: 0 0 8px; display: flex; justify-content: space-between; }
-.badge { background: #e2f2ea; color: #0b604c; border-radius: 3px; padding: 2px 8px; font-size: 11px; }
-.tag { display: inline-block; background: #eaf3f0; color: #357266; border-radius: 3px; padding: 1px 8px; margin: 0 4px 4px 0; font-size: 11.5px; }
-.links { border-top: 1px solid #e4eee9; margin-top: 10px; padding-top: 8px; }
-.links div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; }
-.links small { color: #8b9995; white-space: nowrap; }
-.prog { font-family: -apple-system,"PingFang SC",sans-serif; background: #fbfaf6; border: 1px solid #efe9d9;
-  border-left: 4px solid #c9a227; border-radius: 4px; padding: 14px 18px; margin: 0 0 22px; font-size: 12.5px; }
-.prog h2 { font-size: 13px; color: #8a6c17; margin: 0 0 8px; }
-.prog p { margin: 6px 0; line-height: 1.8; }
-.prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
-.prog .src { color: #a09a83; font-size: 11px; }
-.body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
-.author { text-align: right; font-size: .7em; color: #6a7470; }
-ruby { ruby-position: over; -webkit-ruby-position: before; }
-rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
-body.pinyin-off rt { display: none; }
-.rare-hint { display: none; margin: 1.1em 0 0; font-size: 14px; line-height: 2; color: #777; }
-body.pinyin-off .rare-hint { display: block; }
-.rare-item { display: inline-block; margin-right: 1.1em; color: #333; }
-.rare-item small { font-size: 12px; color: #777; margin-left: .25em; }
-@media print { .rare-hint { display: none !important; } }
-body.pinyin-on .body { line-height: 2.5; }
-.figs { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e9e6; }
-.figs h2 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px; color: #7d8b88; margin: 0 0 12px; }
-.figs figure { margin: 0 0 14px; text-align: center; break-inside: avoid; page-break-inside: avoid; }
-.figs img { max-width: 72%; max-height: 380px; object-fit: contain; }
-.figs figcaption { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #8b9995; margin-top: 6px; }
-.foot { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #a3aeaa;
-  border-top: 1px solid #e3e9e6; margin-top: 32px; padding-top: 10px; display: flex; justify-content: space-between; }
-.foot a { color: #6a8b80; text-decoration: none; }
-.ctrl { position: fixed; top: 12px; right: 16px; font-family: -apple-system,"PingFang SC",sans-serif; }
-.ctrl button { border: 1px solid #dce4e0; background: #fff; border-radius: 4px; padding: 6px 12px;
-  font-size: 12px; color: #4b5654; cursor: pointer; margin-left: 6px; }
-.ctrl button:hover { border-color: #0f7a60; color: #0f7a60; }
-.toc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 14px; }
-.toc div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 4px; border-bottom: 1px solid #f0f3f1; }
-.toc a { color: #1f5f50; text-decoration: none; }
-.toc a:hover { text-decoration: underline; }
-.toc small { color: #9aa8a4; white-space: nowrap; }
-.vol { margin: 26px 0 8px; padding: 8px 12px; background: #f1f7f4; border-left: 4px solid #0f7a60;
-  font-family: -apple-system,"PingFang SC",sans-serif; font-size: 15px; font-weight: 600; color: #0b604c;
-  display: flex; justify-content: space-between; }
-.vol small { font-weight: 400; color: #7d8b88; }
-.navbar { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  line-height: 2; margin: 10px 0 18px; }
-.navbar a { color: #1f5f50; text-decoration: none; margin-right: 10px; white-space: nowrap; display: inline-block; }
-.navbar a:hover { text-decoration: underline; }
-.pending { color: #9aa8a4; }
-.pending a { color: #6a8b80; }
-@media print {
-  body { padding: 0; max-width: none; }
-  .ctrl { display: none; }
-  .card, .prog, .figs figure { break-inside: avoid; page-break-inside: avoid; }
-  h1 { break-after: avoid; page-break-after: avoid; }
-  rt { color: #333; }
-  .foot a { color: #333; }
-}
-
-.booktoc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px;
-  columns: 2; column-gap: 30px; margin: 0 0 34px; }
-.booktoc a { display: block; color: #1f5f50; text-decoration: none; padding: 3px 0; break-inside: avoid; }
-.booktoc a:hover { text-decoration: underline; }
-.article { border-top: 1px solid #dfe7e3; padding-top: 24px; margin-top: 46px; }
-.article h1 { margin-top: 10px; }
-.article .card, .article .prog { margin-top: 22px; }
-.article .foot { margin-top: 22px; }
-@media print { .article { break-before: page; page-break-before: always; } }
-</style><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script></head><body class="pinyin-on">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云母片为什么能撕成薄片？ · 化学（上）</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../assets/book-shared-style.css"><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script><link rel="stylesheet" href="../../assets/read-aloud.css"><script src="../../assets/read-aloud.js" defer></script>
+<link rel="stylesheet" href="../../assets/kids-answer.css">
+</head><body class="pinyin-on">
 <div class="ctrl">
 
   <button id="py">隐藏拼音</button><button onclick="window.print()">打印 / 另存为 PDF</button>
@@ -97,10 +14,12 @@ body.pinyin-on .body { line-height: 2.5; }
   document.getElementById('py').onclick=function(){set(!on);};
 })();
 </script>
-<div class="top"><span>十万个为什么 · 化学（上） · 第 112 篇</span><span>印刷页 224</span></div><h1>云母片为什么能撕成薄片？</h1>
+<div class="top"><span>十万个为什么 · 化学（上） · 原书顺序 第 113/136 篇 · 电子编号 112</span><span>印刷页 224</span></div><h1>云母片为什么能撕成薄片？</h1>
+<div class="swhy-speech" data-static-read><button type="button">听朗读</button><span role="status" aria-live="polite"></span></div>
 <div class="body">
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;撕成&quot;,&quot;电熨斗&quot;,&quot;细心地&quot;]}"><ruby>拧<rt>níng</rt></ruby><wbr><ruby>开<rt>kāi</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>熨<rt>yùn</rt></ruby><wbr><ruby>斗<rt>dǒu</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>看<rt>kàn</rt></ruby><wbr><ruby>看<rt>kàn</rt></ruby><wbr>，<ruby>咦<rt>yí</rt></ruby><wbr>，<ruby>里<rt>lǐ</rt></ruby><wbr><ruby>面<rt>miàn</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>片<rt>piàn</rt></ruby><wbr><ruby>极<rt>jí</rt></ruby><wbr><ruby>薄<rt>báo</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>白<rt>bái</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr>“<ruby>玻<rt>bō</rt></ruby><wbr><ruby>璃<rt>lí</rt></ruby><wbr>”。<ruby>不<rt>bù</rt></ruby><wbr>，<ruby>它<rt>tā</rt></ruby><wbr><ruby>还<rt>hái</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>算<rt>suàn</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>最<rt>zuì</rt></ruby><wbr><ruby>薄<rt>báo</rt></ruby><wbr>，<ruby>如<rt>rú</rt></ruby><wbr><ruby>果<rt>guǒ</rt></ruby><wbr><ruby>你<rt>nǐ</rt></ruby><wbr><ruby>细<rt>xì</rt></ruby><wbr><ruby>心<rt>xīn</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>剥<rt>bō</rt></ruby><wbr><ruby>开<rt>kāi</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr>，<ruby>还<rt>hái</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>撕<rt>sī</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>更<rt>gèng</rt></ruby><wbr><ruby>薄<rt>báo</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>鳞<rt>lín</rt></ruby><wbr><ruby>片<rt>piàn</rt></ruby><wbr><ruby>呢<rt>ne</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;薄片&quot;,&quot;云母&quot;,&quot;弹性&quot;]}"><ruby>这<rt>zhè</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>。<ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>俗<rt>sú</rt></ruby><wbr><ruby>名<rt>míng</rt></ruby><wbr><ruby>叫<rt>jiào</rt></ruby><wbr>“<ruby>千<rt>qiān</rt></ruby><wbr><ruby>层<rt>céng</rt></ruby><wbr><ruby>纸<rt>zhǐ</rt></ruby><wbr>”，<ruby>它<rt>tā</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>由<rt>yóu</rt></ruby><wbr><ruby>许<rt>xǔ</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr><ruby>极<rt>jí</rt></ruby><wbr><ruby>薄<rt>báo</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>、<ruby>坚<rt>jiān</rt></ruby><wbr><ruby>韧<rt>rèn</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>、<ruby>富<rt>fù</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>弹<rt>tán</rt></ruby><wbr><ruby>性<rt>xìng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>薄<rt>báo</rt></ruby><wbr><ruby>片<rt>piàn</rt></ruby><wbr><ruby>组<rt>zǔ</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>，<ruby>象<rt>xiàng</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>本<rt>běn</rt></ruby><wbr><ruby>书<rt>shū</rt></ruby><wbr><ruby>似<rt>shì</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>。</p>
+<figure class="swhy-added-fig swhy-evidence" data-new-illustration data-mechanism-reviewed data-after-paragraph="2"><div class="swhy-evidence-piece"><div class="swhy-mechanism-art"><img src="../../assets/supplement-figures/review-chem112-mica-alt-0393.webp" width="3234" height="2426" loading="lazy" alt="真实云母标本。银白色薄片从侧面可见一层叠一层，远比只看正面容易看出矿物的薄片结构。"></div><p><strong>真实云母标本。银白色薄片从侧面可见一层叠一层，远比只看正面容易看出矿物的薄片结构。</strong> <a href="https://commons.wikimedia.org/wiki/File:Mica_-_Silicate_Mineral.jpg">B. Domangue</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。实拍，仅缩放和转码，未裁剪。 保留科学原图的真实分辨率与比例，不作插值放大。 <a href="../../assets/supplement-figures/review-chem112-mica-alt-0393.webp">放大照片</a></p></div><div class="swhy-evidence-piece"><div class="swhy-mechanism-art"><img src="../../assets/supplement-figures/review-chem112-mica-research-panel-a-0393.webp" width="1035" height="501" loading="lazy" alt="白云母结构示意，蓝色与灰红色表示一组紧密的结构层，橙色钾离子位于结构层之间；原图箭线指出易沿层间解理。不是照片中同一标本，不提供剥取操作。"></div><p><strong>白云母结构示意，蓝色与灰红色表示一组紧密的结构层，橙色钾离子位于结构层之间；原图箭线指出易沿层间解理。不是照片中同一标本，不提供剥取操作。</strong> <a href="https://doi.org/10.1038/s41467-023-35872-y">Giada Franceschi 等，2023，Fig. 1a，保原图图例和标尺</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。原图节选，未改动图中形态；保持原比例。 保留科学原图的真实分辨率与比例，不作插值放大。 <a href="../../assets/supplement-figures/review-chem112-mica-research-panel-a-0393.webp">放大研究图</a></p></div><figcaption>新增科普图｜本题科学图证据｜云母片为什么能撕成薄片</figcaption></figure>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;云母&quot;,&quot;黑色&quot;,&quot;白云母&quot;]}"><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr><ruby>几<rt>jǐ</rt></ruby><wbr><ruby>种<rt>zhǒng</rt></ruby><wbr>：<ruby>白<rt>bái</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>、<ruby>黑<rt>hēi</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>、<ruby>金<rt>jīn</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>、<ruby>水<rt>shuǐ</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>。<ruby>它<rt>tā</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>外<rt>wài</rt></ruby><wbr><ruby>貌<rt>mào</rt></ruby><wbr><ruby>也<rt>yě</rt></ruby><wbr><ruby>各<rt>gè</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>千<rt>qiān</rt></ruby><wbr><ruby>秋<rt>qiū</rt></ruby><wbr>，<ruby>有<rt>yǒu</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>象<rt>xiàng</rt></ruby><wbr><ruby>金<rt>jīn</rt></ruby><wbr><ruby>黄<rt>huáng</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>鱼<rt>yú</rt></ruby><wbr><ruby>鳞<rt>lín</rt></ruby><wbr>，<ruby>有<rt>yǒu</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>象<rt>xiàng</rt></ruby><wbr><ruby>无<rt>wú</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>玻<rt>bō</rt></ruby><wbr><ruby>璃<rt>lí</rt></ruby><wbr>，<ruby>也<rt>yě</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>象<rt>xiàng</rt></ruby><wbr><ruby>黑<rt>hēi</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr>、<ruby>绿<rt>lǜ</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>石<rt>shí</rt></ruby><wbr><ruby>头<rt>tou</rt></ruby><wbr>。<ruby>如<rt>rú</rt></ruby><wbr><ruby>果<rt>guǒ</rt></ruby><wbr><ruby>你<rt>nǐ</rt></ruby><wbr><ruby>仔<rt>zǐ</rt></ruby><wbr><ruby>细<rt>xì</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>瞧<rt>qiáo</rt></ruby><wbr><ruby>瞧<rt>qiáo</rt></ruby><wbr><ruby>做<rt>zuò</rt></ruby><wbr><ruby>阶<rt>jiē</rt></ruby><wbr><ruby>梯<rt>tī</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>花<rt>huā</rt></ruby><wbr><ruby>岗<rt>gāng</rt></ruby><wbr><ruby>石<rt>shí</rt></ruby><wbr>，<ruby>里<rt>lǐ</rt></ruby><wbr><ruby>头<rt>tou</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>少<rt>shǎo</rt></ruby><wbr><ruby>黑<rt>hēi</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>小<rt>xiǎo</rt></ruby><wbr><ruby>颗<rt>kē</rt></ruby><wbr><ruby>粒<rt>lì</rt></ruby><wbr>，<ruby>那<rt>nà</rt></ruby><wbr><ruby>也<rt>yě</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[&quot;因为云母是一种层状结晶的晶体&quot;,&quot;所以&quot;],&quot;b&quot;:[&quot;撕成&quot;,&quot;薄片&quot;,&quot;硅酸铝&quot;]}"><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>化<rt>huà</rt></ruby><wbr><ruby>学<rt>xué</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>分<rt>fèn</rt></ruby><wbr><ruby>很<rt>hěn</rt></ruby><wbr><ruby>复<rt>fù</rt></ruby><wbr><ruby>杂<rt>zá</rt></ruby><wbr>，<ruby>是<rt>shì</rt></ruby><wbr><ruby>属<rt>shǔ</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>硅<rt>guī</rt></ruby><wbr><ruby>酸<rt>suān</rt></ruby><wbr><ruby>盐<rt>yán</rt></ruby><wbr><ruby>类<rt>lèi</rt></ruby><wbr>，<ruby>其<rt>qí</rt></ruby><wbr><ruby>中<rt>zhōng</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>部<rt>bù</rt></ruby><wbr><ruby>分<rt>fèn</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>铝<rt>lǚ</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>硅<rt>guī</rt></ruby><wbr><ruby>酸<rt>suān</rt></ruby><wbr><ruby>盐<rt>yán</rt></ruby><wbr>，<ruby>它<rt>tā</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>颜<rt>yán</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>随<rt>suí</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>分<rt>fèn</rt></ruby><wbr><ruby>而<rt>ér</rt></ruby><wbr><ruby>异<rt>yì</rt></ruby><wbr>，<ruby>白<rt>bái</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>硅<rt>guī</rt></ruby><wbr><ruby>酸<rt>suān</rt></ruby><wbr><ruby>铝<rt>lǚ</rt></ruby><wbr><ruby>钾<rt>jiǎ</rt></ruby><wbr><ruby>盐<rt>yán</rt></ruby><wbr>，<ruby>金<rt>jīn</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>与<rt>yǔ</rt></ruby><wbr><ruby>黑<rt>hēi</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>硅<rt>guī</rt></ruby><wbr><ruby>酸<rt>suān</rt></ruby><wbr><ruby>铝<rt>lǚ</rt></ruby><wbr><ruby>镁<rt>měi</rt></ruby><wbr><ruby>盐<rt>yán</rt></ruby><wbr><ruby>与<rt>yǔ</rt></ruby><wbr><ruby>铝<rt>lǚ</rt></ruby><wbr><ruby>镁<rt>měi</rt></ruby><wbr><ruby>铁<rt>tiě</rt></ruby><wbr><ruby>盐<rt>yán</rt></ruby><wbr>。<ruby>因<rt>yīn</rt></ruby><wbr><ruby>为<rt>wèi</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>种<rt>zhǒng</rt></ruby><wbr><ruby>层<rt>céng</rt></ruby><wbr><ruby>状<rt>zhuàng</rt></ruby><wbr><ruby>结<rt>jié</rt></ruby><wbr><ruby>晶<rt>jīng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>晶<rt>jīng</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr>，<ruby>层<rt>céng</rt></ruby><wbr><ruby>与<rt>yǔ</rt></ruby><wbr><ruby>层<rt>céng</rt></ruby><wbr><ruby>之<rt>zhī</rt></ruby><wbr><ruby>间<rt>jiān</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>结<rt>jié</rt></ruby><wbr><ruby>合<rt>hé</rt></ruby><wbr><ruby>力<rt>lì</rt></ruby><wbr><ruby>很<rt>hěn</rt></ruby><wbr><ruby>小<rt>xiǎo</rt></ruby><wbr>，<ruby>所<rt>suǒ</rt></ruby><wbr><ruby>以<rt>yǐ</rt></ruby><wbr><ruby>能<rt>néng</rt></ruby><wbr><ruby>象<rt>xiàng</rt></ruby><wbr><ruby>吸<rt>xī</rt></ruby><wbr><ruby>墨<rt>mò</rt></ruby><wbr><ruby>纸<rt>zhǐ</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>地<rt>dì</rt></ruby><wbr><ruby>撕<rt>sī</rt></ruby><wbr><ruby>成<rt>chéng</rt></ruby><wbr><ruby>薄<rt>báo</rt></ruby><wbr><ruby>片<rt>piàn</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;云母&quot;,&quot;变阻器&quot;,&quot;份儿&quot;]}"><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>个<rt>gè</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr><ruby>脾<rt>pí</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr>，<ruby>就<rt>jiù</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>导<rt>dǎo</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr>，<ruby>绝<rt>jué</rt></ruby><wbr><ruby>缘<rt>yuán</rt></ruby><wbr><ruby>本<rt>běn</rt></ruby><wbr><ruby>领<rt>lǐng</rt></ruby><wbr><ruby>非<rt>fēi</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>好<rt>hǎo</rt></ruby><wbr>。<ruby>差<rt>chà</rt></ruby><wbr><ruby>不<rt>bù</rt></ruby><wbr><ruby>多<rt>duō</rt></ruby><wbr>85～90%<ruby>的<rt>de</rt></ruby><wbr><ruby>云<rt>yún</rt></ruby><wbr><ruby>母<rt>mǔ</rt></ruby><wbr>，<ruby>是<rt>shì</rt></ruby><wbr><ruby>用<rt>yòng</rt></ruby><wbr><ruby>于<rt>yú</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>工<rt>gōng</rt></ruby><wbr><ruby>业<rt>yè</rt></ruby><wbr>。<ruby>在<rt>zài</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>容<rt>róng</rt></ruby><wbr><ruby>器<rt>qì</rt></ruby><wbr>、<ruby>变<rt>biàn</rt></ruby><wbr><ruby>阻<rt>zǔ</rt></ruby><wbr><ruby>器<rt>qì</rt></ruby><wbr>、<ruby>发<rt>fā</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>机<rt>jī</rt></ruby><wbr><ruby>里<rt>lǐ</rt></ruby><wbr>，<ruby>都<rt>dōu</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>它<rt>tā</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>份<rt>fèn</rt></ruby><wbr><ruby>儿<rt>ér</rt></ruby><wbr>。</p>
@@ -110,18 +29,12 @@ body.pinyin-on .body { line-height: 2.5; }
 <div class="rare-hint">本篇难字读音：<span class="rare-item">熨<small>yùn</small></span><span class="rare-item">咦<small>yí</small></span></div>
 </div>
 <div class="figs"><h2>本篇插图 · 2 幅</h2>
-<figure><img src="../../assets/illus/化学_1/p224_0.jpg" alt="插图"><figcaption>原页第 224 页</figcaption></figure>
-<figure><img src="../../assets/illus/化学_1/p225_0.jpg" alt="插图"><figcaption>原页第 225 页</figcaption></figure>
+<figure><img src="../../assets/illus/化学_1/p224_recovered_p224-mica.jpg" alt="原书云母标本薄片图。"><figcaption>原书云母标本薄片图。 · 原页第 224 页</figcaption></figure>
+<figure><img src="../../assets/illus/化学_1/p225_recovered_p225-appliance.jpg" alt="原书老式熨斗零件和云母片识别图，保留档案，不得拆电器检查。"><figcaption>原书老式熨斗零件和云母片识别图，保留档案，不得拆电器检查。 · 原页第 225 页</figcaption></figure>
 </div>
-<div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
-<p style="font-size:14px;margin:0 0 10px">因为云母是一种层状结晶的晶体，层与层之间的结合力很小，所以能象吸墨纸一样地撕成薄片。</p>
-<div>核心概念：<span class="tag">云母片</span><span class="tag">撕成</span><span class="tag">薄片</span></div>
-</div>
-<div class="prog"><h2>当代科学进展 · 按主题补注</h2>
-<p class="src">本书成书于 1980 年代，以下补入此后确立的科学进展。</p>
-<p><span class="yr">2021</span><b>天气预报为什么越来越准</b> · 天气与气候<br>2021 年诺贝尔物理学奖一半授予「地球气候的物理建模、量化变率并可靠预测全球变暖」。如今数值天气预报同化卫星、雷达与地面观测，用超级计算机求解大气方程，还能对单次极端天气做归因分析。<br><span class="src">来源：诺贝尔物理学奖 2021；IPCC AR6</span></p>
-<p><span class="yr">2014 / 2023</span><b>从蓝光 LED 到阿秒光脉冲</b> · 光与颜色<br>1980 年代还没有高效蓝光 LED，白光照明靠白炽灯和荧光灯。1990 年代初发明的高效蓝光 LED 让节能白光成为现实，获 2014 年诺贝尔物理学奖；2023 年物理学奖又授予产生阿秒光脉冲、用来观察电子运动的方法。<br><span class="src">来源：诺贝尔物理学奖 2014、2023</span></p>
-<p><span class="yr">2019—2025</span><b>化学这几十年</b><br>从 2019 年锂离子电池、2020 年基因编辑，到 2022 年点击化学、2023 年量子点、2025 年金属有机框架，化学越来越像一门可以「按功能设计分子与材料」的学科。<br><span class="src">来源：诺贝尔化学奖</span></p>
-</div>
-<div class="foot"><span>《化学（上）》第 112/135 篇 · 印刷页 224—226 · 版本 ac38c19224ec</span><a href="../../../《十万个为什么》化学_1.pdf#page=238">对照扫描原页 ↗</a></div>
+<div class="card" data-topic-modern-guide><h2>知识导读</h2><p>云母是一些层状硅酸盐矿物的统称。原子在每一组结构层内部相连紧密，层与层相对容易分开，所以白云母等矿物能沿同一方向剥成薄片，叫解理。不要为寻找云母拆开电器或撕摸不认识的材料。</p><div>核心概念：<span class="tag">云母</span><span class="tag">晶体</span><span class="tag">解理</span></div><div class="links"><div><a href="113.html">水晶是什么东西？</a></div></div></div>
+<div class="prog" data-topic-modern-progress><h2>当代科学进展 · 按主题补注</h2><p class="src">以下为原书成书后与本题直接相关的研究和科学认识。</p><p><span class="yr">2023</span>Giada Franceschi等2023年在《Nature Communications》用非接触的原子级观察比较白云母的解理面，发现残留在表面的钾离子有短距离的排列规律。薄片照片显示外形，原子研究是另一层证据。</p><p class="src">来源：<a href="https://doi.org/10.1038/s41467-023-35872-y">研究或机构资料 1</a></p></div>
+<aside class="kids-answer-block" data-reading-lens><h2>想深一层</h2><p>如果在垂直于薄片的方向观察同一块云母，你会比从侧面更容易看出层吗？为什么矿物不是每个方向都一样容易分开？</p></aside>
+<aside class="kids-answer-block" data-kids-answer><h2>讲给孩子听</h2><p>有的云母像一摞天然薄纸。它层里很结实，层和层之间比较容易分开；我们看看照片，不拆电器找它。</p></aside>
+<div class="foot"><span>《化学（上）》 · 原书顺序 第 113/136 篇 · 电子编号 112 · 印刷页 224—226 · 版本 ac38c19224ec</span></div>
 <div class="foot" style="font-size:12px"><a href="111.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="113.html">下一篇 →</a></div></body></html>
