@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_1/123",
+    "volume": "物理_1",
+    "id": 123,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "为什么有些手表能防水、防震、防磁？",
+    "author": "周扃",
+    "page": 131,
+    "end": 133,
+    "pdf_page": 145,
+    "pdf_end": 147,
+    "path": "physics1-123.png",
+    "sha256": "ff60447805ef4bbc6318156421940a3534d97f99c33ffa0945a46f4ba6365dd1",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.seikowatches.com/uk-en/special/heritage/",
+    "source_label": "Seiko：手表历史与一般保护背景",
+    "caption": "普通手表静态示意和三种独立匿名保护概念，不是手表真实结构、保修、防护等级或测试、拆修方法。",
+    "alt": "防水、防震和防磁分别保护什么？；普通手表静态示意和三种独立匿名保护概念，不是手表真实结构、保修、防护等级或测试、拆修方法。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.seikowatches.com/sg-en/customerservice/faq/general-information-8",
+        "label": "Seiko：一般手表保护常识"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-123-390.png",
+    "mobile_sha256": "5295f11db8a5a99a735c2ada38015cea47845794b363f69dac5956d70477cc67",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1654,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ff60447805ef4bbc6318156421940a3534d97f99c33ffa0945a46f4ba6365dd1",
+      "mobile_sha256": "5295f11db8a5a99a735c2ada38015cea47845794b363f69dac5956d70477cc67"
+    }
+  }
+]

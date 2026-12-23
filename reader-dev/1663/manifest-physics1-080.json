@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/080",
+    "volume": "物理_1",
+    "id": 80,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么飞机应该迎风起落？",
+    "author": "谢础",
+    "page": 152,
+    "end": 154,
+    "pdf_page": 166,
+    "pdf_end": 168,
+    "path": "physics1-080.png",
+    "sha256": "df5d6e4fd0bf2b6d084c1284809e999b43cfec038533399880527837e4d12f9c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+    "source_label": "OpenStax：相对运动",
+    "caption": "匿名自然叶片在空气中运动的三组矢量，按同一尺度示意物体相对空气与空气相对地面的方向关系。无实际航空使用、风况判断或起落操作。",
+    "alt": "不同参照中的运动为什么有差别？；匿名自然叶片在空气中运动的三组矢量，按同一尺度示意物体相对空气与空气相对地面的方向关系。无实际航空使用、风况判断或起落操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-080-390.png",
+    "mobile_sha256": "a750ea202cb3adcbf7cb98cce59322e94ea8697c45f58db4d640d1f59d0b3044",
+    "review_state": "independent-review-passed",
+    "index": 1661,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "df5d6e4fd0bf2b6d084c1284809e999b43cfec038533399880527837e4d12f9c",
+      "mobile_sha256": "a750ea202cb3adcbf7cb98cce59322e94ea8697c45f58db4d640d1f59d0b3044"
+    }
+  }
+]

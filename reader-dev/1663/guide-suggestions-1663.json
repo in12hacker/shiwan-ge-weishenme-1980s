@@ -1,0 +1,226 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 121,
+    "key": "物理_1/121",
+    "title": "为什么油和水不能交融？",
+    "child": "油和水的分子相互作用不同，有时会分成两层；哪一层在上还与密度有关。",
+    "guide": "真实常见油水分层静态照（原生600×800，仅真实辅证，不插值扩大）；右为分子相互作用不同的符号示意，不显示真实分子大小、结构或数量。",
+    "modern": "能否混合取决于分子间的相互作用，水为极性分子而常见油多为非极性分子。常见油和水难以均匀混合，而常见油在上层又与密度有关。两件事应区分，不是所有油品都一样。",
+    "source": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+    "source_label": "OpenStax：溶解与分子相互作用",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 122,
+    "key": "物理_1/122",
+    "title": "手套和袜子打湿以后，为什么不容易脱下来？",
+    "child": "布湿了以后，小水桥和表面接触可能让它更容易黏在别的表面上。",
+    "guide": "同一匿名织物纤维与一般接触表面的干湿概念；蓝色水桥连接表面，不是皮肤真组织或动作试验。",
+    "modern": "研究指出湿润可改变皮肤与织物的接触和摩擦，液桥、材料柔软程度等也可能产生影响。不同布料与湿润程度的结果并不完全一样。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2607440/",
+    "source_label": "皮肤-织物湿润摩擦原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 73,
+    "key": "物理_1/073",
+    "title": "为什么布伞能遮雨？",
+    "child": "有些伞布不容易被水润湿，水珠会停留在表面。",
+    "guide": "真实伞布水珠与两种润湿程度的独立概念图，非材料显微图、渗透实验或测试。",
+    "modern": "织布孔隙、材料润湿性和雨滴相互作用都影响水的渗透。现代涂层伞布常较难被雨水润湿，不能把原书的一种触碰现象当作普遍结论。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+    "source_label": "OpenStax：液体内聚与润湿",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 123,
+    "key": "物理_1/123",
+    "title": "为什么有些手表能防水、防震、防磁？",
+    "child": "手表的不同保护分别针对水分、震动和外磁场，它们不是一回事。",
+    "guide": "普通手表静态示意和三种独立匿名保护概念，不是手表真实结构、保修、防护等级或测试、拆修方法。",
+    "modern": "防水、防震和防磁对应不同的环境影响，也各有适用范围，不表示任何手表都能抵御任意水、震动和磁环境。不要自行尝试检测。",
+    "source": "https://www.seikowatches.com/uk-en/special/heritage/",
+    "source_label": "Seiko：手表历史与一般保护背景",
+    "sources_additional": [
+      {
+        "url": "https://www.seikowatches.com/sg-en/customerservice/faq/general-information-8",
+        "label": "Seiko：一般手表保护常识"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 124,
+    "key": "物理_1/124",
+    "title": "自动手表为什么能自动？",
+    "child": "自动机械表也需要能量，有些表能把外界运动的一部分能量存起来。",
+    "guide": "真实自动机械表透明底机芯，右为外界运动、偏心重块转动和发条储存机械能的一般关系，无真实装配线路或操作方法。",
+    "modern": "自动机械表依赖外界运动带动偏心重块转动，并把一部分能量存起来供计时使用；不能凭空获得能量。具体结构各异。",
+    "source": "https://www.seikowatches.com/global-en/special/100stories/pursuit/",
+    "source_label": "Seiko：普通机械计时的发展史",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 125,
+    "key": "物理_1/125",
+    "title": "电子手表为什么比机械手表走得准确？",
+    "child": "钟表靠重复发生的变化计时，稳定的重复节奏有利于更准确。",
+    "guide": "真实石英表机芯静态照片，右为不同稳定程度的非数据振荡波形，石英谐振器可提供稳定周期，此照片未测得频率；不表示真实频率、实际计时误差或电路。",
+    "modern": "普通石英时计利用较稳定的振荡作为计时依据。机械表与石英表的精度还取决于温度、校准及具体装置，不能只比较振动次数下结论。",
+    "source": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+    "source_label": "NIST：计时与时钟",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+        "label": "NIST：计时技术发展"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 126,
+    "key": "物理_1/126",
+    "title": "为什么火车站的钟，每隔半分钟才跳动一格？",
+    "child": "多个钟可以共享同一时间；各自的指针怎么更新，则可能不一样。",
+    "guide": "真实瑞士车站钟静态外观（不证明具体机芯步进），原书分针每半分钟更新一步的概念和同一时间信息提供给多个钟的示意。非实际工程线路或同种时钟测量。",
+    "modern": "统一授时让多个钟显示共同时间。指针多久更新一次则是具体装置的显示方式，不同历史车站钟的做法也不同，不能把原书半分钟一跳当成所有车站的规则。",
+    "source": "https://sammlung.verkehrshaus.ch/en/collection/item/149332/",
+    "source_label": "Swiss Museum of Transport：历史车站钟藏品",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 74,
+    "key": "物理_1/074",
+    "title": "飞机上为什么要装红绿灯？",
+    "child": "不同颜色的灯可以传达不同信息，但它们不是路口的红绿灯。",
+    "guide": "仅安全阅读辅助。真实旧民航飞机外观并非灯光实测，右为红绿白不同颜色的一般标识概念，不提供具体机灯位置、飞行方位判断或避碰，不计科学主图。",
+    "modern": "民用飞机位置灯采用不同颜色传递外部方位信息，与道路交通灯的停行信号不同。不能根据某一种灯光组合推断飞行是否安全。",
+    "source": "https://www.si.edu/exhibitions/america-air%3Aevent-exhib-6302",
+    "source_label": "Smithsonian：民航公共历史",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 127,
+    "key": "物理_1/127",
+    "title": "直升飞机为什么能停在空中？",
+    "child": "物体保持不动，不代表没有力。有时方向相反的力可以相互平衡。",
+    "guide": "真实民事救护直升机空中外景，不能从静态照片确认其悬停。右为普通匿名物体受到等大反向竖直力的概念，非控制或设备结构。",
+    "modern": "保持静止时合力可以为零，并不意味着没有力。普通民用直升机要保持空中位置，需要向上作用与重力等相互平衡，现实状态还涉及其他作用；不涉及飞行控制方法。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+    "source_label": "OpenStax：合力与运动状态",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 75,
+    "key": "物理_1/075",
+    "title": "为什么鸟飞行时，翅膀要上下拍动，飞机的机翼却固定不动？",
+    "child": "鸟可以拍翅也可以滑翔，飞机的固定翼在运动中和空气相互作用。",
+    "guide": "真西方鸥拍翼照片及民航客舱窗外固定翼真照，独立匿名箭头说明空气相互作用可产生向上作用，不是实测力、机翼设计或飞行控制。",
+    "modern": "鸟能利用拍翅，也能滑翔。普通固定翼民用飞机的机翼同样与相对运动的空气发生作用；拍翼不是所有飞行必经的动作，两者不是同一机制。",
+    "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-aerodynamics/",
+    "source_label": "NASA：空气与运动的普通科学",
+    "sources_additional": [
+      {
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
+        "label": "NASA：一般升力概念"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 76,
+    "key": "物理_1/076",
+    "title": "为什么从前的飞机是双翼的，现在的飞机大多是单翼的？",
+    "child": "不同时期的民用飞机有不同外形，材料、用途和历史条件都会产生影响。",
+    "guide": "真实历史民用双翼飞机外观（2018摄影）和档案民航单翼外观对照，不是同年代、同机型或性能测试。",
+    "modern": "早期飞机的用途、材料、外部支承结构与后来民用飞机有所不同。布局随历史条件变化，不能用一条简单规律断定所有双翼或单翼的性能，也不从外观推导工程优化。",
+    "source": "https://www.si.edu/object/boeing-247-d%3Anasm_A19540069000",
+    "source_label": "Smithsonian：1933年民用单翼客机藏品",
+    "sources_additional": [
+      {
+        "url": "https://www.si.edu/exhibitions/america-air%3Aevent-exhib-6302",
+        "label": "Smithsonian：民航公共历史"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 77,
+    "key": "物理_1/077",
+    "title": "为什么高速飞机的机翼越来越短？",
+    "child": "飞行器是专业研究的对象，我们只阅读安全的历史和普通自然科学。",
+    "guide": "纯安全阅读辅助，没有任何飞行器、机翼形态、技术、参数或优化方法，不能计科学主图。",
+    "modern": "原题涉及专业飞行器设计的历史问题，只保档案阅读，不扩大相关性能原理、方案或操作。",
+    "source": "https://www.si.edu/exhibitions/america-air%3Aevent-exhib-6302",
+    "source_label": "Smithsonian：民航公共历史",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 78,
+    "key": "物理_1/078",
+    "title": "为什么高空飞行的飞机座舱同外界是隔离的？",
+    "child": "高处的空气通常更稀薄，所以压力和低处会不一样。",
+    "guide": "同体积概念空气量，高处空气通常更稀薄，总压较低。蓝色代表氧分子概念，点数非测量或浓度；无客舱增压构造或控制。",
+    "modern": "海拔升高时空气总压通常下降，氧分压也下降；空气中的氧含量比例并没有突然大幅降低。民航客舱为乘客提供适宜环境，由专业系统和人员负责。",
+    "source": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere",
+    "source_label": "UCAR：对流层大气",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 79,
+    "key": "物理_1/079",
+    "title": "为什么飞机驾驶员能知道飞机在空中的高度？",
+    "child": "在山上和低处，空气柱不一样，气压通常也会不同。",
+    "guide": "一般自然山地与同一上方基准的空气柱示意。空气柱质量随高度不同而变化，不表示实际站点数据、驾驶仪表或换算、导航。",
+    "modern": "通常越高上方空气越少，气压越低；在天气不同的条件下，气压也会变化。气压可以成为高度的线索，但不能单凭一个简单现象确定飞机实际高度。",
+    "source": "https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude",
+    "source_label": "UCAR：大气随高度变化",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 80,
+    "key": "物理_1/080",
+    "title": "为什么飞机应该迎风起落？",
+    "child": "在流动的空气里，物体相对于空气与相对于地面的运动并不总一样。",
+    "guide": "匿名自然叶片在空气中运动的三组矢量，按同一尺度示意物体相对空气与空气相对地面的方向关系。无实际航空使用、风况判断或起落操作。",
+    "modern": "运动需要说明参考对象。物体相对于空气的运动和空气相对地面的运动共同影响相对地面速度。现实飞行作业由专业人员综合条件决策，不能从单一风向推断。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+    "source_label": "OpenStax：相对运动",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 81,
+    "key": "物理_1/081",
+    "title": "为什么机场附近的飞鸟，会成为喷气式飞机敌人？",
+    "child": "飞鸟和飞机各有自己的运动，若发生碰撞，可能造成伤害，所以专业人员要保护飞行与自然环境。",
+    "guide": "真西方鸥与独立民航客机档案，来自不同场景；后者下方匿名物体相对运动与接触后可能变形概念，不示撞击部位、控制或风险路线。",
+    "modern": "鸟是自然生态的一部分，并不是有意与飞机作对。运动物体发生碰撞可能造成生物受伤与物体损坏。航空野生动物安全由专业机构负责，旧书排名与结论不能直接当现代统计。",
+    "source": "https://www.faa.gov/podcasts/the-air-up-there/flora-fauna-and-flight",
+    "source_label": "FAA：民航与野生动物公共科普",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 82,
+    "key": "物理_1/082",
+    "title": "火箭是怎样飞上天的？",
+    "child": "历史航天故事可以阅读，但不模仿或尝试危险技术。",
+    "guide": "纯安全阅读辅助，未画任何火箭、发射、推进、结构、轨道或技术机制，不计科学主图。",
+    "modern": "危险技术题只保留历史档案，儿童可在普通安全问题中认识自然科学。不复述或扩展火箭和相关技术。",
+    "source": "https://www.nasa.gov/learning-resources/",
+    "source_label": "NASA：公共科普学习资源",
+    "sources_additional": []
+  }
+]

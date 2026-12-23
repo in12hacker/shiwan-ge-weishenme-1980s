@@ -1,0 +1,108 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 87,
+    "printedPage": 169,
+    "pdfLeaf1": 183,
+    "path": "physics1-087-paper-p169-water-wave-historical.png",
+    "box": [
+      0.456,
+      0.145,
+      0.877,
+      0.328
+    ],
+    "pixelWidth": 895,
+    "pixelHeight": 563,
+    "sha256": "5fb2187687ae6d782b29c57f4b1e2ae2a58195cd1f94803a26a7ee5fb86454fc",
+    "caption": "原书水波剖面历史示意，非实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics1-087-paper-p169-water-wave-historical-390.png",
+    "mobile_sha256": "5f3ce807df2dba9fc649e137b450bc795bd2ae66cdaf9f888e2d24ab9f6bb2d7"
+  },
+  {
+    "volume": "物理_1",
+    "id": 88,
+    "printedPage": 170,
+    "pdfLeaf1": 184,
+    "path": "physics1-088-paper-p170-floating-object-wave-historical.png",
+    "box": [
+      0.209,
+      0.802,
+      0.711,
+      0.884
+    ],
+    "pixelWidth": 1067,
+    "pixelHeight": 253,
+    "sha256": "c847c6c33e77d7f8da4a03699677b2263038e457fdbd0d7b1d2282ccc9b1a952",
+    "caption": "原书叶片与水波轨迹历史示意，非实测或绝对无漂移。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics1-088-paper-p170-floating-object-wave-historical-390.png",
+    "mobile_sha256": "60b76e926ea711cd59eb4c31b185585ba706e885f4e25cdd22475629ba16c7b3"
+  },
+  {
+    "volume": "物理_1",
+    "id": 90,
+    "printedPage": 173,
+    "pdfLeaf1": 187,
+    "path": "physics1-090-paper-p173-sloshing-comparison-historical.png",
+    "box": [
+      0.235,
+      0.521,
+      0.493,
+      0.647
+    ],
+    "pixelWidth": 549,
+    "pixelHeight": 388,
+    "sha256": "877c392fe01b5b20c3969e7bed53afaed1997471a8d1a6d411b55a968203b56c",
+    "caption": "原书双容器历史对照，非浮物必减晃或操作建议。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [
+      "p173_0.jpg"
+    ],
+    "oldCurrentId": 90,
+    "countModern": false,
+    "mobile_path": "physics1-090-paper-p173-sloshing-comparison-historical-390.png",
+    "mobile_sha256": "756d613c0a5d2b6fc01d83bb191647d9cd02e71e4976aef3c981a75a98a5c64b",
+    "old_sha256": "10e85e5c0939ac9f44ae8c2553e23461c2986bcecc3751ce44737acd8691d9e2"
+  },
+  {
+    "volume": "物理_1",
+    "id": 91,
+    "printedPage": 175,
+    "pdfLeaf1": 189,
+    "path": "physics1-091-paper-p175-avalanche-historical.png",
+    "box": [
+      0.493,
+      0.139,
+      0.875,
+      0.494
+    ],
+    "pixelWidth": 812,
+    "pixelHeight": 1090,
+    "sha256": "b9942e245d68e44040a278dc2df6207df40146b426153f5af0ddff27a806604e",
+    "caption": "原书自然雪崩历史画，不支持人声触发说法或预警。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [
+      "p175_0.jpg"
+    ],
+    "oldCurrentId": 91,
+    "countModern": false,
+    "mobile_path": "physics1-091-paper-p175-avalanche-historical-390.png",
+    "mobile_sha256": "5fde0fc3931a7a749de6f79bdcff06e8d4fbbbd9de665122784c2b6b7315376d",
+    "old_sha256": "70759048ed4dcfd2d7b474a18065e6b9fe32d11ef0a12f1961e089aa7fb93b7e"
+  }
+]

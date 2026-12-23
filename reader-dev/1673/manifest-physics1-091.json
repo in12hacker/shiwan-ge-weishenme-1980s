@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_1/091",
+    "volume": "物理_1",
+    "id": 91,
+    "index": 1672,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么登山队员攀登高山时，禁止高声喊叫？",
+    "author": "王燮山",
+    "page": 174,
+    "end": 175,
+    "pdf_page": 188,
+    "pdf_end": 189,
+    "path": "physics1-091.png",
+    "sha256": "ad0abc74e7923441953e4eb23a9813a52926bed9d88d6e0ce9966dbabeffa34f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.slf.ch/en/avalanches/avalanche-formation/",
+    "source_label": "WSL/SLF：雪崩形成的科学",
+    "caption": "真实雪崩远景事件，不能从照片断定诱因；右仅区分普通空气声波与积雪本身的状态。无地形阈值、触发、路线、风险判断或动作。",
+    "alt": "普通喊声为什么不是通常的雪崩成因？；真实雪崩远景事件，不能从照片断定诱因；右仅区分普通空气声波与积雪本身的状态。无地形阈值、触发、路线、风险判断或动作。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-091-avalanche.jpg",
+        "filename": "asset-091-avalanche.jpg",
+        "creator": "Chagai / Ilan Adler",
+        "author": "Chagai / Ilan Adler",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Avalanche_on_Everest.jpg",
+        "transformations": "保持原画比例缩小，真实事件远景不证明诱因",
+        "width": 2592,
+        "height": 1944,
+        "sha256": "0ed60f84b840e8326a7ce59f2795bc728ca58ed01894a975eaf5884dd068cca0"
+      }
+    ],
+    "mobile_path": "physics1-091-390.png",
+    "mobile_sha256": "9d8762574a1c85cc7d08a3799bcab9b22add560c7004fe5031e4937e3845ee12",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ad0abc74e7923441953e4eb23a9813a52926bed9d88d6e0ce9966dbabeffa34f",
+      "mobile_sha256": "9d8762574a1c85cc7d08a3799bcab9b22add560c7004fe5031e4937e3845ee12"
+    }
+  }
+]

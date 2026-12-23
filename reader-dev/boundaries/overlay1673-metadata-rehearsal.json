@@ -1,0 +1,28 @@
+{
+  "scope": "Metadata only; public reader projection required before release; no new public stable ID, no body/search/asset edit.",
+  "count": 4,
+  "repeat": 0,
+  "moduleSHA": "20d2f69c3e2916b47df994ef77440dd81f147096c731df5f331c24231e76e9df",
+  "changes": [
+    {
+      "path": "电子版/data/vols/物理_1.js",
+      "beforeSHA": "4a55d86e2236ace7e506e05c734ff8f133f15a9460e057b1f6e27eb5e54fb1f1",
+      "afterSHA": "f041954a655cc0be992a3f90eac23a2e09ffb8a7844a81b1305e7e75c308a894"
+    },
+    {
+      "path": "电子版/export/books/物理_1.html",
+      "beforeSHA": "5b5267ced7a2ea58604f7cb93115900c22945ac3c19b6e862280eb8215200a31",
+      "afterSHA": "5b090233acbc5a6fbcf014035172a96b740967e20e441c366d1f23b439473c04"
+    },
+    {
+      "path": "电子版/export/物理_1/085.html",
+      "beforeSHA": "aa215b50cb0cdbdbbca5e98f3672a4166814b41a3c5411f9892b78bbbce1f68e",
+      "afterSHA": "81540d8b03ebcdf3bd17988914d29ce725aee978d89332192e25eabf8ee9deab"
+    },
+    {
+      "path": "电子版/export/物理_1/086.html",
+      "beforeSHA": "37b32c0d89ae08be99323e04562eb372f71196b7974b41dbfd2f1fe1922e1d2a",
+      "afterSHA": "d36b84447593acc31edd98ed9e6242d1c76f7ea7eaaaada971fc649d67d18e8d"
+    }
+  ]
+}

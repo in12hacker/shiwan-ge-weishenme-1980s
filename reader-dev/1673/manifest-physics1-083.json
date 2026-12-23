@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/083",
+    "volume": "物理_1",
+    "id": 83,
+    "index": 1664,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "火箭和导弹是一回事吗？",
+    "author": "谢础",
+    "page": 159,
+    "end": 161,
+    "pdf_page": 173,
+    "pdf_end": 175,
+    "path": "physics1-083.png",
+    "sha256": "72077effc91b0d9760bfab013bc0cb4034b16110839cb996e1ab2a57ce79e315",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://www.un.org/disarmament/",
+    "source_label": "UN：裁军事务公共说明",
+    "caption": "纯安全阅读辅助：抽象书页与历史阅读，不画或解释任何导弹、火箭、器具、能力、区别机制或操作。不能计科学主图。",
+    "alt": "历史技术词语怎样安全阅读？；纯安全阅读辅助：抽象书页与历史阅读，不画或解释任何导弹、火箭、器具、能力、区别机制或操作。不能计科学主图。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-083-390.png",
+    "mobile_sha256": "4f9dfda4ce99349abcb0fa55d864722e3834441eeda1b77b85d4b3ed07ce8e5b",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "72077effc91b0d9760bfab013bc0cb4034b16110839cb996e1ab2a57ce79e315",
+      "mobile_sha256": "4f9dfda4ce99349abcb0fa55d864722e3834441eeda1b77b85d4b3ed07ce8e5b"
+    }
+  }
+]

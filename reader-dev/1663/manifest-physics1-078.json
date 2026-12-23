@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/078",
+    "volume": "物理_1",
+    "id": 78,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么高空飞行的飞机座舱同外界是隔离的？",
+    "author": "谢础",
+    "page": 148,
+    "end": 150,
+    "pdf_page": 162,
+    "pdf_end": 164,
+    "path": "physics1-078.png",
+    "sha256": "03efa8e88e14d60224ccb0b5f8eccaa42ce2f1273d377cf184c9c603e8765a47",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere",
+    "source_label": "UCAR：对流层大气",
+    "caption": "同体积概念空气量，高处空气通常更稀薄，总压较低。蓝色代表氧分子概念，点数非测量或浓度；无客舱增压构造或控制。",
+    "alt": "高处的空气环境为什么通常不同？；同体积概念空气量，高处空气通常更稀薄，总压较低。蓝色代表氧分子概念，点数非测量或浓度；无客舱增压构造或控制。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-078-390.png",
+    "mobile_sha256": "797a595845a48b6601c8e9448d883986ea3e4409d1b333cdf33bfd09729478be",
+    "review_state": "independent-review-passed",
+    "index": 1659,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "03efa8e88e14d60224ccb0b5f8eccaa42ce2f1273d377cf184c9c603e8765a47",
+      "mobile_sha256": "797a595845a48b6601c8e9448d883986ea3e4409d1b333cdf33bfd09729478be"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_1/074",
+    "volume": "物理_1",
+    "id": 74,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "飞机上为什么要装红绿灯？",
+    "author": "谢础",
+    "page": 138,
+    "end": 140,
+    "pdf_page": 152,
+    "pdf_end": 154,
+    "path": "physics1-074.png",
+    "sha256": "3b3d746ed197686172d7e8295163288df769e11add4702ad42760adc05b5f934",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://www.si.edu/exhibitions/america-air%3Aevent-exhib-6302",
+    "source_label": "Smithsonian：民航公共历史",
+    "caption": "仅安全阅读辅助。真实旧民航飞机外观并非灯光实测，右为红绿白不同颜色的一般标识概念，不提供具体机灯位置、飞行方位判断或避碰，不计科学主图。",
+    "alt": "民用交通工具为什么使用不同颜色的灯？；仅安全阅读辅助。真实旧民航飞机外观并非灯光实测，右为红绿白不同颜色的一般标识概念，不提供具体机灯位置、飞行方位判断或避碰，不计科学主图。",
+    "technique": "真实授权外观与纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-076-monoplane.jpg",
+        "filename": "asset-076-monoplane.jpg",
+        "creator": "San Diego Air and Space Museum Archives",
+        "author": "San Diego Air and Space Museum Archives",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Boeing_747_SP.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boeing_747_SP.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Boeing_747_SP.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2000,
+        "height": 1311,
+        "sha256": "e28ee73af1a13e43dc5df2685ab0205dea608354674cda0090b50604a57a58ad"
+      }
+    ],
+    "mobile_path": "physics1-074-390.png",
+    "mobile_sha256": "f8042fd19a97b1922d14a5ce104cc00b61517ebdc13f30330d355fc12fe710aa",
+    "review_state": "independent-review-passed",
+    "index": 1655,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3b3d746ed197686172d7e8295163288df769e11add4702ad42760adc05b5f934",
+      "mobile_sha256": "f8042fd19a97b1922d14a5ce104cc00b61517ebdc13f30330d355fc12fe710aa"
+    }
+  }
+]

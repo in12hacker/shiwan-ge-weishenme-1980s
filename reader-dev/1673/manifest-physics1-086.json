@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/086",
+    "volume": "物理_1",
+    "id": 86,
+    "index": 1667,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么星际飞船飞回地面时不会烧掉？",
+    "author": "张国栋",
+    "page": 164,
+    "end": 165,
+    "pdf_page": 178,
+    "pdf_end": 179,
+    "path": "physics1-086.png",
+    "sha256": "f4232732a14300ae23c718b3c3943c1c9afd2bb8eaf991d1e6c5b1f52e8d29e1",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://www.nasa.gov/learning-resources/",
+    "source_label": "NASA：公共科学学习",
+    "caption": "纯安全辅助：只画抽象历史书页，不展示返回航天器、加热/热防护、减速、轨迹或工程原理。不计科学覆盖。",
+    "alt": "历史航天返回主题怎样安全阅读？；纯安全辅助：只画抽象历史书页，不展示返回航天器、加热/热防护、减速、轨迹或工程原理。不计科学覆盖。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-086-390.png",
+    "mobile_sha256": "00c4eeb8ece3c62a6d7cfb897b5c6504c65bf83688b343428266f7d66490c078",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "f4232732a14300ae23c718b3c3943c1c9afd2bb8eaf991d1e6c5b1f52e8d29e1",
+      "mobile_sha256": "00c4eeb8ece3c62a6d7cfb897b5c6504c65bf83688b343428266f7d66490c078"
+    }
+  }
+]

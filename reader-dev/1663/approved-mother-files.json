@@ -1,0 +1,42 @@
+[
+  {
+    "path": "asset-073-umbrella.jpg",
+    "sha256": "d226402ebab585b7514227d2eca6001d9c3cab5460944a98f00c4b6b90e11ad1"
+  },
+  {
+    "path": "asset-075-bird.jpg",
+    "sha256": "4591dc9ac4e8aba5141e6893affc3e6dc62f6f9e57e13c08467fc997c6e2b5f4"
+  },
+  {
+    "path": "asset-075-plane.jpg",
+    "sha256": "a77cb76c7a839e45988d3371ed87c53bbc9f3fb8c2f5c7d9756021c8eaef92c6"
+  },
+  {
+    "path": "asset-076-biplane.jpg",
+    "sha256": "a7ca8c7ff6e2a37bdb7cea3de6b9bf7ed462b1c86b9798dd23102f0fbb2bf181"
+  },
+  {
+    "path": "asset-076-monoplane.jpg",
+    "sha256": "e28ee73af1a13e43dc5df2685ab0205dea608354674cda0090b50604a57a58ad"
+  },
+  {
+    "path": "asset-121-oil.jpg",
+    "sha256": "9fc683f7b22df87b750e349e3add5b24d94e3e683e08151d04e195ad15cb620d"
+  },
+  {
+    "path": "asset-124-rotor.jpg",
+    "sha256": "0e1d8cde78378a871e58eeb8fb0bbef2de87773762ebd019d473ed3a685d64bb"
+  },
+  {
+    "path": "asset-125-quartz.jpg",
+    "sha256": "6bc5673295041665635f56f28dfc6e7389c7f9cbff4bdfbbf29514dc064e01da"
+  },
+  {
+    "path": "asset-126-station.jpg",
+    "sha256": "44004d860399d2f8df22eee9962f62e12e172608844a6e258221fa700e956a3f"
+  },
+  {
+    "path": "asset-127-heli.jpg",
+    "sha256": "c9d3c76053a64b49483d37891c1822201d295a3e98f505de07f6e95f8f4e645e"
+  }
+]

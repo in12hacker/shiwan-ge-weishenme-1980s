@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/090",
+    "volume": "物理_1",
+    "id": 90,
+    "index": 1671,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "挑水时，为什么在水面上放一片木板或叶子？",
+    "author": "吴麟初",
+    "page": 173,
+    "end": 173,
+    "pdf_page": 187,
+    "pdf_end": 187,
+    "path": "physics1-090.png",
+    "sha256": "8cc41ae7e133ad5e80b16c6d8afdb71806fbf345360b71ff773b18f8412feaad",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.4.014804?ft=1",
+    "source_label": "Physical Review Fluids 2019：漂浮粒子与水波耗散原研",
+    "caption": "普通匿名水面较大波动与有漂浮物时可能较弱的独立概念。无容器、设备、最佳尺寸或实验操作，非实测保证。",
+    "alt": "液面波动为什么有时会减弱？；普通匿名水面较大波动与有漂浮物时可能较弱的独立概念。无容器、设备、最佳尺寸或实验操作，非实测保证。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-090-390.png",
+    "mobile_sha256": "b868e8671c232669171a6853c4ef8fbbb96b04244831795bb403ba2354d7d096",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "8cc41ae7e133ad5e80b16c6d8afdb71806fbf345360b71ff773b18f8412feaad",
+      "mobile_sha256": "b868e8671c232669171a6853c4ef8fbbb96b04244831795bb403ba2354d7d096"
+    }
+  }
+]

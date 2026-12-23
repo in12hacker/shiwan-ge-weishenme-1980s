@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/082",
+    "volume": "物理_1",
+    "id": 82,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "火箭是怎样飞上天的？",
+    "author": "徐青山",
+    "page": 157,
+    "end": 159,
+    "pdf_page": 171,
+    "pdf_end": 173,
+    "path": "physics1-082.png",
+    "sha256": "c7e5326f71dda04bede6fdafd97d7951c322d81c5e5cbc2dc2e515f393a5dfe4",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://www.nasa.gov/learning-resources/",
+    "source_label": "NASA：公共科普学习资源",
+    "caption": "纯安全阅读辅助，未画任何火箭、发射、推进、结构、轨道或技术机制，不计科学主图。",
+    "alt": "历史航天题材怎样安全阅读？；纯安全阅读辅助，未画任何火箭、发射、推进、结构、轨道或技术机制，不计科学主图。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-082-390.png",
+    "mobile_sha256": "fd12e6e958b0fc445509e38a7ee5ab385bd685b7fb3cbbf2553a5fcdaaf48038",
+    "review_state": "independent-review-passed",
+    "index": 1663,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c7e5326f71dda04bede6fdafd97d7951c322d81c5e5cbc2dc2e515f393a5dfe4",
+      "mobile_sha256": "fd12e6e958b0fc445509e38a7ee5ab385bd685b7fb3cbbf2553a5fcdaaf48038"
+    }
+  }
+]

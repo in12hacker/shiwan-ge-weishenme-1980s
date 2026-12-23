@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/084",
+    "volume": "物理_1",
+    "id": 84,
+    "index": 1665,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "发射人造卫星、星际飞船为什么都要用多级火箭？",
+    "author": "全和钧",
+    "page": 161,
+    "end": 163,
+    "pdf_page": 175,
+    "pdf_end": 177,
+    "path": "physics1-084.png",
+    "sha256": "06c18bf59594d7c252f42653ee34e39d78e755a828a1b78a85f8ad5aaa9ada43",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://www.nasa.gov/learning-resources/",
+    "source_label": "NASA：公共科学学习",
+    "caption": "纯安全阅读辅助，无火箭、多级推进、发射方式、轨迹或参数，不计科学覆盖。",
+    "alt": "历史航天主题怎样安全阅读？；纯安全阅读辅助，无火箭、多级推进、发射方式、轨迹或参数，不计科学覆盖。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-084-390.png",
+    "mobile_sha256": "7f16d231f0d181ee5d5f4845d4abafd84e0a5e1a077c2596f5b7c686a3cb6794",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "06c18bf59594d7c252f42653ee34e39d78e755a828a1b78a85f8ad5aaa9ada43",
+      "mobile_sha256": "7f16d231f0d181ee5d5f4845d4abafd84e0a5e1a077c2596f5b7c686a3cb6794"
+    }
+  }
+]

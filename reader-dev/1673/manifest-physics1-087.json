@@ -1,0 +1,60 @@
+[
+  {
+    "key": "物理_1/087",
+    "volume": "物理_1",
+    "id": 87,
+    "index": 1668,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "石头抛到水里，为什么水面会有一圈圈的波纹？",
+    "author": "林秀",
+    "page": 168,
+    "end": 169,
+    "pdf_page": 182,
+    "pdf_end": 183,
+    "path": "physics1-087.png",
+    "sha256": "5585f14e2ba7722de269abcc4600f4db775923d7e34e65804f55cf65eb2e5930",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/16-9-waves",
+    "source_label": "OpenStax：水波与扰动的传播",
+    "caption": "真实水滴造成环形波纹一瞬，右为局部扰动在近似均匀水面上传开的俯视概念。非波速、深度或实际测量，不教投物、涉水动作。",
+    "alt": "水波如何从一处向外传播？；真实水滴造成环形波纹一瞬，右为局部扰动在近似均匀水面上传开的俯视概念。非波速、深度或实际测量，不教投物、涉水动作。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-087-ripple.jpg",
+        "filename": "asset-087-ripple.jpg",
+        "creator": "Tlrmedia",
+        "author": "Tlrmedia",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Water_ripple.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Water_ripple.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Water_ripple.jpg",
+        "transformations": "原比例缩小，1920×927真实辅助照片，不插值；主版独立示意",
+        "width": 1920,
+        "height": 927,
+        "sha256": "8dd83f79a901f50e3c44a21519a893e69e743bc82ad26f76a248db7f6b5f5e82",
+        "role": "licensed-reference-auxiliary",
+        "coverage_counted": false
+      }
+    ],
+    "mobile_path": "physics1-087-390.png",
+    "mobile_sha256": "93e90116d5bf09c71d104a7fea2e1da7fd7213ce925c03d3d3f627f2b2186724",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "5585f14e2ba7722de269abcc4600f4db775923d7e34e65804f55cf65eb2e5930",
+      "mobile_sha256": "93e90116d5bf09c71d104a7fea2e1da7fd7213ce925c03d3d3f627f2b2186724"
+    }
+  }
+]

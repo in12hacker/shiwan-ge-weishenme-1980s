@@ -1,0 +1,136 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 83,
+    "key": "物理_1/083",
+    "title": "火箭和导弹是一回事吗？",
+    "child": "只读安全的历史和普通自然科学，不模仿书中危险技术。",
+    "guide": "纯安全阅读辅助：抽象书页与历史阅读，不画或解释任何导弹、火箭、器具、能力、区别机制或操作。不能计科学主图。",
+    "modern": "危险技术内容仅保存为历史档案，不展开具体技术类别、原理、应用或器具。",
+    "source": "https://www.un.org/disarmament/",
+    "source_label": "UN：裁军事务公共说明",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 84,
+    "key": "物理_1/084",
+    "title": "发射人造卫星、星际飞船为什么都要用多级火箭？",
+    "child": "航天历史可以阅读，但不尝试危险器具或技术。",
+    "guide": "纯安全阅读辅助，无火箭、多级推进、发射方式、轨迹或参数，不计科学覆盖。",
+    "modern": "认识科学史可从安全的观察、自然现象及历史背景入手；本题危险技术细节只作档案保存，不扩大。",
+    "source": "https://www.nasa.gov/learning-resources/",
+    "source_label": "NASA：公共科学学习",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 85,
+    "key": "物理_1/085",
+    "title": "为什么星际飞船到后来就不再需要燃料了？",
+    "child": "普通物体并不一定要一直受到推力才能运动；力会改变它的运动状态。",
+    "guide": "匿名物体在理想合力为零、相反净力作用下的等时间间隔运动位置概念，不是航天器、轨道、燃料、导航或技术。",
+    "modern": "一般物体在合外力为零时保持原运动状态；若合力不为零，速度的大小或方向可能变化。现实物体可能受到各种作用。这里不讨论原书航天器的路线、动力或应用。",
+    "source": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+    "source_label": "OpenStax：牛顿第一定律与惯性",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 86,
+    "key": "物理_1/086",
+    "title": "为什么星际飞船飞回地面时不会烧掉？",
+    "child": "我们阅读历史故事和安全的自然科学，不尝试危险器具与技术。",
+    "guide": "纯安全辅助：只画抽象历史书页，不展示返回航天器、加热/热防护、减速、轨迹或工程原理。不计科学覆盖。",
+    "modern": "危险技术题只保存历史资料，不展开任何设备、返回、材料、热防护、轨迹或专业方案。",
+    "source": "https://www.nasa.gov/learning-resources/",
+    "source_label": "NASA：公共科学学习",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 87,
+    "key": "物理_1/087",
+    "title": "石头抛到水里，为什么水面会有一圈圈的波纹？",
+    "child": "水面一处发生变化，邻近的水面也会跟着变化，波纹能向四周传开。",
+    "guide": "真实水滴造成环形波纹一瞬，右为局部扰动在近似均匀水面上传开的俯视概念。非波速、深度或实际测量，不教投物、涉水动作。",
+    "modern": "局部水面受到扰动时，波形会向邻近区域传播，近似均匀的水面常形成环形波纹。真实波纹还受风、水深和岸边等条件影响。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/16-9-waves",
+    "source_label": "OpenStax：水波与扰动的传播",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 88,
+    "key": "物理_1/088",
+    "title": "水波向外传播时，为什么水面的东西不跟着向外漂？",
+    "child": "波纹可以向外传开，而水中的小物体常在原来附近起伏，但也可能逐渐漂动。",
+    "guide": "两个时刻的理想小幅波与同一匿名浮体位置概念，波形向右移动而浮体主要在附近起伏。真实漂移并非必为零，非波幅、速度或位移测量。",
+    "modern": "水波传播的是扰动和能量，水粒子主要在原位置附近往复；真实水粒子轨迹可能不能完全闭合，也可能产生累积漂移，风和水流也会影响浮物。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/16-9-waves",
+    "source_label": "OpenStax：水波传播",
+    "sources_additional": [
+      {
+        "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-causes-ocean-waves/",
+        "label": "Woods Hole：海波自然物理"
+      },
+      {
+        "url": "https://repository.library.noaa.gov/view/noaa/35794",
+        "label": "NOAA文献库：波引起的海洋输运研究"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 89,
+    "key": "物理_1/089",
+    "title": "大队人马过桥时，为什么不能用整齐的步伐？",
+    "child": "物体的振动有自己的节奏，外界影响不一样时，振动程度也可能不同。",
+    "guide": "匿名普通振动系统的两个响应概念，不是桥梁、人数、动作、尺寸、实际频率或破坏模型。",
+    "modern": "普通振动系统会对外界节奏产生不同响应，能量损耗也会影响实际振幅。不能把原书历史桥梁事故一概归因于一个机制，更不能据此推断桥梁安全或尝试。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+    "source_label": "OpenStax：受迫振动与共振",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 90,
+    "key": "物理_1/090",
+    "title": "挑水时，为什么在水面上放一片木板或叶子？",
+    "child": "漂浮物有时会和水波相互影响，让波动变小；实际情况并不总一样。",
+    "guide": "普通匿名水面较大波动与有漂浮物时可能较弱的独立概念。无容器、设备、最佳尺寸或实验操作，非实测保证。",
+    "modern": "漂浮物与水相互作用可能改变波的运动与能量耗散，已有研究在一些条件下观察到波动减弱。不能推断随便一片叶子就一定能减少晃动、阻止溢出或适用于所有容器。",
+    "source": "https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.4.014804?ft=1",
+    "source_label": "Physical Review Fluids 2019：漂浮粒子与水波耗散原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 91,
+    "key": "物理_1/091",
+    "title": "为什么登山队员攀登高山时，禁止高声喊叫？",
+    "child": "雪崩不是因为普通人说话就会发生。积雪与环境状态才是重要的科学因素，安静并不保证安全。",
+    "guide": "真实雪崩远景事件，不能从照片断定诱因；右仅区分普通空气声波与积雪本身的状态。无地形阈值、触发、路线、风险判断或动作。",
+    "modern": "雪崩形成涉及积雪性质和多种自然条件。Reuter与Schweizer于2009年的雪崩声音研究指出普通人声并不是通常的雪崩成因；安静绝不等于安全，也不能由声音判断雪崩风险。遇到现实情况需依专业安全信息，不自行尝试。",
+    "source": "https://www.slf.ch/en/avalanches/avalanche-formation/",
+    "source_label": "WSL/SLF：雪崩形成的科学",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 92,
+    "key": "物理_1/092",
+    "title": "为什么鱼洗里的鱼会喷水？",
+    "child": "器皿和水会一起产生振动，有的地方水面起伏更明显，水珠可能在这些地方飞溅。",
+    "guide": "真实普通颂钵水纹图像（不是历史鱼洗，也不是喷水或波幅实测），与不同振动时刻的概念水面曲线（蓝点为波节的概念位置，非实测）。原件1638×919，仅辅助真实图不插值；独立1600×1120主版。无仪器操作、频率或固定水花数量。",
+    "modern": "器皿的振动可通过器壁传给水，使水面出现波动，不同位置的振幅可能不同。研究在颂钵中观察到振动与水纹相关现象。鱼洗的鱼形纹饰并不是水源或机关，不同器皿的水花位置也不总一样。不自行复现实验。",
+    "source": "https://iopscience.iop.org/article/10.1088/0951-7715/24/8/R01",
+    "source_label": "Terwagne与Bush 2011：颂钵水波原研",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/college-physics-2e/pages/16-10-superposition-and-interference",
+        "label": "OpenStax：波的叠加与干涉"
+      }
+    ]
+  }
+]

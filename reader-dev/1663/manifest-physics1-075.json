@@ -1,0 +1,78 @@
+[
+  {
+    "key": "物理_1/075",
+    "volume": "物理_1",
+    "id": 75,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么鸟飞行时，翅膀要上下拍动，飞机的机翼却固定不动？",
+    "author": "谢础",
+    "page": 142,
+    "end": 144,
+    "pdf_page": 156,
+    "pdf_end": 158,
+    "path": "physics1-075.png",
+    "sha256": "b1283e094fcfe0e0d0d830584a0160b2a942f03faff3dfe16fda86f526cb9b11",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-aerodynamics/",
+    "source_label": "NASA：空气与运动的普通科学",
+    "caption": "真西方鸥拍翼照片及民航客舱窗外固定翼真照，独立匿名箭头说明空气相互作用可产生向上作用，不是实测力、机翼设计或飞行控制。",
+    "alt": "鸟翅与民航固定翼有什么不同？；真西方鸥拍翼照片及民航客舱窗外固定翼真照，独立匿名箭头说明空气相互作用可产生向上作用，不是实测力、机翼设计或飞行控制。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
+        "label": "NASA：一般升力概念"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-075-bird.jpg",
+        "filename": "asset-075-bird.jpg",
+        "creator": "Wing-Chi Poon",
+        "author": "Wing-Chi Poon",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flapping_Gull_During_Take-Off.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flapping_Gull_During_Take-Off.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Flapping_Gull_During_Take-Off.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2048,
+        "height": 1360,
+        "sha256": "4591dc9ac4e8aba5141e6893affc3e6dc62f6f9e57e13c08467fc997c6e2b5f4"
+      },
+      {
+        "path": "asset-075-plane.jpg",
+        "filename": "asset-075-plane.jpg",
+        "creator": "Gary Houston",
+        "author": "Gary Houston",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Boeing-737-800-wing-20060527-001.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boeing-737-800-wing-20060527-001.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Boeing-737-800-wing-20060527-001.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 3031,
+        "height": 2006,
+        "sha256": "a77cb76c7a839e45988d3371ed87c53bbc9f3fb8c2f5c7d9756021c8eaef92c6"
+      }
+    ],
+    "mobile_path": "physics1-075-390.png",
+    "mobile_sha256": "3debc58686fc745205f399e82bad41c9f3426946d46f0366a3c9a1ce9ed8dfee",
+    "review_state": "independent-review-passed",
+    "index": 1656,
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "b1283e094fcfe0e0d0d830584a0160b2a942f03faff3dfe16fda86f526cb9b11",
+      "mobile_sha256": "3debc58686fc745205f399e82bad41c9f3426946d46f0366a3c9a1ce9ed8dfee"
+    }
+  }
+]

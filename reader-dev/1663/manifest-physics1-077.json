@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/077",
+    "volume": "物理_1",
+    "id": 77,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么高速飞机的机翼越来越短？",
+    "author": "谢础",
+    "page": 146,
+    "end": 148,
+    "pdf_page": 160,
+    "pdf_end": 162,
+    "path": "physics1-077.png",
+    "sha256": "6d329d1c0cc4e515e95a43efd155672d38d88315648551f2011b1d4d516ae6f6",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://www.si.edu/exhibitions/america-air%3Aevent-exhib-6302",
+    "source_label": "Smithsonian：民航公共历史",
+    "caption": "纯安全阅读辅助，没有任何飞行器、机翼形态、技术、参数或优化方法，不能计科学主图。",
+    "alt": "历史高速飞行题材怎样阅读？；纯安全阅读辅助，没有任何飞行器、机翼形态、技术、参数或优化方法，不能计科学主图。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-077-390.png",
+    "mobile_sha256": "7e007ab31f48b34adbad2b3854acd1e6786c0bcc25b48fbb9e87d137eca4a35b",
+    "review_state": "independent-review-passed",
+    "index": 1658,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6d329d1c0cc4e515e95a43efd155672d38d88315648551f2011b1d4d516ae6f6",
+      "mobile_sha256": "7e007ab31f48b34adbad2b3854acd1e6786c0bcc25b48fbb9e87d137eca4a35b"
+    }
+  }
+]

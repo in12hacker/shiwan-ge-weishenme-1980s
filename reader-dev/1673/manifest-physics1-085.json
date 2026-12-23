@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/085",
+    "volume": "物理_1",
+    "id": 85,
+    "index": 1666,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么星际飞船到后来就不再需要燃料了？",
+    "author": "张国栋",
+    "page": 163,
+    "end": 164,
+    "pdf_page": 177,
+    "pdf_end": 178,
+    "path": "physics1-085.png",
+    "sha256": "29ed9c1bb6363398ad8353b6e94d4142f33defee432a5758397a6b28b5376820",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+    "source_label": "OpenStax：牛顿第一定律与惯性",
+    "caption": "匿名物体在理想合力为零、相反净力作用下的等时间间隔运动位置概念，不是航天器、轨道、燃料、导航或技术。",
+    "alt": "一般物体为什么不必持续受到推力才会有运动？；匿名物体在理想合力为零、相反净力作用下的等时间间隔运动位置概念，不是航天器、轨道、燃料、导航或技术。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-085-390.png",
+    "mobile_sha256": "01b3f895a477e791a3c80811dff3c57c821a9441a77d0d485a687e4101a63c62",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "29ed9c1bb6363398ad8353b6e94d4142f33defee432a5758397a6b28b5376820",
+      "mobile_sha256": "01b3f895a477e791a3c80811dff3c57c821a9441a77d0d485a687e4101a63c62"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_1/073",
+    "volume": "物理_1",
+    "id": 73,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么布伞能遮雨？",
+    "author": "徐青山",
+    "page": 131,
+    "end": 131,
+    "pdf_page": 145,
+    "pdf_end": 145,
+    "path": "physics1-073.png",
+    "sha256": "3b1e742fc1bb8098f092404a91fead72b2bb0c6082fcfbb3d600e8d654715163",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+    "source_label": "OpenStax：液体内聚与润湿",
+    "caption": "真实伞布水珠与两种润湿程度的独立概念图，非材料显微图、渗透实验或测试。",
+    "alt": "雨滴为什么有时停留在伞布上？；真实伞布水珠与两种润湿程度的独立概念图，非材料显微图、渗透实验或测试。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-073-umbrella.jpg",
+        "filename": "asset-073-umbrella.jpg",
+        "creator": "DKDEVS",
+        "author": "DKDEVS",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_waterdrop_on_umbrella.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_waterdrop_on_umbrella.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/A_waterdrop_on_umbrella.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2592,
+        "height": 1458,
+        "sha256": "d226402ebab585b7514227d2eca6001d9c3cab5460944a98f00c4b6b90e11ad1"
+      }
+    ],
+    "mobile_path": "physics1-073-390.png",
+    "mobile_sha256": "19e05a3a7b745e19071920e82c29877ac05c2a07fdf0711107f2b5d9dc478efe",
+    "review_state": "independent-review-passed",
+    "index": 1654,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3b1e742fc1bb8098f092404a91fead72b2bb0c6082fcfbb3d600e8d654715163",
+      "mobile_sha256": "19e05a3a7b745e19071920e82c29877ac05c2a07fdf0711107f2b5d9dc478efe"
+    }
+  }
+]

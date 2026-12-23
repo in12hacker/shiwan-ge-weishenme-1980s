@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/092",
+    "volume": "物理_1",
+    "id": 92,
+    "index": 1673,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么鱼洗里的鱼会喷水？",
+    "author": "路明、祝鸿范、陈佩芬",
+    "page": 176,
+    "end": 178,
+    "pdf_page": 190,
+    "pdf_end": 192,
+    "path": "physics1-092.png",
+    "sha256": "bb65bd6f5c56ee4f34c4436d89f411077f4a7f5f2ab3de18ece2fc39f724136f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://iopscience.iop.org/article/10.1088/0951-7715/24/8/R01",
+    "source_label": "Terwagne与Bush 2011：颂钵水波原研",
+    "caption": "真实普通颂钵水纹图像（不是历史鱼洗，也不是喷水或波幅实测），与不同振动时刻的概念水面曲线（蓝点为波节的概念位置，非实测）。原件1638×919，仅辅助真实图不插值；独立1600×1120主版。无仪器操作、频率或固定水花数量。",
+    "alt": "振动的液体为什么在不同地点有不同起伏？；真实普通颂钵水纹图像（不是历史鱼洗，也不是喷水或波幅实测），与不同振动时刻的概念水面曲线（蓝点为波节的概念位置，非实测）。原件1638×919，仅辅助真实图不插值；独立1600×1120主版。无仪器操作、频率或固定水花数量。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/college-physics-2e/pages/16-10-superposition-and-interference",
+        "label": "OpenStax：波的叠加与干涉"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-092-basin.jpg",
+        "filename": "asset-092-basin.jpg",
+        "creator": "Aniskov",
+        "author": "Aniskov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kimatika.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kimatika.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kimatika.jpg",
+        "transformations": "原比例缩小，1638×919普通颂钵水纹真实辅证，非鱼洗或喷水实测",
+        "width": 1638,
+        "height": 919,
+        "sha256": "8d685ef4adcb1aca0ab25b5f7cdb9c5f3d86d2667489d8675a41e0be6d478173",
+        "role": "licensed-reference-auxiliary",
+        "coverage_counted": false
+      }
+    ],
+    "mobile_path": "physics1-092-390.png",
+    "mobile_sha256": "53abf07cd8e90142c39050fe599ba514f3dc0e03600e84be963767ad7ceb45e2",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "bb65bd6f5c56ee4f34c4436d89f411077f4a7f5f2ab3de18ece2fc39f724136f",
+      "mobile_sha256": "53abf07cd8e90142c39050fe599ba514f3dc0e03600e84be963767ad7ceb45e2"
+    }
+  }
+]

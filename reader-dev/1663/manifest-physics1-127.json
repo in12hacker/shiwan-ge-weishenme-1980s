@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/127",
+    "volume": "物理_1",
+    "id": 127,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "直升飞机为什么能停在空中？",
+    "author": "谢础",
+    "page": 140,
+    "end": 142,
+    "pdf_page": 154,
+    "pdf_end": 156,
+    "path": "physics1-127.png",
+    "sha256": "e2b79c911fd1e3e484adea56233853809db9bcf4f0cc581998795090a1dbfdfe",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+    "source_label": "OpenStax：合力与运动状态",
+    "caption": "真实民事救护直升机空中外景，不能从静态照片确认其悬停。右为普通匿名物体受到等大反向竖直力的概念，非控制或设备结构。",
+    "alt": "民用直升机为什么有时能保持空中位置？；真实民事救护直升机空中外景，不能从静态照片确认其悬停。右为普通匿名物体受到等大反向竖直力的概念，非控制或设备结构。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-127-heli.jpg",
+        "filename": "asset-127-heli.jpg",
+        "creator": "Domenjod",
+        "author": "Domenjod",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:French_S%C3%A9curit%C3%A9_civile_H145_Domenjod_12012019.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:French_S%C3%A9curit%C3%A9_civile_H145_Domenjod_12012019.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/French_S%C3%A9curit%C3%A9_civile_H145_Domenjod_12012019.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 6855,
+        "height": 4570,
+        "sha256": "c9d3c76053a64b49483d37891c1822201d295a3e98f505de07f6e95f8f4e645e"
+      }
+    ],
+    "mobile_path": "physics1-127-390.png",
+    "mobile_sha256": "8cbd07965fdaf2a7d2bd996657ce6cc038e8671afa14bb7f5e25d0648f561ba1",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1655,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "e2b79c911fd1e3e484adea56233853809db9bcf4f0cc581998795090a1dbfdfe",
+      "mobile_sha256": "8cbd07965fdaf2a7d2bd996657ce6cc038e8671afa14bb7f5e25d0648f561ba1"
+    }
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/126",
+    "volume": "物理_1",
+    "id": 126,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "为什么火车站的钟，每隔半分钟才跳动一格？",
+    "author": "周扃",
+    "page": 137,
+    "end": 138,
+    "pdf_page": 151,
+    "pdf_end": 152,
+    "path": "physics1-126.png",
+    "sha256": "f4ab3ae03fccd7275a9586642f77713ce4ba0b3152fe4682a4f6abfd37a9fb88",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://sammlung.verkehrshaus.ch/en/collection/item/149332/",
+    "source_label": "Swiss Museum of Transport：历史车站钟藏品",
+    "caption": "真实瑞士车站钟静态外观（不证明具体机芯步进），原书分针每半分钟更新一步的概念和同一时间信息提供给多个钟的示意。非实际工程线路或同种时钟测量。",
+    "alt": "统一授时和指针的更新方式有什么区别？；真实瑞士车站钟静态外观（不证明具体机芯步进），原书分针每半分钟更新一步的概念和同一时间信息提供给多个钟的示意。非实际工程线路或同种时钟测量。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-126-station.jpg",
+        "filename": "asset-126-station.jpg",
+        "creator": "Christoph 2021（Oleanderschwärmer上传）",
+        "author": "Christoph 2021（Oleanderschwärmer上传）",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Railway_Station_Clock_at_la_Chaux-de-Fonds_railway_2025.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Railway_Station_Clock_at_la_Chaux-de-Fonds_railway_2025.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Railway_Station_Clock_at_la_Chaux-de-Fonds_railway_2025.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2676,
+        "height": 1785,
+        "sha256": "44004d860399d2f8df22eee9962f62e12e172608844a6e258221fa700e956a3f"
+      }
+    ],
+    "mobile_path": "physics1-126-390.png",
+    "mobile_sha256": "ba6eb5a4eb8e9f35aae41ff4592c472b6fe606eca8d623bafeba9df25e2053fa",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1654,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "f4ab3ae03fccd7275a9586642f77713ce4ba0b3152fe4682a4f6abfd37a9fb88",
+      "mobile_sha256": "ba6eb5a4eb8e9f35aae41ff4592c472b6fe606eca8d623bafeba9df25e2053fa"
+    }
+  }
+]

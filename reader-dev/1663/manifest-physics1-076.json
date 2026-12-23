@@ -1,0 +1,78 @@
+[
+  {
+    "key": "物理_1/076",
+    "volume": "物理_1",
+    "id": 76,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么从前的飞机是双翼的，现在的飞机大多是单翼的？",
+    "author": "谢础",
+    "page": 144,
+    "end": 146,
+    "pdf_page": 158,
+    "pdf_end": 160,
+    "path": "physics1-076.png",
+    "sha256": "8fab0608dd8c2ed6d4526e234cbb61ae1ef9c203fbd8912e9819288c17a6fca1",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.si.edu/object/boeing-247-d%3Anasm_A19540069000",
+    "source_label": "Smithsonian：1933年民用单翼客机藏品",
+    "caption": "真实历史民用双翼飞机外观（2018摄影）和档案民航单翼外观对照，不是同年代、同机型或性能测试。",
+    "alt": "历史上为什么会出现不同的民用飞机翼面布局？；真实历史民用双翼飞机外观（2018摄影）和档案民航单翼外观对照，不是同年代、同机型或性能测试。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.si.edu/exhibitions/america-air%3Aevent-exhib-6302",
+        "label": "Smithsonian：民航公共历史"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-076-biplane.jpg",
+        "filename": "asset-076-biplane.jpg",
+        "creator": "Roland Turner",
+        "author": "Roland Turner",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dragon_Rapide,_Imperial_War_Museum,_Duxford,_May_19th_2018._(28445421588).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_Rapide,_Imperial_War_Museum,_Duxford,_May_19th_2018._(28445421588).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Dragon_Rapide%2C_Imperial_War_Museum%2C_Duxford%2C_May_19th_2018._%2828445421588%29.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 1740,
+        "height": 1100,
+        "sha256": "a7ca8c7ff6e2a37bdb7cea3de6b9bf7ed462b1c86b9798dd23102f0fbb2bf181"
+      },
+      {
+        "path": "asset-076-monoplane.jpg",
+        "filename": "asset-076-monoplane.jpg",
+        "creator": "San Diego Air and Space Museum Archives",
+        "author": "San Diego Air and Space Museum Archives",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Boeing_747_SP.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boeing_747_SP.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Boeing_747_SP.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2000,
+        "height": 1311,
+        "sha256": "e28ee73af1a13e43dc5df2685ab0205dea608354674cda0090b50604a57a58ad"
+      }
+    ],
+    "mobile_path": "physics1-076-390.png",
+    "mobile_sha256": "16e73a3a7ff3b39426d4bd254613e730beabced8b6b311f1e010a5d6fe59794d",
+    "review_state": "independent-review-passed",
+    "index": 1657,
+    "license_scope": "整张合板遵循 CC BY-SA 2.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "8fab0608dd8c2ed6d4526e234cbb61ae1ef9c203fbd8912e9819288c17a6fca1",
+      "mobile_sha256": "16e73a3a7ff3b39426d4bd254613e730beabced8b6b311f1e010a5d6fe59794d"
+    }
+  }
+]

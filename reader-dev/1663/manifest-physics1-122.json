@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/122",
+    "volume": "物理_1",
+    "id": 122,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "手套和袜子打湿以后，为什么不容易脱下来？",
+    "author": "徐青山",
+    "page": 130,
+    "end": 131,
+    "pdf_page": 144,
+    "pdf_end": 145,
+    "path": "physics1-122.png",
+    "sha256": "80af5d3ded6a214e3173678606d09d4f22d53a5ef081711a0680f3ed75e1dd86",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2607440/",
+    "source_label": "皮肤-织物湿润摩擦原研",
+    "caption": "同一匿名织物纤维与一般接触表面的干湿概念；蓝色水桥连接表面，不是皮肤真组织或动作试验。",
+    "alt": "为什么湿布贴在表面时可能更难分开？；同一匿名织物纤维与一般接触表面的干湿概念；蓝色水桥连接表面，不是皮肤真组织或动作试验。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-122-390.png",
+    "mobile_sha256": "2e63176c204887b1a34a5715b837293e3de82859bb2ceea1683f8e1e92884825",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1653,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "80af5d3ded6a214e3173678606d09d4f22d53a5ef081711a0680f3ed75e1dd86",
+      "mobile_sha256": "2e63176c204887b1a34a5715b837293e3de82859bb2ceea1683f8e1e92884825"
+    }
+  }
+]

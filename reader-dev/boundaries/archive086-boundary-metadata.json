@@ -1,0 +1,107 @@
+{
+  "status": "Fresh page-scan metadata verification only; no body transcription, no public addition. Existing unique archive exception confirmed by root.",
+  "sourceGit": "44df2eabd23afe85d8b2fe1d5eb6695cb9a575ab",
+  "pdf": "《十万个为什么》物理_1.pdf",
+  "pdfSHA256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+  "fitzPageIndexFromPrinted": 13,
+  "pdfPageNumberFromPrinted": 14,
+  "verifiedAuthorCropsNormalized": [
+    {
+      "stablePublicID": "085",
+      "printPage": 164,
+      "x0y0x1y1": [
+        0.69,
+        0.616,
+        0.86,
+        0.659
+      ],
+      "verifiedAuthor": "张国栋"
+    },
+    {
+      "stablePublicID": "086",
+      "printPage": 165,
+      "x0y0x1y1": [
+        0.69,
+        0.616,
+        0.89,
+        0.661
+      ],
+      "verifiedAuthor": "张国栋"
+    },
+    {
+      "archiveID": "physics1-print165-archive-only",
+      "printPage": 168,
+      "x0y0x1y1": [
+        0.69,
+        0.2,
+        0.9,
+        0.232
+      ],
+      "verifiedAuthor": "谢础"
+    }
+  ],
+  "actualPrintedBoundary": {
+    "085": [
+      163,
+      164
+    ],
+    "086": [
+      164,
+      165
+    ],
+    "archiveOnly": [
+      165,
+      168
+    ],
+    "087": [
+      168,
+      169
+    ]
+  },
+  "publicMetadataCorrections": {
+    "085": {
+      "oldAuthor": "全和钧",
+      "newAuthor": "张国栋"
+    },
+    "086": {
+      "authorUnchanged": "张国栋",
+      "oldEnd": 168,
+      "newEnd": 165,
+      "oldLast": 168,
+      "newLast": 165
+    },
+    "087": {
+      "authorUnchanged": "林秀",
+      "endUnchanged": 169
+    }
+  },
+  "currentPublicRiskEvidence": {
+    "articleCount": 128,
+    "maxStableID": 128,
+    "086CurrentPublicParagraphCount": 12,
+    "086CurrentPublicSearchChars": 1365,
+    "publicNew129PathExists": false,
+    "publicNew129InTOC": false,
+    "publicNew129InSearch": false,
+    "pageMapOldIndices": {
+      "164": 84,
+      "165": 85,
+      "166": 85,
+      "167": 85,
+      "168": 85
+    },
+    "pageMapRecommendationAfterReaderProjection": {
+      "166": -1,
+      "167": -1,
+      "168": 86
+    }
+  },
+  "count": {
+    "paperSourceAll14Volumes": 1919,
+    "publicIndependentAll14Volumes": 1918,
+    "archiveOnlyException": 1,
+    "newPublicStableID129": false,
+    "mainNewScienceImageCountForHistoricalArchive": 0
+  },
+  "scope": "No dangerous historical title/body/technique reproduced in this evidence record. Source original PDF and original bytes stay archives; public body/search/TTS remain only safe reader projection; archive cannot be random/public standalone. 085 keep existing eligibility until reader verifies safety. 086 all random excluded."
+}

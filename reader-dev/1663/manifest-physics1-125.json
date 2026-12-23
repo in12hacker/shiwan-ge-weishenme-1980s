@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/125",
+    "volume": "物理_1",
+    "id": 125,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "电子手表为什么比机械手表走得准确？",
+    "author": "周扃",
+    "page": 135,
+    "end": 136,
+    "pdf_page": 149,
+    "pdf_end": 150,
+    "path": "physics1-125.png",
+    "sha256": "8988be7728e06ca43c1432b1c30e631d309111cc1f0f88d637cd18dea92ffec7",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+    "source_label": "NIST：计时与时钟",
+    "caption": "真实石英表机芯静态照片，右为不同稳定程度的非数据振荡波形，石英谐振器可提供稳定周期，此照片未测得频率；不表示真实频率、实际计时误差或电路。",
+    "alt": "走时为什么需要稳定的振荡？；真实石英表机芯静态照片，右为不同稳定程度的非数据振荡波形，石英谐振器可提供稳定周期，此照片未测得频率；不表示真实频率、实际计时误差或电路。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+        "label": "NIST：计时技术发展"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-125-quartz.jpg",
+        "filename": "asset-125-quartz.jpg",
+        "creator": "Glosome",
+        "author": "Glosome",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Quartz_Watch_Mechanism_Closeup.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_Watch_Mechanism_Closeup.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Quartz_Watch_Mechanism_Closeup.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 1510,
+        "height": 1248,
+        "sha256": "6bc5673295041665635f56f28dfc6e7389c7f9cbff4bdfbbf29514dc064e01da"
+      }
+    ],
+    "mobile_path": "physics1-125-390.png",
+    "mobile_sha256": "3adb720c65fdef39f89a321a057cb29cebdf42a7a840353ef219835a26e4e8ee",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1654,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "8988be7728e06ca43c1432b1c30e631d309111cc1f0f88d637cd18dea92ffec7",
+      "mobile_sha256": "3adb720c65fdef39f89a321a057cb29cebdf42a7a840353ef219835a26e4e8ee"
+    }
+  }
+]

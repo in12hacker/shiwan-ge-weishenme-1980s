@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/124",
+    "volume": "物理_1",
+    "id": 124,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "自动手表为什么能自动？",
+    "author": "周扃",
+    "page": 134,
+    "end": 135,
+    "pdf_page": 148,
+    "pdf_end": 149,
+    "path": "physics1-124.png",
+    "sha256": "2b2359b9d9668ad640cfa84c76fd36afd215c7bf96fae81f098824f7c27c6d0e",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.seikowatches.com/global-en/special/100stories/pursuit/",
+    "source_label": "Seiko：普通机械计时的发展史",
+    "caption": "真实自动机械表透明底机芯，右为外界运动、偏心重块转动和发条储存机械能的一般关系，无真实装配线路或操作方法。",
+    "alt": "自动机械表的能量从哪里来？；真实自动机械表透明底机芯，右为外界运动、偏心重块转动和发条储存机械能的一般关系，无真实装配线路或操作方法。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-124-rotor.jpg",
+        "filename": "asset-124-rotor.jpg",
+        "creator": "Petar Milošević",
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Self-winding_wristwatch_(transparent_backside).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Self-winding_wristwatch_(transparent_backside).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Self-winding_wristwatch_(transparent_backside).jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 4336,
+        "height": 3408,
+        "sha256": "0e1d8cde78378a871e58eeb8fb0bbef2de87773762ebd019d473ed3a685d64bb"
+      }
+    ],
+    "mobile_path": "physics1-124-390.png",
+    "mobile_sha256": "21101b0d7573d3f43c502f512fe41204ba407cb2d86dadfa37c156f9873bdfee",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1654,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2b2359b9d9668ad640cfa84c76fd36afd215c7bf96fae81f098824f7c27c6d0e",
+      "mobile_sha256": "21101b0d7573d3f43c502f512fe41204ba407cb2d86dadfa37c156f9873bdfee"
+    }
+  }
+]

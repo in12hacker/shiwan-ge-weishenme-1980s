@@ -1,0 +1,181 @@
+{
+  "stage": "1663",
+  "science_main_original": 7,
+  "science_main_restored": 7,
+  "safety_aux": 3,
+  "unique_true_photos": 10,
+  "guide_sha256": "3b8f31d60bb24184b431110b499fb7e10e2f2fe0652ba5be58574ac4e0a4272a",
+  "science_review_sha256": "786de91fc054dfc7383eec6e74a44493473afcf3ba5433a6b61fa1054c0c452a",
+  "entries": [
+    {
+      "id": 121,
+      "manifest": "manifest-physics1-121.json",
+      "manifest_sha256": "6d8e7705b1ff3755a282c42d4f7856830ba3b0aab35a8dd53d3ac5e111a6305a",
+      "image_sha256": "42891bd735b3659aefe7eae00b1d2eb6291dab608f50a775f01da56c4e6eb04c",
+      "mobile_sha256": "c73b37bec7b6fc4d7afc08dd734321e53a7e262fca5db608446431a8b24745cf",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 122,
+      "manifest": "manifest-physics1-122.json",
+      "manifest_sha256": "29ccf9a785080df44f9fa42e9587d67e76f6448038ccf2586befa56ddece5316",
+      "image_sha256": "80af5d3ded6a214e3173678606d09d4f22d53a5ef081711a0680f3ed75e1dd86",
+      "mobile_sha256": "2e63176c204887b1a34a5715b837293e3de82859bb2ceea1683f8e1e92884825",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 73,
+      "manifest": "manifest-physics1-073.json",
+      "manifest_sha256": "40023818bf4f77cac78c1513b22d942b6ebe93983c109ba8128e51ff67f7c833",
+      "image_sha256": "3b1e742fc1bb8098f092404a91fead72b2bb0c6082fcfbb3d600e8d654715163",
+      "mobile_sha256": "19e05a3a7b745e19071920e82c29877ac05c2a07fdf0711107f2b5d9dc478efe",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 123,
+      "manifest": "manifest-physics1-123.json",
+      "manifest_sha256": "ec5140f066b5e0248c870e90ebb4a1e4bc9415dfeed746291a2c543f6d7fd290",
+      "image_sha256": "ff60447805ef4bbc6318156421940a3534d97f99c33ffa0945a46f4ba6365dd1",
+      "mobile_sha256": "5295f11db8a5a99a735c2ada38015cea47845794b363f69dac5956d70477cc67",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 124,
+      "manifest": "manifest-physics1-124.json",
+      "manifest_sha256": "6884ad84f8437701ec488fc41300fa3886ccdfafc17f59d30e683a725e62c145",
+      "image_sha256": "2b2359b9d9668ad640cfa84c76fd36afd215c7bf96fae81f098824f7c27c6d0e",
+      "mobile_sha256": "21101b0d7573d3f43c502f512fe41204ba407cb2d86dadfa37c156f9873bdfee",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 125,
+      "manifest": "manifest-physics1-125.json",
+      "manifest_sha256": "51fa242c7baa2fbfcd13b36840e69b48cde71d87a4518d44122cdc393d7af5bb",
+      "image_sha256": "8988be7728e06ca43c1432b1c30e631d309111cc1f0f88d637cd18dea92ffec7",
+      "mobile_sha256": "3adb720c65fdef39f89a321a057cb29cebdf42a7a840353ef219835a26e4e8ee",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 126,
+      "manifest": "manifest-physics1-126.json",
+      "manifest_sha256": "43f5c9632afc300510b091356729ea93ac6f46ddc78c5af4f965186c9d995373",
+      "image_sha256": "f4ab3ae03fccd7275a9586642f77713ce4ba0b3152fe4682a4f6abfd37a9fb88",
+      "mobile_sha256": "ba6eb5a4eb8e9f35aae41ff4592c472b6fe606eca8d623bafeba9df25e2053fa",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 74,
+      "manifest": "manifest-physics1-074.json",
+      "manifest_sha256": "a8f334441cc15651e1959fb00d94ae4e1a8c174b909abc7f51dadb00425bb1c9",
+      "image_sha256": "3b3d746ed197686172d7e8295163288df769e11add4702ad42760adc05b5f934",
+      "mobile_sha256": "f8042fd19a97b1922d14a5ce104cc00b61517ebdc13f30330d355fc12fe710aa",
+      "role": "safety-educational",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 127,
+      "manifest": "manifest-physics1-127.json",
+      "manifest_sha256": "2f406a1f82485ae3acf9cf9c0da04757f2a7fc62701152fc37fa89f239a03b87",
+      "image_sha256": "e2b79c911fd1e3e484adea56233853809db9bcf4f0cc581998795090a1dbfdfe",
+      "mobile_sha256": "8cbd07965fdaf2a7d2bd996657ce6cc038e8671afa14bb7f5e25d0648f561ba1",
+      "role": "science-main",
+      "restored_article": true,
+      "original_order_count": false
+    },
+    {
+      "id": 75,
+      "manifest": "manifest-physics1-075.json",
+      "manifest_sha256": "333a317fe7550b789459741db1fb7c7ee71ffb8a445e503b45729fdf47996529",
+      "image_sha256": "b1283e094fcfe0e0d0d830584a0160b2a942f03faff3dfe16fda86f526cb9b11",
+      "mobile_sha256": "3debc58686fc745205f399e82bad41c9f3426946d46f0366a3c9a1ce9ed8dfee",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 76,
+      "manifest": "manifest-physics1-076.json",
+      "manifest_sha256": "d21cf9bb26a43dcb66abd7febbd8bcb5032e5e762743bcba3ec628088a2aeec2",
+      "image_sha256": "8fab0608dd8c2ed6d4526e234cbb61ae1ef9c203fbd8912e9819288c17a6fca1",
+      "mobile_sha256": "16e73a3a7ff3b39426d4bd254613e730beabced8b6b311f1e010a5d6fe59794d",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 77,
+      "manifest": "manifest-physics1-077.json",
+      "manifest_sha256": "ad353dbeeb3b0aeae97f045469fa666e3a87fa65773b298c633ea0ef8c32f590",
+      "image_sha256": "6d329d1c0cc4e515e95a43efd155672d38d88315648551f2011b1d4d516ae6f6",
+      "mobile_sha256": "7e007ab31f48b34adbad2b3854acd1e6786c0bcc25b48fbb9e87d137eca4a35b",
+      "role": "safety-educational",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 78,
+      "manifest": "manifest-physics1-078.json",
+      "manifest_sha256": "98c04760f6feff2d2c4b134c2602d582640f75e36727fd717db079c4ac24ee02",
+      "image_sha256": "03efa8e88e14d60224ccb0b5f8eccaa42ce2f1273d377cf184c9c603e8765a47",
+      "mobile_sha256": "797a595845a48b6601c8e9448d883986ea3e4409d1b333cdf33bfd09729478be",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 79,
+      "manifest": "manifest-physics1-079.json",
+      "manifest_sha256": "b1ef3a1414901e5307d20032e13bb9ced14cc72909c26f30bb741d1f4f77b1cd",
+      "image_sha256": "867f9344512f9325bdcf6b4ed04d26d67b26f350ac1aedb6b47403899e3f8373",
+      "mobile_sha256": "f35bc945ea6d8bec9699e7b97198dd27ec5738d75cd481a8b9f45c35210ba1b0",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 80,
+      "manifest": "manifest-physics1-080.json",
+      "manifest_sha256": "4e0df0b539aab87b9a9c4a898ebd818b911164fadb2f4cfb6479014091dcd23d",
+      "image_sha256": "df5d6e4fd0bf2b6d084c1284809e999b43cfec038533399880527837e4d12f9c",
+      "mobile_sha256": "a750ea202cb3adcbf7cb98cce59322e94ea8697c45f58db4d640d1f59d0b3044",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 81,
+      "manifest": "manifest-physics1-081.json",
+      "manifest_sha256": "af91a1c2fbf2ee206566f099c89e3250a47b32626eef6e848f3c08a02fd3f3dd",
+      "image_sha256": "4eea104b1033e7c97864cace780627645574c5403e2f9c811fc9d35e869231bd",
+      "mobile_sha256": "9bfd8d56c38e27ef6d0a6d872aa0a832d8a3b1b6fbba7c4af04bef6295163f49",
+      "role": "science-main",
+      "restored_article": false,
+      "original_order_count": true
+    },
+    {
+      "id": 82,
+      "manifest": "manifest-physics1-082.json",
+      "manifest_sha256": "740928491a313e0e6b13713e7a5dca994f91f060e21e38807761fa9b190d526c",
+      "image_sha256": "c7e5326f71dda04bede6fdafd97d7951c322d81c5e5cbc2dc2e515f393a5dfe4",
+      "mobile_sha256": "fd12e6e958b0fc445509e38a7ee5ab385bd685b7fb3cbbf2553a5fcdaaf48038",
+      "role": "safety-educational",
+      "restored_article": false,
+      "original_order_count": true
+    }
+  ]
+}

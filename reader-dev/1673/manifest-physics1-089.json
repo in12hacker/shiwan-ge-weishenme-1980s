@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/089",
+    "volume": "物理_1",
+    "id": 89,
+    "index": 1670,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "大队人马过桥时，为什么不能用整齐的步伐？",
+    "author": "湜介",
+    "page": 171,
+    "end": 172,
+    "pdf_page": 185,
+    "pdf_end": 186,
+    "path": "physics1-089.png",
+    "sha256": "1809d006122acc10afdecf4f6b7730ee5607e2df9bbc9558076ba1d6d0440c45",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+    "source_label": "OpenStax：受迫振动与共振",
+    "caption": "匿名普通振动系统的两个响应概念，不是桥梁、人数、动作、尺寸、实际频率或破坏模型。",
+    "alt": "普通振动的节奏与响应有什么关系？；匿名普通振动系统的两个响应概念，不是桥梁、人数、动作、尺寸、实际频率或破坏模型。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-089-390.png",
+    "mobile_sha256": "3f7f1438e1ba7a62a4ce09c0d47d9119601bbe16b7a4bd986388a036dd28fad5",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "1809d006122acc10afdecf4f6b7730ee5607e2df9bbc9558076ba1d6d0440c45",
+      "mobile_sha256": "3f7f1438e1ba7a62a4ce09c0d47d9119601bbe16b7a4bd986388a036dd28fad5"
+    }
+  }
+]

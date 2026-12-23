@@ -1,0 +1,146 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 121,
+    "printedPage": 129,
+    "pdfLeaf1": 143,
+    "path": "physics1-121-paper-p129-oil-water-molecule-cartoon-historical.png",
+    "box": [
+      0.209,
+      0.71,
+      0.52,
+      0.899
+    ],
+    "pixelWidth": 662,
+    "pixelHeight": 581,
+    "sha256": "6449db48ba31302ef3384b4a494c3a4cc493cc86d1956231fa784ee463c30773",
+    "caption": "原书拟人化分子历史艺术示意，非真实分子形态或实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 124,
+    "printedPage": 134,
+    "pdfLeaf1": 148,
+    "path": "physics1-124-paper-p134-automatic-watch-movement-historical.png",
+    "box": [
+      0.1,
+      0.52,
+      0.408,
+      0.737
+    ],
+    "pixelWidth": 655,
+    "pixelHeight": 667,
+    "sha256": "86d887c03e540d121bec7288135d2d065f12bcd23ca91316321b654cef3e6fc5",
+    "caption": "原书自动表静态历史示意，不作拆装指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p134_0.jpg"
+    ],
+    "oldCurrentId": 124,
+    "countModern": false,
+    "old_sha256": "52b5351821ae2f0bf28d3880f4beee5f700db311e53ed903043cb6c1c42ed6ef"
+  },
+  {
+    "volume": "物理_1",
+    "id": 126,
+    "printedPage": 137,
+    "pdfLeaf1": 151,
+    "path": "physics1-126-paper-p137-station-clock-tower-historical.png",
+    "box": [
+      0.15,
+      0.302,
+      0.466,
+      0.552
+    ],
+    "pixelWidth": 672,
+    "pixelHeight": 768,
+    "sha256": "a5f3eea5bec9a01ee6d1a48aefe2aab4cd1363c09e3ab2d33c17b1e96a2bddfa",
+    "caption": "原书钟楼历史外观，非铁路或钟表维修操作。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p137_0.jpg"
+    ],
+    "oldCurrentId": 126,
+    "countModern": false,
+    "old_sha256": "568e46622ea1a6946079a6890ae9eccce708939467e6216387b1309a6dba52e1"
+  },
+  {
+    "volume": "物理_1",
+    "id": 126,
+    "printedPage": 137,
+    "pdfLeaf1": 151,
+    "path": "physics1-126-paper-p137-station-clock-cabinet-historical.png",
+    "box": [
+      0.625,
+      0.635,
+      0.875,
+      0.884
+    ],
+    "pixelWidth": 531,
+    "pixelHeight": 765,
+    "sha256": "737f1e31b065356d78b8402560e9bd0527e82f9e59e933baf8fb8f3907664c24",
+    "caption": "原书钟柜历史静物，不作接线或操作说明。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p137_1.jpg"
+    ],
+    "oldCurrentId": 126,
+    "countModern": false,
+    "old_sha256": "f677c95b3a2d6b892b98c1eb7377b5c2ae1f45ba662accffe30fcca1c70e389a"
+  },
+  {
+    "volume": "物理_1",
+    "id": 127,
+    "printedPage": 141,
+    "pdfLeaf1": 155,
+    "path": "physics1-127-paper-p141-helicopter-exterior-historical.png",
+    "box": [
+      0.19,
+      0.096,
+      0.606,
+      0.297
+    ],
+    "pixelWidth": 884,
+    "pixelHeight": 618,
+    "sha256": "0e73ba558aa9b2b4daa5475655aaedd38b90f3fcee4370006698f74e500e20d4",
+    "caption": "原书历史民用飞行器外观，非操作或设计指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p141_0.jpg"
+    ],
+    "oldCurrentId": 127,
+    "countModern": false,
+    "old_sha256": "bfe725b784e40de3531fe74fc17c108a19afab34e3a7cd5dca3ceb861087a8b7"
+  },
+  {
+    "volume": "物理_1",
+    "id": 75,
+    "printedPage": 143,
+    "pdfLeaf1": 157,
+    "path": "physics1-075-paper-p143-bird-flight-historical.png",
+    "box": [
+      0.208,
+      0.143,
+      0.862,
+      0.342
+    ],
+    "pixelWidth": 1390,
+    "pixelHeight": 612,
+    "sha256": "eb48fd771739f227a665a97d2ad878c94063ef61c9cbc6357f2c4790e5acb038",
+    "caption": "原书自然鸟类飞行姿态历史示意，非实测或设备设计依据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  }
+]

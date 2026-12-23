@@ -1,0 +1,60 @@
+[
+  {
+    "key": "物理_1/121",
+    "volume": "物理_1",
+    "id": 121,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "为什么油和水不能交融？",
+    "author": "王燮山",
+    "page": 129,
+    "end": 130,
+    "pdf_page": 143,
+    "pdf_end": 144,
+    "path": "physics1-121.png",
+    "sha256": "42891bd735b3659aefe7eae00b1d2eb6291dab608f50a775f01da56c4e6eb04c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+    "source_label": "OpenStax：溶解与分子相互作用",
+    "caption": "真实常见油水分层静态照（原生600×800，仅真实辅证，不插值扩大）；右为分子相互作用不同的符号示意，不显示真实分子大小、结构或数量。",
+    "alt": "为什么油和水有时分层？；真实常见油水分层静态照（原生600×800，仅真实辅证，不插值扩大）；右为分子相互作用不同的符号示意，不显示真实分子大小、结构或数量。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-121-oil.jpg",
+        "filename": "asset-121-oil.jpg",
+        "creator": "Victor Blacus",
+        "author": "Victor Blacus",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Water_and_oil.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Water_and_oil.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Water_and_oil.jpg",
+        "transformations": "原生600×800低分真证，保持原比例缩小，不插值扩展；仅辅助，不计科学主图。",
+        "width": 600,
+        "height": 800,
+        "sha256": "9fc683f7b22df87b750e349e3add5b24d94e3e683e08151d04e195ad15cb620d",
+        "role": "licensed-reference-auxiliary",
+        "coverage_counted": false
+      }
+    ],
+    "mobile_path": "physics1-121-390.png",
+    "mobile_sha256": "c73b37bec7b6fc4d7afc08dd734321e53a7e262fca5db608446431a8b24745cf",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1653,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "42891bd735b3659aefe7eae00b1d2eb6291dab608f50a775f01da56c4e6eb04c",
+      "mobile_sha256": "c73b37bec7b6fc4d7afc08dd734321e53a7e262fca5db608446431a8b24745cf"
+    }
+  }
+]

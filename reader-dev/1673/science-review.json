@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/083",
+      "sha256": "72077effc91b0d9760bfab013bc0cb4034b16110839cb996e1ab2a57ce79e315",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "仅历史安全阅读辅，不绘导弹火箭或原理、能力、使用或区别技术，零覆盖。"
+    },
+    {
+      "key": "物理_1/084",
+      "sha256": "06c18bf59594d7c252f42653ee34e39d78e755a828a1b78a85f8ad5aaa9ada43",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "仅历史安全阅读辅，不画多级、发射、推进或器具技术，零覆盖。"
+    },
+    {
+      "key": "物理_1/085",
+      "sha256": "29ed9c1bb6363398ad8353b6e94d4142f33defee432a5758397a6b28b5376820",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名一般惯性、同物体相同间隔的位置、速度矢量，合力为零与反向净力对比，非航天或导航。"
+    },
+    {
+      "key": "物理_1/086",
+      "sha256": "f4232732a14300ae23c718b3c3943c1c9afd2bb8eaf991d1e6c5b1f52e8d29e1",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "仅历史安全阅读辅，不画重返、热防护、减速、工程技术，零覆盖。"
+    },
+    {
+      "key": "物理_1/087",
+      "sha256": "5585f14e2ba7722de269abcc4600f4db775923d7e34e65804f55cf65eb2e5930",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真水滴水环照片与独立局部扰动径向概念；不假称测量或跟做投物。"
+    },
+    {
+      "key": "物理_1/088",
+      "sha256": "5d0467ab3d79fce6aeaa0f33783f12127d0ebb18f9da129369a90536001c0965",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一传播波形位移、浮体在邻近起伏的两个时刻，真实波也可有净漂移。"
+    },
+    {
+      "key": "物理_1/089",
+      "sha256": "1809d006122acc10afdecf4f6b7730ee5607e2df9bbc9558076ba1d6d0440c45",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名普通稳态响应，不同节奏及幅度，无真实量化、桥梁或行为指导。"
+    },
+    {
+      "key": "物理_1/090",
+      "sha256": "8cc41ae7e133ad5e80b16c6d8afdb71806fbf345360b71ff773b18f8412feaad",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名水面起伏对照、漂浮物相互作用及可能波能耗散，不保证防溢、不提供设计或操作。"
+    },
+    {
+      "key": "物理_1/091",
+      "sha256": "ad0abc74e7923441953e4eb23a9813a52926bed9d88d6e0ce9966dbabeffa34f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真远处雪崩与匿名不同自然现象，普通声音非通常成因，积雪自身状态影响稳定性，无具体触发或预警判断。"
+    },
+    {
+      "key": "物理_1/092",
+      "sha256": "bb65bd6f5c56ee4f34c4436d89f411077f4a7f5f2ab3de18ece2fc39f724136f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真颂钵水纹非鱼洗、真实波纹作辅助；不同相位振动位置与波节示意，无实测、固定水花数或操作。"
+    }
+  ]
+}

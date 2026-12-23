@@ -1,0 +1,174 @@
+{
+  "images": [
+    {
+      "key": "物理_1/073",
+      "sha256": "3b1e742fc1bb8098f092404a91fead72b2bb0c6082fcfbb3d600e8d654715163",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真伞布水滴及两种润湿性形状，明确织纹、涂层及雨滴影响渗透，不概括所有材料或实测。"
+    },
+    {
+      "key": "物理_1/074",
+      "sha256": "3b3d746ed197686172d7e8295163288df769e11add4702ad42760adc05b5f934",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真民航外观与一般颜色标识仅安全阅读辅，非灯实测、无位置、识别/避碰指导，不计主。"
+    },
+    {
+      "key": "物理_1/075",
+      "sha256": "b1283e094fcfe0e0d0d830584a0160b2a942f03faff3dfe16fda86f526cb9b11",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两真独立照片比较自然鸟拍翼/滑翔与固定翼，匿名一般空气作用非测量，非工程。"
+    },
+    {
+      "key": "物理_1/076",
+      "sha256": "8fab0608dd8c2ed6d4526e234cbb61ae1ef9c203fbd8912e9819288c17a6fca1",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实民用历史双翼与单翼外观对照，材料、结构和用途因时代而异，非性能、设计优化。"
+    },
+    {
+      "key": "物理_1/077",
+      "sha256": "6d329d1c0cc4e515e95a43efd155672d38d88315648551f2011b1d4d516ae6f6",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "安全辅，历史高速飞行阅读保护，不画构造或改进技术，不计主。"
+    },
+    {
+      "key": "物理_1/078",
+      "sha256": "03efa8e88e14d60224ccb0b5f8eccaa42ce2f1273d377cf184c9c603e8765a47",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同体积空气粒子示意12/56与6/28，蓝色均混合，氧比例没有突然改变、高处通常稀薄，非客舱控制。"
+    },
+    {
+      "key": "物理_1/079",
+      "sha256": "867f9344512f9325bdcf6b4ed04d26d67b26f350ac1aedb6b47403899e3f8373",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一上方基准下低高处空气柱重力概念，不是实际气压高度数据或导航。"
+    },
+    {
+      "key": "物理_1/080",
+      "sha256": "df5d6e4fd0bf2b6d084c1284809e999b43cfec038533399880527837e4d12f9c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名叶片自然相对运动矢量合成，同向和反向，非航空运行或环境判断。"
+    },
+    {
+      "key": "物理_1/081",
+      "sha256": "4eea104b1033e7c97864cace780627645574c5403e2f9c811fc9d35e869231bd",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真鸟与民航分别实照，匿名接触前后形变说明碰撞损伤一般科学，不画航空撞击或技术处置。"
+    },
+    {
+      "key": "物理_1/082",
+      "sha256": "c7e5326f71dda04bede6fdafd97d7951c322d81c5e5cbc2dc2e515f393a5dfe4",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "安全辅，历史航天阅读，不画火箭、发射、推进、轨道或技术，不计主。"
+    },
+    {
+      "key": "物理_1/121",
+      "sha256": "42891bd735b3659aefe7eae00b1d2eb6291dab608f50a775f01da56c4e6eb04c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真油水分层600×800原生作为辅证，不插值；分子相互作用及密度影响分层，非分子大小/结构测量。"
+    },
+    {
+      "key": "物理_1/122",
+      "sha256": "80af5d3ded6a214e3173678606d09d4f22d53a5ef081711a0680f3ed75e1dd86",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "较干纤维实际局部贴合与湿态液桥可变接触，普通黏附/摩擦，无实验、非真皮肤组织。"
+    },
+    {
+      "key": "物理_1/123",
+      "sha256": "ff60447805ef4bbc6318156421940a3534d97f99c33ffa0945a46f4ba6365dd1",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名密封边界、缓冲连接与磁场路径变化三个保护概念，非机芯实际结构或保证。"
+    },
+    {
+      "key": "物理_1/124",
+      "sha256": "2b2359b9d9668ad640cfa84c76fd36afd215c7bf96fae81f098824f7c27c6d0e",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实透明表底宽板为偏心转子，独立运动到发条机械能概念，无拆装、非凭空产能。"
+    },
+    {
+      "key": "物理_1/125",
+      "sha256": "8988be7728e06ca43c1432b1c30e631d309111cc1f0f88d637cd18dea92ffec7",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真石英表机芯与稳定/较不稳定周期的示意，未声称测得实际频率或具体误差。"
+    },
+    {
+      "key": "物理_1/126",
+      "sha256": "f4ab3ae03fccd7275a9586642f77713ce4ba0b3152fe4682a4f6abfd37a9fb88",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "原书分针每半分钟步进历史例与共同授时分别显示；真实瑞士站钟只证明外观。"
+    },
+    {
+      "key": "物理_1/127",
+      "sha256": "e2b79c911fd1e3e484adea56233853809db9bcf4f0cc581998795090a1dbfdfe",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实民事救护机静态照不证明悬停；匿名物体理想竖直力平衡，非控制、构造或性能。"
+    }
+  ]
+}

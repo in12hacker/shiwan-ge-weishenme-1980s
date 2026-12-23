@@ -1,0 +1,50 @@
+[
+  {
+    "key": "物理_1/088",
+    "volume": "物理_1",
+    "id": 88,
+    "index": 1669,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "水波向外传播时，为什么水面的东西不跟着向外漂？",
+    "author": "徐克明",
+    "page": 169,
+    "end": 171,
+    "pdf_page": 183,
+    "pdf_end": 185,
+    "path": "physics1-088.png",
+    "sha256": "5d0467ab3d79fce6aeaa0f33783f12127d0ebb18f9da129369a90536001c0965",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/16-9-waves",
+    "source_label": "OpenStax：水波传播",
+    "caption": "两个时刻的理想小幅波与同一匿名浮体位置概念，波形向右移动而浮体主要在附近起伏。真实漂移并非必为零，非波幅、速度或位移测量。",
+    "alt": "为什么波形传播与水中物体的运动不是同一回事？；两个时刻的理想小幅波与同一匿名浮体位置概念，波形向右移动而浮体主要在附近起伏。真实漂移并非必为零，非波幅、速度或位移测量。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-causes-ocean-waves/",
+        "label": "Woods Hole：海波自然物理"
+      },
+      {
+        "url": "https://repository.library.noaa.gov/view/noaa/35794",
+        "label": "NOAA文献库：波引起的海洋输运研究"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-088-390.png",
+    "mobile_sha256": "fbfe5e2fbf320cf84380678cd0b794d898359b55a833817dbf2bc7aeb6aaa347",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "5d0467ab3d79fce6aeaa0f33783f12127d0ebb18f9da129369a90536001c0965",
+      "mobile_sha256": "fbfe5e2fbf320cf84380678cd0b794d898359b55a833817dbf2bc7aeb6aaa347"
+    }
+  }
+]

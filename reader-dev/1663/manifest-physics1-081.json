@@ -1,0 +1,73 @@
+[
+  {
+    "key": "物理_1/081",
+    "volume": "物理_1",
+    "id": 81,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么机场附近的飞鸟，会成为喷气式飞机敌人？",
+    "author": "谢础",
+    "page": 154,
+    "end": 157,
+    "pdf_page": 168,
+    "pdf_end": 171,
+    "path": "physics1-081.png",
+    "sha256": "4eea104b1033e7c97864cace780627645574c5403e2f9c811fc9d35e869231bd",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.faa.gov/podcasts/the-air-up-there/flora-fauna-and-flight",
+    "source_label": "FAA：民航与野生动物公共科普",
+    "caption": "真西方鸥与独立民航客机档案，来自不同场景；后者下方匿名物体相对运动与接触后可能变形概念，不示撞击部位、控制或风险路线。",
+    "alt": "为什么鸟类与民航需要彼此保持安全空间？；真西方鸥与独立民航客机档案，来自不同场景；后者下方匿名物体相对运动与接触后可能变形概念，不示撞击部位、控制或风险路线。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-075-bird.jpg",
+        "filename": "asset-075-bird.jpg",
+        "creator": "Wing-Chi Poon",
+        "author": "Wing-Chi Poon",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flapping_Gull_During_Take-Off.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flapping_Gull_During_Take-Off.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Flapping_Gull_During_Take-Off.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2048,
+        "height": 1360,
+        "sha256": "4591dc9ac4e8aba5141e6893affc3e6dc62f6f9e57e13c08467fc997c6e2b5f4"
+      },
+      {
+        "path": "asset-076-monoplane.jpg",
+        "filename": "asset-076-monoplane.jpg",
+        "creator": "San Diego Air and Space Museum Archives",
+        "author": "San Diego Air and Space Museum Archives",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Boeing_747_SP.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boeing_747_SP.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Boeing_747_SP.jpg",
+        "transformations": "原比例缩小、保持真实外观；不将照片当作实际机制测量。",
+        "width": 2000,
+        "height": 1311,
+        "sha256": "e28ee73af1a13e43dc5df2685ab0205dea608354674cda0090b50604a57a58ad"
+      }
+    ],
+    "mobile_path": "physics1-081-390.png",
+    "mobile_sha256": "9bfd8d56c38e27ef6d0a6d872aa0a832d8a3b1b6fbba7c4af04bef6295163f49",
+    "review_state": "independent-review-passed",
+    "index": 1662,
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4eea104b1033e7c97864cace780627645574c5403e2f9c811fc9d35e869231bd",
+      "mobile_sha256": "9bfd8d56c38e27ef6d0a6d872aa0a832d8a3b1b6fbba7c4af04bef6295163f49"
+    }
+  }
+]
