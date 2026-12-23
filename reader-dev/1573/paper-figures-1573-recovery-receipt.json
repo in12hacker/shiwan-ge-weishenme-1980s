@@ -1,0 +1,102 @@
+[
+  {
+    "volume": "气象_1",
+    "id": 121,
+    "printedPage": 231,
+    "pdfLeaf1": 246,
+    "path": "weather1-121-paper-p231-satellite-ionosphere-historical.png",
+    "box": [
+      0.425,
+      0.108,
+      0.93,
+      0.505
+    ],
+    "pixelWidth": 1073,
+    "pixelHeight": 1216,
+    "sha256": "d75f83b20cdcf40a586073ede638daba475be2ad82a450e3dcc081462f6b6bdc",
+    "caption": "原书以电离层及太阳辐射解释气象观测的历史概念图，不是当代精确轨道、层高或卫星操作图。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》气象_1.pdf",
+    "oldReplace": [
+      "p231_0.jpg"
+    ],
+    "oldCurrentId": 121,
+    "old_sha256": "a97f2384c8bab2d1f91fb33d3cbf7e09e806faaaa0b362b8d166c9aab5276b5e",
+    "countModern": false
+  },
+  {
+    "volume": "气象_1",
+    "id": 122,
+    "printedPage": 234,
+    "pdfLeaf1": 249,
+    "path": "weather1-122-paper-p234-global-observation-historical.png",
+    "box": [
+      0.075,
+      0.115,
+      0.865,
+      0.482
+    ],
+    "pixelWidth": 1678,
+    "pixelHeight": 1124,
+    "sha256": "041efe0d4dabf2cc456f90c5070cdd4014997abf61119c6509b78c212a2c533b",
+    "caption": "原书全球大气试验中各类观测平台的历史示意，非当前实际布站、工程部署或操作指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》气象_1.pdf",
+    "oldReplace": [
+      "p234_0.jpg"
+    ],
+    "oldCurrentId": 122,
+    "old_sha256": "b9ec0972def505fa2c6fe3d1ffba7eedbfa97deca6ef8de6d68da773e52956a4",
+    "countModern": false
+  },
+  {
+    "volume": "气象_1",
+    "id": 143,
+    "printedPage": 239,
+    "pdfLeaf1": 254,
+    "path": "weather1-143-paper-p239-weather-map-historical.png",
+    "box": [
+      0.24,
+      0.13,
+      0.84,
+      0.4
+    ],
+    "pixelWidth": 1275,
+    "pixelHeight": 827,
+    "sha256": "4e8a339fa15d9875184c561a80cbea9ec007ca59eb586e8fc903348e6febfe6d",
+    "caption": "原书天气图中的高低气压及天气系统历史示意，无实际日期，不作今天的预报或行动依据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》气象_1.pdf",
+    "oldReplace": [
+      "p239_0.jpg"
+    ],
+    "oldCurrentId": 143,
+    "old_sha256": "01172086631a8f0b436c68c48027a0048515001c06a8020ca274e0b6b4577a5e",
+    "countModern": false
+  },
+  {
+    "volume": "气象_1",
+    "id": 124,
+    "printedPage": 241,
+    "pdfLeaf1": 256,
+    "path": "weather1-124-paper-p241-computer-historical.png",
+    "box": [
+      0.355,
+      0.135,
+      0.9,
+      0.405
+    ],
+    "pixelWidth": 1158,
+    "pixelHeight": 827,
+    "sha256": "dbfdc02eb8bfd796edc70dae4d933effafbe1b662b0118cef3dc8cbd4da5483d",
+    "caption": "原书电子计算机与天气预报工作的历史场景，不表示今天的设备、操作或预测准确度。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》气象_1.pdf",
+    "oldReplace": [
+      "p241_0.jpg"
+    ],
+    "oldCurrentId": 124,
+    "old_sha256": "98287f08618933875e2aa2c5a61fc31c4afe00b5ece99d7a7e7444bb460c6b9a",
+    "countModern": false
+  }
+]
