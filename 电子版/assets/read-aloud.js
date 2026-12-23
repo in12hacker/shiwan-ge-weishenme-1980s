@@ -1,12 +1,12 @@
 (function(){
 'use strict';
 let active=null;
-function stop(){if(active)window.SWHY_LOCAL_TTS.stop();}
-function install(root,getText){
+function stop(){window.SWHY_LOCAL_TTS?.stop();}
+function install(root,getText,getLabel){
   const button=root.querySelector('button'),status=root.querySelector('[role=status]');
   if(!button||!status)return;
   const idle=button.textContent||'听朗读';
-  function release(msg){if(active===button)active=null;button.textContent=idle;status.textContent=msg||'';}
+  function release(msg){if(active===button)active=null;button.textContent=getLabel?getLabel():idle;status.textContent=msg||'';}
   button.addEventListener('click',()=>{
     if(active===button){stop();return;}
     const text=getText().trim();if(!text){status.textContent='文字还在加载，请稍后再点。';return;}
@@ -18,6 +18,8 @@ function install(root,getText){
 window.SWHY_READ={install,stop};
 document.querySelectorAll('[data-static-read]').forEach(root=>{
   const article=root.nextElementSibling,heading=root.previousElementSibling;
+  const label=article?.hasAttribute('data-safe-narration')?'听安全提示':'听原文';
+  const original=root.querySelector('button');if(original)original.textContent=label;
   install(root,()=>{
     if(!article||!heading)return '';
     if(article.hasAttribute('data-safe-narration'))return article.dataset.safeNarration||'本篇只提供安全阅读提醒。';
