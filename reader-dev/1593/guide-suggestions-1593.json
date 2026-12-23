@@ -1,0 +1,141 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 3,
+    "key": "物理_1/003",
+    "title": "1吨木头和1吨铁，哪一个重？",
+    "child": "先问“一吨”指什么：质量相同，在同一地点重力相同；若是天平在空气中恰好平衡，且没作浮力修正，体积较大的木头受到更大的向上浮力，实际质量反而稍大。",
+    "guide": "左：同地点相同真质量重力相等。右：空气中相同表观秤读数，木头体积通常较大、所受空气浮力较大，实际质量略大。体积定性，浮力箭头夸张。",
+    "modern": "相同真质量处于同一重力场时重力相同。空气中的秤读数还受浮力影响，同读数不等于同真实质量；体积较大的木头所受空气浮力通常比铁更大。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德原理与浮力",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 4,
+    "key": "物理_1/004",
+    "title": "1米有多长？",
+    "child": "一米就是一百厘米。尺子可以长短不一，但刻度要统一；一把旧尺受热会伸长，长度单位本身不能跟着它变。",
+    "guide": "1799年NIST馆藏历史铂米尺真实实物；现代1米为光在真空中传播1/299792458秒的路程，不是1889国际原器。",
+    "modern": "米的定义历经实物标准的变化，现代通过固定真空光速299792458米/秒建立长度单位，定义不是测量工具的长度。",
+    "source": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+    "source_label": "NIST：SI国际单位定义",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/si-redefinition/meter",
+        "label": "NIST：米单位历史"
+      },
+      {
+        "url": "https://www.nist.gov/image/committee-meter",
+        "label": "NIST：1799铂米尺馆藏原件"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 5,
+    "key": "物理_1/005",
+    "title": "时间能放大吗？",
+    "child": "快拍慢放拉长的是播放时间。拍摄时留下更多真实画面，才能分辨肉眼来不及看清的动作。",
+    "guide": "1887年Muybridge真实连续摄影的16幅画面裁出；右边120fps到30fps只是精确概念示例，同一组120帧现实1秒、播放4秒，不是1887年实际拍摄参数。",
+    "modern": "高帧率拍摄可以保留更多动作画面。若120帧/秒拍下的一秒画面以30帧/秒播放，播放时长为4秒；真实运动时间没有变化。",
+    "source": "https://www.flickr.com/photos/boston_public_library/4327300109/",
+    "source_label": "Boston Public Library：Muybridge 1887连续摄影",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 6,
+    "key": "物理_1/006",
+    "title": "唱机的针尖对唱片的压强，同火车的轮子对钢轨的压强相比，哪一个大？",
+    "child": "把一只车轮和轨道接触的地方，与唱针碰着唱片的地方分别放大：比较平均压强，要把各自的垂直力除以真正的接触面积，不能拿整列车的总重量作答案。",
+    "guide": "真实唱机与博物馆静态轮对陈列，两照片不提供实际接触面积和载荷测量。下方圆形、箭及橙接触区域仅说明普通压强由垂直力与接触面积共同决定，非真实结构、尺度或数值。",
+    "modern": "平均压强用垂直力除以实际接触面积。唱针和车轮的受力与接触面积不同，没有真实数据就不能断言哪个压强一定大。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+    "source_label": "OpenStax：平均压强与力、面积",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 7,
+    "key": "物理_1/007",
+    "title": "为什么河堤要筑得下宽上窄？",
+    "child": "河水不只往下压，也向两旁推。靠近河底的地方推得更用力，堤坝把下半截做得宽一些，能站得更稳。",
+    "guide": "静水对同一竖直面产生的水平压力在深处较大。概念梯形不是任何堤坝设计或尺寸。",
+    "modern": "同一静止液体中，深处压力通常较大，且作用垂直于接触面。历史河堤题通过普通物理解释受力；实际结构还取决于材料、地基等因素，并非一个简单形状即可保证安全。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+    "source_label": "OpenStax：静水压力随深度变化",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 8,
+    "key": "物理_1/008",
+    "title": "为什么针容易刺进别的物体里去？",
+    "child": "力也能挤在一起：一样大的力落在小小一点上，比铺在大面上更挤。雪鞋做得宽，就不容易陷进雪里。",
+    "guide": "同样力作用于匿名普通平面，接触面积较小处的平均压强较大。非尖锐物结构或操作。",
+    "modern": "同等垂直力下，作用面积越小，平均压强越大。普通雪鞋宽面可分散受力是这一原理的安全生活例。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+    "source_label": "OpenStax：平均压强",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 9,
+    "key": "物理_1/009",
+    "title": "为什么在泥地上踏自行车很费力？",
+    "child": "在硬路面，地面几乎不留下轮印；在软泥里，车轮不断把前面的泥压下、推开。一部分力气花在让泥变形上，打滑时车轮转得多，车却走得少。",
+    "guide": "同一轮在硬表面变形较少，在软地不仅轮子本身、地表也可能变形、耗散能量，概念非操作。",
+    "modern": "滚动车轮消耗能量的一部分与地表和轮胎变形、能量耗散有关，泥土也可能造成打滑。地面不同，阻力不同，不扩展成实际骑行建议。",
+    "source": "https://cropsandsoils.extension.wisc.edu/articles/soil-compaction-causes-concerns-cures/",
+    "source_label": "威斯康星大学推广：土壤压实",
+    "sources_additional": [
+      {
+        "url": "https://astro.pas.rochester.edu/~aquillen/phy141/labs/roll_friction_lab.pdf#page=2",
+        "label": "罗切斯特大学：滚动阻力物理"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 10,
+    "key": "物理_1/010",
+    "title": "为什么汽车大多是用后轮推动前轮？",
+    "child": "玩具车可以让前轮拉，也可以让后轮推；真车也有不同做法。哪组轮子得到马达的力，哪组就能帮车往前跑。",
+    "guide": "前轮、后轮、全部车轮驱动概念长度相同；橙环是驱动轮标识，箭是地面对车的向前作用力，非实际性能或驾驶。",
+    "modern": "现代车有前驱、后驱和四驱等不同布置。正常牵引时，驱动轮与地面之间的静摩擦可为车提供向前的作用力，不表示所有车总是后轮驱动。",
+    "source": "https://dynref.engr.illinois.edu/ava.html",
+    "source_label": "伊利诺伊大学：车辆动力学普通原理",
+    "sources_additional": [
+      {
+        "url": "https://pressroom.toyota.com/toyota-gains-more-traction-on-the-road-and-in-the-sedan-segment-with-the-launch-of-camry-and-avalon-all-wheel-drive-models/",
+        "label": "厂家官方：前驱与四驱实际车型例"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 11,
+    "key": "物理_1/011",
+    "title": "为什么拖拉机的前轮小，后轮大？",
+    "child": "老式拖拉机常让大大的后轮在泥土里出力，小前轮帮忙拐弯。你也可能看到四个轮子差不多大的拖拉机，它的分工不一样。",
+    "guide": "真老式拖拉机静态图，仅说明一种传统外形。右普通轮接触面示意非实际规格，载荷、胎面和土壤状态均影响压强。",
+    "modern": "许多传统拖拉机后轮承担主要驱动任务，大接触面可降低相同载荷下的平均表面压力；但土壤压实深度与实际总载荷有关，轮径不是唯一因素。现代车型并不总是前小后大。",
+    "source": "https://cropsandsoils.extension.wisc.edu/articles/soil-compaction-causes-concerns-cures/",
+    "source_label": "威斯康星大学推广：土壤压实",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 12,
+    "key": "物理_1/012",
+    "title": "为什么汽车在刹车时一定要刹住后轮？",
+    "child": "把“谁带动车子”与“谁给车子刹车”分开。旧文说汽车总是只刹后轮，这不能当作现代车辆的原理，更不能当作骑车或开车的操作建议。",
+    "guide": "车辆静止与一般减速时前后支持力定性对比，同样总支持力示意。箭头自地面分别作用于轮，不提供制动方法、速度或参数。",
+    "modern": "一般平路减速时可能发生前后轮载荷重新分配，前轮承担较大的支持力。现代汽车制动并非只靠后轮。历史原文不是驾驶或骑车操作指令。",
+    "source": "https://dynref.engr.illinois.edu/ava.html",
+    "source_label": "伊利诺伊大学：车辆载荷转移",
+    "sources_additional": []
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/003",
+    "volume": "物理_1",
+    "id": 3,
+    "index": 1584,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "1吨木头和1吨铁，哪一个重？",
+    "author": "山边石",
+    "page": 8,
+    "end": 10,
+    "pdf_page": 22,
+    "pdf_end": 24,
+    "path": "physics1-003.png",
+    "sha256": "da0b61323152cde041376c6547923558c09ab52db860b9eca0fbcbe6a50054a9",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德原理与浮力",
+    "caption": "左：同地点相同真质量重力相等。右：空气中相同表观秤读数，木头体积通常较大、所受空气浮力较大，实际质量略大。体积定性，浮力箭头夸张。",
+    "alt": "1吨木头和1吨铁，哪个重？；左：同地点相同真质量重力相等。右：空气中相同表观秤读数，木头体积通常较大、所受空气浮力较大，实际质量略大。体积定性，浮力箭头夸张。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-003-390.png",
+    "mobile_sha256": "0ba2cb1727e150d562ddfa6f51cd8f6464c4b825ee351b7b93be5ccb491da3ba",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "da0b61323152cde041376c6547923558c09ab52db860b9eca0fbcbe6a50054a9",
+      "mobile_sha256": "0ba2cb1727e150d562ddfa6f51cd8f6464c4b825ee351b7b93be5ccb491da3ba",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

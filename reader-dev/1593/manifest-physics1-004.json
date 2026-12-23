@@ -1,0 +1,68 @@
+[
+  {
+    "key": "物理_1/004",
+    "volume": "物理_1",
+    "id": 4,
+    "index": 1585,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "1米有多长？",
+    "author": "山边石",
+    "page": 10,
+    "end": 12,
+    "pdf_page": 24,
+    "pdf_end": 26,
+    "path": "physics1-004.png",
+    "sha256": "5e6e418984ab02b3bb8a76cde56a24d734d794367a43d9c0d6d4f0763f9931d9",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+    "source_label": "NIST：SI国际单位定义",
+    "caption": "1799年NIST馆藏历史铂米尺真实实物；现代1米为光在真空中传播1/299792458秒的路程，不是1889国际原器。",
+    "alt": "1米究竟有多长？；1799年NIST馆藏历史铂米尺真实实物；现代1米为光在真空中传播1/299792458秒的路程，不是1889国际原器。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/si-redefinition/meter",
+        "label": "NIST：米单位历史"
+      },
+      {
+        "url": "https://www.nist.gov/image/committee-meter",
+        "label": "NIST：1799铂米尺馆藏原件"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-004-meter.png",
+        "filename": "asset-004-meter.png",
+        "creator": "NIST Museum Collection",
+        "author": "NIST Museum Collection",
+        "license": "Public domain (US Government)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Committee_Meter_Bar_Platinum_1799.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Committee_Meter_Bar_Platinum_1799.png",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Committee_Meter_Bar_Platinum_1799.png",
+        "transformations": "保持比例缩小，完整历史实物画面。",
+        "width": 4287,
+        "height": 1191,
+        "sha256": "82a0dfabd3ac6bfe6323fd05fffedda52d7810aeb937c44200aea6851d42126f"
+      }
+    ],
+    "mobile_path": "physics1-004-390.png",
+    "mobile_sha256": "b3df124647c7ee319b922e35ddba32968de5ffa2e0bc6019d60419eda924cafb",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "5e6e418984ab02b3bb8a76cde56a24d734d794367a43d9c0d6d4f0763f9931d9",
+      "mobile_sha256": "b3df124647c7ee319b922e35ddba32968de5ffa2e0bc6019d60419eda924cafb",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

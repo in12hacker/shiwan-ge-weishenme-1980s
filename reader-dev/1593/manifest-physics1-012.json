@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/012",
+    "volume": "物理_1",
+    "id": 12,
+    "index": 1593,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么汽车在刹车时一定要刹住后轮？",
+    "author": "王燮山",
+    "page": 23,
+    "end": 24,
+    "pdf_page": 37,
+    "pdf_end": 38,
+    "path": "physics1-012.png",
+    "sha256": "3563cdcab7a9528e15c1bddc1558c42ecbe42c8a207d104f43a8d1ab5c4450e6",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://dynref.engr.illinois.edu/ava.html",
+    "source_label": "伊利诺伊大学：车辆载荷转移",
+    "caption": "车辆静止与一般减速时前后支持力定性对比，同样总支持力示意。箭头自地面分别作用于轮，不提供制动方法、速度或参数。",
+    "alt": "减速时，车轮承受的力会改变；车辆静止与一般减速时前后支持力定性对比，同样总支持力示意。箭头自地面分别作用于轮，不提供制动方法、速度或参数。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-012-390.png",
+    "mobile_sha256": "b264ba7e1bc8165c91e9e8933da574ec0a29eb26cd8de8380bac49fa852c3ae6",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3563cdcab7a9528e15c1bddc1558c42ecbe42c8a207d104f43a8d1ab5c4450e6",
+      "mobile_sha256": "b264ba7e1bc8165c91e9e8933da574ec0a29eb26cd8de8380bac49fa852c3ae6",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

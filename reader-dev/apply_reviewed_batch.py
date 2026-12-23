@@ -46,7 +46,7 @@ def credit(row):
         license_url=a.get('license_url'); transformations=a.get('transformations')
         assert author and lic and url and license_url and transformations,'missing attribution'
         parts.append(link(url,author)+'，'+link(license_url,lic)+'；'+esc(transformations))
-    return '图源：'+'；'.join(parts)+'。'
+    return '图源：'+'；'.join(parts)+'。'+(esc(row['license_scope']) if row.get('license_scope') else '')
 def srcs(row):
     out=[]
     for a in row.get('sources_additional',[]):

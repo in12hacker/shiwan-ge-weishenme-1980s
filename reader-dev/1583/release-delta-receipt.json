@@ -1,0 +1,177 @@
+[
+  {
+    "path": "电子版/export/气象_1/133.html",
+    "previous_sha256": "c969aec4ec0718c0be46a4ecfd8a4ff5551cca25534ec959db279a07e39bf800",
+    "sha256": "5ca20011a74b778a7e94fab425485c3392ff5d79b342a43371d775ee0a802d97"
+  },
+  {
+    "path": "电子版/export/气象_1/134.html",
+    "previous_sha256": "e723d4616d40271481d33eb0c78d8b2e9f1262b55f1609b74c90ccb1f68c861c",
+    "sha256": "e2e902bee6d2af906c800a274f69153ed8d68ae6a8b944da70b8c0038e1dc2ce"
+  },
+  {
+    "path": "电子版/export/气象_1/135.html",
+    "previous_sha256": "b2223c14f4f99f95b9e738ab31a72c2f6e6fd3f937f01905d190558df5affba8",
+    "sha256": "43d19c858d9b1d7c1bd58e7e0a260ae199fbee531a26fbda0f797f3ff9cb90d5"
+  },
+  {
+    "path": "电子版/export/气象_1/136.html",
+    "previous_sha256": "6bd76c7f1abb34c7575846272768dffd721020cd07ca92770acd2159575f7afa",
+    "sha256": "de756ec8d6ec2061a24d9fd89b6e4f2dd54ccc3c894681cca4c4e78faca8e990"
+  },
+  {
+    "path": "电子版/export/气象_1/137.html",
+    "previous_sha256": "0b3086a7a74accb82160f82dde69caef495dfb7e1580c26eb78a60d3d5576bc5",
+    "sha256": "d6fe9e3ff729d17c699b62352e8dde6f0ad334c2f7938090f8d6b64e53ba6cbb"
+  },
+  {
+    "path": "电子版/data/vols/气象_1.js",
+    "previous_sha256": "e3ed7081abaf759e9be918384c9097c9837fdc32de9dee14583fa75f4ed437aa",
+    "sha256": "a5c1c6cbccca68ca4d2cc67f15cae8204ee366dcd7cb0e9f0507c1b26be8ffaa"
+  },
+  {
+    "path": "电子版/export/books/气象_1.html",
+    "previous_sha256": "56a00e175a7bc5b779864096d50984b2cceebbff6f3f0eef2be903dc2fb9333e",
+    "sha256": "3a4a45310ff0ae83d32f3a05d0471525222e8aa52f73dc62e2168c6b2e4fb1db"
+  },
+  {
+    "path": "电子版/export/物理_1/002.html",
+    "previous_sha256": "b1d8406a3b15b34a1c2e0209fdc121ef45d5ce3100f1ac7ca36349ca09a28079",
+    "sha256": "5e87853a1f61227c35d6a90f60015191457ddca29aa07e59c48a1b80bcaf48c9"
+  },
+  {
+    "path": "电子版/data/vols/物理_1.js",
+    "previous_sha256": "4a55d86e2236ace7e506e05c734ff8f133f15a9460e057b1f6e27eb5e54fb1f1",
+    "sha256": "ca9666699e15afc9ae395dc155716207a1852721bc8d13cd73bedfa5aeb0fbac"
+  },
+  {
+    "path": "电子版/export/books/物理_1.html",
+    "previous_sha256": "5b5267ced7a2ea58604f7cb93115900c22945ac3c19b6e862280eb8215200a31",
+    "sha256": "d1e96f97dc6b83fe21c175ae8db2b496740b2d8422e4f2e3ef3a18afad8a2365"
+  },
+  {
+    "path": "电子版/data/search.js",
+    "previous_sha256": "e0c47aabc27b99a3811cf472bb30ed53c5184ead06ae019958b268c631b6f59f",
+    "sha256": "52487ff7560199303d7f179d724be536be323ef8f94b463a61b609e6cf5a16e8"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/p256_0.jpg",
+    "previous_sha256": "e29e29f6d532c632f3f0a61f0ce4131ff98973f5905f34a1bcdc732e2fe8bbaa",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/p262_0.jpg",
+    "previous_sha256": "b33d928d775ced15d75f3a920730377f3d71b1205ed4a4c1d82d988be6969c1a",
+    "sha256": null
+  },
+  {
+    "path": "电子版/data/illus.js",
+    "previous_sha256": "bf9b10259c77cd3b36ce0796a63573fb1b5cf0d6604bc4d8a8fe33b52ddcab60",
+    "sha256": "7302c90cf03aa16c51925db3ad26cac5d120b5c259ce7c28d8555f672b05b6eb"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-001-49cf600ef0cb.webp",
+    "previous_sha256": null,
+    "sha256": "e0969a536ec3215bc4853a3e6c64b9c2f5cbeff5fca0a8451e72dc0eaf88a572"
+  },
+  {
+    "path": "电子版/export/物理_1/001.html",
+    "previous_sha256": "b867dda20674f75f6371f4dcc859082c3f90aebe144ed2d921427568d22920a4",
+    "sha256": "b4fdfb35814ab8cffe2df581cf24983cadb68c795d67762c33350b8baee8ff38"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-002-42912129b3ef.webp",
+    "previous_sha256": null,
+    "sha256": "4a17f5a14b275474bd3903a5879ab1aef90ff8263d049b83d54519cb7ba7f6d4"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-128-d16193e6b2f6.webp",
+    "previous_sha256": null,
+    "sha256": "b482c3f61a92dcf7b8b097a09c370316062df373fb767cd3f15242dbffebe745"
+  },
+  {
+    "path": "电子版/export/物理_1/128.html",
+    "previous_sha256": "f43314d1e63e2021927ad12f4abd415feeae2768eb48ffcd0109b5829a3837db",
+    "sha256": "4e028cb78e57988a719b87a5c604cef4df45a199ac74b8bc222f9ce015d2d5ba"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-130-4b715c508c90.webp",
+    "previous_sha256": null,
+    "sha256": "740581a6d0a2b1f05c0178b97a1b9d9e56c67bcfcb4b083c54055974c7b2b8a4"
+  },
+  {
+    "path": "电子版/export/气象_1/130.html",
+    "previous_sha256": "77bf3f9d9a4bfcdcb02d5da16c3df5ac143d62504c4838723271decca9a6e193",
+    "sha256": "b1b1bd8cf7ac57ef31c3c775409422d69eb4977347309679b314e3c7ac73f8c9"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-131-83c08435d399.webp",
+    "previous_sha256": null,
+    "sha256": "44e705b0ae0a29d5791e69be024f93637cbb9fc0f78239abd1887d3314d9689c"
+  },
+  {
+    "path": "电子版/export/气象_1/131.html",
+    "previous_sha256": "bcacb864a3b71b33c291c04eb7f62082177329ba875d5866ec3378f8d7e52bcf",
+    "sha256": "67c5af5bd928aff1475f8379834ad531a22c2f85adfad4d3e79d48936bf2130a"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-133-cbed15e870df.webp",
+    "previous_sha256": null,
+    "sha256": "31cc5da793af185a34d57ec8983ef1eeb9774de8e8fdac1e6f3fdc87c04112d4"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-134-117cdfd81cef.webp",
+    "previous_sha256": null,
+    "sha256": "1be90c4caf18854549f8f7e3d593752a0da6d6a1772f012e54cf9fac42441f58"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-135-eae02793c100.webp",
+    "previous_sha256": null,
+    "sha256": "7ac368e764b2d16058fda9d148c0a66143e0f4afab723f10fdaffa45f068443a"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-136-9a902e68f371.webp",
+    "previous_sha256": null,
+    "sha256": "992c9c400589e6e1c30815842851d6ce6bd63fa1c17ab26ca067a5181f7218c0"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-137-2223ef90d0fc.webp",
+    "previous_sha256": null,
+    "sha256": "ade9d022953e7a4715b2dac4df4b317fa1fba20045cffcf457b5e1c489ee5adb"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "38c915fc7206eb4ae9ea5ebac3214c423d6204ba83b845f12197b13588c86518",
+    "sha256": "674ad98729f5db7d8a213cca3f128375fa85d75dd29a5e7065ed6b2dcc67f426"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/weather1-130-paper-p250-high-pressure-historical.png",
+    "previous_sha256": null,
+    "sha256": "7c7fddf530d0fe0c5dbba6eb1fe618e8f1ffcbc62872495d91cb6e3d03eded41"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/weather1-130-paper-p251-low-pressure-historical.png",
+    "previous_sha256": null,
+    "sha256": "650d9945b921a4ff5a35c580c48f0f4bf70f66f65d3f6c58161d3a5dd41ed6b7"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/phys1-001-paper-p005-gravity-rotation-historical.png",
+    "previous_sha256": null,
+    "sha256": "f844ae5c7ead80f9f45b9695c6a162fc8fadd3a8f7a3feab84d71cad964358ea"
+  },
+  {
+    "path": "电子版/export/气象_1/132.html",
+    "previous_sha256": "61bd24cb342c82e9b91e14046f9a22641a0d58ec22f807c348bf5bf7718cdc98",
+    "sha256": "5320cc9f859418e62b3c6239e750e6313ba1c72de8aeb93d0793f36ca09938d8"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-132-safety-aux-f960b2fe61b7.webp",
+    "previous_sha256": null,
+    "sha256": "4ca321a5d2e297f7ec19881e7794e3552656b646418129de10c2478af69c53f1"
+  },
+  {
+    "path": "电子版/assets/app.js",
+    "previous_sha256": "27272e012a382b23753b0e7238136e8f13cd05c6248350da13a6fdf1f4b7c0f3",
+    "sha256": "25a8d3f211fb70642dff17cb46b6ebaa39fae60e527ad3dd73d84d59b4fe94f0"
+  }
+]

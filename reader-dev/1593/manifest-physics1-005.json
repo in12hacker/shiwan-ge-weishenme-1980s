@@ -1,0 +1,59 @@
+[
+  {
+    "key": "物理_1/005",
+    "volume": "物理_1",
+    "id": 5,
+    "index": 1586,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "时间能放大吗？",
+    "author": "周扃",
+    "page": 12,
+    "end": 14,
+    "pdf_page": 26,
+    "pdf_end": 28,
+    "path": "physics1-005.png",
+    "sha256": "96acedd5af6c67d305fb5808f19ed51151391000065b5d69eaaf6518d146dcd5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.flickr.com/photos/boston_public_library/4327300109/",
+    "source_label": "Boston Public Library：Muybridge 1887连续摄影",
+    "caption": "1887年Muybridge真实连续摄影的16幅画面裁出；右边120fps到30fps只是精确概念示例，同一组120帧现实1秒、播放4秒，不是1887年实际拍摄参数。",
+    "alt": "时间能放大吗？；1887年Muybridge真实连续摄影的16幅画面裁出；右边120fps到30fps只是精确概念示例，同一组120帧现实1秒、播放4秒，不是1887年实际拍摄参数。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-005-muybridge.jpg",
+        "filename": "asset-005-muybridge.jpg",
+        "creator": "Eadweard Muybridge / Boston Public Library",
+        "author": "Eadweard Muybridge / Boston Public Library",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_626_(Boston_Public_Library).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_626_(Boston_Public_Library).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Animal_locomotion._Plate_626_(Boston_Public_Library).jpg",
+        "transformations": "按原像比例裁出16格实际奔马摄影序列，原件完整保留；仅裁边缘文字、不修改单张照片。",
+        "width": 1500,
+        "height": 1188,
+        "sha256": "6f1998752eec52edfa995e3aff5b3e2c5fba812e936ab061457cbfa4edf0c3b3"
+      }
+    ],
+    "mobile_path": "physics1-005-390.png",
+    "mobile_sha256": "0389cbd5232498897ca056ad989aa7b0b4b829067d8311c28d94600fd22d5a5e",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "96acedd5af6c67d305fb5808f19ed51151391000065b5d69eaaf6518d146dcd5",
+      "mobile_sha256": "0389cbd5232498897ca056ad989aa7b0b4b829067d8311c28d94600fd22d5a5e",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

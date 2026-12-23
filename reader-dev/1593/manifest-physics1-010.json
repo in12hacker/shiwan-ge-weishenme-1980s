@@ -1,0 +1,48 @@
+[
+  {
+    "key": "物理_1/010",
+    "volume": "物理_1",
+    "id": 10,
+    "index": 1591,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么汽车大多是用后轮推动前轮？",
+    "author": "吴惟龙",
+    "page": 19,
+    "end": 21,
+    "pdf_page": 33,
+    "pdf_end": 35,
+    "path": "physics1-010.png",
+    "sha256": "ddad85b49a3d87e3524086db020bf5cf407ee959dc22dafa12f0d76bc3a18129",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://dynref.engr.illinois.edu/ava.html",
+    "source_label": "伊利诺伊大学：车辆动力学普通原理",
+    "caption": "前轮、后轮、全部车轮驱动概念长度相同；橙环是驱动轮标识，箭是地面对车的向前作用力，非实际性能或驾驶。",
+    "alt": "汽车的驱动轮不一定在后面；前轮、后轮、全部车轮驱动概念长度相同；橙环是驱动轮标识，箭是地面对车的向前作用力，非实际性能或驾驶。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://pressroom.toyota.com/toyota-gains-more-traction-on-the-road-and-in-the-sedan-segment-with-the-launch-of-camry-and-avalon-all-wheel-drive-models/",
+        "label": "厂家官方：前驱与四驱实际车型例"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-010-390.png",
+    "mobile_sha256": "8831c873a203e6ef331e46ff4d3abe667baa7bc149765c8e1c072c0767eb2f93",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ddad85b49a3d87e3524086db020bf5cf407ee959dc22dafa12f0d76bc3a18129",
+      "mobile_sha256": "8831c873a203e6ef331e46ff4d3abe667baa7bc149765c8e1c072c0767eb2f93",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

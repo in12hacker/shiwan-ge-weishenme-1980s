@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/003",
+      "sha256": "da0b61323152cde041376c6547923558c09ab52db860b9eca0fbcbe6a50054a9",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同地点真质量相同重力相同，空气中表观读数相同则体积大者浮力较大、真质量略大；箭为定性。"
+    },
+    {
+      "key": "物理_1/004",
+      "sha256": "5e6e418984ab02b3bb8a76cde56a24d734d794367a43d9c0d6d4f0763f9931d9",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "NIST原件真图1799历史铂米尺完整，现代精确定义明确真空中1/299792458秒内传播距离；非1889国际原器。"
+    },
+    {
+      "key": "物理_1/005",
+      "sha256": "96acedd5af6c67d305fb5808f19ed51151391000065b5d69eaaf6518d146dcd5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "BPL 1887出版奔马连续摄影16格原图裁出，独立120帧/秒1秒到30帧/秒4秒算例；历史非实测帧率，方格仅示意。"
+    },
+    {
+      "key": "物理_1/006",
+      "sha256": "41d4f6b335cd08ed833024ba1b03c71adf098d4be81f19788fa1a476e7b82893",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实唱机及博物馆轮对，平接触长度和箭仅为力与平均压强概念非实际测量；两个CC BY-SA3整板同许可，非操作。"
+    },
+    {
+      "key": "物理_1/007",
+      "sha256": "23bc95e231cea856cc3829c460411f6a80f1acefc2b8ceb43dac4204b3856263",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一静水对竖直面越深压强越大；以定性箭表示，非施工、堤坝尺寸或设计。"
+    },
+    {
+      "key": "物理_1/008",
+      "sha256": "2a116b99c65b27c488880077df81db933bed5954347929921f80148b2a2af3fc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "相同力的等长箭、不同平面真实接触，面积小平均压强较大；不画尖锐工具。"
+    },
+    {
+      "key": "物理_1/009",
+      "sha256": "3450138be17e6b927d47453efcf3ce85f54df864e8e4dff7b9b69d082f84dfd0",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同轮在硬软地表，软泥真实贴合下陷；土壤变形耗能，无骑行方法。"
+    },
+    {
+      "key": "物理_1/010",
+      "sha256": "ddad85b49a3d87e3524086db020bf5cf407ee959dc22dafa12f0d76bc3a18129",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "三类驱动轮位置和向右运动明确，牵引状态地面对车作用方向示意，非性能及驾驶指南。"
+    },
+    {
+      "key": "物理_1/011",
+      "sha256": "08081f78a22d9428254a02b3f5b47f83132d48965b5007a4921985a1fafde984",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实传统拖拉机外形，右图相同载荷较大接触面积平均压强较小、实际载荷及土壤影响，不表示轮胎设计。"
+    },
+    {
+      "key": "物理_1/012",
+      "sha256": "3563cdcab7a9528e15c1bddc1558c42ecbe42c8a207d104f43a8d1ab5c4450e6",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一普通车辆平地向右减速，前支持力加大、后减小，两箭总长量守恒示意；现代制动非只后轮，无操作方法。"
+    }
+  ]
+}

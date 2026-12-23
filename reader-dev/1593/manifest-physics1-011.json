@@ -1,0 +1,59 @@
+[
+  {
+    "key": "物理_1/011",
+    "volume": "物理_1",
+    "id": 11,
+    "index": 1592,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么拖拉机的前轮小，后轮大？",
+    "author": "湜介",
+    "page": 21,
+    "end": 23,
+    "pdf_page": 35,
+    "pdf_end": 37,
+    "path": "physics1-011.png",
+    "sha256": "08081f78a22d9428254a02b3f5b47f83132d48965b5007a4921985a1fafde984",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://cropsandsoils.extension.wisc.edu/articles/soil-compaction-causes-concerns-cures/",
+    "source_label": "威斯康星大学推广：土壤压实",
+    "caption": "真老式拖拉机静态图，仅说明一种传统外形。右普通轮接触面示意非实际规格，载荷、胎面和土壤状态均影响压强。",
+    "alt": "拖拉机为何常见大后轮？；真老式拖拉机静态图，仅说明一种传统外形。右普通轮接触面示意非实际规格，载荷、胎面和土壤状态均影响压强。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-011-tractor.jpg",
+        "filename": "asset-011-tractor.jpg",
+        "creator": "High Contrast",
+        "author": "High Contrast",
+        "license": "CC BY 3.0 Germany",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/de/",
+        "source": "https://commons.wikimedia.org/wiki/File:Side_view_of_a_vintage_tractor.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Side_view_of_a_vintage_tractor.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Side_view_of_a_vintage_tractor.JPG",
+        "transformations": "保持比例缩小，静态老式拖拉机原照片不裁。",
+        "width": 2500,
+        "height": 1775,
+        "sha256": "1ac76da47116dba01136b64b6439f89ceb1aac404516b38d9d8526ec0029c609"
+      }
+    ],
+    "mobile_path": "physics1-011-390.png",
+    "mobile_sha256": "609b245ae3db7bd9ae573e953eafa799d06eaf02e75b878ae3270d6f5d193a48",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "08081f78a22d9428254a02b3f5b47f83132d48965b5007a4921985a1fafde984",
+      "mobile_sha256": "609b245ae3db7bd9ae573e953eafa799d06eaf02e75b878ae3270d6f5d193a48",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

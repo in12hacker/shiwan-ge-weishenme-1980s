@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/008",
+    "volume": "物理_1",
+    "id": 8,
+    "index": 1589,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么针容易刺进别的物体里去？",
+    "author": "徐青山",
+    "page": 17,
+    "end": 18,
+    "pdf_page": 31,
+    "pdf_end": 32,
+    "path": "physics1-008.png",
+    "sha256": "2a116b99c65b27c488880077df81db933bed5954347929921f80148b2a2af3fc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+    "source_label": "OpenStax：平均压强",
+    "caption": "同样力作用于匿名普通平面，接触面积较小处的平均压强较大。非尖锐物结构或操作。",
+    "alt": "力一样大，受力面积却可以不同；同样力作用于匿名普通平面，接触面积较小处的平均压强较大。非尖锐物结构或操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-008-390.png",
+    "mobile_sha256": "dc761012b77e2391a5591afcddf6f279fcac1466f3873cb5a29da23f1f0ca5e9",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2a116b99c65b27c488880077df81db933bed5954347929921f80148b2a2af3fc",
+      "mobile_sha256": "dc761012b77e2391a5591afcddf6f279fcac1466f3873cb5a29da23f1f0ca5e9",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

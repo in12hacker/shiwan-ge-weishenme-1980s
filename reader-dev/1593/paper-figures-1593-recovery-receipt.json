@@ -1,0 +1,249 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 3,
+    "printedPage": 9,
+    "pdfLeaf1": 23,
+    "path": "physics1-003-paper-p009-air-vacuum-historical.png",
+    "box": [
+      0.495,
+      0.533,
+      0.91,
+      0.902
+    ],
+    "pixelWidth": 882,
+    "pixelHeight": 1133,
+    "sha256": "d369aa1ea730cfe54ea541678c73662cb420e06539fc4fb0eed9e5154ab07bbe",
+    "caption": "原书等重与真空比较的历史漫画，不是实际称量数据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p009_0.jpg"
+    ],
+    "oldCurrentId": 3,
+    "countModern": false,
+    "old_sha256": "bcdb97fdc4664546598eed6f7894d832c8171e7959719d1cb3239614187c5fa6"
+  },
+  {
+    "volume": "物理_1",
+    "id": 4,
+    "printedPage": 11,
+    "pdfLeaf1": 25,
+    "path": "physics1-004-paper-p011-meter-bar-historical.png",
+    "box": [
+      0.57,
+      0.315,
+      0.9,
+      0.446
+    ],
+    "pixelWidth": 701,
+    "pixelHeight": 403,
+    "sha256": "bbd1d2a20525c88675aa88a25ac56cf153a464663a9837ec9ee7c77ec4cf6f2b",
+    "caption": "原书X形米原器示意，不表示现代米的定义。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p011_0.jpg"
+    ],
+    "oldCurrentId": 4,
+    "countModern": false,
+    "old_sha256": "0e70843361920d0b1099b8ee28680f34f4d39de675a6f5de2addd7dbe3d93a87"
+  },
+  {
+    "volume": "物理_1",
+    "id": 5,
+    "printedPage": 13,
+    "pdfLeaf1": 27,
+    "path": "physics1-005-paper-p013-filmstrip-historical.png",
+    "box": [
+      0.665,
+      0.132,
+      0.85,
+      0.888
+    ],
+    "pixelWidth": 394,
+    "pixelHeight": 2320,
+    "sha256": "17cd76b167d29b12a1a98e542f572050f8c9ae0ead39200c1a3268fdad1d291d",
+    "caption": "原书体育电影逐帧历史图，不按此图确定实际时间。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 7,
+    "printedPage": 16,
+    "pdfLeaf1": 30,
+    "path": "physics1-007-paper-p016-dam-landscape-historical.png",
+    "box": [
+      0.13,
+      0.263,
+      0.635,
+      0.494
+    ],
+    "pixelWidth": 1073,
+    "pixelHeight": 709,
+    "sha256": "f8572301c494c66734e4a0e2433d92470b3cce151b372c5ffc5a94a1759e870c",
+    "caption": "原书坝体景观历史示意，不是工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p016_0.jpg"
+    ],
+    "oldCurrentId": 7,
+    "countModern": false,
+    "old_sha256": "b14facc909acfaacd0bb929ea3a1f3576ac329759e068242fa4b00ebe6aea935"
+  },
+  {
+    "volume": "物理_1",
+    "id": 7,
+    "printedPage": 16,
+    "pdfLeaf1": 30,
+    "path": "physics1-007-paper-p016-dam-sections-historical.png",
+    "box": [
+      0.175,
+      0.775,
+      0.805,
+      0.895
+    ],
+    "pixelWidth": 1339,
+    "pixelHeight": 369,
+    "sha256": "90ee6f4c0a9f90975a2f776923c48ed4a275172f0352fc688427160b769decf5",
+    "caption": "原书静态坝体截面历史示意，不作为工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p016_1.jpg"
+    ],
+    "oldCurrentId": 7,
+    "countModern": false,
+    "old_sha256": "c51a6a156bb48f9c684a4111b6ba4618d6502d6b460263e1fad65e4e72d6d199"
+  },
+  {
+    "volume": "物理_1",
+    "id": 8,
+    "printedPage": 18,
+    "pdfLeaf1": 32,
+    "path": "physics1-008-paper-p018-skis-historical.png",
+    "box": [
+      0.49,
+      0.139,
+      0.85,
+      0.274
+    ],
+    "pixelWidth": 765,
+    "pixelHeight": 415,
+    "sha256": "fbbbd37e5b37e3700b9c24a7b9698de4ddc4c10d9328fa3cd95d4626b2740fe5",
+    "caption": "原书滑雪静态漫画，非滑雪指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p018_0.jpg"
+    ],
+    "oldCurrentId": 9,
+    "countModern": false,
+    "old_sha256": "fa984addea91ae0fd32fc4f69c034ad0c018b0db6bd6969e479d92a59a31d6f8"
+  },
+  {
+    "volume": "物理_1",
+    "id": 9,
+    "printedPage": 19,
+    "pdfLeaf1": 33,
+    "path": "physics1-009-paper-p019-wheel-mud-historical.png",
+    "box": [
+      0.545,
+      0.132,
+      0.88,
+      0.443
+    ],
+    "pixelWidth": 712,
+    "pixelHeight": 955,
+    "sha256": "20f5c4ccaee5a07702865c5b5389e487891400e3d9b8b0d958bdbf801995bbc3",
+    "caption": "原书车轮陷泥的历史示意，非骑行指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p019_0.jpg"
+    ],
+    "oldCurrentId": 10,
+    "countModern": false,
+    "old_sha256": "e8401cb7175c3869edf36a3456d677802d3db142441b7a54d85a89a4910a584e"
+  },
+  {
+    "volume": "物理_1",
+    "id": 10,
+    "printedPage": 20,
+    "pdfLeaf1": 34,
+    "path": "physics1-010-paper-p020-load-traction-historical.png",
+    "box": [
+      0.14,
+      0.42,
+      0.82,
+      0.535
+    ],
+    "pixelWidth": 1445,
+    "pixelHeight": 354,
+    "sha256": "d2a4a3794504d38574fd9e8263056baadb2bcd6640c83f0a807ba1f69f9accad",
+    "caption": "原书历史车辆载荷与附着对照，非通用车制或驾驶指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p020_0.jpg"
+    ],
+    "oldCurrentId": 10,
+    "countModern": false,
+    "old_sha256": "b0d3d3c6c7ce738b7d73aa6aa9b29cb3cc81766ca0e33c487da04be8c3c75a93"
+  },
+  {
+    "volume": "物理_1",
+    "id": 11,
+    "printedPage": 22,
+    "pdfLeaf1": 36,
+    "path": "physics1-011-paper-p022-tractor-side-historical.png",
+    "box": [
+      0.1,
+      0.151,
+      0.4,
+      0.26
+    ],
+    "pixelWidth": 638,
+    "pixelHeight": 335,
+    "sha256": "7a90b875d806ed2d63c6b52cf23e1fbb4a35ef028ca6f9cb48bfc9bb1e96a74a",
+    "caption": "原书侧面历史受力静态对照，非操作指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p022_0.jpg"
+    ],
+    "oldCurrentId": 11,
+    "countModern": false,
+    "old_sha256": "f07fd8b46307873fe86767883b090747bafc37ea8b179ece191ad625f491e27a"
+  },
+  {
+    "volume": "物理_1",
+    "id": 11,
+    "printedPage": 22,
+    "pdfLeaf1": 36,
+    "path": "physics1-011-paper-p022-tractor-rear-historical.png",
+    "box": [
+      0.106,
+      0.291,
+      0.388,
+      0.454
+    ],
+    "pixelWidth": 599,
+    "pixelHeight": 502,
+    "sha256": "714fdebd6e3277b38ecd3ff3c4205a9288dedd6204fa486576ee8da48a1d2e1e",
+    "caption": "原书后面历史受力静态对照，非操作指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p022_1.jpg"
+    ],
+    "oldCurrentId": 11,
+    "countModern": false,
+    "old_sha256": "c52c824a01e6ea29620d73a6ed2510aebc05bb741ba71b5964ddc35a7dd634d0"
+  }
+]
