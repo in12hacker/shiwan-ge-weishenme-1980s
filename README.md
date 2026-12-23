@@ -2,7 +2,9 @@
 
 把 14 册扫描 PDF 电子化为「可按篇检索的网页阅读器 + 打印导向的静态站」，并可选合成带书签的合订本 PDF。全书按篇重排，正文带逐字拼音、插图、概念/跨学科关联与注记分层。
 
-在线阅读：https://mazingyu.github.io/shiwan-ge-weishenme-1980s/ （GitHub Pages 发布 `master` 根目录；根 `index.html` 为站点入口，`.nojekyll` 用于跳过 Jekyll 处理，站内相对链接与本地预览一致）。
+本版在线阅读：https://in12hacker.github.io/shiwan-ge-weishenme-1980s/ （GitHub Pages 发布 `gh-pages` 根目录，保留站内相对链接）。
+
+上游电子化项目：[原仓库](https://github.com/mazingyu/shiwan-ge-weishenme-1980s) · [原版在线阅读](https://mazingyu.github.io/shiwan-ge-weishenme-1980s/)。
 
 工作目录路径含两个连续空格，命令里务必给路径加引号；所有流水线命令都在 `电子版/` 下运行。
 
