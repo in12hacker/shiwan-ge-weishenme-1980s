@@ -125,10 +125,20 @@
     return items.length ? '<div class="rare-list">本篇难字读音：' + items.join('') + '</div>' : '';
   }
 
+  // Historical printed orthography and its present-day spelling are equivalent for search only.
+  function searchMatch(text, q) {
+    if (!q) return '';
+    var forms = [q, q.replace(/菠萝/g, '波罗'), q.replace(/波罗/g, '菠萝')];
+    for (var i = 0; i < forms.length; i++) {
+      if (text.indexOf(forms[i]) >= 0) return forms[i];
+    }
+    return '';
+  }
+
   /* ---------- 渲染 ---------- */
   function renderToc(data, q) {
     var cur = currentArticle(data);
-    var list = data.toc.filter(function (t) { return !q || t[1].indexOf(q) >= 0; });
+    var list = data.toc.filter(function (t) { return !q || !!searchMatch(t[1], q); });
     $('toc-count').textContent = data.toc.length + ' 篇';
     $('toc-list').innerHTML = list.map(function (t) {
       return '<div class="toc-item' + (cur && cur.n === t[0] ? ' active' : '') + '" data-n="' + t[0] + '">' +
@@ -252,14 +262,17 @@
       return /^[\u4e00-\u9fff]{2,8}$/.test(t);
     }).slice(0, 4).join(' · ');
   }
+  function readerCaption(x) {
+    return x.reviewedCaption === true ? String(x.caption || '').trim() : cleanCaption(x.caption);
+  }
   function illusHtml(list) {
     if (!list.length) return '';
     return '<div class="illus-head"><span>本篇插图 · ' + list.length + ' 幅</span>' +
       '<span>按印刷页归集</span></div><div class="illus-grid">' +
       list.map(function (x) {
-        var cap = x.reviewedCaption ? x.caption : cleanCaption(x.caption);
+        var cap = readerCaption(x);
         return '<figure><img loading="lazy" src="' + esc(x.src) + '" alt="' + esc(cap || '插图') + '">' +
-          '<figcaption>' + (cap ? (x.reviewedCaption?'':'图注（识别）：') + esc(cap) + '<br>' : '') +
+          '<figcaption>' + (cap ? (x.reviewedCaption === true ? '' : '图注（识别）：') + esc(cap) + '<br>' : '') +
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
   }
@@ -449,8 +462,9 @@
       var hits = [];
       for (var i = 0; i < rows.length && hits.length < 18; i++) {
         var r = rows[i];
-        if (r[2].indexOf(q) >= 0) hits.push({ r: r, s: '' , k: 2 });
-        else if (r[3] && r[3].indexOf(q) >= 0) hits.push({ r: r, s: snippet(r[3], q), k: 1 });
+        var titleTerm = searchMatch(r[2], q), bodyTerm = r[3] ? searchMatch(r[3], q) : '';
+        if (titleTerm) hits.push({ r: r, s: '' , k: 2 });
+        else if (bodyTerm) hits.push({ r: r, s: snippet(r[3], bodyTerm), k: 1 });
       }
       hits.sort(function (x, y) { return y.k - x.k; });
       var d = volCache[state.v];
@@ -512,9 +526,9 @@
     var imgs = illusOf(a);
     if (imgs.length) {
       html += '<h2>本篇插图</h2>' + imgs.map(function (x) {
-        var cap = x.reviewedCaption ? x.caption : cleanCaption(x.caption);
+        var cap = readerCaption(x);
         return '<div class="pfig"><img src="' + esc(x.src) + '"><div>' +
-          (cap ? (x.reviewedCaption?'':'图注（识别）：') + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
+          (cap ? (x.reviewedCaption === true ? '' : '图注（识别）：') + esc(cap) + ' · ' : '') + '原页第 ' + x.page + ' 页</div></div>';
       }).join('');
     }
     html += '<h2>知识导读</h2><div class="pi">' + esc(a.summary) + '</div>' +

@@ -137,13 +137,23 @@
     if (tocs.length) tocs[tocs.length - 1].parentNode.insertBefore(empty, tocs[tocs.length - 1].nextSibling);
   }
 
+  // Historical printed orthography and its present-day spelling are equivalent for search only.
+  function searchMatch(text, q) {
+    if (!q) return '';
+    var forms = [q, q.replace(/菠萝/g, '波罗'), q.replace(/波罗/g, '菠萝')];
+    for (var i = 0; i < forms.length; i++) {
+      if (text.indexOf(forms[i]) >= 0) return forms[i];
+    }
+    return '';
+  }
+
   /* 索引：按册折叠 + 即时筛选 */
   function applyFilter(q) {
     var total = 0, shown = 0;
     tocs.forEach(function (toc, idx) {
       var rows = toc.children, vis = 0;
       for (var i = 0; i < rows.length; i++) {
-        var ok = !q || rows[i].textContent.indexOf(q) >= 0;
+        var ok = !q || !!searchMatch(rows[i].textContent, q);
         rows[i].style.display = ok ? '' : 'none';
         if (ok) vis++;
       }
