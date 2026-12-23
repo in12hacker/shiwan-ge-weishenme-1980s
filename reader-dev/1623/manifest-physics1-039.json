@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/039",
+    "volume": "物理_1",
+    "id": 39,
+    "index": 1620,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么在高山上煮不熟饭？",
+    "author": "张秉德",
+    "page": 66,
+    "end": 68,
+    "pdf_page": 80,
+    "pdf_end": 82,
+    "path": "physics1-039.png",
+    "sha256": "2267d19f25ca1a59dbbf6bd8c746b8798668694d432736b6c1d75dfe6f5f65f6",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://nchfp.uga.edu/how/can/general-information/temperatures-at-which-water-boils-at-different-elevations/",
+    "source_label": "NCHFP/USDA：不同海拔的水沸点参考表",
+    "caption": "USDA/NCHFP真实公开英制表换算：0、2000、4000、6000、8000、10000英尺，对应100.0、97.8、95.6、93.9、91.7、90.0℃（原值212、208、204、201、197、194°F）。米为圆整，图轴88–102℃非零轴；非烹饪或登山方法。",
+    "alt": "海拔变化怎样影响水的沸点？；USDA/NCHFP真实公开英制表换算：0、2000、4000、6000、8000、10000英尺，对应100.0、97.8、95.6、93.9、91.7、90.0℃（原值212、208、204、201、197、194°F）。米为圆整，图轴88–102℃非零轴；非烹饪或登山方法。",
+    "technique": "真实公开参考表的数据图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-039-390.png",
+    "mobile_sha256": "288ed573414ceb35a7d5fe1e73527946d02caf816cfaf63c8497f76770501808",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2267d19f25ca1a59dbbf6bd8c746b8798668694d432736b6c1d75dfe6f5f65f6",
+      "mobile_sha256": "288ed573414ceb35a7d5fe1e73527946d02caf816cfaf63c8497f76770501808",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

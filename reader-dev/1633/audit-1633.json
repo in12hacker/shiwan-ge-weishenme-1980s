@@ -1,0 +1,92 @@
+{
+  "stage": "1633",
+  "science_main_original": 9,
+  "science_main_restored": 0,
+  "safety_aux": 1,
+  "unique_true_photos": 5,
+  "guide_sha256": "2b3bd256b894bcfd9af2369999133a6c7448d02ab442ec9c706e0b0f3031fac4",
+  "science_review_sha256": "109436cba89dd3b179f5bab9a6e1abe72ac499b620339a6c0fab8d7203f88689",
+  "entries": [
+    {
+      "id": 43,
+      "manifest": "manifest-physics1-043.json",
+      "manifest_sha256": "92244d5a41aed526adda393311431177bfe04feea08f9a242c4001d64bd62936",
+      "image_sha256": "2500cde79a79ab9139f2922a3df2bb671e6443004ea8f39c008201e3bfef0e76",
+      "mobile_sha256": "68a6e620ca8aed4f4c9c37db5ae8836b78038c0811aa98291ce3e34081fe3670",
+      "role": "science-main"
+    },
+    {
+      "id": 44,
+      "manifest": "manifest-physics1-044.json",
+      "manifest_sha256": "cd8e934179739584c81d7ad7d65c0d221ee5e46e2f1069e070ed2c6030b9449d",
+      "image_sha256": "fd9b75ea3ad7088928c95dcf2f5515332731186f09271de6fdc87955c2730705",
+      "mobile_sha256": "b411922ad056e0344b18366724b29cf4dd94ecdc91164d7ceabfa1da43a08624",
+      "role": "science-main"
+    },
+    {
+      "id": 45,
+      "manifest": "manifest-physics1-045.json",
+      "manifest_sha256": "80d783768dfdbb65558f181432ec3683cef0fd21f4a81bd66e3442843a06de90",
+      "image_sha256": "c731a6b11d3165affa4b86049f6aec3ae0640e437c0076443b006bb2efb662b7",
+      "mobile_sha256": "a43269616d9ca0313719580461873778ff8d12c41c164993e3cd7dbcfa1b555f",
+      "role": "safety-educational"
+    },
+    {
+      "id": 46,
+      "manifest": "manifest-physics1-046.json",
+      "manifest_sha256": "bf349e9630188f670d06fa1aa4ab46bc48d0cfb5edcc453cd3fa98fc93dc3dc6",
+      "image_sha256": "9bcf16d2f26036789426abb7460332c9a995b3750e2dd63245f91eba23c1f48a",
+      "mobile_sha256": "43e3de0ee7e4641b5eed9cbc70e4f102fd113514de32602fc2ba75a7a09d6b16",
+      "role": "science-main"
+    },
+    {
+      "id": 47,
+      "manifest": "manifest-physics1-047.json",
+      "manifest_sha256": "1c034f84a9e281dd3c1f58548ae32f8906938259334f89273606c727a3c49d2c",
+      "image_sha256": "bc398c40b5b4e516f54ef4f0bb742afef99bf4d24c2c0429cd07e64569852eee",
+      "mobile_sha256": "b12d188a9650ddadaa62eaf973ac1e5c96e36239dfb2d388001520cb16d64dc8",
+      "role": "science-main"
+    },
+    {
+      "id": 48,
+      "manifest": "manifest-physics1-048.json",
+      "manifest_sha256": "8dc0efdd323122bbb513a56bf617afcdd6e64a20fe3f746747c18b1f7c344837",
+      "image_sha256": "e31a6722e2888ed26d4a8ee4b3908bfff32481d22556e80365f8bf1619146495",
+      "mobile_sha256": "640e113ea583034fadd5e0b9e16bf174b39ea96feeb8bce499500f7914b412db",
+      "role": "science-main"
+    },
+    {
+      "id": 49,
+      "manifest": "manifest-physics1-049.json",
+      "manifest_sha256": "519c75bd660963583604fc2bdd1c7e50f0a340228930ea593bd5c67e81f31b55",
+      "image_sha256": "f5888b3fbdd357957f98034653d7ef4979279b004bb4a5481e2737dfaacac376",
+      "mobile_sha256": "f558dc715f52e96f089d8b202f9404a02fdcb6235d0bca062e0c64695892a67d",
+      "role": "science-main"
+    },
+    {
+      "id": 50,
+      "manifest": "manifest-physics1-050.json",
+      "manifest_sha256": "b10da2eb3c7b8f5c56ab3b3b98e6ab7c29516b7363e10d1cd0b17bd185091370",
+      "image_sha256": "4534c5569c622b27d9a10e5f36a8934db259aadbb6ce5340668abdf6bed4565d",
+      "mobile_sha256": "5e1129463b497e18845e89bc9d33c4f9b415d7a3c61f532a7cd479cc48d2c45d",
+      "role": "science-main"
+    },
+    {
+      "id": 51,
+      "manifest": "manifest-physics1-051.json",
+      "manifest_sha256": "bd0dc7fc721cc58eb5cdb23afeb5817284009bdf09e0df96e169c95db03ae037",
+      "image_sha256": "7867bd6a124a3c2b88b3a757010d2e0429e60b5a1b943d1c84c206db0805d0dc",
+      "mobile_sha256": "e72414ec4a00d7c52007ea01c99902f6e76052151217067c136f6e5a13786ad8",
+      "role": "science-main"
+    },
+    {
+      "id": 52,
+      "manifest": "manifest-physics1-052.json",
+      "manifest_sha256": "83e7871185bc872acfadcf11297759922332d0c203ad954eece2c8fef4d50a1a",
+      "image_sha256": "3f4079fb134de90fe6e22252f31fa82bda93f946b8b7ecf6d867987490f348d3",
+      "mobile_sha256": "1e11e14826ad1e71b8eab7eaa070f922001532b5b757eade79322f27b62a1e8f",
+      "role": "science-main"
+    }
+  ],
+  "result": "independent four-gate actual new art and safety review"
+}

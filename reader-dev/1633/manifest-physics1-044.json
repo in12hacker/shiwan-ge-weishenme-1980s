@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/044",
+    "volume": "物理_1",
+    "id": 44,
+    "index": 1625,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么自行车只有在行驶时不跌倒？",
+    "author": "曹富津",
+    "page": 76,
+    "end": 77,
+    "pdf_page": 90,
+    "pdf_end": 91,
+    "path": "physics1-044.png",
+    "sha256": "fd9b75ea3ad7088928c95dcf2f5515332731186f09271de6fdc87955c2730705",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21493856/",
+    "source_label": "Kooijman等2011年Science原研究",
+    "caption": "真实静态民用自行车与影响整体平衡的因素；车轮旋转、质量分布、转向几何等共同影响。2011实际研究的特殊无人自行车在抵消陀螺效应时仍可恢复平衡，不表示任何车辆或速度都稳定。",
+    "alt": "为什么运动中的自行车有时能恢复平衡？；真实静态民用自行车与影响整体平衡的因素；车轮旋转、质量分布、转向几何等共同影响。2011实际研究的特殊无人自行车在抵消陀螺效应时仍可恢复平衡，不表示任何车辆或速度都稳定。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://research.utwente.nl/en/publications/a-bicycle-can-be-self-stable-without-gyroscopic-or-caster-effects/",
+        "label": "原作者研究机构：自行车自稳定研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-044-bike.jpg",
+        "filename": "asset-044-bike.jpg",
+        "creator": "Donald Trung Quoc Don",
+        "author": "Donald Trung Quoc Don",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bauhaus_bicycle,_Groningen_(2019).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bauhaus_bicycle,_Groningen_(2019).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bauhaus_bicycle%2C_Groningen_%282019%29.jpg",
+        "transformations": "保持原画比例缩小，非2011研究实验自行车原照。",
+        "width": 4864,
+        "height": 2736,
+        "sha256": "86d4aab1e57745c52073f3833d9ef08b64520398b7c24e0cc3c8193389732bf8"
+      }
+    ],
+    "mobile_path": "physics1-044-390.png",
+    "mobile_sha256": "b411922ad056e0344b18366724b29cf4dd94ecdc91164d7ceabfa1da43a08624",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "fd9b75ea3ad7088928c95dcf2f5515332731186f09271de6fdc87955c2730705",
+      "mobile_sha256": "b411922ad056e0344b18366724b29cf4dd94ecdc91164d7ceabfa1da43a08624"
+    }
+  }
+]

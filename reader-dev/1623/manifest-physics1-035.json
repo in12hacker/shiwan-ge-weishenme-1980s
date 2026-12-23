@@ -1,0 +1,48 @@
+[
+  {
+    "key": "物理_1/035",
+    "volume": "物理_1",
+    "id": 35,
+    "index": 1616,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "人潜入深海中，身体会被水压扁吗？",
+    "author": "奚根勇",
+    "page": 59,
+    "end": 61,
+    "pdf_page": 73,
+    "pdf_end": 75,
+    "path": "physics1-035.png",
+    "sha256": "ec1287077aa1fb2d51f49a6d179c726c8cbc030c13a7c252263a05ca3d536002",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity",
+    "source_label": "OpenStax：普通受压及体积变化",
+    "caption": "相同方向及大小的外部压力箭示意；一般液体与气体的可压缩性相对差异。外浅圈示受压前，内深圈示受压后；均概念非人体、非数据。",
+    "alt": "液体与气体受压时的体积变化不同；相同方向及大小的外部压力箭示意；一般液体与气体的可压缩性相对差异。外浅圈示受压前，内深圈示受压后；均概念非人体、非数据。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html",
+        "label": "CDC：潜水压力及健康风险（只引用普通风险事实）"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-035-390.png",
+    "mobile_sha256": "dd1d2699c7384bd98c9fb27fada851ccfdd148cbd292ab9b83ba92a40c85e233",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ec1287077aa1fb2d51f49a6d179c726c8cbc030c13a7c252263a05ca3d536002",
+      "mobile_sha256": "dd1d2699c7384bd98c9fb27fada851ccfdd148cbd292ab9b83ba92a40c85e233",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

@@ -1,0 +1,185 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 34,
+    "printedPage": 58,
+    "pdfLeaf1": 72,
+    "path": "physics1-034-paper-p058-surface-waves-historical.png",
+    "box": [
+      0.072,
+      0.145,
+      0.83,
+      0.237
+    ],
+    "pixelWidth": 1611,
+    "pixelHeight": 284,
+    "sha256": "78f537f0e3fc1e9d6c1aaa2af9fd33421d85d109d60d93bbd60a49aeb96bc1ad",
+    "caption": "原书自然海浪与小型水面船只历史静态图，非海况或航行动依据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 38,
+    "printedPage": 64,
+    "pdfLeaf1": 78,
+    "path": "physics1-038-paper-p064-pen-capillary-historical.png",
+    "box": [
+      0.095,
+      0.55,
+      0.183,
+      0.902
+    ],
+    "pixelWidth": 188,
+    "pixelHeight": 1081,
+    "sha256": "ad7b6d8412f10430b24c0801a560786055354c487e254dabe345cfdffa4ae96f",
+    "caption": "原书静态旧笔示意，非拆装或器件操作。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 38,
+    "printedPage": 65,
+    "pdfLeaf1": 79,
+    "path": "physics1-038-paper-p065-fountain-pen-historical.png",
+    "box": [
+      0.803,
+      0.621,
+      0.895,
+      0.895
+    ],
+    "pixelWidth": 197,
+    "pixelHeight": 842,
+    "sha256": "2688e5a4c0f1fef5a47f2ddd5cdacaa4f832905ea3602113d924ad3d081d6a76",
+    "caption": "原书静态旧自来水笔外形，不是操作指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 38,
+    "printedPage": 65,
+    "pdfLeaf1": 79,
+    "path": "physics1-038-paper-p065-writing-historical.png",
+    "box": [
+      0.32,
+      0.757,
+      0.615,
+      0.899
+    ],
+    "pixelWidth": 627,
+    "pixelHeight": 437,
+    "sha256": "2bdf9e133feb2b4109ebeb2ed38383c611df3d51c4115505f59a8d1464861d77",
+    "caption": "原书普通书写静态场景，不当作实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 40,
+    "printedPage": 68,
+    "pdfLeaf1": 82,
+    "path": "physics1-040-paper-p068-watering-historical.png",
+    "box": [
+      0.111,
+      0.245,
+      0.365,
+      0.401
+    ],
+    "pixelWidth": 540,
+    "pixelHeight": 480,
+    "sha256": "b08873742335bd7da78f2404b1324cedb5af8a63c7d0640654f0b4d025db60bf",
+    "caption": "原书旧花园日常浇水插画，非供水工程。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p068_0.jpg"
+    ],
+    "oldCurrentId": 40,
+    "countModern": false,
+    "old_sha256": "f7488853bfa69cf5fac01e3248d93aeccab026a995d2ad9dbebc79ea1e74c463"
+  },
+  {
+    "volume": "物理_1",
+    "id": 40,
+    "printedPage": 69,
+    "pdfLeaf1": 83,
+    "path": "physics1-040-paper-p069-water-tower-historical.png",
+    "box": [
+      0.173,
+      0.247,
+      0.886,
+      0.514
+    ],
+    "pixelWidth": 1515,
+    "pixelHeight": 821,
+    "sha256": "03e33354a407c94e9858b7f0ed67b41d6a80ab045d90e0e4f76c07f2524c1959",
+    "caption": "原书水塔与供水日常静态示意，非水压或配管施工判断。（去除邻文，原书扫描保留。）",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p069_0.jpg"
+    ],
+    "oldCurrentId": 41,
+    "countModern": false,
+    "treatment": "仅遮去左上角与画无关的邻文，原纸完整保留。",
+    "old_sha256": "568f80a9d631acdf833b625103e133070a1ec1887b836026716505ed83c46e8b"
+  },
+  {
+    "volume": "物理_1",
+    "id": 42,
+    "printedPage": 72,
+    "pdfLeaf1": 86,
+    "path": "physics1-042-paper-p072-table-tennis-historical.png",
+    "box": [
+      0.095,
+      0.695,
+      0.459,
+      0.893
+    ],
+    "pixelWidth": 774,
+    "pixelHeight": 609,
+    "sha256": "3a0bd21452dd21368020e0e9b05bdf50684135bc012d8b2c4a33fc7de70f56b1",
+    "caption": "原书普通体育活动历史插画。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 42,
+    "printedPage": 73,
+    "pdfLeaf1": 87,
+    "path": "physics1-042-paper-p073-racket-surface-comparison-historical.png",
+    "box": [
+      0.715,
+      0.148,
+      0.917,
+      0.735
+    ],
+    "pixelWidth": 430,
+    "pixelHeight": 1802,
+    "sha256": "fe2e7515047b108585815f7f7bbf503bbe47b4798070b20c293d76c8ea04713e",
+    "caption": "原书五种旧球拍与胶粒截面静态对照。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  }
+]

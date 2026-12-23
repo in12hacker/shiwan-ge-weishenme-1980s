@@ -1,0 +1,61 @@
+[
+  {
+    "key": "物理_1/036",
+    "volume": "物理_1",
+    "id": 36,
+    "index": 1617,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "破冰船为什么能够破冰？",
+    "author": "沈新生",
+    "page": 61,
+    "end": 63,
+    "pdf_page": 75,
+    "pdf_end": 77,
+    "path": "physics1-036.png",
+    "sha256": "38ebf0d0f5abdc5242d5a61882b80886fb65fab7d2310862a0be3b29495111ff",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice",
+    "source_label": "NSIDC：自然海冰及其破裂",
+    "caption": "真实民用科研船Oden在南极冰面环境中的外观照片；右为普通冰层受力弯曲与断裂，不声称照片显示同一过程，也无船体构造或克服冰层技术。",
+    "alt": "冰层为什么能够弯曲并断裂？；真实民用科研船Oden在南极冰面环境中的外观照片；右为普通冰层受力弯曲与断裂，不声称照片显示同一过程，也无船体构造或克服冰层技术。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-036-icebreaker.jpg",
+        "filename": "asset-036-icebreaker.jpg",
+        "creator": "Eli Duke",
+        "author": "Eli Duke",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Antarctica_Oden_the_Ice_Breaker.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Antarctica_Oden_the_Ice_Breaker.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Antarctica_Oden_the_Ice_Breaker.jpg",
+        "kind": "真实照片",
+        "transformations": "保持比例缩小，完整原画面，无人工上采样。",
+        "width": 3888,
+        "height": 2592,
+        "sha256": "68ae03215ab2287900782fe713bed7faf9399bd2df1991ef8a81558df7e16fa9"
+      }
+    ],
+    "mobile_path": "physics1-036-390.png",
+    "mobile_sha256": "0444ab0b975bcafe6d1f435503b24f36195b585563c1e1b83e8e4f197dab8ed7",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 2.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "38ebf0d0f5abdc5242d5a61882b80886fb65fab7d2310862a0be3b29495111ff",
+      "mobile_sha256": "0444ab0b975bcafe6d1f435503b24f36195b585563c1e1b83e8e4f197dab8ed7",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

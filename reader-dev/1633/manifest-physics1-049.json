@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/049",
+    "volume": "物理_1",
+    "id": 49,
+    "index": 1630,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "走钢丝的杂技演员，为什么两臂要左右摆动？",
+    "author": "张秉德",
+    "page": 83,
+    "end": 84,
+    "pdf_page": 97,
+    "pdf_end": 98,
+    "path": "physics1-049.png",
+    "sha256": "f5888b3fbdd357957f98034653d7ef4979279b004bb4a5481e2737dfaacac376",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "source_label": "OpenStax：转动惯量",
+    "caption": "相同总质量的抽象转动物体，质量离转轴较远时转动惯量较大。同等转矩时，较大转动惯量可使角速度变化较慢。不画高处杂技、长杆或动作。",
+    "alt": "质量分布为什么影响转动的变化？；相同总质量的抽象转动物体，质量离转轴较远时转动惯量较大。同等转矩时，较大转动惯量可使角速度变化较慢。不画高处杂技、长杆或动作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-049-390.png",
+    "mobile_sha256": "f558dc715f52e96f089d8b202f9404a02fdcb6235d0bca062e0c64695892a67d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "f5888b3fbdd357957f98034653d7ef4979279b004bb4a5481e2737dfaacac376",
+      "mobile_sha256": "f558dc715f52e96f089d8b202f9404a02fdcb6235d0bca062e0c64695892a67d"
+    }
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 44,
+    "printedPage": 76,
+    "pdfLeaf1": 90,
+    "path": "physics1-044-paper-p076-bicycle-historical.png",
+    "box": [
+      0.54,
+      0.594,
+      0.824,
+      0.79
+    ],
+    "pixelWidth": 604,
+    "pixelHeight": 603,
+    "sha256": "69349f47cce9c9d9bacfbdf3c91dbc2c34312d14c5140d98444ee991251af86a",
+    "caption": "原书普通自行车历史形态，不作骑行或平衡教学。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p076_0.jpg"
+    ],
+    "oldCurrentId": 44,
+    "countModern": false,
+    "old_sha256": "04697ac8e551b02930061a8475690324be07c052eecdf26c9faa820c744e82b4"
+  },
+  {
+    "volume": "物理_1",
+    "id": 46,
+    "printedPage": 79,
+    "pdfLeaf1": 93,
+    "path": "physics1-046-paper-p079-tumbler-observation-historical.png",
+    "box": [
+      0.62,
+      0.372,
+      0.89,
+      0.505
+    ],
+    "pixelWidth": 574,
+    "pixelHeight": 409,
+    "sha256": "d936b26fbeadbf691867a23f527503d085b565d7dd6e21dee0ebdcc8155d5e11",
+    "caption": "原书儿童观察不倒翁的静态场景，非实测。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 51,
+    "printedPage": 88,
+    "pdfLeaf1": 102,
+    "path": "physics1-051-paper-p088-shears-historical.png",
+    "box": [
+      0.105,
+      0.116,
+      0.498,
+      0.217
+    ],
+    "pixelWidth": 836,
+    "pixelHeight": 311,
+    "sha256": "22bd8aeea9d101569839b9e11dd74b161cdb82b349fd038d650412a0e5a951d5",
+    "caption": "原书静态工具类型历史画，不作利器操作指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 51,
+    "printedPage": 88,
+    "pdfLeaf1": 102,
+    "path": "physics1-051-paper-p088-scissors-variety-historical.png",
+    "box": [
+      0.11,
+      0.23,
+      0.29,
+      0.667
+    ],
+    "pixelWidth": 383,
+    "pixelHeight": 1342,
+    "sha256": "d7380ccd04d27e678924d586f608bf0b5e25282b8f2fffe5f9a1ea14388bc474",
+    "caption": "原书静态剪具类型历史画，不作操作指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 52,
+    "printedPage": 89,
+    "pdfLeaf1": 103,
+    "path": "physics1-052-paper-p089-saws-variety-historical.png",
+    "box": [
+      0.3,
+      0.278,
+      0.9,
+      0.6
+    ],
+    "pixelWidth": 1275,
+    "pixelHeight": 989,
+    "sha256": "7983c7d437f1d0156108f0ccd3febd62ace1b32ed418b098b8015784bd3a3b23",
+    "caption": "原书工具外形历史静态画，非切割方法。（去除邻文，原书扫描保留。）",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p089_0.jpg"
+    ],
+    "oldCurrentId": 52,
+    "countModern": false,
+    "treatment": "仅遮去邻文，无工具图形被遮去；原书扫描完整保留。",
+    "old_sha256": "6a0298287e29819e16c23aca5cd975770a15b3b47fceedd2fed2b9702a3e89df"
+  }
+]

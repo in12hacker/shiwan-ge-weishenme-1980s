@@ -1,0 +1,48 @@
+[
+  {
+    "key": "物理_1/033",
+    "volume": "物理_1",
+    "id": 33,
+    "index": 1614,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "潜水艇为什么能在水下一定深度中航行？",
+    "author": "阎卫东",
+    "page": 56,
+    "end": 57,
+    "pdf_page": 70,
+    "pdf_end": 71,
+    "path": "physics1-033.png",
+    "sha256": "9a8f4f66cf705e605cac77a045e61c63f2a20338281e26183d67c5ad6be8450f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德浮力原理",
+    "caption": "完全浸没匿名物体在忽略流体阻力的理想状态中，竖向重力、浮力同大反向，原来静止与原有水平运动不同；速度箭不是额外作用力。非潜艇或水下航行操作。",
+    "alt": "力平衡，是否意味着物体一定静止？；完全浸没匿名物体在忽略流体阻力的理想状态中，竖向重力、浮力同大反向，原来静止与原有水平运动不同；速度箭不是额外作用力。非潜艇或水下航行操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+        "label": "OpenStax：合力与运动变化"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-033-390.png",
+    "mobile_sha256": "5ca133b0e838185660fa34e5c7d6d5af107b12b4d5a9bdeee9908102e60ec06e",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9a8f4f66cf705e605cac77a045e61c63f2a20338281e26183d67c5ad6be8450f",
+      "mobile_sha256": "5ca133b0e838185660fa34e5c7d6d5af107b12b4d5a9bdeee9908102e60ec06e",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/041",
+    "volume": "物理_1",
+    "id": 41,
+    "index": 1622,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "水压机为什么能产生巨大的压力？",
+    "author": "孙锦荣、饶忠华",
+    "page": 69,
+    "end": 72,
+    "pdf_page": 83,
+    "pdf_end": 86,
+    "path": "physics1-041.png",
+    "sha256": "26a37b971b6843bbcd21c1a4eef3bddff6985bf17fa597c238bd4bc215ed0c84",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics",
+    "source_label": "OpenStax：帕斯卡原理",
+    "caption": "匿名密闭静液变化可向各方向传递（十字箭仅方向、不表示量值）；相同压强作用于不同面积的普通总力示意。不画液压设备结构、参数或操作。",
+    "alt": "液体怎样传递压强？；匿名密闭静液变化可向各方向传递（十字箭仅方向、不表示量值）；相同压强作用于不同面积的普通总力示意。不画液压设备结构、参数或操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-041-390.png",
+    "mobile_sha256": "82eeabbd84daecc5a2fd9d8ec74b64e8558731e96e356854f088d839481e01a0",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "26a37b971b6843bbcd21c1a4eef3bddff6985bf17fa597c238bd4bc215ed0c84",
+      "mobile_sha256": "82eeabbd84daecc5a2fd9d8ec74b64e8558731e96e356854f088d839481e01a0",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

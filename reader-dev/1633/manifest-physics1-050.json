@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/050",
+    "volume": "物理_1",
+    "id": 50,
+    "index": 1631,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "杂技演员为什么能用头顶住从高处落下的坛子？",
+    "author": "贾冰如",
+    "page": 85,
+    "end": 86,
+    "pdf_page": 99,
+    "pdf_end": 100,
+    "path": "physics1-050.png",
+    "sha256": "4534c5569c622b27d9a10e5f36a8934db259aadbb6ce5340668abdf6bed4565d",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/8-2-impulse",
+    "source_label": "OpenStax：冲量与动量变化",
+    "caption": "抽象同方向净力—时间曲线，两个理想区域面积相同代表相同动量变化；较长作用时间的平均净力较小，不能判断峰值或人体承受。无人体、坠物或特技操作。",
+    "alt": "相同动量变化，平均力可以不同吗？；抽象同方向净力—时间曲线，两个理想区域面积相同代表相同动量变化；较长作用时间的平均净力较小，不能判断峰值或人体承受。无人体、坠物或特技操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-050-390.png",
+    "mobile_sha256": "5e1129463b497e18845e89bc9d33c4f9b415d7a3c61f532a7cd479cc48d2c45d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4534c5569c622b27d9a10e5f36a8934db259aadbb6ce5340668abdf6bed4565d",
+      "mobile_sha256": "5e1129463b497e18845e89bc9d33c4f9b415d7a3c61f532a7cd479cc48d2c45d"
+    }
+  }
+]

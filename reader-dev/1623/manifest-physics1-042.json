@@ -1,0 +1,82 @@
+[
+  {
+    "key": "物理_1/042",
+    "volume": "物理_1",
+    "id": 42,
+    "index": 1623,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么乒乓球拍海绵上的胶皮有的正贴，有的是反贴？",
+    "author": "杨瑞华",
+    "page": 72,
+    "end": 74,
+    "pdf_page": 86,
+    "pdf_end": 88,
+    "path": "physics1-042.png",
+    "sha256": "96eff4a04fc98d6f0d0158004f2535fea0f4ad13b394d1b1b074f62de74b574e",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.ittf.com/2019/10/10/ittf-equipment-record-number-rubbers-online/",
+    "source_label": "ITTF：乒乓球胶皮分类的历史",
+    "caption": "两张作者Nekorine真实已确权的数字胶层截面示意，非实拍；左为带海绵的颗粒向外短胶例，右为颗粒向里。下方抽象接触和摩擦改变转动概念，未表示性能实测或比较孰快。",
+    "alt": "乒乓球胶皮为什么会有不同表面？；两张作者Nekorine真实已确权的数字胶层截面示意，非实拍；左为带海绵的颗粒向外短胶例，右为颗粒向里。下方抽象接触和摩擦改变转动概念，未表示性能实测或比较孰快。",
+    "technique": "确权作者数字示意与自主科学机制板，非实拍",
+    "sources_additional": [
+      {
+        "url": "https://cris.technion.ac.il/en/publications/table-tennis-effect-of-humidity-on-racket-rubber-tribology/",
+        "label": "Technion研究：胶皮摩擦接触物理"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-042-out.jpg",
+        "filename": "asset-042-out.jpg",
+        "creator": "Nekorine",
+        "author": "Nekorine",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pimples-out_rubber_(short-pip_rubber)_for_table_tennis.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pimples-out_rubber_(short-pip_rubber)_for_table_tennis.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Pimples-out_rubber_%28short-pip_rubber%29_for_table_tennis.jpg",
+        "kind": "独立确权胶层数字截面示意（非照片）",
+        "transformations": "保持比例缩小，完整原画面，无人工上采样。原始作者绘制示意非实拍，做科学主板辅助证据。",
+        "width": 1778,
+        "height": 1000,
+        "sha256": "d9c2bfd07efac7f93a46238196748e40632bc1c1fc1b0b7f96d4abd5e0ddd12b"
+      },
+      {
+        "path": "asset-042-in.jpg",
+        "filename": "asset-042-in.jpg",
+        "creator": "Nekorine",
+        "author": "Nekorine",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pimple-in_rubber_for_table_tennis.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pimple-in_rubber_for_table_tennis.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Pimple-in_rubber_for_table_tennis.jpg",
+        "kind": "独立确权胶层数字截面示意（非照片）",
+        "transformations": "保持比例缩小，完整原画面，无人工上采样。原始作者绘制示意非实拍，做科学主板辅助证据。",
+        "width": 1778,
+        "height": 1000,
+        "sha256": "fe941255a9ff9d54e1520c79a0742bd99b4e67f531b67a2194bc2f2e1bfd5007"
+      }
+    ],
+    "mobile_path": "physics1-042-390.png",
+    "mobile_sha256": "fbc945ac816734a1165436b54788b4c02d22ac99882bd5adb9a1d4fc09f8c990",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "96eff4a04fc98d6f0d0158004f2535fea0f4ad13b394d1b1b074f62de74b574e",
+      "mobile_sha256": "fbc945ac816734a1165436b54788b4c02d22ac99882bd5adb9a1d4fc09f8c990",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

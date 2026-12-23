@@ -1,0 +1,61 @@
+[
+  {
+    "key": "物理_1/046",
+    "volume": "物理_1",
+    "id": 46,
+    "index": 1627,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "不倒翁为什么不会倒？",
+    "author": "杨建廷",
+    "page": 79,
+    "end": 80,
+    "pdf_page": 93,
+    "pdf_end": 94,
+    "path": "physics1-046.png",
+    "sha256": "9bcf16d2f26036789426abb7460332c9a995b3750e2dd63245f91eba23c1f48a",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/9-section-summary",
+    "source_label": "OpenStax：稳定平衡及力矩",
+    "caption": "真实博物馆藏品静态照和相同匿名圆底玩具直立、倾斜时重心位置与重力回复力矩示意。不是藏品内部实照，也不涉及配重材料。",
+    "alt": "不倒翁为什么会摇回原位？；真实博物馆藏品静态照和相同匿名圆底玩具直立、倾斜时重心位置与重力回复力矩示意。不是藏品内部实照，也不涉及配重材料。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-046-toy.jpg",
+        "filename": "asset-046-toy.jpg",
+        "creator": "Музей советского детства（苏联童年博物馆）",
+        "author": "Музей советского детства（苏联童年博物馆）",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Неваляшка.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Неваляшка.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/%D0%9D%D0%B5%D0%B2%D0%B0%D0%BB%D1%8F%D1%88%D0%BA%D0%B0.jpg",
+        "transformations": "按EXIF方向从原编码3840×2160旋转显示为2160×3840，再裁出中央主要不倒翁藏品外景；保留完整原件，不修改真实主体。",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "01ad07872194f2c842c1b2e99202e898f5b9e3b991c2d13595f51db418f1712c",
+        "oriented_width": 2160,
+        "oriented_height": 3840,
+        "exif_orientation_applied": true
+      }
+    ],
+    "mobile_path": "physics1-046-390.png",
+    "mobile_sha256": "43e3de0ee7e4641b5eed9cbc70e4f102fd113514de32602fc2ba75a7a09d6b16",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9bcf16d2f26036789426abb7460332c9a995b3750e2dd63245f91eba23c1f48a",
+      "mobile_sha256": "43e3de0ee7e4641b5eed9cbc70e4f102fd113514de32602fc2ba75a7a09d6b16"
+    }
+  }
+]

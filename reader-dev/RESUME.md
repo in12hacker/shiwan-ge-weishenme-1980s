@@ -1,14 +1,14 @@
-# Reader recovery and resume cursor — 2026-12-24 05:58 CST
+# Reader recovery and resume cursor — 2026-12-24 06:15 CST
 
-Authoritative rules: `reader-dev/ART-ACCEPTANCE.md`, blob `32455a59dfc09ea769a98070b91132585de21bb2` in `reader-development`. Use this on every fresh checkout and reviewer start.
+Authoritative instructions: root `AGENTS.md` on `reader-development`, and `reader-dev/ART-ACCEPTANCE.md` (blob `32455a59dfc09ea769a98070b91132585de21bb2`). Fixed reviewers must read these before any batch. They were independently recovered and verified from Git, including an actual approved source image and matching SHA-256.
 
-Source: public upstream original book PDFs; keep all 14 byte-identical. Stable inventory: `reader-dev/boundaries/source-range-ledger-1564-1829.json`. The science-main denominator is 1,918 distinct stable articles including restored independent questions.
+Public source: original upstream 14 paper PDFs, preserve their exact bytes and all stable article IDs. Source range ledger: `reader-dev/boundaries/source-range-ledger-1564-1829.json`. Denominator: 1,918 independent articles including restored questions; count only independent main science illustrations, never historical paper or safety-only auxiliaries.
 
-| Stage | Durable/verified state |
-| --- | --- |
-| 1593 | Published master `029ac82c9daa6ed007d2913be045984a3f37b8f7`, Pages `4d5c536ebd4546ed39f7fd804b428ba5498cb3eb`; workflow 51446763020 success; 1,555/1,918 main science illustrations independently verified online. |
-| 1603 | Master `28dab5c8dad7cbf07df678c6a55779d29c76a9cb`, Pages `9a75f1242103a76ca16ced22acfe9ff12fa0c6d6`; workflow 51447462636 success, awaiting independent live byte comparison. 10 main, 4 historical. Durable source and decisions in `reader-dev/1603/` including `science-review.json`, `manifest-physics1-022.json`, `physics1-022.png`. |
-| 1613 | 10 main + 10 historical independently accepted, combined candidate independently passed. Not yet committed to public branches or verified online. Next release stable IDs `物理_1/023–032`. Persist these approved assets and receipts before publication. |
-| 1623 | Next science production/review cursor: `物理_1/033–042`. Do not mark complete or count until final independent review and online verification. |
+| Batch | State |
+|---|---|
+| 1613 | Actual published master `f82b494e71ecafb0c65d414ff9e0335c4e86a958`, Pages `53bce4a0eb860512741326a03920ef871dd295d7`, workflow 51449351175 SUCCESS and sampled live bytes matched. Coverage 1,575/1,918 = 82.12%. Original sequence through 物理_1/032. |
+| 1623 | 物理_1/033–042, 10 modern science plus 8 historical paper, all independently accepted. Public candidate 37 paths (4 public archival removals). Not yet verified published. Source package in `reader-dev/1623/` when this commit completes. |
+| 1633 | 物理_1/043–052, 9 science-main plus 1 civilian reading safety auxiliary excluded from numerator; 5 historical paper. Independently accepted final after 046 historical image placement repair. Public candidate 31 paths. Not yet published. Source package in `reader-dev/1633/` when this commit completes. |
+| 1643 | Next active original sequence 物理_1/053–062. Production and independent scientific review in progress, no contribution to live count until validated. |
 
-Recovery: use the published branch for reading integrity and the development branch for standards, approved source images, manifests/decisions, source citations, and precise reconstruction tools. In each accepted batch, explicitly identify one main-image manifest per stable article and its SHA-256; compare with the review JSON. Record historical-paper and safety-only images separately. Validate actual publication commits and a representative exact-byte sample at the deployed site. Never infer deployment from an upload or from an isolated draft.
+Keep the public projected edition and durable development branch separate. Update this cursor atomically in each source backup commit; validate every new public ref/tree/actual deployment; never equate successful upload or editing with an accepted delivery. Original PDF/image archive preserved. Resume by stable ID and verify actual branch before allocating any new work.

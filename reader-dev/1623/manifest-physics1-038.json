@@ -1,0 +1,66 @@
+[
+  {
+    "key": "物理_1/038",
+    "volume": "物理_1",
+    "id": 38,
+    "index": 1619,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "自来水笔为什么能够自动出水？",
+    "author": "贺圣惠",
+    "page": 64,
+    "end": 66,
+    "pdf_page": 78,
+    "pdf_end": 80,
+    "path": "physics1-038.png",
+    "sha256": "c3f65705c8f45036eed23a95610ce41d17f7e7c1828186bd27827921d8821aac",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32559481/",
+    "source_label": "Nikolov等2020：毛细与气压影响墨液流动",
+    "caption": "真实钢笔和纸面墨迹照片；右为匿名气液界面及细小空间中毛细作用的通用概念，不是钢笔内部结构或加工。",
+    "alt": "为什么钢笔能让墨水连续流出？；真实钢笔和纸面墨迹照片；右为匿名气液界面及细小空间中毛细作用的通用概念，不是钢笔内部结构或加工。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.usgs.gov/water-science-school/science/capillary-action-and-water",
+        "label": "USGS：毛细现象"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-038-pen.jpg",
+        "filename": "asset-038-pen.jpg",
+        "creator": "MAKY.OREL",
+        "author": "MAKY.OREL",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fountain_pen_pelikan_writting_write.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fountain_pen_pelikan_writting_write.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Fountain_pen_pelikan_writting_write.JPG",
+        "kind": "真实照片",
+        "transformations": "保持比例缩小，完整原画面，无人工上采样。",
+        "width": 2560,
+        "height": 1920,
+        "sha256": "5f9feb0bc3bc4c8908dc152dc39a91396b726eaebae685e3027e4d4544bba14f"
+      }
+    ],
+    "mobile_path": "physics1-038-390.png",
+    "mobile_sha256": "a9bf15ae85b97f527d898ff2a2f91c577979251a60d64ca77c9724f99a0d2e5c",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c3f65705c8f45036eed23a95610ce41d17f7e7c1828186bd27827921d8821aac",
+      "mobile_sha256": "a9bf15ae85b97f527d898ff2a2f91c577979251a60d64ca77c9724f99a0d2e5c",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

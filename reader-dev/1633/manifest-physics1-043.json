@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/043",
+    "volume": "物理_1",
+    "id": 43,
+    "index": 1624,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "掷铁饼时，为什么运动员要旋转身体？",
+    "author": "张秉德",
+    "page": 74,
+    "end": 75,
+    "pdf_page": 88,
+    "pdf_end": 89,
+    "path": "physics1-043.png",
+    "sha256": "2500cde79a79ab9139f2922a3df2bb671e6443004ea8f39c008201e3bfef0e76",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables",
+    "source_label": "OpenStax：普通旋转运动",
+    "caption": "真实静态体育铁饼外观，和普通抽象圆盘质心移动、自转中盘上点切向运动的概念。原书讨论人体旋转中的器材也有整体运动；这与铁饼绕己轴自转是两回事。无投掷动作、成绩或技术。",
+    "alt": "物体的移动与绕轴转动有何不同？；真实静态体育铁饼外观，和普通抽象圆盘质心移动、自转中盘上点切向运动的概念。原书讨论人体旋转中的器材也有整体运动；这与铁饼绕己轴自转是两回事。无投掷动作、成绩或技术。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-043-disc.jpg",
+        "filename": "asset-043-disc.jpg",
+        "creator": "Karl432",
+        "author": "Karl432",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sport_discus_for_men_(2_kg)_IAAF_certified.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sport_discus_for_men_(2_kg)_IAAF_certified.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sport_discus_for_men_%282_kg%29_IAAF_certified.jpg",
+        "transformations": "保持原画比例缩小，真体育器材静态外观，无实际动作。",
+        "width": 4263,
+        "height": 3109,
+        "sha256": "aaee7abe48ee4515ecbf3b9b7c5612c5ebc7e71251d358d6fd883cd6eb8e7013"
+      }
+    ],
+    "mobile_path": "physics1-043-390.png",
+    "mobile_sha256": "68a6e620ca8aed4f4c9c37db5ae8836b78038c0811aa98291ce3e34081fe3670",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2500cde79a79ab9139f2922a3df2bb671e6443004ea8f39c008201e3bfef0e76",
+      "mobile_sha256": "68a6e620ca8aed4f4c9c37db5ae8836b78038c0811aa98291ce3e34081fe3670"
+    }
+  }
+]

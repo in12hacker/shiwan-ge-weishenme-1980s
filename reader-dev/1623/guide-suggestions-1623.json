@@ -1,0 +1,142 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 33,
+    "key": "物理_1/033",
+    "title": "潜水艇为什么能在水下一定深度中航行？",
+    "child": "读到‘悬浮’，先画出重量向下、浮力向上，再问物体原来在不在动。平衡描述的是力；只有再知道速度，才知道下一刻它会不会换位置。",
+    "guide": "完全浸没匿名物体在忽略流体阻力的理想状态中，竖向重力、浮力同大反向，原来静止与原有水平运动不同；速度箭不是额外作用力。非潜艇或水下航行操作。",
+    "modern": "力平衡描述的是合力为零，而不代表原来的速度就是零。在理想无其他力状态中，原来静止继续静止，原有运动也可能保持。仅介绍一般物理，不展示潜艇技术或航行方法。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德浮力原理",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+        "label": "OpenStax：合力与运动变化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 34,
+    "key": "物理_1/034",
+    "title": "为什么潜水艇潜到水下就不怕风浪？",
+    "child": "原题的‘不怕风浪’不能读成‘水下总是安全’。普通风浪引起的水体运动随深度减弱；波长很长的海啸则涉及更深的水体。",
+    "guide": "自然风浪的水体运动通常随深度减弱，长波海啸影响较深水柱。椭圆是概念运动，不给实际深度、比例、观测时机或潜航安全。",
+    "modern": "风浪产生的水体运动在较深处通常衰减，波长很长的海啸则涉及更深水体，因此旧题所说的“不怕”并不是任何情况下的保证，不能由图推导避险行动。",
+    "source": "https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation/jetstream-max-tsunamis-vs-wind-waves",
+    "source_label": "NOAA：海啸与普通风浪的区别",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 35,
+    "key": "物理_1/035",
+    "title": "人潜入深海中，身体会被水压扁吗？",
+    "child": "水不容易被压缩，不代表下潜没有危险。现代潜水医学区分身体含气空间所受的压力变化以及减压相关疾病，两者不能简单合成‘水把身体挤扁’。",
+    "guide": "相同方向及大小的外部压力箭示意；一般液体与气体的可压缩性相对差异。外浅圈示受压前，内深圈示受压后；均概念非人体、非数据。",
+    "modern": "水丰富的物质一般不像气体那样容易压缩。人体还含有气体空间，深水压力和变化可能带来风险。现代医学问题不等于把身体简单挤扁；不介绍深度阈值、处置、减压或潜水方法。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity",
+    "source_label": "OpenStax：普通受压及体积变化",
+    "sources_additional": [
+      {
+        "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html",
+        "label": "CDC：潜水压力及健康风险（只引用普通风险事实）"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 36,
+    "key": "物理_1/036",
+    "title": "破冰船为什么能够破冰？",
+    "child": "不少破冰船的船首形状能让它压上冰面，让船重使冰层弯曲、断开。用斧刃把冰切开，不是理解这类船最合适的比喻。",
+    "guide": "真实民用科研船Oden在南极冰面环境中的外观照片；右为普通冰层受力弯曲与断裂，不声称照片显示同一过程，也无船体构造或克服冰层技术。",
+    "modern": "冰是可发生弯曲和脆性断裂的材料。民用科研船会面对自然冰层，普通力学可以解释冰层受力后会破坏，但不是介绍破冰动作或船舶设计。",
+    "source": "https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice",
+    "source_label": "NSIDC：自然海冰及其破裂",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 37,
+    "key": "物理_1/037",
+    "title": "为什么用麦秆可以把水吸上来？",
+    "child": "普通吸管不需要形成真空，关键是管内液面上方与杯内水面上方的气压差。只说嘴巴‘拉水’，会漏掉周围空气的作用。",
+    "guide": "相同空气压力时两侧液面同高，一侧空气压力较低时静态液面高度可不同；非全真空、器材搭建或饮用操作。",
+    "modern": "普通吸管内仍有空气。降低一侧气压后，外界空气对液面的压力可使液面改变；这不是液体受一种看不见的“拉力”，也不涉及制造绝对真空。",
+    "source": "https://www.physics.uoguelph.ca/news/2020/04/amase-how-do-straws-work",
+    "source_label": "圭尔夫大学：吸管与空气压力",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 38,
+    "key": "物理_1/038",
+    "title": "自来水笔为什么能够自动出水？",
+    "child": "钢笔要同时安排墨水向外、空气向内。细小通道中的毛细作用帮助输送墨水，笔内外的压差也会影响出墨；不同笔型内部结构不完全相同。",
+    "guide": "真实钢笔和纸面墨迹照片；右为匿名气液界面及细小空间中毛细作用的通用概念，不是钢笔内部结构或加工。",
+    "modern": "钢笔细小通道中的毛细作用和气压变化共同影响液流，墨液流出还需要气体交换。不同笔的实际结构并不完全相同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32559481/",
+    "source_label": "Nikolov等2020：毛细与气压影响墨液流动",
+    "sources_additional": [
+      {
+        "url": "https://www.usgs.gov/water-science-school/science/capillary-action-and-water",
+        "label": "USGS：毛细现象"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 39,
+    "key": "物理_1/039",
+    "title": "为什么在高山上煮不熟饭？",
+    "child": "题目说‘煮不熟’容易让人误会成绝对不可能。海拔升高，外界气压通常降低，水在较低温度就会沸腾，靠沸水把食物煮熟往往用时更长。",
+    "guide": "USDA/NCHFP真实公开英制表换算：0、2000、4000、6000、8000、10000英尺，对应100.0、97.8、95.6、93.9、91.7、90.0℃（原值212、208、204、201、197、194°F）。米为圆整，图轴88–102℃非零轴；非烹饪或登山方法。",
+    "modern": "海拔升高时通常空气压力降低，因此水在较低温度沸腾；实际气压还会变化。这可以解释旧书现象的一部分，不意味着高处不可能把食物煮熟，也不是烹饪、安全或登山建议。",
+    "source": "https://nchfp.uga.edu/how/can/general-information/temperatures-at-which-water-boils-at-different-elevations/",
+    "source_label": "NCHFP/USDA：不同海拔的水沸点参考表",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 40,
+    "key": "物理_1/040",
+    "title": "为什么自来水塔要造得很高？",
+    "child": "同一管网里，水面和用水处的高度差可以提供压力；水在管道里流动还会遇到阻力。储水够不够与压力够不够，不是同一个问题。",
+    "guide": "真实高架水塔公共景物；右匿名同液体静水柱在底部的相对压力概念，不表示实际供水网络、管道结构或尺寸。",
+    "modern": "液体压力随所在位置上方水柱高度而变。同一液体在静态下，水面和比较位置高度差较大时，压力通常较大；真实供水流动还存在阻力等因素。",
+    "source": "https://www.usgs.gov/water-science-school/science/water-qa-how-water-supplied-our-homes",
+    "source_label": "USGS：水塔和静水高度的一般概念",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 41,
+    "key": "物理_1/041",
+    "title": "水压机为什么能产生巨大的压力？",
+    "child": "密闭液体传递的是外加压强的变化，不是把同一个总推力照搬过去。在理想条件下，活塞面积越大，得到的力越大，对应移动距离越短。",
+    "guide": "匿名密闭静液变化可向各方向传递（十字箭仅方向、不表示量值）；相同压强作用于不同面积的普通总力示意。不画液压设备结构、参数或操作。",
+    "modern": "外加压强变化可传递到密闭静态液体。相同压强在较大面积上产生较大的总力。但能量没有凭空出现，理想的力与移动距离具有相应关系。不展开液压设备或设计。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics",
+    "source_label": "OpenStax：帕斯卡原理",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 42,
+    "key": "物理_1/042",
+    "title": "为什么乒乓球拍海绵上的胶皮有的正贴，有的是反贴？",
+    "child": "颗粒朝里、外面平坦的是反胶；颗粒朝外的胶皮本身也有不同长度和软硬。不要只凭‘凸’或‘平’就断言哪块拍子一定快、一定转。",
+    "guide": "两张作者Nekorine真实已确权的数字胶层截面示意，非实拍；左为带海绵的颗粒向外短胶例，右为颗粒向里。下方抽象接触和摩擦改变转动概念，未表示性能实测或比较孰快。",
+    "modern": "正胶、反胶等胶皮形态不同，普通摩擦、形变和材料性质都会影响球与表面间的相互作用。速度和旋转不能只由胶粒向里或向外一项决定。",
+    "source": "https://www.ittf.com/2019/10/10/ittf-equipment-record-number-rubbers-online/",
+    "source_label": "ITTF：乒乓球胶皮分类的历史",
+    "sources_additional": [
+      {
+        "url": "https://cris.technion.ac.il/en/publications/table-tennis-effect-of-humidity-on-racket-rubber-tribology/",
+        "label": "Technion研究：胶皮摩擦接触物理"
+      }
+    ]
+  }
+]

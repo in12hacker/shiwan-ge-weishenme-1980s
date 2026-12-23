@@ -1,0 +1,411 @@
+{
+  "source": "same recovered source master44df2eabd23afe85d8b2fe1d5eb6695cb9a575ab; each paper correction freshly checked.",
+  "use": "For each batch run only matching package in a candidate overlay before science insertion; dry-run first, explicit --apply only in candidate. If reader safety changes invalidate old paragraph guards, stop and coordinate reader rather than restoring protected text or loosening guard. Stage root handles publication.",
+  "batches": [
+    {
+      "endOriginalOrdinal": 1573,
+      "operations": [
+        {
+          "note": "paper four safe crop receipt; no new body change asserted"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1583,
+      "operations": [
+        {
+          "note": "paper boundary/restore128 and reader-sensitive archive; no new body patch asserted"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1593,
+      "operations": [
+        {
+          "script": "overlay1593-paper-body.py",
+          "arguments": "update(base)",
+          "scopeWarning": "post-reader+reviewed science; actual overlay verified",
+          "sha256": "b6be492746c9d4ff807395ab4b106a7b88bb9d6ac854f1e6f8cb87b02138e026"
+        },
+        {
+          "script": "apply-confirmed-1593-1613.py",
+          "arguments": "--part authors",
+          "scopeWarning": "Only004 in1593, root already applied manually; 013 stays1603.",
+          "sha256": "5fcdb5b5a051b47aaca8165060ead0a47736de497f452b863727160b1d96691c"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1603,
+      "operations": [
+        {
+          "script": "apply-confirmed-1593-1613.py",
+          "arguments": "--part authors",
+          "scopeWarning": "004 already corrected so only013 changes if parent sequence correct.",
+          "sha256": "5fcdb5b5a051b47aaca8165060ead0a47736de497f452b863727160b1d96691c"
+        },
+        {
+          "script": "apply-confirmed-body-1593-1603.py",
+          "arguments": "--batch 1603",
+          "scopeWarning": "before science insertion and revalidate reader safety",
+          "sha256": "4ed0abd735efd6f8f36ec213d30de64af4fe7249d2642097d02900989992baac"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1613,
+      "operations": [
+        {
+          "script": "apply-confirmed-1593-1613.py",
+          "arguments": "--part figures",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "5fcdb5b5a051b47aaca8165060ead0a47736de497f452b863727160b1d96691c"
+        },
+        {
+          "script": "apply-confirmed-body-1613.py",
+          "arguments": "--batch 1613",
+          "scopeWarning": "032 removes duplicate existing author only; never restore public restricted text",
+          "sha256": "585ab96556218c842c3df06f7c318f69dab9761e464f699f35cbd6a8c1f20ef1"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1623,
+      "operations": [
+        {
+          "script": "apply-confirmed-1623-1643.py",
+          "arguments": "--batch 1623",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "7c575da5cf77fdaad894acc27129a4d7d7f89d8da9faaf0b4f631abe129940a2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1633,
+      "operations": [
+        {
+          "script": "apply-confirmed-1623-1643.py",
+          "arguments": "--batch 1633",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "7c575da5cf77fdaad894acc27129a4d7d7f89d8da9faaf0b4f631abe129940a2"
+        },
+        {
+          "script": "apply-confirmed-body-1633-1663.py",
+          "arguments": "--batch 1633",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "fcf5befefcd8fcf4fb0a44f60764a352182736e330ff9a54a7a0476d1241005a"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1643,
+      "operations": [
+        {
+          "script": "apply-confirmed-1623-1643.py",
+          "arguments": "--batch 1643",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "7c575da5cf77fdaad894acc27129a4d7d7f89d8da9faaf0b4f631abe129940a2"
+        },
+        {
+          "script": "apply-confirmed-body-1633-1663.py",
+          "arguments": "--batch 1643",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "fcf5befefcd8fcf4fb0a44f60764a352182736e330ff9a54a7a0476d1241005a"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1653,
+      "operations": [
+        {
+          "script": "apply-confirmed-body-1653.py",
+          "arguments": "--batch 1653",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "67e5711925a90815461bba98ae869e7ff66b8c90c00e91a6384ff696b5468f01"
+        },
+        {
+          "note": "upper p122_0 archive-only; reader to preserve original separately, no public restoration"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1663,
+      "operations": [
+        {
+          "script": "apply-confirmed-body-1633-1663.py",
+          "arguments": "--batch 1663",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "fcf5befefcd8fcf4fb0a44f60764a352182736e330ff9a54a7a0476d1241005a"
+        },
+        {
+          "script": "sync-confirmed-search-companion.py",
+          "arguments": "--batch 1663",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "706063c222cda135de3bdcd632b2527baaecf02ea829f209065f686f818d3f1d"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1673,
+      "operations": [
+        {
+          "note": "No fresh normal body change asserted; 086 independent historical archive only, no new public title/content."
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1683,
+      "operations": [
+        {
+          "script": "apply-confirmed-body-1683-1703.py",
+          "arguments": "--batch 1683",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1693,
+      "operations": [
+        {
+          "script": "apply-confirmed-later-metadata.py",
+          "arguments": "--batch 1693",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13"
+        },
+        {
+          "script": "apply-confirmed-body-1683-1703.py",
+          "arguments": "--batch 1693",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956"
+        },
+        {
+          "script": "apply-confirmed-later-images.py",
+          "arguments": "--batch 1693",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1703,
+      "operations": [
+        {
+          "script": "apply-confirmed-body-1683-1703.py",
+          "arguments": "--batch 1703",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956"
+        },
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1703",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        },
+        {
+          "script": "apply-confirmed-later-images.py",
+          "arguments": "--batch 1703",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1713,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1713",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        },
+        {
+          "script": "apply-confirmed-later-images.py",
+          "arguments": "--batch 1713",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1723,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-titles.py",
+          "arguments": "--batch 1723",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "47d41336cb47eb4fd65df386d59093de809a170d512f97c3d889132823ebfac8"
+        },
+        {
+          "note": "lower p031_0 archive-only; reader to preserve original separately"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1733,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1733",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        },
+        {
+          "script": "apply-confirmed-later-images.py",
+          "arguments": "--batch 1733",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1743,
+      "operations": [
+        {
+          "script": "apply-confirmed-later-metadata.py",
+          "arguments": "--batch 1743",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13"
+        },
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1743",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        },
+        {
+          "script": "apply-confirmed-later-images.py",
+          "arguments": "--batch 1743",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1753,
+      "operations": [
+        {
+          "script": "apply-confirmed-later-metadata.py",
+          "arguments": "--batch 1753",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13"
+        },
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1753",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1763,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-titles.py",
+          "arguments": "--batch 1763",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "47d41336cb47eb4fd65df386d59093de809a170d512f97c3d889132823ebfac8"
+        },
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1763",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        },
+        {
+          "note": "lower p088_0 archive-only, omit from public move"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1773,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1773",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1783,
+      "operations": [
+        {
+          "note": "Recovered131/132 independent, old audit no changes; current source range ledger records stable IDs, new full paper not indicated as complete."
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1793,
+      "operations": [
+        {
+          "script": "apply-confirmed-later-metadata.py",
+          "arguments": "--batch 1793",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13"
+        },
+        {
+          "script": "sync-confirmed-search-companion.py",
+          "arguments": "--batch 1793",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "706063c222cda135de3bdcd632b2527baaecf02ea829f209065f686f818d3f1d"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1803,
+      "operations": [
+        {
+          "script": "apply-confirmed-later-metadata.py",
+          "arguments": "--batch 1803",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13"
+        },
+        {
+          "note": "lower p155_0/p159_0 archive-only"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1813,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1813",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1823,
+      "operations": [
+        {
+          "script": "apply-confirmed-lower-body.py",
+          "arguments": "--batch 1823",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a"
+        },
+        {
+          "script": "apply-confirmed-later-images.py",
+          "arguments": "--batch 1823",
+          "scopeWarning": "do not alter protected/public scope; review actual candidate",
+          "sha256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2"
+        }
+      ]
+    },
+    {
+      "endOriginalOrdinal": 1829,
+      "operations": [
+        {
+          "script": "apply-confirmed-later-metadata.py",
+          "arguments": "--batch 1829",
+          "scopeWarning": "Metadata only; existing archive-only content remains locked; no technical additions.",
+          "sha256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13"
+        }
+      ]
+    }
+  ]
+}

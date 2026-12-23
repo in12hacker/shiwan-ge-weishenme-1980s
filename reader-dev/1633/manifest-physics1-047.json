@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/047",
+    "volume": "物理_1",
+    "id": 47,
+    "index": 1628,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "上身或脚都不动，坐着的人为什么不能站起来？",
+    "author": "徐青山",
+    "page": 80,
+    "end": 81,
+    "pdf_page": 94,
+    "pdf_end": 95,
+    "path": "physics1-047.png",
+    "sha256": "bc398c40b5b4e516f54ef4f0bb742afef99bf4d24c2c0429cd07e64569852eee",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2217543/",
+    "source_label": "Schenkman等1990：坐到站人体运动研究",
+    "caption": "同一匿名人体常见坐着、站稳的两个静态受力端点；坐姿椅面及脚、站姿脚对地面作用，重心点和力箭仅定性。并非起立动作序列或人体评估。",
+    "alt": "坐着和站立时，身体受到的支承有什么不同？；同一匿名人体常见坐着、站稳的两个静态受力端点；坐姿椅面及脚、站姿脚对地面作用，重心点和力箭仅定性。并非起立动作序列或人体评估。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-047-390.png",
+    "mobile_sha256": "b12d188a9650ddadaa62eaf973ac1e5c96e36239dfb2d388001520cb16d64dc8",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "bc398c40b5b4e516f54ef4f0bb742afef99bf4d24c2c0429cd07e64569852eee",
+      "mobile_sha256": "b12d188a9650ddadaa62eaf973ac1e5c96e36239dfb2d388001520cb16d64dc8"
+    }
+  }
+]

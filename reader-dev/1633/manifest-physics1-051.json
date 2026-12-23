@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_1/051",
+    "volume": "物理_1",
+    "id": 51,
+    "index": 1632,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "各种剪刀的形状为什么不一样？",
+    "author": "湜介",
+    "page": 87,
+    "end": 89,
+    "pdf_page": 101,
+    "pdf_end": 103,
+    "path": "physics1-051.png",
+    "sha256": "7867bd6a124a3c2b88b3a757010d2e0429e60b5a1b943d1c84c206db0805d0dc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+    "source_label": "OpenStax：普通简单机械",
+    "caption": "Auckland Museum真实静态裁缝剪馆藏；右为独立匿名杠杆的普通力矩关系，无工具使用或切割步骤。",
+    "alt": "为什么杠杆的力与距离会有取舍？；Auckland Museum真实静态裁缝剪馆藏；右为独立匿名杠杆的普通力矩关系，无工具使用或切割步骤。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-051-scissors.jpg",
+        "filename": "asset-051-scissors.jpg",
+        "creator": "Auckland Museum",
+        "author": "Auckland Museum",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Scissors_(AM_1955.176-1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Scissors_(AM_1955.176-1).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Scissors_%28AM_1955.176-1%29.jpg",
+        "transformations": "保持原画比例缩小，完整馆藏静态外观。",
+        "width": 3648,
+        "height": 2736,
+        "sha256": "f7fc94109c2fb2d2662fd09cfbae5b6f6c5e8515517ab775b3e29e5f8cff6c75"
+      }
+    ],
+    "mobile_path": "physics1-051-390.png",
+    "mobile_sha256": "e72414ec4a00d7c52007ea01c99902f6e76052151217067c136f6e5a13786ad8",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "7867bd6a124a3c2b88b3a757010d2e0429e60b5a1b943d1c84c206db0805d0dc",
+      "mobile_sha256": "e72414ec4a00d7c52007ea01c99902f6e76052151217067c136f6e5a13786ad8"
+    }
+  }
+]

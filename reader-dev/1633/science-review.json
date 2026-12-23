@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/043",
+      "sha256": "2500cde79a79ab9139f2922a3df2bb671e6443004ea8f39c008201e3bfef0e76",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真体育铁饼静态照与整体质心移动、自身轴回转分开；盘上点切向箭精确落投影边界；无投掷操作"
+    },
+    {
+      "key": "物理_1/044",
+      "sha256": "fd9b75ea3ad7088928c95dcf2f5515332731186f09271de6fdc87955c2730705",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "普通停放自行车真照，2011原研证实陀螺效应非唯一原因；不作骑行指导"
+    },
+    {
+      "key": "物理_1/045",
+      "sha256": "c731a6b11d3165affa4b86049f6aec3ae0640e437c0076443b006bb2efb662b7",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "仅安全阅读辅助，抽象书页图标，无器件、技术或武器机制，不计科学覆盖"
+    },
+    {
+      "key": "物理_1/046",
+      "sha256": "9bcf16d2f26036789426abb7460332c9a995b3750e2dd63245f91eba23c1f48a",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真藏品加同一匿名玩具，低质心、倾后升高及回复力矩方向正确，非制作图"
+    },
+    {
+      "key": "物理_1/047",
+      "sha256": "bc398c40b5b4e516f54ef4f0bb742afef99bf4d24c2c0429cd07e64569852eee",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同人体比例两稳态，支持接触及静态合力为零、箭量一致；非起立训练"
+    },
+    {
+      "key": "物理_1/048",
+      "sha256": "e31a6722e2888ed26d4a8ee4b3908bfff32481d22556e80365f8bf1619146495",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "净力时间曲线面积象征动量变化，同峰不同持续时间为概念示意，无运动训练"
+    },
+    {
+      "key": "物理_1/049",
+      "sha256": "f5888b3fbdd357957f98034653d7ef4979279b004bb4a5481e2737dfaacac376",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "六等质点在同轴不同距离的转动惯量定性对照，不给钢丝、平衡杆或高处技巧"
+    },
+    {
+      "key": "物理_1/050",
+      "sha256": "4534c5569c622b27d9a10e5f36a8934db259aadbb6ce5340668abdf6bed4565d",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同方向净力时间面积相同、平均净力不同，匿名图无头顶受撞或人体安全判断"
+    },
+    {
+      "key": "物理_1/051",
+      "sha256": "7867bd6a124a3c2b88b3a757010d2e0429e60b5a1b943d1c84c206db0805d0dc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真馆藏剪具静态外形和匿名杠杆同力矩比较，作用距离和力取舍方向正确，无利器用法"
+    },
+    {
+      "key": "物理_1/052",
+      "sha256": "3f4079fb134de90fe6e22252f31fa82bda93f946b8b7ecf6d867987490f348d3",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真历史框式手锯外形明确不可见锯条，匿名平面有接触与无接触摩擦差别，无齿形参数或处理建议"
+    }
+  ]
+}

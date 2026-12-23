@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_1/052",
+    "volume": "物理_1",
+    "id": 52,
+    "index": 1633,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "什么样的锯子最省力、耐用？",
+    "author": "程伟民",
+    "page": 89,
+    "end": 90,
+    "pdf_page": 103,
+    "pdf_end": 104,
+    "path": "physics1-052.png",
+    "sha256": "3f4079fb134de90fe6e22252f31fa82bda93f946b8b7ecf6d867987490f348d3",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+    "source_label": "OpenStax：摩擦一般物理",
+    "caption": "Cleveland Museum 1920.70历史手锯框架实物，现无明显可见锯条。右为匿名表面接触、空隙与摩擦概念，非工具构造、锯齿、参数或改制方法。",
+    "alt": "材料接触与摩擦为什么会有差别？；Cleveland Museum 1920.70历史手锯框架实物，现无明显可见锯条。右为匿名表面接触、空隙与摩擦概念，非工具构造、锯齿、参数或改制方法。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.clevelandart.org/art/1920.70",
+        "label": "Cleveland Museum of Art：历史手锯馆藏"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-052-saw.jpg",
+        "filename": "asset-052-saw.jpg",
+        "creator": "Cleveland Museum of Art / Open Access",
+        "author": "Cleveland Museum of Art / Open Access",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://www.clevelandart.org/art/1920.70",
+        "source_url": "https://www.clevelandart.org/art/1920.70",
+        "original_url": "https://openaccess-cdn.clevelandart.org/1920.70/1920.70_print.jpg",
+        "transformations": "保持原画比例缩小，完整历史器物静态外观。",
+        "width": 3400,
+        "height": 1998,
+        "sha256": "dae9d528a91a3fbd283dc4d9154baa169d971eeead55e3cb76279b6f25111bad"
+      }
+    ],
+    "mobile_path": "physics1-052-390.png",
+    "mobile_sha256": "1e11e14826ad1e71b8eab7eaa070f922001532b5b757eade79322f27b62a1e8f",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3f4079fb134de90fe6e22252f31fa82bda93f946b8b7ecf6d867987490f348d3",
+      "mobile_sha256": "1e11e14826ad1e71b8eab7eaa070f922001532b5b757eade79322f27b62a1e8f"
+    }
+  }
+]

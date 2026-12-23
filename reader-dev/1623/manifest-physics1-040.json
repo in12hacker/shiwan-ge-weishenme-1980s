@@ -1,0 +1,61 @@
+[
+  {
+    "key": "物理_1/040",
+    "volume": "物理_1",
+    "id": 40,
+    "index": 1621,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么自来水塔要造得很高？",
+    "author": "湜介",
+    "page": 68,
+    "end": 69,
+    "pdf_page": 82,
+    "pdf_end": 83,
+    "path": "physics1-040.png",
+    "sha256": "75061aa18536f1121887f1175d56688a39a6b0bf138ed9a15fd0c755526fdd77",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.usgs.gov/water-science-school/science/water-qa-how-water-supplied-our-homes",
+    "source_label": "USGS：水塔和静水高度的一般概念",
+    "caption": "真实高架水塔公共景物；右匿名同液体静水柱在底部的相对压力概念，不表示实际供水网络、管道结构或尺寸。",
+    "alt": "水位高度与液体压力有什么联系？；真实高架水塔公共景物；右匿名同液体静水柱在底部的相对压力概念，不表示实际供水网络、管道结构或尺寸。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-040-tower.jpg",
+        "filename": "asset-040-tower.jpg",
+        "creator": "Alberryii",
+        "author": "Alberryii",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flint_Water_Tower.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flint_Water_Tower.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Flint_Water_Tower.jpg",
+        "kind": "真实照片",
+        "transformations": "保持比例缩小，完整原画面，无人工上采样。",
+        "width": 3930,
+        "height": 2947,
+        "sha256": "c14188e2f7e5eb41eb211e1f5711e2f25bfad419b1e97b672a7ebc722cc0c04e"
+      }
+    ],
+    "mobile_path": "physics1-040-390.png",
+    "mobile_sha256": "ee661b95d68129465be5a6806747973e882983065ecf84ba7c8a9f5338ca2144",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；此批故障前未终签，不冒称旧像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "75061aa18536f1121887f1175d56688a39a6b0bf138ed9a15fd0c755526fdd77",
+      "mobile_sha256": "ee661b95d68129465be5a6806747973e882983065ecf84ba7c8a9f5338ca2144",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

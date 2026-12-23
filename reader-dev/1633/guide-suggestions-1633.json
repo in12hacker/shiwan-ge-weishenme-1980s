@@ -1,0 +1,132 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 43,
+    "key": "物理_1/043",
+    "title": "掷铁饼时，为什么运动员要旋转身体？",
+    "child": "看体育比赛时，先分清铁饼整体移动和绕自己的轴转动。要讨论比赛表现，科学家测的是实际运动，而不是把‘转了几圈’当作成绩。",
+    "guide": "真实静态体育铁饼外观，和普通抽象圆盘质心移动、自转中盘上点切向运动的概念。原书讨论人体旋转中的器材也有整体运动；这与铁饼绕己轴自转是两回事。无投掷动作、成绩或技术。",
+    "modern": "整体质心运动与物体绕自身轴的旋转需要区分。在普通旋转中，点的瞬时速度沿其运动轨迹的切向。正规赛事的实际动作与成绩需观测才能讨论，非动作训练。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables",
+    "source_label": "OpenStax：普通旋转运动",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 44,
+    "key": "物理_1/044",
+    "title": "为什么自行车只有在行驶时不跌倒？",
+    "child": "轮子转动不是保持平衡的唯一原因。车能否在略微倾斜后转向并回到平稳状态，还和车的构型、质量分布、速度以及骑车人的调整有关。",
+    "guide": "真实静态民用自行车与影响整体平衡的因素；车轮旋转、质量分布、转向几何等共同影响。2011实际研究的特殊无人自行车在抵消陀螺效应时仍可恢复平衡，不表示任何车辆或速度都稳定。",
+    "modern": "一项真实研究指出自行车自稳定不必然依赖陀螺效应。车辆质量分布、转向几何和运动等共同影响稳定，不能把某一个原因当成所有情形的解释；不进行脱手或危险骑行试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21493856/",
+    "source_label": "Kooijman等2011年Science原研究",
+    "sources_additional": [
+      {
+        "url": "https://research.utwente.nl/en/publications/a-bicycle-can-be-self-stable-without-gyroscopic-or-caster-effects/",
+        "label": "原作者研究机构：自行车自稳定研究"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 45,
+    "key": "物理_1/045",
+    "title": "为什么枪筒、炮筒里有一圈圈的螺旋线？",
+    "child": "这一篇涉及不适宜尝试的历史器具，我们只读安全的普通科学知识。",
+    "guide": "纯安全阅读辅助：历史危险资料作档案，仅阅读适龄普通科学。不展示任何武器、器械、结构、技术、稳定应用或操作。不能计作科学主图。",
+    "modern": "危险历史主题仅保存原档，不展开危险器具的结构或用途。可在独立的安全物理问题中学习自然现象。",
+    "source": "https://openstax.org/books/physics/pages/1-introduction",
+    "source_label": "OpenStax：普通物理导论",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 46,
+    "key": "物理_1/046",
+    "title": "不倒翁为什么不会倒？",
+    "child": "底部较重的不倒翁一倾斜，重心通常会上升；重力形成使它转回来的力矩。圆底可以摇动，却不是所有圆底东西都会自己站正。",
+    "guide": "真实博物馆藏品静态照和相同匿名圆底玩具直立、倾斜时重心位置与重力回复力矩示意。不是藏品内部实照，也不涉及配重材料。",
+    "modern": "稳定平衡中，受到扰动后重力等可能产生恢复原状态的力矩。不倒翁倾斜时重心可以上升，与重力作用线、支点的位置关系有关。并非圆底物体都自动站正，不说明任何玩具制作或配重材料。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/9-section-summary",
+    "source_label": "OpenStax：稳定平衡及力矩",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 47,
+    "key": "物理_1/047",
+    "title": "上身或脚都不动，坐着的人为什么不能站起来？",
+    "child": "在常见坐姿下，前倾既让身体的重量移向脚，也给全身向前的动量。椅子高度、脚的位置、是否借助手撑都会改变动作，所以不应把题目理解成人人绝对站不起来。",
+    "guide": "同一匿名人体常见坐着、站稳的两个静态受力端点；坐姿椅面及脚、站姿脚对地面作用，重心点和力箭仅定性。并非起立动作序列或人体评估。",
+    "modern": "研究观察到由坐到站是多阶段连续过程。坐姿可能同时从椅面和地面得到支承，站稳时主要由地面支承；人体、姿势、椅子高度、是否有辅助等均会影响起立，不能从一张静态图得出人人绝对不能起立的结论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2217543/",
+    "source_label": "Schenkman等1990：坐到站人体运动研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 48,
+    "key": "物理_1/048",
+    "title": "为什么不弯腿就跳不高？",
+    "child": "即使站着不动，地面也在托人，并非弯腿才有反作用力。解释起跳速度，要看地面的向上支持力与体重之差在起跳过程中持续了多久。",
+    "guide": "两种定性力—时间曲线表示净力作用的累计效果，非真实人体、动作或测量；曲线面积不同可表示不同动量变化。",
+    "modern": "净力在时间上的累计作用影响动量变化，不能仅由某一个瞬时力决定。实际人体动作涉及肌肉及多因素；不复述原书尝试动作或运动方案。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/8-2-impulse",
+    "source_label": "OpenStax：冲量与动量变化",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 49,
+    "key": "物理_1/049",
+    "title": "走钢丝的杂技演员，为什么两臂要左右摆动？",
+    "child": "同样质量的普通转动物体，质量离轴较远时，转动速度通常更难改变。",
+    "guide": "相同总质量的抽象转动物体，质量离转轴较远时转动惯量较大。同等转矩时，较大转动惯量可使角速度变化较慢。不画高处杂技、长杆或动作。",
+    "modern": "转动惯量不仅由总质量决定，还取决于质量相对转轴的分布。同等转矩下，转动惯量较大，转动速度变化通常较慢；人的平衡与现实运动更复杂，不提供杂技技巧或尝试。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "source_label": "OpenStax：转动惯量",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 50,
+    "key": "物理_1/050",
+    "title": "杂技演员为什么能用头顶住从高处落下的坛子？",
+    "child": "动量变化相同，作用时间越长，平均合力就越小。这并不意味着某个瞬间的力一定小，更不能推出人体某部位可以安全承重。",
+    "guide": "抽象同方向净力—时间曲线，两个理想区域面积相同代表相同动量变化；较长作用时间的平均净力较小，不能判断峰值或人体承受。无人体、坠物或特技操作。",
+    "modern": "合力在作用时间内的累计等于动量变化。同样的动量变化，时间较长时平均合力可以较小，不意味着瞬时最大力一定更小或身体可以安全承重。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/8-2-impulse",
+    "source_label": "OpenStax：冲量与动量变化",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 51,
+    "key": "物理_1/051",
+    "title": "各种剪刀的形状为什么不一样？",
+    "child": "剪刀是成对的杠杆，支点在连接两片剪刀的轴处。省力与末端移动的距离之间有取舍；实际效果还跟材料、锋利程度和摩擦有关。",
+    "guide": "Auckland Museum真实静态裁缝剪馆藏；右为独立匿名杠杆的普通力矩关系，无工具使用或切割步骤。",
+    "modern": "杠杆的力矩和作用力、作用点到支点的距离有关。力与移动距离存在取舍，机器不会凭空增加能量；实际工具效果取决于多因素，不是按外形给出一套剪切方法。",
+    "source": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+    "source_label": "OpenStax：普通简单机械",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 52,
+    "key": "物理_1/052",
+    "title": "什么样的锯子最省力、耐用？",
+    "child": "锯缝是材料被去掉后留下的通道。不同材料与用途可以对应不同齿形和齿组，不能把书里介绍的一种三齿排列当作所有锯子的必要条件。",
+    "guide": "Cleveland Museum 1920.70历史手锯框架实物，现无明显可见锯条。右为匿名表面接触、空隙与摩擦概念，非工具构造、锯齿、参数或改制方法。",
+    "modern": "摩擦与材料、接触状态等因素有关。没有该处表面接触，就不会产生该处的接触摩擦；磨损还受多种材料与相互作用条件影响，不能凭一种器具外形断定最省力或耐久，不展开锋利器具操作。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+    "source_label": "OpenStax：摩擦一般物理",
+    "sources_additional": [
+      {
+        "url": "https://www.clevelandart.org/art/1920.70",
+        "label": "Cleveland Museum of Art：历史手锯馆藏"
+      }
+    ]
+  }
+]

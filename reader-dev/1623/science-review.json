@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/033",
+      "sha256": "9a8f4f66cf705e605cac77a045e61c63f2a20338281e26183d67c5ad6be8450f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名浮力重力等长共线，速度箭独立；明确理想忽略阻力，不涉潜艇"
+    },
+    {
+      "key": "物理_1/034",
+      "sha256": "549bb1eb8973cc34f73cc7661a1d3104c3957084b38fbf69752f3e335b22a35c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自然风浪与长波海啸水体运动定性，水面边界与波峰谷真实对应，不作潜航安全依据"
+    },
+    {
+      "key": "物理_1/035",
+      "sha256": "ec1287077aa1fb2d51f49a6d179c726c8cbc030c13a7c252263a05ca3d536002",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "相同压力作用的匿名液气受压前后体积变化示意，等箭无虚假分子密度或深潜方法"
+    },
+    {
+      "key": "物理_1/036",
+      "sha256": "38ebf0d0f5abdc5242d5a61882b80886fb65fab7d2310862a0be3b29495111ff",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "Eli Duke真实Oden外景与自然冰层弯曲断裂概念，箭贴冰，非破冰操作"
+    },
+    {
+      "key": "物理_1/037",
+      "sha256": "12b65d0b82f24bd9073f53c5ab8ac8a8d4668d5ad02abf30f5704f1f2d0283df",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同液体等宽相连概念两状态液量守恒，气压不同液面变化，无吸管装置步骤"
+    },
+    {
+      "key": "物理_1/038",
+      "sha256": "c3f65705c8f45036eed23a95610ce41d17f7e7c1828186bd27827921d8821aac",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "MAKY.OREL真实钢笔笔尖与纸墨，匿名气液界面弯月面正确不教拆装，Nikolov等原论文摘要支持"
+    },
+    {
+      "key": "物理_1/039",
+      "sha256": "2267d19f25ca1a59dbbf6bd8c746b8798668694d432736b6c1d75dfe6f5f65f6",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "USDA/NCHFP真实六海拔英制参考点及摄氏米公开值精确换算，坐标、数标清楚非烹饪或登山方法"
+    },
+    {
+      "key": "物理_1/040",
+      "sha256": "75061aa18536f1121887f1175d56688a39a6b0bf138ed9a15fd0c755526fdd77",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "Alberryii真实高架水塔，独立同液体水柱高度和底部压力关系，非配管设计"
+    },
+    {
+      "key": "物理_1/041",
+      "sha256": "26a37b971b6843bbcd21c1a4eef3bddff6985bf17fa597c238bd4bc215ed0c84",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名密闭静液压力变化各方向传递，等压不同面积总力一般概念，不展示水压机结构"
+    },
+    {
+      "key": "物理_1/042",
+      "sha256": "96eff4a04fc98d6f0d0158004f2535fea0f4ad13b394d1b1b074f62de74b574e",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "Nekorine两授权原截面非实拍，内外胶粒区别及切向力和逆时针转动因果准确，非实测排名"
+    }
+  ]
+}

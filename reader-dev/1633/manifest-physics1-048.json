@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/048",
+    "volume": "物理_1",
+    "id": 48,
+    "index": 1629,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么不弯腿就跳不高？",
+    "author": "吴麟初",
+    "page": 81,
+    "end": 82,
+    "pdf_page": 95,
+    "pdf_end": 96,
+    "path": "physics1-048.png",
+    "sha256": "e31a6722e2888ed26d4a8ee4b3908bfff32481d22556e80365f8bf1619146495",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/8-2-impulse",
+    "source_label": "OpenStax：冲量与动量变化",
+    "caption": "两种定性力—时间曲线表示净力作用的累计效果，非真实人体、动作或测量；曲线面积不同可表示不同动量变化。",
+    "alt": "力的作用时间为什么也重要？；两种定性力—时间曲线表示净力作用的累计效果，非真实人体、动作或测量；曲线面积不同可表示不同动量变化。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-048-390.png",
+    "mobile_sha256": "640e113ea583034fadd5e0b9e16bf174b39ea96feeb8bce499500f7914b412db",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "e31a6722e2888ed26d4a8ee4b3908bfff32481d22556e80365f8bf1619146495",
+      "mobile_sha256": "640e113ea583034fadd5e0b9e16bf174b39ea96feeb8bce499500f7914b412db"
+    }
+  }
+]

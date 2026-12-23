@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/045",
+    "volume": "物理_1",
+    "id": 45,
+    "index": 1626,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么枪筒、炮筒里有一圈圈的螺旋线？",
+    "author": "",
+    "page": 77,
+    "end": 79,
+    "pdf_page": 91,
+    "pdf_end": 93,
+    "path": "physics1-045.png",
+    "sha256": "c731a6b11d3165affa4b86049f6aec3ae0640e437c0076443b006bb2efb662b7",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://openstax.org/books/physics/pages/1-introduction",
+    "source_label": "OpenStax：普通物理导论",
+    "caption": "纯安全阅读辅助：历史危险资料作档案，仅阅读适龄普通科学。不展示任何武器、器械、结构、技术、稳定应用或操作。不能计作科学主图。",
+    "alt": "历史资料怎样安全阅读？；纯安全阅读辅助：历史危险资料作档案，仅阅读适龄普通科学。不展示任何武器、器械、结构、技术、稳定应用或操作。不能计作科学主图。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-045-390.png",
+    "mobile_sha256": "a43269616d9ca0313719580461873778ff8d12c41c164993e3cd7dbcfa1b555f",
+    "review_state": "independent-review-passed-safety-only",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-scientific-main",
+      "explanatory_power": "safety-context-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c731a6b11d3165affa4b86049f6aec3ae0640e437c0076443b006bb2efb662b7",
+      "mobile_sha256": "a43269616d9ca0313719580461873778ff8d12c41c164993e3cd7dbcfa1b555f"
+    }
+  }
+]
