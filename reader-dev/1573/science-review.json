@@ -1,0 +1,92 @@
+{
+  "images": [
+    {
+      "key": "气象_1/120",
+      "sha256": "b142a6c4863e821e290814eb7d9aa9ca6b70f5a178b39c4b09bb6af373371045",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "云底高低与云滴回散射，不含设备操作，非实测。"
+    },
+    {
+      "key": "气象_1/121",
+      "sha256": "89269137d9e0ed762c902174a1cdc5f1df4cfb814775b6b5f271d4c1878c3b8f",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实GOES 2011盘图与两类覆盖分别标识，原件及权属核定。"
+    },
+    {
+      "key": "气象_1/122",
+      "sha256": "3b5b2e28a7e36d7dc912b5ce7d9d9f5fcbaba28d25a0c2bc86e07e59657e320b",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "1978—1979全球试验与独立标明2011云图不混，海陆空观测类别清楚。"
+    },
+    {
+      "key": "气象_1/123",
+      "sha256": "dc1b44d4d5ad54e7c87d634f64a181fbb71e37e054cefed2dcc464cd173073ae",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "观测综合与两种可能雨区，甲乙文字避雨线，非现实预测。"
+    },
+    {
+      "key": "气象_1/124",
+      "sha256": "863a9dd711b726a9cfd08150d43a4ff0030f6f338c630b7dfc096645fe7f63ed",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "约1965年气象电脑真实档案，概念坐标、共同附近起点逐渐分离。"
+    },
+    {
+      "key": "气象_1/125",
+      "sha256": "04ac94a94d4c913b98606f6d4464f4e40aa8dc8179894ac82d6e95f14758dfaf",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同刻不同地方雨晴及云团可能移动，非实际预报。"
+    },
+    {
+      "key": "气象_1/126",
+      "sha256": "d4a261c254a16e22bae068a093881f5ed0fa686f0ffd400f8b19c73b544988df",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "高压下沉、低压汇合上升及可能凝结，标签净空，非绝对晴雨。"
+    },
+    {
+      "key": "气象_1/127",
+      "sha256": "8ba47115b8c35476e3bb0a6378b6e791f6379c93061c0a9ce4e9d88c15f97999",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "冷暖锋剖面及静止锋俯视严格区分，方向准确。"
+    },
+    {
+      "key": "气象_1/128",
+      "sha256": "ba0756849bafff0892ca50119ff70500075299e3529fc66c1170c14807fa7ca5",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "空气柱质量与地面相对气压、低纬理想半日气压潮，非实测；不复旧水银方法。"
+    },
+    {
+      "key": "气象_1/129",
+      "sha256": "75fa65d97790a7a461a66fe0f0a5a08bf5f7de8896093d7d06594ea5e8917537",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "精确1mbar=1hPa=100Pa及1atm=101325Pa，非实际天气常值。"
+    },
+    {
+      "key": "气象_1/143",
+      "sha256": "c2b1347ed2972f84efaa680578cf0679b516b01c29dabe9474b95a47241d7ec0",
+      "verdict": "PASS",
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实1888天气图档案数字截件与独立等值线，A/B确在同线，非今天预报。"
+    }
+  ]
+}

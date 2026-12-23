@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/123",
+    "volume": "气象_1",
+    "id": 123,
+    "index": 1567,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "气象台站为什么能预报天气？",
+    "author": "束家欣",
+    "page": 236,
+    "end": 238,
+    "pdf_page": 251,
+    "pdf_end": 253,
+    "path": "weather1-123.png",
+    "sha256": "dc1b44d4d5ad54e7c87d634f64a181fbb71e37e054cefed2dcc464cd173073ae",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.ecmwf.int/en/about/media-centre/focus/2025/fact-sheet-earth-system-data-assimilation",
+    "source_label": "ECMWF：观测与地球系统资料同化",
+    "caption": "从分散观测到当前状态分析，再到未来可能变化；示意非真实预报。",
+    "alt": "气象台怎样形成天气预报？；从分散观测到当前状态分析，再到未来可能变化；示意非真实预报。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/what-is-an-ensemble-forecast",
+        "label": "英国气象局：集合预报"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-123-390.png",
+    "mobile_sha256": "6700961f4b50a50b1e5ed3e3cf928918437af6a909976639bac81bc881575e6d",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "dc1b44d4d5ad54e7c87d634f64a181fbb71e37e054cefed2dcc464cd173073ae",
+      "mobile_sha256": "6700961f4b50a50b1e5ed3e3cf928918437af6a909976639bac81bc881575e6d",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

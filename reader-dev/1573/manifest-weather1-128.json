@@ -1,0 +1,43 @@
+[
+  {
+    "key": "气象_1/128",
+    "volume": "气象_1",
+    "id": 128,
+    "index": 1572,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "气压为什么时刻在变化？",
+    "author": "束家欣",
+    "page": 247,
+    "end": 248,
+    "pdf_page": 262,
+    "pdf_end": 263,
+    "path": "weather1-128.png",
+    "sha256": "ba0756849bafff0892ca50119ff70500075299e3529fc66c1170c14807fa7ca5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://impacts.ucar.edu/en/publications/diurnal-and-semidiurnal-tides-in-global-surface-pressure-fields/",
+    "source_label": "UCAR：Dai与Wang 1999年全球地面气压日潮原研",
+    "caption": "空气柱质量和低纬半日气压潮概念；点数、箭头与周期线不是实测。",
+    "alt": "为什么气压不是固定不变的？；空气柱质量和低纬半日气压潮概念；点数、箭头与周期线不是实测。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "weather1-128-390.png",
+    "mobile_sha256": "309f522615db313e4866e1330882ad31d6ca0064fd45bc2f2db3a03d61e828d3",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ba0756849bafff0892ca50119ff70500075299e3529fc66c1170c14807fa7ca5",
+      "mobile_sha256": "309f522615db313e4866e1330882ad31d6ca0064fd45bc2f2db3a03d61e828d3",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

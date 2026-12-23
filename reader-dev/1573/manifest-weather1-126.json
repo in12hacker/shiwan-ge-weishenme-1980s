@@ -1,0 +1,43 @@
+[
+  {
+    "key": "气象_1/126",
+    "volume": "气象_1",
+    "id": 126,
+    "index": 1570,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么气压表能测晴雨？",
+    "author": "束家欣",
+    "page": 244,
+    "end": 245,
+    "pdf_page": 259,
+    "pdf_end": 260,
+    "path": "weather1-126.png",
+    "sha256": "d4a261c254a16e22bae068a093881f5ed0fa686f0ffd400f8b19c73b544988df",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure",
+    "source_label": "英国气象局：高压和低压",
+    "caption": "高压常见下沉增暖，低压常有汇合上升并可能凝结；非绝对天气规则。",
+    "alt": "气压为何与晴雨有联系？；高压常见下沉增暖，低压常有汇合上升并可能凝结；非绝对天气规则。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "weather1-126-390.png",
+    "mobile_sha256": "0a068f8a9d944f21ae316acc2405d87b0d7ca509b54b45a9e73bba2711c044f3",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d4a261c254a16e22bae068a093881f5ed0fa686f0ffd400f8b19c73b544988df",
+      "mobile_sha256": "0a068f8a9d944f21ae316acc2405d87b0d7ca509b54b45a9e73bba2711c044f3",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

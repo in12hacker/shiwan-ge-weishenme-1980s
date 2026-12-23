@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/120",
+    "volume": "气象_1",
+    "id": 120,
+    "index": 1564,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么激光测云仪是较先进的测云高仪器？",
+    "author": "杨家安",
+    "page": 226,
+    "end": 228,
+    "pdf_page": 241,
+    "pdf_end": 243,
+    "path": "weather1-120.png",
+    "sha256": "b142a6c4863e821e290814eb7d9aa9ca6b70f5a178b39c4b09bb6af373371045",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-cloud",
+    "source_label": "英国气象局：云的专业观测",
+    "caption": "不同云底与抽象光散射；部分散射光返回，连续自动获取云底信息。",
+    "alt": "云底的高度怎样被感知？；不同云底与抽象光散射；部分散射光返回，连续自动获取云底信息。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/media/asos/aum-toc.pdf#page=34",
+        "label": "NWS：自动连续云底监控"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-120-390.png",
+    "mobile_sha256": "e04e4d408db54eaf43336b2e089853958d797296bd783c18805edf2f4c9cc1a8",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "b142a6c4863e821e290814eb7d9aa9ca6b70f5a178b39c4b09bb6af373371045",
+      "mobile_sha256": "e04e4d408db54eaf43336b2e089853958d797296bd783c18805edf2f4c9cc1a8",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

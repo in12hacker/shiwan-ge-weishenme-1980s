@@ -4,9 +4,9 @@ from pathlib import Path
 from PIL import Image
 def sha(b):return hashlib.sha256(b).hexdigest()
 def section(n):return r'<section class="article" id="a'+n+r'">[\s\S]*?</section>'
-def apply(repo,manifest_path):
+def apply(repo,manifest_path,base=None):
     rows=json.loads(manifest_path.read_text());delta={}
-    def get(p):return delta.get(p,(repo/p).read_bytes() if (repo/p).is_file() else None)
+    def get(p):return delta[p] if p in delta else base(p) if base else (repo/p).read_bytes() if (repo/p).is_file() else None
     def put(p,b):
         if get(p)!=b:delta[p]=b
     fp=Path('电子版/data/illus.js');old=get(fp);s=old.decode();head,obj=s.split('=',1);ill=json.loads(obj.strip().rstrip(';'))

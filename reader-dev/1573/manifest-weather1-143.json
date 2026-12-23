@@ -1,0 +1,64 @@
+[
+  {
+    "key": "气象_1/143",
+    "volume": "气象_1",
+    "id": 143,
+    "index": null,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "气象台为什么要绘天气图？",
+    "author": "余汝南",
+    "page": 238,
+    "end": 240,
+    "pdf_page": 253,
+    "pdf_end": 255,
+    "path": "weather1-143.png",
+    "sha256": "c2b1347ed2972f84efaa680578cf0679b516b01c29dabe9474b95a47241d7ec0",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://weather.gov/otx/full_weather_glossary",
+    "source_label": "NWS：等压线定义",
+    "caption": "1888年 NOAA 历史天气图档案数字截件和独立等值线概念，A/B同线同值；不解读历史图上具体读数，非实时预报。",
+    "alt": "天气图把观测连成空间分布；1888年 NOAA 历史天气图档案数字截件和独立等值线概念，A/B同线同值；不解读历史图上具体读数，非实时预报。",
+    "technique": "真实历史/科学母图与原创定性机制图",
+    "sources_additional": [
+      {
+        "url": "https://forecast.weather.gov/glossary.php?word=surface+weather+chart",
+        "label": "NWS：地面天气分析图"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-143-map.jpg",
+        "filename": "asset-143-map.jpg",
+        "creator": "NOAA Library / 美国气象档案",
+        "author": "NOAA Library / 美国气象档案",
+        "license": "Public domain (US Government)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_Blizzard_weather_map,_March_13,_1888.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Great_Blizzard_weather_map,_March_13,_1888.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Great_Blizzard_weather_map%2C_March_13%2C_1888.jpg",
+        "width": 1450,
+        "height": 1609,
+        "sha256": "50b01b15022b0504bdad15972a8ca6b2d920c84631cc3466b41be8681350e7ef",
+        "transformations": "保持比例缩小置于独立主板；无裁切、无人工放大或科学数据修改。"
+      }
+    ],
+    "mobile_path": "weather1-143-390.png",
+    "mobile_sha256": "e851d91f33436225bfac294523b6ab450c5e4b0bcc61d1600ba6f897654a8d8d",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c2b1347ed2972f84efaa680578cf0679b516b01c29dabe9474b95a47241d7ec0",
+      "mobile_sha256": "e851d91f33436225bfac294523b6ab450c5e4b0bcc61d1600ba6f897654a8d8d",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

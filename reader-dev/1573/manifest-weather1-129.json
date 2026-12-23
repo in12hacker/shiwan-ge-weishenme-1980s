@@ -1,0 +1,43 @@
+[
+  {
+    "key": "气象_1/129",
+    "volume": "气象_1",
+    "id": 129,
+    "index": 1573,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么气象上用毫巴作为气压的单位？",
+    "author": "戴期",
+    "page": 249,
+    "end": 249,
+    "pdf_page": 264,
+    "pdf_end": 264,
+    "path": "weather1-129.png",
+    "sha256": "75fa65d97790a7a461a66fe0f0a5a08bf5f7de8896093d7d06594ea5e8917537",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "source_label": "NIST：SI换算因子",
+    "caption": "NIST国际单位精确换算1 mbar = 1 hPa = 100 Pa；标准大气压101325 Pa，不是实际天气常值。",
+    "alt": "毫巴与百帕：相同的气压单位；NIST国际单位精确换算1 mbar = 1 hPa = 100 Pa；标准大气压101325 Pa，不是实际天气常值。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "weather1-129-390.png",
+    "mobile_sha256": "66d069432b179eb89dd4a865ced4d1ed53194fde44efd2ead093ab77c1520aec",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "75fa65d97790a7a461a66fe0f0a5a08bf5f7de8896093d7d06594ea5e8917537",
+      "mobile_sha256": "66d069432b179eb89dd4a865ced4d1ed53194fde44efd2ead093ab77c1520aec",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/127",
+    "volume": "气象_1",
+    "id": 127,
+    "index": 1571,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "什么是“冷锋”、“暖锋”和“静止锋”？",
+    "author": "戴期",
+    "page": 245,
+    "end": 246,
+    "pdf_page": 260,
+    "pdf_end": 261,
+    "path": "weather1-127.png",
+    "sha256": "8ba47115b8c35476e3bb0a6378b6e791f6379c93061c0a9ce4e9d88c15f97999",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.weather.gov/lmk/basic-fronts",
+    "source_label": "NWS：冷锋与暖锋",
+    "caption": "蓝表示较冷空气，橙表示较暖空气；冷锋暖锋与静止锋的自然边界运动，非真实观测。",
+    "alt": "冷锋、暖锋与静止锋；蓝表示较冷空气，橙表示较暖空气；冷锋暖锋与静止锋的自然边界运动，非真实观测。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [
+      {
+        "url": "https://forecast.weather.gov/glossary.php?word=STATIONARY+FRONT",
+        "label": "NWS：静止锋定义"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-127-390.png",
+    "mobile_sha256": "49c15c1a3085a37a500cef6c94627ab75ea664a3e07f6bc959c3af0b406dcd92",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "8ba47115b8c35476e3bb0a6378b6e791f6379c93061c0a9ce4e9d88c15f97999",
+      "mobile_sha256": "49c15c1a3085a37a500cef6c94627ab75ea664a3e07f6bc959c3af0b406dcd92",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "volume": "气象_1",
+    "id": 120,
+    "key": "气象_1/120",
+    "title": "为什么激光测云仪是较先进的测云高仪器？",
+    "child": "自动云高仪用光脉冲回波估计仪器上方云底的高度。一次垂直探测不能代表四周全部云况。",
+    "guide": "不同云底与抽象光散射；部分散射光返回，连续自动获取云底信息。",
+    "modern": "专业仪器可昼夜连续获取观测点上方云底信息，部分仪器可辨别多层云；厚云、雨雾会限制观测，不能代表周围全部云况。",
+    "source": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-cloud",
+    "source_label": "英国气象局：云的专业观测",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/media/asos/aum-toc.pdf#page=34",
+        "label": "NWS：自动连续云底监控"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 121,
+    "key": "气象_1/121",
+    "title": "为什么要放气象卫星？",
+    "child": "站在地上只能看见头顶的一片云。卫星从很高的地方一张接一张地看，气象员就能发现同一片云往哪里走了。",
+    "guide": "真实GOES-13全地球盘遥感与两类覆盖概念；不可将颜色单独解释为气温。",
+    "modern": "一种观测能连续覆盖固定区域，另一种能逐步覆盖广泛范围。气象研究将它们与地面观测相互补充。",
+    "source": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/noaa-satellite-orbits",
+    "source_label": "NOAA：气象卫星观测类型",
+    "sources_additional": [
+      {
+        "url": "https://www.noaa.gov/heritage/resource-collections/polar-orbiting-and-geostationary-satellites-revolutionizing-earth-observations",
+        "label": "NOAA：两类卫星观测互补"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 122,
+    "key": "气象_1/122",
+    "title": "为什么要进行“全球大气试验”？",
+    "child": "一扇窗看不见全世界的天气。让天上的卫星、海上的浮标和陆地上的仪器在同一段时间观察，再把记录拼起来，就能看清一场风从哪里来、往哪里去。",
+    "guide": "1978—1979年全球大气试验的多类观测互补概念；GOES真实2011图仅作为现代地球观测示例，非1979观测图或实际站点地图。",
+    "modern": "全球大气试验从1978年12月至1979年11月，结合全球观测与模型计算，提升对大气运动的理解。历史观测至今仍可用于研究和再分析。",
+    "source": "https://spinoff.nasa.gov/back_issues_archives/1979.pdf#page=34",
+    "source_label": "NASA：全球大气研究试验历史资料",
+    "sources_additional": [
+      {
+        "url": "https://data.ucar.edu/dataset/goddards-iiib-analyses-for-fgge-sop-1-and-2-1979",
+        "label": "UCAR：1979年历史观测分析档案"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 123,
+    "key": "气象_1/123",
+    "title": "气象台站为什么能预报天气？",
+    "child": "天气预报先要知道此刻的大气是什么样，再算它怎样变化。要把观测、计算和预报员的判断连起来看。",
+    "guide": "从分散观测到当前状态分析，再到未来可能变化；示意非真实预报。",
+    "modern": "现代预报把多地观测和模型结合，估计当前大气状态，再计算未来可能变化。不同初始状态和计算结果有分歧时，预报存在不确定性。",
+    "source": "https://www.ecmwf.int/en/about/media-centre/focus/2025/fact-sheet-earth-system-data-assimilation",
+    "source_label": "ECMWF：观测与地球系统资料同化",
+    "sources_additional": [
+      {
+        "url": "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/what-is-an-ensemble-forecast",
+        "label": "英国气象局：集合预报"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 124,
+    "key": "气象_1/124",
+    "title": "为什么天气预报也要使用电子计算机？",
+    "child": "天空太大了，一个人没法同时盯着每一片云。电脑把许多地方传来的消息放到一起，算几种明天可能的天气；所以预报有时也会改。",
+    "guide": "约1965年真实IBM 7090历史工作照与非实测的现代网格、多个可能计算结果。",
+    "modern": "计算机把大气划成许多计算网格，按物理规律估计变化；现代集合预报会使用略有差异的状态或模型描述来反映可能范围。",
+    "source": "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/what-is-an-ensemble-forecast",
+    "source_label": "英国气象局：集合预报",
+    "sources_additional": [
+      {
+        "url": "https://www.ecmwf.int/en/forecasts/documentation-and-support/changes-ecmwf-model",
+        "label": "ECMWF：数值预报模型的演进"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 125,
+    "key": "气象_1/125",
+    "title": "为什么气象预报中要广播天气形势？",
+    "child": "光看窗外，不知道远处那片雨云往哪儿走。看一张更大的天气图，再翻到下一个时刻，你就能看见大块的天气往哪边挪。",
+    "guide": "同一自然天气形势下两地点不同的雨晴，云团可能移动、生成或消散；非真实地点或天气行动指南。",
+    "modern": "天气形势把分散地点放在更大的范围中，说明各地天气为何不同或变化。不同时间的分析和预报也有明确区别。",
+    "source": "https://public.wmo.int/themes/weather",
+    "source_label": "世界气象组织：天气",
+    "sources_additional": [
+      {
+        "url": "https://weather.metoffice.gov.uk/maps-and-charts/surface-pressure",
+        "label": "英国气象局：大范围天气图"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 126,
+    "key": "气象_1/126",
+    "title": "为什么气压表能测晴雨？",
+    "child": "气压表不认识雨滴，它只知道头顶的空气压得轻了还是重了。它给我们一条猜天气的线索，不是一只会预言的钟。",
+    "guide": "高压常见下沉增暖，低压常有汇合上升并可能凝结；非绝对天气规则。",
+    "modern": "高压系统常有空气下沉，低压系统常有空气辐合上升并冷却凝结。但气压并不能单独决定本地是否降雨。",
+    "source": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure",
+    "source_label": "英国气象局：高压和低压",
+    "sources_additional": []
+  },
+  {
+    "volume": "气象_1",
+    "id": 127,
+    "key": "气象_1/127",
+    "title": "什么是“冷锋”、“暖锋”和“静止锋”？",
+    "child": "冷空气和暖空气相遇，它们中间有一条看不见的边界。谁往前走，边界就跟着动；谁也没推进多少，边界就像暂时停住了。",
+    "guide": "蓝表示较冷空气，橙表示较暖空气；冷锋暖锋与静止锋的自然边界运动，非真实观测。",
+    "modern": "锋是不同气团之间的过渡区。冷气推进时可抬升暖气，暖气推进时常沿冷气上方抬升，边界少动称静止锋。",
+    "source": "https://www.weather.gov/lmk/basic-fronts",
+    "source_label": "NWS：冷锋与暖锋",
+    "sources_additional": [
+      {
+        "url": "https://forecast.weather.gov/glossary.php?word=STATIONARY+FRONT",
+        "label": "NWS：静止锋定义"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 128,
+    "key": "气象_1/128",
+    "title": "气压为什么时刻在变化？",
+    "child": "头顶的空气虽然看不见，却有重量。天气系统移过来，上面这根看不见的“空气柱”会变轻、变重，气压表也跟着动。",
+    "guide": "空气柱质量和低纬半日气压潮概念；点数、箭头与周期线不是实测。",
+    "modern": "空气柱质量、天气系统和太阳热潮均影响气压。低纬一些地区的半日潮很明显，理想概念图在约10时及22时出现峰值，各地实际情况不同。这不是全球固定时刻。旧水银方法仅保档，不作操作知识。",
+    "source": "https://impacts.ucar.edu/en/publications/diurnal-and-semidiurnal-tides-in-global-surface-pressure-fields/",
+    "source_label": "UCAR：Dai与Wang 1999年全球地面气压日潮原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "气象_1",
+    "id": 129,
+    "key": "气象_1/129",
+    "title": "为什么气象上用毫巴作为气压的单位？",
+    "child": "两张天气图上，一张写毫巴，一张写百帕。它们其实一样大！数字都是1000，就表示同样的气压。",
+    "guide": "NIST国际单位精确换算1 mbar = 1 hPa = 100 Pa；标准大气压101325 Pa，不是实际天气常值。",
+    "modern": "毫巴与百帕数值完全相同，现代气象常使用百帕。1标准大气压等于1013.25百帕，是定义的参考值。",
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "source_label": "NIST：SI换算因子",
+    "sources_additional": []
+  },
+  {
+    "volume": "气象_1",
+    "id": 143,
+    "key": "气象_1/143",
+    "title": "气象台为什么要绘天气图？",
+    "child": "先看这张图表示什么时刻，再看哪些地方气压一样。把几个时刻的天气图前后对照，便能看见天气系统怎样移动。",
+    "guide": "1888年 NOAA 历史天气图档案数字截件和独立等值线概念，A/B同线同值；不解读历史图上具体读数，非实时预报。",
+    "modern": "气象台将同一时刻散布各地的观测综合为空间分布，用等值线表达相同气压等属性的点。分析图不是未来预报图。",
+    "source": "https://weather.gov/otx/full_weather_glossary",
+    "source_label": "NWS：等压线定义",
+    "sources_additional": [
+      {
+        "url": "https://forecast.weather.gov/glossary.php?word=surface+weather+chart",
+        "label": "NWS：地面天气分析图"
+      }
+    ]
+  }
+]

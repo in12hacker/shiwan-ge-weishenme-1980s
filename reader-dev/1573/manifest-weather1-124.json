@@ -1,0 +1,64 @@
+[
+  {
+    "key": "气象_1/124",
+    "volume": "气象_1",
+    "id": 124,
+    "index": 1568,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么天气预报也要使用电子计算机？",
+    "author": "戴期",
+    "page": 240,
+    "end": 241,
+    "pdf_page": 255,
+    "pdf_end": 256,
+    "path": "weather1-124.png",
+    "sha256": "863a9dd711b726a9cfd08150d43a4ff0030f6f338c630b7dfc096645fe7f63ed",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/what-is-an-ensemble-forecast",
+    "source_label": "英国气象局：集合预报",
+    "caption": "约1965年真实IBM 7090历史工作照与非实测的现代网格、多个可能计算结果。",
+    "alt": "计算机为何能帮助天气预报？；约1965年真实IBM 7090历史工作照与非实测的现代网格、多个可能计算结果。",
+    "technique": "真实历史/科学母图与原创定性机制图",
+    "sources_additional": [
+      {
+        "url": "https://www.ecmwf.int/en/forecasts/documentation-and-support/changes-ecmwf-model",
+        "label": "ECMWF：数值预报模型的演进"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-124-ibm.jpg",
+        "filename": "asset-124-ibm.jpg",
+        "creator": "U.S. Weather Bureau / Historic NWS Collection (wea01830)",
+        "author": "U.S. Weather Bureau / Historic NWS Collection (wea01830)",
+        "license": "Public domain (US Government)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:IBM_7090_console_used_by_a_meteorologist,_1965.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_7090_console_used_by_a_meteorologist,_1965.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/IBM_7090_console_used_by_a_meteorologist%2C_1965.jpg",
+        "width": 1504,
+        "height": 1180,
+        "sha256": "46fdde103e12952d664cfd0f2af6c1eebab70a7bca28acf48a903e30804ad105",
+        "transformations": "保持比例缩小置于独立主板；无裁切、无人工放大或科学数据修改。"
+      }
+    ],
+    "mobile_path": "weather1-124-390.png",
+    "mobile_sha256": "77bd6130c56a8344903dead92a3d65e628b84fc58f71f2017cd2b24277a67c6c",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "863a9dd711b726a9cfd08150d43a4ff0030f6f338c630b7dfc096645fe7f63ed",
+      "mobile_sha256": "77bd6130c56a8344903dead92a3d65e628b84fc58f71f2017cd2b24277a67c6c",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

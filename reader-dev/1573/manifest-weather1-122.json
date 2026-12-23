@@ -1,0 +1,64 @@
+[
+  {
+    "key": "气象_1/122",
+    "volume": "气象_1",
+    "id": 122,
+    "index": 1566,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么要进行“全球大气试验”？",
+    "author": "史国宁",
+    "page": 232,
+    "end": 236,
+    "pdf_page": 247,
+    "pdf_end": 251,
+    "path": "weather1-122.png",
+    "sha256": "3b5b2e28a7e36d7dc912b5ce7d9d9f5fcbaba28d25a0c2bc86e07e59657e320b",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://spinoff.nasa.gov/back_issues_archives/1979.pdf#page=34",
+    "source_label": "NASA：全球大气研究试验历史资料",
+    "caption": "1978—1979年全球大气试验的多类观测互补概念；GOES真实2011图仅作为现代地球观测示例，非1979观测图或实际站点地图。",
+    "alt": "全球大气试验：一同观察地球；1978—1979年全球大气试验的多类观测互补概念；GOES真实2011图仅作为现代地球观测示例，非1979观测图或实际站点地图。",
+    "technique": "真实历史/科学母图与原创定性机制图",
+    "sources_additional": [
+      {
+        "url": "https://data.ucar.edu/dataset/goddards-iiib-analyses-for-fgge-sop-1-and-2-1979",
+        "label": "UCAR：1979年历史观测分析档案"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-121-goes.jpg",
+        "filename": "asset-121-goes.jpg",
+        "creator": "NASA/NOAA GOES Project · NASA GSFC",
+        "author": "NASA/NOAA GOES Project · NASA GSFC",
+        "license": "CC BY 2.0；美国政府公有领域",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:GOES-13_Gets_a_%22Full-Disk%22_Look_at_Weather_in_the_Americas_(6281170316).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GOES-13_Gets_a_%22Full-Disk%22_Look_at_Weather_in_the_Americas_(6281170316).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/GOES-13_Gets_a_%22Full-Disk%22_Look_at_Weather_in_the_Americas_%286281170316%29.jpg",
+        "width": 3072,
+        "height": 3072,
+        "sha256": "07bb53789aa38d0cc50127eed01d232a6155811857ecb9cb8f271d4b0e5621cc",
+        "transformations": "保持比例缩小置于独立主板；无裁切、无人工放大或科学数据修改。"
+      }
+    ],
+    "mobile_path": "weather1-122-390.png",
+    "mobile_sha256": "3befa882d40bbf98a50c678448869499977d2267fbe3007775684483735ca072",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3b5b2e28a7e36d7dc912b5ce7d9d9f5fcbaba28d25a0c2bc86e07e59657e320b",
+      "mobile_sha256": "3befa882d40bbf98a50c678448869499977d2267fbe3007775684483735ca072",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

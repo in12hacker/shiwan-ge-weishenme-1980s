@@ -43,8 +43,9 @@ def credit(row):
         author=a.get('author') or a.get('creator')
         lic=a.get('license')
         url=a.get('url') or a.get('source_url')
-        assert author and lic and url,'missing attribution'
-        parts.append(link(url,f'{author}，{lic}'))
+        license_url=a.get('license_url'); transformations=a.get('transformations')
+        assert author and lic and url and license_url and transformations,'missing attribution'
+        parts.append(link(url,author)+'，'+link(license_url,lic)+'；'+esc(transformations))
     return '图源：'+'；'.join(parts)+'。'
 def srcs(row):
     out=[]
@@ -54,9 +55,9 @@ def srcs(row):
         else:url=a;label='科学参考'
         out.append(link(url,label))
     return ' '.join(out)
-def apply(repo,rows,review,manifest_root):
+def apply(repo,rows,review,manifest_root,base=None):
     delta={}
-    def get(p): return delta.get(p,(repo/p).read_bytes() if (repo/p).is_file() else None)
+    def get(p): return delta[p] if p in delta else base(p) if base else (repo/p).read_bytes() if (repo/p).is_file() else None
     def put(p,b):
         if get(p)!=b:delta[p]=b
     kp=Path('电子版/assets/kids-answer.js');kids=get(kp).decode()

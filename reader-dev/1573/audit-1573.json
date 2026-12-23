@@ -1,0 +1,112 @@
+{
+  "recovery_stage": "1573",
+  "science_main_original": 10,
+  "science_main_restored": 1,
+  "science_supplement": 0,
+  "unique_true_mothers": 3,
+  "original_order": [
+    120,
+    121,
+    122,
+    123,
+    143,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+  ],
+  "guide_sha256": "2385683a44f0f1be79a021b8c447bc65f7f333512b8ec1016a45c9e0412ad44f",
+  "entries": [
+    {
+      "id": 120,
+      "manifest": "manifest-weather1-120.json",
+      "manifest_sha256": "efbd2d55546914049b4a6146b845b3eba49207e9e0c9f8050bef86083ee8bd86",
+      "image_sha256": "b142a6c4863e821e290814eb7d9aa9ca6b70f5a178b39c4b09bb6af373371045",
+      "mobile_sha256": "e04e4d408db54eaf43336b2e089853958d797296bd783c18805edf2f4c9cc1a8",
+      "original_order_count": true
+    },
+    {
+      "id": 121,
+      "manifest": "manifest-weather1-121.json",
+      "manifest_sha256": "725f2cfa261333fa1cc92c4dfd675e80be33e384a040490153191c81440de1c4",
+      "image_sha256": "89269137d9e0ed762c902174a1cdc5f1df4cfb814775b6b5f271d4c1878c3b8f",
+      "mobile_sha256": "f5715b1fbeda11b7f9e8d6d25334aad7a6a50dc535c233aa1894a19b069f752b",
+      "original_order_count": true
+    },
+    {
+      "id": 122,
+      "manifest": "manifest-weather1-122.json",
+      "manifest_sha256": "90cf8981a259fd4f11e5b482d6ae3d6f555a48b69d196b6f415f450d9dfc56f3",
+      "image_sha256": "3b5b2e28a7e36d7dc912b5ce7d9d9f5fcbaba28d25a0c2bc86e07e59657e320b",
+      "mobile_sha256": "3befa882d40bbf98a50c678448869499977d2267fbe3007775684483735ca072",
+      "original_order_count": true
+    },
+    {
+      "id": 123,
+      "manifest": "manifest-weather1-123.json",
+      "manifest_sha256": "35d8cf4b14149f461ce85ca38defaf142da8805f99b954f46122752374683229",
+      "image_sha256": "dc1b44d4d5ad54e7c87d634f64a181fbb71e37e054cefed2dcc464cd173073ae",
+      "mobile_sha256": "6700961f4b50a50b1e5ed3e3cf928918437af6a909976639bac81bc881575e6d",
+      "original_order_count": true
+    },
+    {
+      "id": 124,
+      "manifest": "manifest-weather1-124.json",
+      "manifest_sha256": "16012f3b57c6e9efa75947d8bca5dead98c45dbd08b105c7736af4e41c913a0f",
+      "image_sha256": "863a9dd711b726a9cfd08150d43a4ff0030f6f338c630b7dfc096645fe7f63ed",
+      "mobile_sha256": "77bd6130c56a8344903dead92a3d65e628b84fc58f71f2017cd2b24277a67c6c",
+      "original_order_count": true
+    },
+    {
+      "id": 125,
+      "manifest": "manifest-weather1-125.json",
+      "manifest_sha256": "e077ca81e54e50c362a5facc5c4bba4b2bdc2df61030fb3e8a3a3aa3557c6b3e",
+      "image_sha256": "04ac94a94d4c913b98606f6d4464f4e40aa8dc8179894ac82d6e95f14758dfaf",
+      "mobile_sha256": "5f1a675c972e7349447953347ed2c9d8ce8411c847575984925145e204a76d25",
+      "original_order_count": true
+    },
+    {
+      "id": 126,
+      "manifest": "manifest-weather1-126.json",
+      "manifest_sha256": "9d3eb0fdaf3569fc0237deedf2112401bff135b064a819f3e44c4a6d68f66b0f",
+      "image_sha256": "d4a261c254a16e22bae068a093881f5ed0fa686f0ffd400f8b19c73b544988df",
+      "mobile_sha256": "0a068f8a9d944f21ae316acc2405d87b0d7ca509b54b45a9e73bba2711c044f3",
+      "original_order_count": true
+    },
+    {
+      "id": 127,
+      "manifest": "manifest-weather1-127.json",
+      "manifest_sha256": "e330a7024455333f76652f3ec86e5a964470ceb65891449e8bf9907913d5224f",
+      "image_sha256": "8ba47115b8c35476e3bb0a6378b6e791f6379c93061c0a9ce4e9d88c15f97999",
+      "mobile_sha256": "49c15c1a3085a37a500cef6c94627ab75ea664a3e07f6bc959c3af0b406dcd92",
+      "original_order_count": true
+    },
+    {
+      "id": 128,
+      "manifest": "manifest-weather1-128.json",
+      "manifest_sha256": "62dd27f7c3702a2abf6d0e7981d2a886045939558bcaabbc1b76edcc68ce5117",
+      "image_sha256": "ba0756849bafff0892ca50119ff70500075299e3529fc66c1170c14807fa7ca5",
+      "mobile_sha256": "309f522615db313e4866e1330882ad31d6ca0064fd45bc2f2db3a03d61e828d3",
+      "original_order_count": true
+    },
+    {
+      "id": 129,
+      "manifest": "manifest-weather1-129.json",
+      "manifest_sha256": "9aed0a0e7644daa9b8ec8cf7ac4397d687b4db0852701b05cb4d5fbfe3422417",
+      "image_sha256": "75fa65d97790a7a461a66fe0f0a5a08bf5f7de8896093d7d06594ea5e8917537",
+      "mobile_sha256": "66d069432b179eb89dd4a865ced4d1ed53194fde44efd2ead093ab77c1520aec",
+      "original_order_count": true
+    },
+    {
+      "id": 143,
+      "manifest": "manifest-weather1-143.json",
+      "manifest_sha256": "a08f52d2b593ca739346b4d588ca61000eee5a85bae4a8eb9a112627ece18c3f",
+      "image_sha256": "c2b1347ed2972f84efaa680578cf0679b516b01c29dabe9474b95a47241d7ec0",
+      "mobile_sha256": "e851d91f33436225bfac294523b6ab450c5e4b0bcc61d1600ba6f897654a8d8d",
+      "original_order_count": false
+    }
+  ],
+  "result": "newly produced and independent four-gate visual review passed; original lost prior stage hashes not claimed"
+}

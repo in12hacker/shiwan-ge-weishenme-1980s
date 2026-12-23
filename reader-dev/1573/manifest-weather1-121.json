@@ -1,0 +1,64 @@
+[
+  {
+    "key": "气象_1/121",
+    "volume": "气象_1",
+    "id": 121,
+    "index": 1565,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么要放气象卫星？",
+    "author": "王鹏飞",
+    "page": 229,
+    "end": 232,
+    "pdf_page": 244,
+    "pdf_end": 247,
+    "path": "weather1-121.png",
+    "sha256": "89269137d9e0ed762c902174a1cdc5f1df4cfb814775b6b5f271d4c1878c3b8f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/noaa-satellite-orbits",
+    "source_label": "NOAA：气象卫星观测类型",
+    "caption": "真实GOES-13全地球盘遥感与两类覆盖概念；不可将颜色单独解释为气温。",
+    "alt": "为什么气象卫星能看得更广？；真实GOES-13全地球盘遥感与两类覆盖概念；不可将颜色单独解释为气温。",
+    "technique": "真实历史/科学母图与原创定性机制图",
+    "sources_additional": [
+      {
+        "url": "https://www.noaa.gov/heritage/resource-collections/polar-orbiting-and-geostationary-satellites-revolutionizing-earth-observations",
+        "label": "NOAA：两类卫星观测互补"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-121-goes.jpg",
+        "filename": "asset-121-goes.jpg",
+        "creator": "NASA/NOAA GOES Project · NASA GSFC",
+        "author": "NASA/NOAA GOES Project · NASA GSFC",
+        "license": "CC BY 2.0；美国政府公有领域",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:GOES-13_Gets_a_%22Full-Disk%22_Look_at_Weather_in_the_Americas_(6281170316).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GOES-13_Gets_a_%22Full-Disk%22_Look_at_Weather_in_the_Americas_(6281170316).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/GOES-13_Gets_a_%22Full-Disk%22_Look_at_Weather_in_the_Americas_%286281170316%29.jpg",
+        "width": 3072,
+        "height": 3072,
+        "sha256": "07bb53789aa38d0cc50127eed01d232a6155811857ecb9cb8f271d4b0e5621cc",
+        "transformations": "保持比例缩小置于独立主板；无裁切、无人工放大或科学数据修改。"
+      }
+    ],
+    "mobile_path": "weather1-121-390.png",
+    "mobile_sha256": "f5715b1fbeda11b7f9e8d6d25334aad7a6a50dc535c233aa1894a19b069f752b",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "89269137d9e0ed762c902174a1cdc5f1df4cfb814775b6b5f271d4c1878c3b8f",
+      "mobile_sha256": "f5715b1fbeda11b7f9e8d6d25334aad7a6a50dc535c233aa1894a19b069f752b",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

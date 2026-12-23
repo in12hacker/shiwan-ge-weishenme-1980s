@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/125",
+    "volume": "气象_1",
+    "id": 125,
+    "index": 1569,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么气象预报中要广播天气形势？",
+    "author": "戴期",
+    "page": 242,
+    "end": 244,
+    "pdf_page": 257,
+    "pdf_end": 259,
+    "path": "weather1-125.png",
+    "sha256": "04ac94a94d4c913b98606f6d4464f4e40aa8dc8179894ac82d6e95f14758dfaf",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://public.wmo.int/themes/weather",
+    "source_label": "世界气象组织：天气",
+    "caption": "同一自然天气形势下两地点不同的雨晴，云团可能移动、生成或消散；非真实地点或天气行动指南。",
+    "alt": "大范围天气形势为何重要？；同一自然天气形势下两地点不同的雨晴，云团可能移动、生成或消散；非真实地点或天气行动指南。",
+    "technique": "原创中文科学机制示意图；非实拍或真实测量",
+    "sources_additional": [
+      {
+        "url": "https://weather.metoffice.gov.uk/maps-and-charts/surface-pressure",
+        "label": "英国气象局：大范围天气图"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-125-390.png",
+    "mobile_sha256": "5f1a675c972e7349447953347ed2c9d8ce8411c847575984925145e204a76d25",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘独立重建；SHA为现存新图，不冒称失去的旧稿",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "04ac94a94d4c913b98606f6d4464f4e40aa8dc8179894ac82d6e95f14758dfaf",
+      "mobile_sha256": "5f1a675c972e7349447953347ed2c9d8ce8411c847575984925145e204a76d25",
+      "recovery_newly_reviewed": true
+    }
+  }
+]
