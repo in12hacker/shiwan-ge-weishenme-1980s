@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/093",
+      "sha256": "3d31c140dbd1e9bda87106a5841af84045c258ce4afb1b0b7516f398c713b746",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自由钟真照片含历史修补扩大裂缝，右完整/裂纹振动概念曲线非实测，局部裂纹改变响应不等于整体停止。"
+    },
+    {
+      "key": "物理_1/094",
+      "sha256": "789f3909bfb71e60771828048a24de57376f3dc3054a6ab827be7dfca1109903",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实剧场静照，两幅相同厅堂和相同声源处不同接收点，直达及镜像反射射线几何准确，不作席位排名。"
+    },
+    {
+      "key": "物理_1/095",
+      "sha256": "54c38d650eae3dc719527a46cd1eb15e3b8e66b04d7fbdc6d7c51b071c462340",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同型玻璃杯不同水量，水参与有效质量、通常较多水时壁振动频率较低，等时间示意非实测，不示敲击操作。"
+    },
+    {
+      "key": "物理_1/096",
+      "sha256": "4f07f92e08243c638c84f9aa7cfd6faa5a8031210690baca3ff4a9d3f7e7f780",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一瓶口两时刻液流出与空气补入，口开放、气泡关联入流，非倒水方法、无参数。"
+    },
+    {
+      "key": "物理_1/097",
+      "sha256": "d7a570662f005e51b093a02b35cb1a730ac073ae9175e39f62bb18b28f93b3e5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实Met窄藏品照片按原比例缩小仅辅助，主板理想双开管声压两端节点、基振及下一模态空间分布正确。"
+    },
+    {
+      "key": "物理_1/098",
+      "sha256": "08c1e1992097769c80e2b965f5f6d0708f273f8375231bc0efbd48d45839ad6f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真二胡音乐演出，弦—琴码—振膜—空气传声关系结构图，标签端点净空，非演奏方法或实测频率。"
+    },
+    {
+      "key": "物理_1/099",
+      "sha256": "d6a2e78431a8768ef0d40480deda2dd437223dd6003dc7ea3c9cf6a431f8e09a",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实溪流景物，水中空气泡两状态体积振动能向外传声，非气泡照片或声学实测，其他落水飞溅也可影响。"
+    },
+    {
+      "key": "物理_1/100",
+      "sha256": "505641c7bcfabf2141049f152ef4f2e48bdff2a5b766af287ea9c792c3d46640",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "相同混合声输入，两不同空腔增强原有声成分相对响应的定性例，没有制造新频率、检测保温瓶或贴耳动作。"
+    },
+    {
+      "key": "物理_1/101",
+      "sha256": "450ddcd650482205ec3ce08edbf9498bb5dcfac714760e34262b605750717f49",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实电子琴外观，概念电信号—膜片机械振动—空气声波，复杂曲线只示意，无线路和设置。"
+    },
+    {
+      "key": "物理_1/102",
+      "sha256": "3570cc65b2e0f0ad4d739adf7554a7305d4bc853de515dadc711f70dfb4347c8",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "35匿名颗粒概念守恒，部分结团与残余分散颗粒，非工业装置或处理、参数、净化保证。"
+    }
+  ]
+}

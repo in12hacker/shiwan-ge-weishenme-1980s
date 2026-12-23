@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/093",
+    "volume": "物理_1",
+    "id": 93,
+    "index": 1674,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么钟破了就不响亮？",
+    "author": "谭抒真",
+    "page": 178,
+    "end": 179,
+    "pdf_page": 192,
+    "pdf_end": 193,
+    "path": "physics1-093.png",
+    "sha256": "3d31c140dbd1e9bda87106a5841af84045c258ce4afb1b0b7516f398c713b746",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://home.nps.gov/inde/learn/historyculture/stories-libertybell.htm",
+    "source_label": "NPS：自由钟历史与实际裂缝",
+    "caption": "真实自由钟历史外观，可见宽缝与历史修补有关，不是初始裂纹或声音实测。右部匿名完整、裂纹振动响应仅概念，不是测量、敲打或修补方法。",
+    "alt": "有裂纹的钟为什么声音可能发生变化？；真实自由钟历史外观，可见宽缝与历史修补有关，不是初始裂纹或声音实测。右部匿名完整、裂纹振动响应仅概念，不是测量、敲打或修补方法。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+        "label": "OpenStax：一般振动"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-093-bell.jpg",
+        "filename": "asset-093-bell.jpg",
+        "creator": "Artico2",
+        "author": "Artico2",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Liberty.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Liberty.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Liberty.JPG",
+        "transformations": "原比例缩小，保留完整真实宽缝外观",
+        "width": 1944,
+        "height": 2592,
+        "sha256": "004c00255bf1294e29144b8603b9125a258731914da9a45a1cd553c95d28596f"
+      }
+    ],
+    "mobile_path": "physics1-093-390.png",
+    "mobile_sha256": "b938132f5297fa7d06528e2c5f2875ff592410f2f1ba62ced898e0167c7c5456",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3d31c140dbd1e9bda87106a5841af84045c258ce4afb1b0b7516f398c713b746",
+      "mobile_sha256": "b938132f5297fa7d06528e2c5f2875ff592410f2f1ba62ced898e0167c7c5456"
+    }
+  }
+]

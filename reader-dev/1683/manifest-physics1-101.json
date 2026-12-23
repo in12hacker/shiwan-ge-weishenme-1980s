@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_1/101",
+    "volume": "物理_1",
+    "id": 101,
+    "index": 1682,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么电子琴能发出美妙动听的声音？",
+    "author": "张镜澄",
+    "page": 191,
+    "end": 192,
+    "pdf_page": 205,
+    "pdf_end": 206,
+    "path": "physics1-101.png",
+    "sha256": "450ddcd650482205ec3ce08edbf9498bb5dcfac714760e34262b605750717f49",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/8039",
+    "source_label": "Grinnell College：数字合成乐器馆藏",
+    "caption": "真实电子琴民用静态照片，右侧为电信号、扬声器机械振动、空气声波的一般顺序。非真实电路、拆装、设置或声音参数。",
+    "alt": "电子乐器怎样让声音被人听到？；真实电子琴民用静态照片，右侧为电信号、扬声器机械振动、空气声波的一般顺序。非真实电路、拆装、设置或声音参数。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/Audio/synth.html",
+        "label": "GSU：普通声音合成"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-101-keyboard.jpg",
+        "filename": "asset-101-keyboard.jpg",
+        "creator": "Pravito",
+        "author": "Pravito",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Yamaha_PSR-E333.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yamaha_PSR-E333.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Yamaha_PSR-E333.jpg",
+        "transformations": "原比例缩小，真实民用乐器静态外观",
+        "width": 4080,
+        "height": 2340,
+        "sha256": "522eb5337b5abbe581b1ee2c90afc790c497532032738395296b3cb9d980cd06"
+      }
+    ],
+    "mobile_path": "physics1-101-390.png",
+    "mobile_sha256": "5127c0847cf0c0e427486d9c3e84caaff331d0c1cbe2f0a031ab77f288d9f8e9",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "450ddcd650482205ec3ce08edbf9498bb5dcfac714760e34262b605750717f49",
+      "mobile_sha256": "5127c0847cf0c0e427486d9c3e84caaff331d0c1cbe2f0a031ab77f288d9f8e9"
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/095",
+    "volume": "物理_1",
+    "id": 95,
+    "index": 1676,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "你能用水杯奏出曲子来吗？",
+    "author": "湜介",
+    "page": 182,
+    "end": 184,
+    "pdf_page": 196,
+    "pdf_end": 198,
+    "path": "physics1-095.png",
+    "sha256": "54c38d650eae3dc719527a46cd1eb15e3b8e66b04d7fbdc6d7c51b071c462340",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://researchportalplus.anu.edu.au/en/publications/vibrational-modes-of-partly-filled-wine-glasses/",
+    "source_label": "ANU：部分盛水玻璃杯振动模式原研",
+    "caption": "同类静态玻璃杯中不同水量与普通杯壁振动（虚线夸大形变）、等时间轴频率概念，非声音实测、敲杯动作或玻璃实验。",
+    "alt": "同样玻璃杯里水量不同，杯壁振动为什么可能不同？；同类静态玻璃杯中不同水量与普通杯壁振动（虚线夸大形变）、等时间轴频率概念，非声音实测、敲杯动作或玻璃实验。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-095-390.png",
+    "mobile_sha256": "72466756a303abae2b6b0517c2310eb1246e65fee80bb2d1f63ea3e85c97ba59",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "54c38d650eae3dc719527a46cd1eb15e3b8e66b04d7fbdc6d7c51b071c462340",
+      "mobile_sha256": "72466756a303abae2b6b0517c2310eb1246e65fee80bb2d1f63ea3e85c97ba59"
+    }
+  }
+]

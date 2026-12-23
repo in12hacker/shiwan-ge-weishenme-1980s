@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/098",
+    "volume": "物理_1",
+    "id": 98,
+    "index": 1679,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么胡琴能奏出复杂乐音？",
+    "author": "吴麟初",
+    "page": 186,
+    "end": 187,
+    "pdf_page": 200,
+    "pdf_end": 201,
+    "path": "physics1-098.png",
+    "sha256": "08c1e1992097769c80e2b965f5f6d0708f273f8375231bc0efbd48d45839ad6f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.math.ucdavis.edu/~saito/data/auditory/gough_musical-acoustics.pdf#page=38",
+    "source_label": "UC Davis：一般乐器声学资料",
+    "caption": "真实二胡演出照片仅显示乐器外观，右边为弦与琴码实际相连、琴码接振膜、膜响应与空气声音的概念，不展示演奏、调弦、尺寸或技术。",
+    "alt": "胡琴为什么可以奏出丰富的声音？；真实二胡演出照片仅显示乐器外观，右边为弦与琴码实际相连、琴码接振膜、膜响应与空气声音的概念，不展示演奏、调弦、尺寸或技术。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-098-erhu.jpg",
+        "filename": "asset-098-erhu.jpg",
+        "creator": "Joe Mabel",
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Seattle_Folklife_erhu_02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_Folklife_erhu_02.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Seattle_Folklife_erhu_02.jpg",
+        "transformations": "原比例缩小，普通公共音乐演出真实乐器外观",
+        "width": 1944,
+        "height": 2592,
+        "sha256": "9a621589e989b95ca83f135531ee51ed44a44356b9bf4edf32f8c8ce2ab81f20"
+      }
+    ],
+    "mobile_path": "physics1-098-390.png",
+    "mobile_sha256": "e84bc01845ea699dbce0dc747dfcad4c5174aab33cc557573df9459bd4ac7479",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "08c1e1992097769c80e2b965f5f6d0708f273f8375231bc0efbd48d45839ad6f",
+      "mobile_sha256": "e84bc01845ea699dbce0dc747dfcad4c5174aab33cc557573df9459bd4ac7479"
+    }
+  }
+]

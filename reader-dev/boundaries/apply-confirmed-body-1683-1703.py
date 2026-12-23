@@ -5,11 +5,7 @@ Chinese/ruby/pinyin tokens reused; only independently verified missing character
 import argparse,hashlib,html,re,json,copy,collections
 from pathlib import Path
 V='物理_1';PID='《十万个为什么》'+V;PDF_SHA='80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4'
-SP={
- 1683:{94:[('replace','中间靠的面前座位','中间靠前面的座位',{})],97:[('replace','钢琴或胡琴等乐器','口琴、钢琴或胡琴等乐器',{'口':'kǒu','琴':'qín'}),('split','一根竹管做的笛子')],100:[('replace','声源。原来，','声源呀！原来，',{'呀':'ya'}),('split','原来，这是声学上的一种“共鸣”现象。'),('replace','五分之四••的声音','五分之四……的声音',{}),('replace','24厘米•••的声音','24厘米……的声音',{}),('replace','（徐克明）','',{})],101:[('replace','音调不同声音来','音调不同的声音来',{'的':'de'}),('split','电子琴由于采用了晶体管和集成电路技术')],102:[('replace','黑烟，染了城市','黑烟，污染了城市',{'污':'wū'}),('split','怎样把这黑烟从烟囱里除掉呢？'),('split','超声波为什么能有这样高的除尘本领呢？'),('replace','（路明）','',{})]},
- 1693:{108:[('split','有经验的铁路工作人员'),('replace','问题关键在于','问题的关键在于',{'的':'de'}),('split','问题的关键在于'),('replace','3--2—1','3—2—1',{})]},
- 1703:{118:[('split','相对论为什么有“狭义”和“广义”之分呢？')]}
-}
+SP={1683:{94:[('replace','中间靠的面前座位','中间靠前面的座位',{})],97:[('replace','钢琴或胡琴等乐器','口琴、钢琴或胡琴等乐器',{'口':'kǒu','琴':'qín'}),('split','一根竹管做的笛子')],100:[('replace','声源。原来，','声源呀！原来，',{'呀':'ya'}),('split','原来，这是声学上的一种“共鸣”现象。'),('replace','五分之四••的声音','五分之四……的声音',{}),('replace','24厘米•••的声音','24厘米……的声音',{}),('replace','（徐克明）','',{})],101:[('replace','音调不同声音来','音调不同的声音来',{'的':'de'}),('split','电子琴由于采用了晶体管和集成电路技术')],102:[('replace','黑烟，染了城市','黑烟，污染了城市',{'污':'wū'}),('split','怎样把这黑烟从烟囱里除掉呢？'),('split','超声波为什么能有这样高的除尘本领呢？'),('replace','（路明）','',{})]}}
 HAN=re.compile(r'[\u3400-\u9fff]');P=re.compile(r'<p(?:\s[^>]*?)?>.*?</p>',re.S);TS=re.compile(r'<ruby>.*?</ruby>(?:<wbr\s*/?>)?|&[^;]+;|[^<]|<[^>]+>',re.S);ORN=re.compile(r'<p([^>]*)>(.*?)</p>',re.S)
 def plain(x):return html.unescape(re.sub(r'<[^>]+>','',re.sub(r'<rt>.*?</rt>','',x,flags=re.S)))
 def rts(x):return [html.unescape(y) for y in re.findall(r'<rt>(.*?)</rt>',x,re.S)]

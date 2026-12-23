@@ -1,0 +1,26 @@
+[
+  {
+    "path": "asset-093-bell.jpg",
+    "sha256": "004c00255bf1294e29144b8603b9125a258731914da9a45a1cd553c95d28596f"
+  },
+  {
+    "path": "asset-094-theater.jpg",
+    "sha256": "5ba76d0a33e5364eac9d521da4d01390e7f57d769c0a0a412382dadda0cb13d7"
+  },
+  {
+    "path": "asset-097-flute.jpg",
+    "sha256": "146d9d843e38ea057379c2bec480a12be3095c1c037df0252f620bd22bd3cde5"
+  },
+  {
+    "path": "asset-098-erhu.jpg",
+    "sha256": "9a621589e989b95ca83f135531ee51ed44a44356b9bf4edf32f8c8ce2ab81f20"
+  },
+  {
+    "path": "asset-099-stream.jpg",
+    "sha256": "cf94807d9396661925fe2bc2831eea0b92e1d9753f8e924b66d417b1e7ef9b18"
+  },
+  {
+    "path": "asset-101-keyboard.jpg",
+    "sha256": "522eb5337b5abbe581b1ee2c90afc790c497532032738395296b3cb9d980cd06"
+  }
+]

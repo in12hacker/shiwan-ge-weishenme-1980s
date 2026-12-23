@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_1/102",
+    "volume": "物理_1",
+    "id": 102,
+    "index": 1683,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么超声波能除尘？",
+    "author": "路明",
+    "page": 192,
+    "end": 194,
+    "pdf_page": 206,
+    "pdf_end": 208,
+    "path": "physics1-102.png",
+    "sha256": "3570cc65b2e0f0ad4d739adf7554a7305d4bc853de515dadc711f70dfb4347c8",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.sciencedirect.com/science/article/pii/S0921883123002108",
+    "source_label": "Advanced Powder Technology 2023：声致颗粒聚集原研",
+    "caption": "同为35个概念符号的分散颗粒与可能部分聚集状态，非数据、粒径、真实声场，未显示工业装置、粉尘处理、参数、暴露或操作。",
+    "alt": "为什么声波有时能影响微小悬浮颗粒？；同为35个概念符号的分散颗粒与可能部分聚集状态，非数据、粒径、真实声场，未显示工业装置、粉尘处理、参数、暴露或操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38262174/",
+        "label": "Ultrasonics Sonochemistry 2024：声学颗粒研究"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-102-390.png",
+    "mobile_sha256": "34228e760f9425d5f0296c22bb4ae2a6d969fcd9740d2ce3bad028e0c02a7216",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3570cc65b2e0f0ad4d739adf7554a7305d4bc853de515dadc711f70dfb4347c8",
+      "mobile_sha256": "34228e760f9425d5f0296c22bb4ae2a6d969fcd9740d2ce3bad028e0c02a7216"
+    }
+  }
+]

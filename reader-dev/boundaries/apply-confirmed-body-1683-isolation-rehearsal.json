@@ -1,0 +1,35 @@
+{
+  "dry": 8,
+  "apply": 8,
+  "repeat": 0,
+  "paperByteEqual": true,
+  "actualGuards": {
+    "batch": 1683,
+    "count": 8,
+    "changes": [
+      "电子版/data/vols/物理_1.js",
+      "电子版/export/books/物理_1.html",
+      "电子版/data/search.js",
+      "电子版/export/物理_1/094.html",
+      "电子版/export/物理_1/097.html",
+      "电子版/export/物理_1/100.html",
+      "电子版/export/物理_1/101.html",
+      "电子版/export/物理_1/102.html"
+    ],
+    "newPaperSHA": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "repeatInMemory": 0,
+    "actualInput": "/workspace/scratch/77adc51b8d62/recovery-book-20261224",
+    "dry": true
+  },
+  "scriptSHA256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956",
+  "outputSHA256": {
+    "电子版/data/vols/物理_1.js": "7abfe059f0ab049a2acb55d4ae8b4d7c743eb4b9f8c43c4de8a09a91dc440e2a",
+    "电子版/export/books/物理_1.html": "9908939b2c5f777f22008832836a805943f837cc935598244e1218a022b1debd",
+    "电子版/data/search.js": "414ea1b6409d7ef6a1ad1cc102e201d81ffb87be1601b13cb47881198c152541",
+    "电子版/export/物理_1/094.html": "17aea23f3193fcdfff5323b4c0f30048bb105c486a5613eb66c8261c2eaaa23e",
+    "电子版/export/物理_1/097.html": "3ae1037db816857d8fd08252675c70c0b50a65ef052829c03afc2dbb7eecf257",
+    "电子版/export/物理_1/100.html": "072729279d8fe2d0b2b7f1be52be7d646c2c5dbe06fdece8c6519647f230dc7c",
+    "电子版/export/物理_1/101.html": "79ecaefb32a45b0952a7ece9d19f37cd512b133d08d34ff555bc2e37e04afde2",
+    "电子版/export/物理_1/102.html": "5fa412897e4863ada9e7a9f8e6cdceb9a586e597cd7616f6f9096457777cf8f0"
+  }
+}

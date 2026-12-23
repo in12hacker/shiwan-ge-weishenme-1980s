@@ -1,0 +1,207 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 94,
+    "printedPage": 181,
+    "pdfLeaf1": 195,
+    "path": "physics1-094-paper-p181-theatre-reflection-historical.png",
+    "box": [
+      0.15,
+      0.138,
+      0.893,
+      0.335
+    ],
+    "pixelWidth": 1579,
+    "pixelHeight": 605,
+    "sha256": "6f3f8414b6101d3a91af180c3302215b054b51a50e56bf1a5ff38aa03dc64456",
+    "caption": "原书两幅剧场反射声示意，不代表所有剧场同楼层座位音质相同。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [
+      "p181_0.jpg"
+    ],
+    "oldCurrentId": 94,
+    "countModern": false,
+    "mobile_path": "physics1-094-paper-p181-theatre-reflection-historical-390.png",
+    "mobile_sha256": "eec31899b5e36a45fe70ee8b1c1dace9ba67a0eaea914057147cc58e2a990133",
+    "old_sha256": "3c73a624db78adbf5800c8e66f4b06385d756ca1fe08d8e77684448b2cbf808d"
+  },
+  {
+    "volume": "物理_1",
+    "id": 95,
+    "printedPage": 182,
+    "pdfLeaf1": 196,
+    "path": "physics1-095-paper-p182-chime-bells-historical.png",
+    "box": [
+      0.12,
+      0.658,
+      0.796,
+      0.887
+    ],
+    "pixelWidth": 1437,
+    "pixelHeight": 703,
+    "sha256": "35074755d3b27978df292df24e0705b738877e5c9f6f9233954cbbff06b54f00",
+    "caption": "原书编钟单钟与整组静态插画，非音高测量或敲击实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [
+      "p182_0.jpg"
+    ],
+    "oldCurrentId": 95,
+    "countModern": false,
+    "mobile_path": "physics1-095-paper-p182-chime-bells-historical-390.png",
+    "mobile_sha256": "fd2a63344832bc94fc20e9d971d61cead75dc2bd534638efc386ae17a3d29cb8",
+    "old_sha256": "57dfdbd958b6b914cee609d536995c096d3dcb8e1ec1f9a11dd9023dd1765f0d"
+  },
+  {
+    "volume": "物理_1",
+    "id": 97,
+    "printedPage": 185,
+    "pdfLeaf1": 199,
+    "path": "physics1-097-paper-p185-flute-air-column-historical.png",
+    "box": [
+      0.154,
+      0.684,
+      0.904,
+      0.889
+    ],
+    "pixelWidth": 1594,
+    "pixelHeight": 630,
+    "sha256": "1c995ea266b0455cf3a8d6ab671af52a47d269257a6fa37c11442e445f168e3b",
+    "caption": "原书笛子演奏及管内空气振动示意；线条是历史简图，不是实测波形。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics1-097-paper-p185-flute-air-column-historical-390.png",
+    "mobile_sha256": "1358b0858b1261218a5802ba68953f47128a4bbcfa553c706b24252bb1710b0a"
+  },
+  {
+    "volume": "物理_1",
+    "id": 98,
+    "printedPage": 187,
+    "pdfLeaf1": 201,
+    "path": "physics1-098-paper-p187-erhu-string-historical.png",
+    "box": [
+      0.635,
+      0.15,
+      0.887,
+      0.504
+    ],
+    "pixelWidth": 536,
+    "pixelHeight": 1087,
+    "sha256": "893ee1bad41997404987a68c2badf5e05bf287050563759366dad7e0e4bc97eb",
+    "caption": "原书二胡演奏与琴弦振动的历史插图，非实测。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics1-098-paper-p187-erhu-string-historical-390.png",
+    "mobile_sha256": "6a882a6bab30bd8a8aef18529c1e5e9c76a370def75ea7368970723598a1aba8"
+  },
+  {
+    "volume": "物理_1",
+    "id": 99,
+    "printedPage": 188,
+    "pdfLeaf1": 202,
+    "path": "physics1-099-paper-p188-stream-historical.png",
+    "box": [
+      0.47,
+      0.398,
+      0.803,
+      0.891
+    ],
+    "pixelWidth": 708,
+    "pixelHeight": 1513,
+    "sha256": "525da330b2fae744c0ca48efa5a4dccc53b861997c8cbe091d651d46c16880b4",
+    "caption": "原书山溪流动的历史画，非临水行动建议；仅遮裁入邻文，原扫描保留。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics1-099-paper-p188-stream-historical-390.png",
+    "mobile_sha256": "a2e18614df645e1b874497772a8a91274ecb0d3f85704c01dadf95013a5c8675",
+    "mask": [
+      [
+        0,
+        0
+      ],
+      [
+        0.27,
+        0
+      ],
+      [
+        0.27,
+        0.88
+      ],
+      [
+        0,
+        0.88
+      ]
+    ],
+    "mask_fill": "white",
+    "unmasked_crop_sha256": "0b33fb4dfb5e792444a586cb032a319b3958853ee78a78f560957c50ca2c9b20",
+    "mask_reason": "仅遮裁入邻文，四边原扫描及源PDF字节保留；无新增科学画面。"
+  },
+  {
+    "volume": "物理_1",
+    "id": 100,
+    "printedPage": 189,
+    "pdfLeaf1": 203,
+    "path": "physics1-100-paper-p189-thermos-resonance-historical.png",
+    "box": [
+      0.15,
+      0.689,
+      0.357,
+      0.897
+    ],
+    "pixelWidth": 441,
+    "pixelHeight": 639,
+    "sha256": "e60957ce6af88ff01b7d72e97798e6169592588856f2675c2d0d3b4705292194",
+    "caption": "原书容器中空气共鸣的历史剖面示意，非听声检验保温瓶的方法。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics1-100-paper-p189-thermos-resonance-historical-390.png",
+    "mobile_sha256": "bf3698c94362a33aebe866a35666858271a2064dd1eb4021b20257fe34d0d023"
+  },
+  {
+    "volume": "物理_1",
+    "id": 101,
+    "printedPage": 191,
+    "pdfLeaf1": 205,
+    "path": "physics1-101-paper-p191-electronic-organ-historical.png",
+    "box": [
+      0.595,
+      0.449,
+      0.887,
+      0.657
+    ],
+    "pixelWidth": 621,
+    "pixelHeight": 639,
+    "sha256": "6c97ef535b22fbc387bd31e9e5c287948b75bf2ca11a90ec75f588ef581a7b7c",
+    "caption": "原书电子琴历史外形插图，非内部电路。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "source_sha256": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "oldReplace": [
+      "p191_0.jpg"
+    ],
+    "oldCurrentId": 101,
+    "countModern": false,
+    "mobile_path": "physics1-101-paper-p191-electronic-organ-historical-390.png",
+    "mobile_sha256": "e8404783c138ec39f389c678c23117e8ed30757af2d4c91dcda29e7fd49abebb",
+    "old_sha256": "1c5689e74d1090db8005bfb62087d1035e5dbfcbcaa913ed16c3dcda9861f3a5"
+  }
+]

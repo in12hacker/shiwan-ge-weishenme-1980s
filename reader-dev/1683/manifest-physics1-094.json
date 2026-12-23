@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/094",
+    "volume": "物理_1",
+    "id": 94,
+    "index": 1675,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "剧院里哪些座位听得最好？",
+    "author": "路明",
+    "page": 179,
+    "end": 181,
+    "pdf_page": 193,
+    "pdf_end": 195,
+    "path": "physics1-094.png",
+    "sha256": "789f3909bfb71e60771828048a24de57376f3dc3054a6ab827be7dfca1109903",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.jstage.jst.go.jp/article/jsmpc/15/1/15_39/_article/-char/en",
+    "source_label": "J-STAGE 2009：剧院直达声与反射声研究",
+    "caption": "真实悉尼音乐厅静态摄影，右为同一厅堂内声源到两个不同接收点的直达声及反射声路比较；非实际测量、声场优化或座位排名。",
+    "alt": "为什么同一剧院的不同位置听感会不同？；真实悉尼音乐厅静态摄影，右为同一厅堂内声源到两个不同接收点的直达声及反射声路比较；非实际测量、声场优化或座位排名。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-094-theater.jpg",
+        "filename": "asset-094-theater.jpg",
+        "creator": "MorePix",
+        "author": "MorePix",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Concert_Hall_Interior.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Concert_Hall_Interior.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Concert_Hall_Interior.JPG",
+        "transformations": "原比例缩小，室内真实景物，非声场测试",
+        "width": 1600,
+        "height": 1067,
+        "sha256": "5ba76d0a33e5364eac9d521da4d01390e7f57d769c0a0a412382dadda0cb13d7"
+      }
+    ],
+    "mobile_path": "physics1-094-390.png",
+    "mobile_sha256": "7ebee21c5e9e9ab4cf49086355f03546fd664b3b4fe8c59108941f093ef45a98",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "789f3909bfb71e60771828048a24de57376f3dc3054a6ab827be7dfca1109903",
+      "mobile_sha256": "7ebee21c5e9e9ab4cf49086355f03546fd664b3b4fe8c59108941f093ef45a98"
+    }
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_1/100",
+    "volume": "物理_1",
+    "id": 100,
+    "index": 1681,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "耳朵挨近空热水瓶口，为什么能听到嗡嗡声？",
+    "author": "徐克明",
+    "page": 189,
+    "end": 191,
+    "pdf_page": 203,
+    "pdf_end": 205,
+    "path": "physics1-100.png",
+    "sha256": "505641c7bcfabf2141049f152ef4f2e48bdff2a5b766af287ea9c792c3d46640",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.phys.unsw.edu.au/jw/Helmholtz.html",
+    "source_label": "UNSW：一般声学共鸣",
+    "caption": "匿名较细长空腔和较宽腔细颈，给定相同混合声音、不同原有频段相对响应的概念柱图，柱高纯假想示例，不意味着某具体形状必增强该频段，非定量测量、贴耳、检测或容器制作。",
+    "alt": "一个空容器为什么有时能改变周围声音？；匿名较细长空腔和较宽腔细颈，给定相同混合声音、不同原有频段相对响应的概念柱图，柱高纯假想示例，不意味着某具体形状必增强该频段，非定量测量、贴耳、检测或容器制作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://instructional-resources.physics.uiowa.edu/3d3014-open-tube-resonance-ambient-noise-resonators",
+        "label": "University of Iowa：环境声与空腔共鸣"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-100-390.png",
+    "mobile_sha256": "7bb50c7bcc42d3e663bbd9f48834f28409c727fc87b97e48d7098cfdc31f1bb5",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "505641c7bcfabf2141049f152ef4f2e48bdff2a5b766af287ea9c792c3d46640",
+      "mobile_sha256": "7bb50c7bcc42d3e663bbd9f48834f28409c727fc87b97e48d7098cfdc31f1bb5"
+    }
+  }
+]

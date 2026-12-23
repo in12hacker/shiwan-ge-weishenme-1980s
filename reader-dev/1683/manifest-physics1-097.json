@@ -1,0 +1,64 @@
+[
+  {
+    "key": "物理_1/097",
+    "volume": "物理_1",
+    "id": 97,
+    "index": 1678,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "笛子里没有什么东西，为什么也能吹出乐曲？",
+    "author": "谭抒真",
+    "page": 185,
+    "end": 186,
+    "pdf_page": 199,
+    "pdf_end": 200,
+    "path": "physics1-097.png",
+    "sha256": "d7a570662f005e51b093a02b35cb1a730ac073ae9175e39f62bb18b28f93b3e5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://phys.unsw.edu.au/jw/fluteacoustics.html",
+    "source_label": "UNSW：笛子与空气柱的普通声学",
+    "caption": "真实Met笛子馆藏照片，原生1295×275狭长真证，仅独立辅助、未插值放大；下部两理想开放端声压空间分布模式，非实际笛管尺寸、孔道、指法、频率或参数。",
+    "alt": "为什么空心乐器里的空气也能产生乐音？；真实Met笛子馆藏照片，原生1295×275狭长真证，仅独立辅助、未插值放大；下部两理想开放端声压空间分布模式，非实际笛管尺寸、孔道、指法、频率或参数。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/500635",
+        "label": "Met：竹笛藏品89.4.62"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-097-flute.jpg",
+        "filename": "asset-097-flute.jpg",
+        "creator": "The Metropolitan Museum of Art",
+        "author": "The Metropolitan Museum of Art",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dizi_MET_MIDP89.4.62.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dizi_MET_MIDP89.4.62.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Dizi_MET_MIDP89.4.62.jpg",
+        "transformations": "狭长原图1295×275，按原比例缩小，仅真实科研/历史藏品辅助，不人工放大",
+        "width": 1295,
+        "height": 275,
+        "sha256": "146d9d843e38ea057379c2bec480a12be3095c1c037df0252f620bd22bd3cde5",
+        "role": "licensed-reference-auxiliary",
+        "coverage_counted": false
+      }
+    ],
+    "mobile_path": "physics1-097-390.png",
+    "mobile_sha256": "940fed07b2d20967c1ee514adcac61ac9843c4ba419b9452c9877ba93ea90709",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d7a570662f005e51b093a02b35cb1a730ac073ae9175e39f62bb18b28f93b3e5",
+      "mobile_sha256": "940fed07b2d20967c1ee514adcac61ac9843c4ba419b9452c9877ba93ea90709"
+    }
+  }
+]

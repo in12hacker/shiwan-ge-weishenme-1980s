@@ -1,0 +1,147 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 93,
+    "key": "物理_1/093",
+    "title": "为什么钟破了就不响亮？",
+    "child": "钟的声音来自振动，有裂缝以后，钟的振动方式可能发生变化，声音也可能变得不同。",
+    "guide": "真实自由钟历史外观，可见宽缝与历史修补有关，不是初始裂纹或声音实测。右部匿名完整、裂纹振动响应仅概念，不是测量、敲打或修补方法。",
+    "modern": "钟鸣由多种振动成分构成。裂缝可改变局部弹性、振动模式和能量损耗，声音也可能变化，并不意味着整口钟完全不能振动。历史自由钟宽缝包含历史修补结果，不能由外观测得音色。",
+    "source": "https://home.nps.gov/inde/learn/historyculture/stories-libertybell.htm",
+    "source_label": "NPS：自由钟历史与实际裂缝",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+        "label": "OpenStax：一般振动"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 94,
+    "key": "物理_1/094",
+    "title": "剧院里哪些座位听得最好？",
+    "child": "声音有时直接到达耳边，也可能从墙壁等处反射过来，真实位置的听感会有差别。",
+    "guide": "真实悉尼音乐厅静态摄影，右为同一厅堂内声源到两个不同接收点的直达声及反射声路比较；非实际测量、声场优化或座位排名。",
+    "modern": "剧院听感由直达声、早期反射、较晚混响、节目特性和各位置关系共同决定。不同厅堂的声学条件不同，不能把原书提出的楼层顺序当成普遍规则。",
+    "source": "https://www.jstage.jst.go.jp/article/jsmpc/15/1/15_39/_article/-char/en",
+    "source_label": "J-STAGE 2009：剧院直达声与反射声研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 95,
+    "key": "物理_1/095",
+    "title": "你能用水杯奏出曲子来吗？",
+    "child": "同样的杯子里水量不一样，杯壁振动也可能不一样；一般水较多时，杯壁振动的音调较低。",
+    "guide": "同类静态玻璃杯中不同水量与普通杯壁振动（虚线夸大形变）、等时间轴频率概念，非声音实测、敲杯动作或玻璃实验。",
+    "modern": "原书关于敲击杯壁的音调趋势需纠正：相同玻璃杯加入更多水后，参与振动的有效质量可能增加，其杯壁振动音调通常降低。吹瓶口主要涉及空气共鸣，不能用来代替杯壁振动结论，不进行玻璃敲击实验。",
+    "source": "https://researchportalplus.anu.edu.au/en/publications/vibrational-modes-of-partly-filled-wine-glasses/",
+    "source_label": "ANU：部分盛水玻璃杯振动模式原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 96,
+    "key": "物理_1/096",
+    "title": "水很快地从瓶子里倒出来，为什么会噗噗噗地响？",
+    "child": "瓶里的水和空气有时在瓶口交替移动，伴随的振动就可能发出断续声。",
+    "guide": "两种时刻的同一匿名倒置窄瓶口水与空气相互运动示意，不展示手持倒法、出水优化或实验步骤，也不表示实测压力和速率。",
+    "modern": "窄瓶口中液体移动出去时，空气需要进入原先液体占据的空间。有时液体流出和空气补入交替发生，伴有振动和声音。实际情况还取决于瓶内外环境，不一定每一只瓶都有断续声。",
+    "source": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/on-the-glug-glug-of-ideal-bottles/5A464C2AAC3343B091CF2B27D76E0E4C",
+    "source_label": "Clanet与Searby 2004：瓶口间歇流动原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 97,
+    "key": "物理_1/097",
+    "title": "笛子里没有什么东西，为什么也能吹出乐曲？",
+    "child": "笛子里并非什么都没有，它里面的空气可以振动并产生声音。",
+    "guide": "真实Met笛子馆藏照片，原生1295×275狭长真证，仅独立辅助、未插值放大；下部两理想开放端声压空间分布模式，非实际笛管尺寸、孔道、指法、频率或参数。",
+    "modern": "气流与乐器管内空气相互作用，可使空气产生振动。不同管内声学模式可能产生不同音高；实际有效长度还与几何形态、音孔及频率有关，不是一个简单固定公式。",
+    "source": "https://phys.unsw.edu.au/jw/fluteacoustics.html",
+    "source_label": "UNSW：笛子与空气柱的普通声学",
+    "sources_additional": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/500635",
+        "label": "Met：竹笛藏品89.4.62"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 98,
+    "key": "物理_1/098",
+    "title": "为什么胡琴能奏出复杂乐音？",
+    "child": "琴弦在振动，琴的其他部分也会跟着响应，多种声音成分一起形成丰富的乐音。",
+    "guide": "真实二胡演出照片仅显示乐器外观，右边为弦与琴码实际相连、琴码接振膜、膜响应与空气声音的概念，不展示演奏、调弦、尺寸或技术。",
+    "modern": "胡琴弦的振动产生多个声音成分，琴码、振膜和琴筒中的空气也会发生响应，共同影响音量与音色。弦的有效长度和张力可能影响音高，按弦不等于改变弦的材料粗细。",
+    "source": "https://www.math.ucdavis.edu/~saito/data/auditory/gough_musical-acoustics.pdf#page=38",
+    "source_label": "UC Davis：一般乐器声学资料",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 99,
+    "key": "物理_1/099",
+    "title": "小溪为什么会潺潺地响？",
+    "child": "流水里可能有小气泡，它们振动时也可能发出声音，还有落水和飞溅的声音。",
+    "guide": "真实自然溪流跌水景物，非气泡放大实拍或声音测量；右为水中的空气泡可发生体积振动的普通概念。",
+    "modern": "水流运动、落水和飞溅可卷入空气，气泡的体积也可能发生振动并发声，不必等到气泡破裂。不同溪流的声音还受流动与周围环境影响。",
+    "source": "https://www.jstage.jst.go.jp/article/nagare1982/21/5/21_5_447/_article/-char/en",
+    "source_label": "2002：流水卷入气泡产生声响的原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 100,
+    "key": "物理_1/100",
+    "title": "耳朵挨近空热水瓶口，为什么能听到嗡嗡声？",
+    "child": "空容器里的空气会对周围声音作出不同响应，有些原本的声音成分可能变得更明显。",
+    "guide": "匿名较细长空腔和较宽腔细颈，给定相同混合声音、不同原有频段相对响应的概念柱图，柱高纯假想示例，不意味着某具体形状必增强该频段，非定量测量、贴耳、检测或容器制作。",
+    "modern": "周围存在多种声音。空腔对这些声音成分的响应并不相同，会改变听感。不同容器的声学模型可能不同；不能从嗡声推断容器安全、是否破损或性能，也不用贴耳尝试。",
+    "source": "https://www.phys.unsw.edu.au/jw/Helmholtz.html",
+    "source_label": "UNSW：一般声学共鸣",
+    "sources_additional": [
+      {
+        "url": "https://instructional-resources.physics.uiowa.edu/3d3014-open-tube-resonance-ambient-noise-resonators",
+        "label": "University of Iowa：环境声与空腔共鸣"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 101,
+    "key": "物理_1/101",
+    "title": "为什么电子琴能发出美妙动听的声音？",
+    "child": "电子琴可以产生电信号，扬声器把这些变化变成振动，再通过空气传出声音。",
+    "guide": "真实电子琴民用静态照片，右侧为电信号、扬声器机械振动、空气声波的一般顺序。非真实电路、拆装、设置或声音参数。",
+    "modern": "电子设备产生或播放信号，由扬声器的机械振动转化为空气中的声波。现代电子乐器使用多种方法生成信号，包括数字合成和录音采样。不同声音成分和振幅可以影响音色。",
+    "source": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/8039",
+    "source_label": "Grinnell College：数字合成乐器馆藏",
+    "sources_additional": [
+      {
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/Audio/synth.html",
+        "label": "GSU：普通声音合成"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 102,
+    "key": "物理_1/102",
+    "title": "为什么超声波能除尘？",
+    "child": "声音也是一种振动，在某些情况下可能让空气里的小颗粒相互靠近，但聚集并不等于空气变干净。",
+    "guide": "同为35个概念符号的分散颗粒与可能部分聚集状态，非数据、粒径、真实声场，未显示工业装置、粉尘处理、参数、暴露或操作。",
+    "modern": "某些条件下声波可以影响悬浮颗粒的相对运动，使部分颗粒相互聚集。这种现象并不表示所有颗粒都已沉降或空气已净化，不能凭烟的颜色判断空气安全；不复述旧书工业设备或操作。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0921883123002108",
+    "source_label": "Advanced Powder Technology 2023：声致颗粒聚集原研",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38262174/",
+        "label": "Ultrasonics Sonochemistry 2024：声学颗粒研究"
+      }
+    ]
+  }
+]

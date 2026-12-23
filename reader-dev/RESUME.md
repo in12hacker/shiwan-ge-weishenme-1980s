@@ -11,3 +11,8 @@ Authoritative rules: root `AGENTS.md` on `reader-development` and `reader-dev/AR
 | 1683 | Active ordinary scientific production 093–102, continuous original paper boundary and attribution review. |
 
 Keep approved source and public reading projection separate. Source images/390 mobile and approved licensed photo mothers archived; source location fields are relative basenames. On recovery resolve them against the corresponding batch folder. Use Git actual heads; never treat old local HEAD as current. Verify actual deployment and exact online hashes before reporting. 
+
+## 07:29 CST
+1663 actual online master 078bdb8e74c41cdb7b20216889b29151b1c77b42, Pages 4122e60c3f9e507b3bd054ad1c0e5db91848e95b, workflow 51461027507 SUCCESS with all 47 public HTTP bytes checked (2 archive-only URLs 404). 1673 actual master ff75cb7ead442f9bbf4b451dc3846a0f0477b6ed, Pages a0b0705bddbd167fba1de60ff44c4390f547c0d2, workflow 51462720763 SUCCESS, all 31 checked (1 archive-only URL 404). Verified live 1633/1918=85.14%.
+
+1683 final independent PASS: 10 scientific main, 7 historic, 6 licensed mother images, 32-path exact candidate. Include only approved 1683 boundary code in this source backup (other phases pending). 1693 is not approved as a complete public-release batch. 1703 ordinary eight pages independently preflight-approved, other two are excluded pending safe review; they must not be represented as complete. 1713 ordinary production active.

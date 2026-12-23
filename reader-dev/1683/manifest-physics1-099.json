@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/099",
+    "volume": "物理_1",
+    "id": 99,
+    "index": 1680,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "小溪为什么会潺潺地响？",
+    "author": "山边石",
+    "page": 188,
+    "end": 189,
+    "pdf_page": 202,
+    "pdf_end": 203,
+    "path": "physics1-099.png",
+    "sha256": "d6a2e78431a8768ef0d40480deda2dd437223dd6003dc7ea3c9cf6a431f8e09a",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.jstage.jst.go.jp/article/nagare1982/21/5/21_5_447/_article/-char/en",
+    "source_label": "2002：流水卷入气泡产生声响的原研",
+    "caption": "真实自然溪流跌水景物，非气泡放大实拍或声音测量；右为水中的空气泡可发生体积振动的普通概念。",
+    "alt": "小溪的声音为什么会有多种成分？；真实自然溪流跌水景物，非气泡放大实拍或声音测量；右为水中的空气泡可发生体积振动的普通概念。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-099-stream.jpg",
+        "filename": "asset-099-stream.jpg",
+        "creator": "Nandhini saminathan",
+        "author": "Nandhini saminathan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cascading_Stream.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cascading_Stream.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cascading_Stream.jpg",
+        "transformations": "原比例缩小，普通自然溪流，非气泡细节实测",
+        "width": 1080,
+        "height": 1920,
+        "sha256": "cf94807d9396661925fe2bc2831eea0b92e1d9753f8e924b66d417b1e7ef9b18"
+      }
+    ],
+    "mobile_path": "physics1-099-390.png",
+    "mobile_sha256": "91962efa01295cf6277cfca58584e6cbe43c91050e6f127446a8e257367c746c",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d6a2e78431a8768ef0d40480deda2dd437223dd6003dc7ea3c9cf6a431f8e09a",
+      "mobile_sha256": "91962efa01295cf6277cfca58584e6cbe43c91050e6f127446a8e257367c746c"
+    }
+  }
+]

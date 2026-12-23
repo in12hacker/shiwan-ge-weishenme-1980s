@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/096",
+    "volume": "物理_1",
+    "id": 96,
+    "index": 1677,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "水很快地从瓶子里倒出来，为什么会噗噗噗地响？",
+    "author": "程伟民",
+    "page": 184,
+    "end": 185,
+    "pdf_page": 198,
+    "pdf_end": 199,
+    "path": "physics1-096.png",
+    "sha256": "4f07f92e08243c638c84f9aa7cfd6faa5a8031210690baca3ff4a9d3f7e7f780",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/on-the-glug-glug-of-ideal-bottles/5A464C2AAC3343B091CF2B27D76E0E4C",
+    "source_label": "Clanet与Searby 2004：瓶口间歇流动原研",
+    "caption": "两种时刻的同一匿名倒置窄瓶口水与空气相互运动示意，不展示手持倒法、出水优化或实验步骤，也不表示实测压力和速率。",
+    "alt": "为什么瓶口有时会发出断断续续的声音？；两种时刻的同一匿名倒置窄瓶口水与空气相互运动示意，不展示手持倒法、出水优化或实验步骤，也不表示实测压力和速率。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-096-390.png",
+    "mobile_sha256": "f4f0e6055e76ef443f634f9aafc271e7a1bd58385879f93ad6e7412425f1b072",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4f07f92e08243c638c84f9aa7cfd6faa5a8031210690baca3ff4a9d3f7e7f780",
+      "mobile_sha256": "f4f0e6055e76ef443f634f9aafc271e7a1bd58385879f93ad6e7412425f1b072"
+    }
+  }
+]
