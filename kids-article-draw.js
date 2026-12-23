@@ -52,7 +52,7 @@
       button.type='button'; hint.setAttribute('role','status'); speech.append(button,hint);
       actions.append(speech); window.SWHY_READ.install(speech,()=>spoken);
     }
-    card.append(heading,answer,tag('span','原书 · '+book+' · 第 '+n+' 篇','draw-source'),actions); return card;
+    card.append(heading,answer,tag('span','原书 · '+book+' · 电子编号 '+String(n).padStart(3,'0'),'draw-source'),actions); return card;
   }
   const bagKey=()=> 'swhy-reading-bag-v1-'+mode;
   function useMode(stage,announce) {
