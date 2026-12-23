@@ -221,3 +221,15 @@ rt{font-family:"PingFang SC",var(--ui);font-size:.48em;color:#2b6f9c;letter-spac
   #print-area .pfig img{max-width:62%;max-height:400px}
   #print-area .pfig div{font-family:var(--ui);font-size:8pt;color:#777;margin-top:4pt}
 }
+
+/* 手机阅读：保持翻页栏单行，并给手指留足点击空间。 */
+@media screen and (max-width:640px){
+  .page-head{gap:6px}
+  .page-title{flex:1 1 0;min-width:0}
+  .pager{flex:none}
+  .pgbtn,.bottom-nav button{min-height:44px;white-space:nowrap}
+  .pgnum{display:inline-flex;align-items:center;min-height:44px}
+  .pgnum input{font-size:16px;width:3ch}
+  .pgnum:focus-within{outline:2px solid var(--green);outline-offset:2px}
+  .main{padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+}

@@ -1,89 +1,6 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>为什么天空是蔚蓝色的？ · 气象</title><link rel="icon" href="data:,"><style>
-/* Kaiti SC 把「鳍」(U+9CCD) 画成带四点魚旁的旧字形，单独用宋体兜底该码位 */
-@font-face{font-family:"SWHYGlyphFix";src:local("Songti SC"),local("STSong"),local("SimSun");unicode-range:U+9CCD;}
-@page { size: A4; margin: 18mm 16mm 16mm; }
-* { box-sizing: border-box; }
-.links a { color: inherit; text-decoration: none; }
-.links a[href]:hover { color: #0f7a60; text-decoration: underline; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0 auto; max-width: 860px; padding: 30px 36px 60px;
-  font-family: "SWHYGlyphFix","Kaiti SC","STKaiti","KaiTi","楷体",serif; color: #20262a; background: #fff; }
-.top { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  display: flex; justify-content: space-between; border-bottom: 1px solid #e3e9e6; padding-bottom: 10px; }
-h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-weight: 600;
-  text-align: center; margin: 30px 0 26px; line-height: 1.6; }
-.card { font-family: -apple-system,"PingFang SC",sans-serif; background: #f7fbf9; border: 1px solid #e2efe9;
-  border-left: 4px solid #0f7a60; border-radius: 4px; padding: 14px 18px; margin: 0 0 18px; font-size: 13px; line-height: 1.8; }
-.card h2 { font-size: 13px; color: #0b604c; margin: 0 0 8px; display: flex; justify-content: space-between; }
-.badge { background: #e2f2ea; color: #0b604c; border-radius: 3px; padding: 2px 8px; font-size: 11px; }
-.tag { display: inline-block; background: #eaf3f0; color: #357266; border-radius: 3px; padding: 1px 8px; margin: 0 4px 4px 0; font-size: 11.5px; }
-.links { border-top: 1px solid #e4eee9; margin-top: 10px; padding-top: 8px; }
-.links div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; }
-.links small { color: #8b9995; white-space: nowrap; }
-.prog { font-family: -apple-system,"PingFang SC",sans-serif; background: #fbfaf6; border: 1px solid #efe9d9;
-  border-left: 4px solid #c9a227; border-radius: 4px; padding: 14px 18px; margin: 0 0 22px; font-size: 12.5px; }
-.prog h2 { font-size: 13px; color: #8a6c17; margin: 0 0 8px; }
-.prog p { margin: 6px 0; line-height: 1.8; }
-.prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
-.prog .src { color: #a09a83; font-size: 11px; }
-.body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
-.author { text-align: right; font-size: .7em; color: #6a7470; }
-ruby { ruby-position: over; -webkit-ruby-position: before; }
-rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
-body.pinyin-off rt { display: none; }
-.rare-hint { display: none; margin: 1.1em 0 0; font-size: 14px; line-height: 2; color: #777; }
-body.pinyin-off .rare-hint { display: block; }
-.rare-item { display: inline-block; margin-right: 1.1em; color: #333; }
-.rare-item small { font-size: 12px; color: #777; margin-left: .25em; }
-@media print { .rare-hint { display: none !important; } }
-body.pinyin-on .body { line-height: 2.5; }
-.figs { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e9e6; }
-.figs h2 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px; color: #7d8b88; margin: 0 0 12px; }
-.figs figure { margin: 0 0 14px; text-align: center; break-inside: avoid; page-break-inside: avoid; }
-.figs img { max-width: 72%; max-height: 380px; object-fit: contain; }
-.figs figcaption { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #8b9995; margin-top: 6px; }
-.foot { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #a3aeaa;
-  border-top: 1px solid #e3e9e6; margin-top: 32px; padding-top: 10px; display: flex; justify-content: space-between; }
-.foot a { color: #6a8b80; text-decoration: none; }
-.ctrl { position: fixed; top: 12px; right: 16px; font-family: -apple-system,"PingFang SC",sans-serif; }
-.ctrl button { border: 1px solid #dce4e0; background: #fff; border-radius: 4px; padding: 6px 12px;
-  font-size: 12px; color: #4b5654; cursor: pointer; margin-left: 6px; }
-.ctrl button:hover { border-color: #0f7a60; color: #0f7a60; }
-.toc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 14px; }
-.toc div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 4px; border-bottom: 1px solid #f0f3f1; }
-.toc a { color: #1f5f50; text-decoration: none; }
-.toc a:hover { text-decoration: underline; }
-.toc small { color: #9aa8a4; white-space: nowrap; }
-.vol { margin: 26px 0 8px; padding: 8px 12px; background: #f1f7f4; border-left: 4px solid #0f7a60;
-  font-family: -apple-system,"PingFang SC",sans-serif; font-size: 15px; font-weight: 600; color: #0b604c;
-  display: flex; justify-content: space-between; }
-.vol small { font-weight: 400; color: #7d8b88; }
-.navbar { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  line-height: 2; margin: 10px 0 18px; }
-.navbar a { color: #1f5f50; text-decoration: none; margin-right: 10px; white-space: nowrap; display: inline-block; }
-.navbar a:hover { text-decoration: underline; }
-.pending { color: #9aa8a4; }
-.pending a { color: #6a8b80; }
-@media print {
-  body { padding: 0; max-width: none; }
-  .ctrl { display: none; }
-  .card, .prog, .figs figure { break-inside: avoid; page-break-inside: avoid; }
-  h1 { break-after: avoid; page-break-after: avoid; }
-  rt { color: #333; }
-  .foot a { color: #333; }
-}
-
-.booktoc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px;
-  columns: 2; column-gap: 30px; margin: 0 0 34px; }
-.booktoc a { display: block; color: #1f5f50; text-decoration: none; padding: 3px 0; break-inside: avoid; }
-.booktoc a:hover { text-decoration: underline; }
-.article { border-top: 1px solid #dfe7e3; padding-top: 24px; margin-top: 46px; }
-.article h1 { margin-top: 10px; }
-.article .card, .article .prog { margin-top: 22px; }
-.article .foot { margin-top: 22px; }
-@media print { .article { break-before: page; page-break-before: always; } }
-</style><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script></head><body class="pinyin-on">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>为什么天空是蔚蓝色的？ · 气象</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../assets/book-shared-style.css"><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script><link rel="stylesheet" href="../../assets/read-aloud.css"><script src="../../assets/read-aloud.js" defer></script>
+<link rel="stylesheet" href="../../assets/kids-answer.css">
+</head><body class="pinyin-on">
 <div class="ctrl">
 
   <button id="py">隐藏拼音</button><button onclick="window.print()">打印 / 另存为 PDF</button>
@@ -97,7 +14,8 @@ body.pinyin-on .body { line-height: 2.5; }
   document.getElementById('py').onclick=function(){set(!on);};
 })();
 </script>
-<div class="top"><span>十万个为什么 · 气象 · 第 4 篇</span><span>印刷页 7</span></div><h1>为什么天空是蔚蓝色的？</h1>
+<div class="top"><span>十万个为什么 · 气象 · 原书顺序 第 4/143 篇 · 电子编号 004</span><span>印刷页 7</span></div><h1>为什么天空是蔚蓝色的？</h1>
+<div class="swhy-speech" data-static-read><button type="button">听朗读</button><span role="status" aria-live="polite"></span></div>
 <div class="body">
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;天空&quot;,&quot;蔚蓝色&quot;,&quot;大雨&quot;]}"><ruby>你<rt>nǐ</rt></ruby><wbr><ruby>可<rt>kě</rt></ruby><wbr><ruby>曾<rt>zēng</rt></ruby><wbr><ruby>注<rt>zhù</rt></ruby><wbr><ruby>意<rt>yì</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr>：<ruby>一<rt>yī</rt></ruby><wbr><ruby>场<rt>cháng</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>雨<rt>yǔ</rt></ruby><wbr><ruby>过<rt>guò</rt></ruby><wbr><ruby>后<rt>hòu</rt></ruby><wbr>，<ruby>有<rt>yǒu</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>天<rt>tiān</rt></ruby><wbr><ruby>空<rt>kōng</rt></ruby><wbr><ruby>澄<rt>chéng</rt></ruby><wbr><ruby>净<rt>jìng</rt></ruby><wbr><ruby>得<rt>dé</rt></ruby><wbr><ruby>象<rt>xiàng</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>泓<rt>hóng</rt></ruby><wbr><ruby>平<rt>píng</rt></ruby><wbr><ruby>静<rt>jìng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>湖<rt>hú</rt></ruby><wbr><ruby>水<rt>shuǐ</rt></ruby><wbr>；<ruby>雷<rt>léi</rt></ruby><wbr><ruby>鸣<rt>míng</rt></ruby><wbr><ruby>电<rt>diàn</rt></ruby><wbr><ruby>闪<rt>shǎn</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>过<rt>guò</rt></ruby><wbr>，<ruby>天<rt>tiān</rt></ruby><wbr><ruby>空<rt>kōng</rt></ruby><wbr><ruby>顿<rt>dùn</rt></ruby><wbr><ruby>时<rt>shí</rt></ruby><wbr><ruby>异<rt>yì</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>湛<rt>zhàn</rt></ruby><wbr><ruby>蓝<rt>lán</rt></ruby><wbr>，<ruby>令<rt>lìng</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>心<rt>xīn</rt></ruby><wbr><ruby>旷<rt>kuàng</rt></ruby><wbr><ruby>神<rt>shén</rt></ruby><wbr><ruby>怡<rt>yí</rt></ruby><wbr>。<ruby>为<rt>wèi</rt></ruby><wbr><ruby>什<rt>shén</rt></ruby><wbr><ruby>么<rt>me</rt></ruby><wbr><ruby>晴<rt>qíng</rt></ruby><wbr><ruby>朗<rt>lǎng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>天<rt>tiān</rt></ruby><wbr><ruby>空<rt>kōng</rt></ruby><wbr><ruby>总<rt>zǒng</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>蔚<rt>wèi</rt></ruby><wbr><ruby>蓝<rt>lán</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>呢<rt>ne</rt></ruby><wbr>？<ruby>而<rt>ér</rt></ruby><wbr><ruby>且<rt>qiě</rt></ruby><wbr><ruby>越<rt>yuè</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>晴<rt>qíng</rt></ruby><wbr><ruby>朗<rt>lǎng</rt></ruby><wbr>，<ruby>蓝<rt>lán</rt></ruby><wbr><ruby>得<rt>dé</rt></ruby><wbr><ruby>越<rt>yuè</rt></ruby><wbr><ruby>澄<rt>chéng</rt></ruby><wbr><ruby>澈<rt>chè</rt></ruby><wbr>。</p>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;天空&quot;,&quot;蓝色&quot;,&quot;莫非&quot;]}"><ruby>难<rt>nán</rt></ruby><wbr><ruby>道<rt>dào</rt></ruby><wbr><ruby>天<rt>tiān</rt></ruby><wbr><ruby>空<rt>kōng</rt></ruby><wbr><ruby>中<rt>zhōng</rt></ruby><wbr><ruby>会<rt>huì</rt></ruby><wbr><ruby>有<rt>yǒu</rt></ruby><wbr><ruby>蓝<rt>lán</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr>？<ruby>莫<rt>mò</rt></ruby><wbr><ruby>非<rt>fēi</rt></ruby><wbr><ruby>说<rt>shuō</rt></ruby><wbr><ruby>大<rt>dà</rt></ruby><wbr><ruby>气<rt>qì</rt></ruby><wbr><ruby>本<rt>běn</rt></ruby><wbr><ruby>身<rt>shēn</rt></ruby><wbr><ruby>就<rt>jiù</rt></ruby><wbr><ruby>是<rt>shì</rt></ruby><wbr><ruby>蓝<rt>lán</rt></ruby><wbr><ruby>色<rt>sè</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr>？</p>
@@ -112,20 +30,9 @@ body.pinyin-on .body { line-height: 2.5; }
 <figure><img src="../../assets/illus/气象_1/p007_0.jpg" alt="换藍光"><figcaption>换藍光 · 原页第 7 页</figcaption></figure>
 <figure><img src="../../assets/illus/气象_1/p008_0.jpg" alt="插图"><figcaption>原页第 8 页</figcaption></figure>
 </div>
-<div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
-<p style="font-size:14px;margin:0 0 10px">玻璃缸中出现淡蓝色和蔚蓝色天空的道理是一样的。</p>
-<div>核心概念：<span class="tag">天空</span><span class="tag">蔚蓝色</span></div>
-<div class="links">
-<div><a href="../气象_1/012.html">天空为什么会出现虹？</a><small>另见《气象》· 第 12 篇 · 关联「天空」</small></div>
-<div><a href="../动物_2/044.html">老鹰有时不扇动翅膀，为什么仍能飞翔？</a><small>另见《动物（下）》· 第 44 篇 · 关联「天空」</small></div>
-<div><a href="../天文_1/095.html">天空中为什么会出现流星雨？</a><small>另见《天文》· 第 95 篇 · 关联「天空」</small></div>
-</div>
-</div>
-<div class="prog"><h2>当代科学进展 · 按主题补注</h2>
-<p class="src">本书成书于 1980 年代，以下补入此后确立的科学进展。</p>
-<p><span class="yr">2015—2022</span><b>引力波、黑洞照片与新望远镜</b> · 天文与宇宙<br>2015 年 9 月 LIGO 首次直接探测到双黑洞合并的引力波（2016 年宣布）；2019 年事件视界望远镜公布首张黑洞图像；2022 年 7 月韦布空间望远镜公布首批全彩图像。中国嫦娥五号 2020 年带回 1731 克月壤，祝融号 2021 年着陆火星。<br><span class="src">来源：LIGO/EHT/NASA；国家航天局</span></p>
-<p><span class="yr">2019</span><b>细胞怎样感知氧气</b> · 气体与液体<br>这本书讲气体怎样进出身体。今天我们已经知道细胞里还有一套「氧气感应器」：缺氧时 HIF 蛋白会启动一系列基因，帮助身体适应低氧。2019 年诺贝尔生理学或医学奖正是授予发现「细胞如何感知和适应氧气供应」的三位科学家。<br><span class="src">来源：诺贝尔生理学或医学奖 2019</span></p>
-<p><span class="yr">2021</span><b>大气科学这几十年</b><br>数值预报、卫星遥感与超级计算机让预报时效大幅延长；IPCC 第六次评估报告（2021）确认人类活动是全球变暖的主要原因。<br><span class="src">来源：IPCC AR6</span></p>
-</div>
-<div class="foot"><span>《气象》第 4/137 篇 · 印刷页 7—9 · 版本 ac38c19224ec</span><a href="../../../《十万个为什么》气象_1.pdf#page=22">对照扫描原页 ↗</a></div>
+<div class="card" data-topic-modern-guide><h2>知识导读</h2><p>晴空的蓝主要来自空气分子对短波可见光的散射，不需要有灰尘才能产生。尘埃、云滴带来的散射会改变颜色和明亮程度。</p><div>核心概念：<span class="tag">分子散射</span><span class="tag">波长</span><span class="tag">天空颜色</span></div></div>
+<div class="prog" data-topic-modern-progress><h2>当代科学进展 · 按主题补注</h2><p><span class="yr">现代大气光学</span>NOAA指出，太阳光穿过空气时，短波可见光比长波更容易被散向不同方向。近地平线的视线路径较长，天空往往显得较淡；观察天色无需直看太阳。</p><p class="src">来源：<a href="https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue">NOAA：天空为什么是蓝色</a></p></div>
+<aside class="kids-answer-block" data-kids-answer><h2>讲给孩子听</h2><p>太阳光看起来白，其实有许多颜色。它穿过空气时，蓝色光更容易被向四处散开，所以晴天仰头看，很多方向都像铺着一层蓝色。</p></aside>
+<aside class="kids-answer-block" data-reading-lens><h2>想深一层</h2><p>为什么晴天明明没有一大片蓝色的东西悬在空中，背对太阳也能看见蓝色？因为散射把来自太阳的光送向了原本不同的方向。</p></aside>
+<div class="foot"><span>《气象》 · 原书顺序 第 4/143 篇 · 电子编号 004 · 印刷页 7—8 · 版本 ac38c19224ec</span></div>
 <div class="foot" style="font-size:12px"><a href="003.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="005.html">下一篇 →</a></div></body></html>

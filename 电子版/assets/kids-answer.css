@@ -1,0 +1,19 @@
+.kids-answer-block { margin:1.15rem 0; padding:.9rem 1rem; border:1px solid #c6d8c9; border-radius:.75rem; background:#eff6ed; color:#243a2b; font:1rem/1.7 system-ui,sans-serif; }
+.kids-answer-block[hidden] { display:none; }
+.kids-answer-block h2 { margin:0 0 .3rem; font-size:1.1rem; color:#164e39; }
+.kids-answer-block p { margin:0; }
+.swhy-added-fig { margin:1.2rem auto; max-width:660px; }
+.swhy-added-fig img { display:block; width:auto; max-width:100%; height:auto; max-height:min(72vh, 42rem); object-fit:contain; margin:0 auto; border-radius:.7rem; }
+.swhy-added-fig figcaption { margin:.35rem 0 0; text-align:center; font: .9rem/1.5 system-ui,sans-serif; color:var(--muted,#514e46); }
+.swhy-added-note a { color:inherit; text-decoration:underline; }
+
+.swhy-mechanism-art { position:relative; width:100%; }
+.swhy-added-fig .swhy-mechanism-art img { width:100%; max-width:none; max-height:none; border-radius:.45rem; }
+.swhy-mechanism-art svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.swhy-mechanism ol { margin:.7rem 0 .35rem; padding-inline-start:1.6rem; }
+.swhy-mechanism li { margin:.25rem 0; line-height:1.55; }
+.swhy-mechanism-credit { font:.82rem/1.6 system-ui,sans-serif; color:var(--muted,#514e46); padding-inline:.4rem; }
+
+.swhy-evidence-piece + .swhy-evidence-piece { margin-top:1rem; }
+.swhy-evidence-piece p { font:.86rem/1.5 system-ui,sans-serif; margin:.25rem .4rem .65rem; }
+.swhy-evidence-piece a { font-size:.8rem; }

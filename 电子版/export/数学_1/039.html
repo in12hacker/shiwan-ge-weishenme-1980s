@@ -1,89 +1,6 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>怎样计算用淘汰制进行的比赛场数？ · 数学</title><link rel="icon" href="data:,"><style>
-/* Kaiti SC 把「鳍」(U+9CCD) 画成带四点魚旁的旧字形，单独用宋体兜底该码位 */
-@font-face{font-family:"SWHYGlyphFix";src:local("Songti SC"),local("STSong"),local("SimSun");unicode-range:U+9CCD;}
-@page { size: A4; margin: 18mm 16mm 16mm; }
-* { box-sizing: border-box; }
-.links a { color: inherit; text-decoration: none; }
-.links a[href]:hover { color: #0f7a60; text-decoration: underline; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0 auto; max-width: 860px; padding: 30px 36px 60px;
-  font-family: "SWHYGlyphFix","Kaiti SC","STKaiti","KaiTi","楷体",serif; color: #20262a; background: #fff; }
-.top { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  display: flex; justify-content: space-between; border-bottom: 1px solid #e3e9e6; padding-bottom: 10px; }
-h1 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 24px; font-weight: 600;
-  text-align: center; margin: 30px 0 26px; line-height: 1.6; }
-.card { font-family: -apple-system,"PingFang SC",sans-serif; background: #f7fbf9; border: 1px solid #e2efe9;
-  border-left: 4px solid #0f7a60; border-radius: 4px; padding: 14px 18px; margin: 0 0 18px; font-size: 13px; line-height: 1.8; }
-.card h2 { font-size: 13px; color: #0b604c; margin: 0 0 8px; display: flex; justify-content: space-between; }
-.badge { background: #e2f2ea; color: #0b604c; border-radius: 3px; padding: 2px 8px; font-size: 11px; }
-.tag { display: inline-block; background: #eaf3f0; color: #357266; border-radius: 3px; padding: 1px 8px; margin: 0 4px 4px 0; font-size: 11.5px; }
-.links { border-top: 1px solid #e4eee9; margin-top: 10px; padding-top: 8px; }
-.links div { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; }
-.links small { color: #8b9995; white-space: nowrap; }
-.prog { font-family: -apple-system,"PingFang SC",sans-serif; background: #fbfaf6; border: 1px solid #efe9d9;
-  border-left: 4px solid #c9a227; border-radius: 4px; padding: 14px 18px; margin: 0 0 22px; font-size: 12.5px; }
-.prog h2 { font-size: 13px; color: #8a6c17; margin: 0 0 8px; }
-.prog p { margin: 6px 0; line-height: 1.8; }
-.prog .yr { background: #f5eccf; color: #8a6c17; border-radius: 3px; padding: 1px 7px; font-size: 11px; margin-right: 6px; }
-.prog .src { color: #a09a83; font-size: 11px; }
-.body { font-size: 19px; line-height: 2.0; text-align: justify; }
-.body p { margin: 0 0 .8em; text-indent: 2em; }
-.author { text-align: right; font-size: .7em; color: #6a7470; }
-ruby { ruby-position: over; -webkit-ruby-position: before; }
-rt { font-family: "PingFang SC",sans-serif; font-size: .48em; color: #2b6f9c; letter-spacing: 0; }
-body.pinyin-off rt { display: none; }
-.rare-hint { display: none; margin: 1.1em 0 0; font-size: 14px; line-height: 2; color: #777; }
-body.pinyin-off .rare-hint { display: block; }
-.rare-item { display: inline-block; margin-right: 1.1em; color: #333; }
-.rare-item small { font-size: 12px; color: #777; margin-left: .25em; }
-@media print { .rare-hint { display: none !important; } }
-body.pinyin-on .body { line-height: 2.5; }
-.figs { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e3e9e6; }
-.figs h2 { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px; color: #7d8b88; margin: 0 0 12px; }
-.figs figure { margin: 0 0 14px; text-align: center; break-inside: avoid; page-break-inside: avoid; }
-.figs img { max-width: 72%; max-height: 380px; object-fit: contain; }
-.figs figcaption { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #8b9995; margin-top: 6px; }
-.foot { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 11px; color: #a3aeaa;
-  border-top: 1px solid #e3e9e6; margin-top: 32px; padding-top: 10px; display: flex; justify-content: space-between; }
-.foot a { color: #6a8b80; text-decoration: none; }
-.ctrl { position: fixed; top: 12px; right: 16px; font-family: -apple-system,"PingFang SC",sans-serif; }
-.ctrl button { border: 1px solid #dce4e0; background: #fff; border-radius: 4px; padding: 6px 12px;
-  font-size: 12px; color: #4b5654; cursor: pointer; margin-left: 6px; }
-.ctrl button:hover { border-color: #0f7a60; color: #0f7a60; }
-.toc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 14px; }
-.toc div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 4px; border-bottom: 1px solid #f0f3f1; }
-.toc a { color: #1f5f50; text-decoration: none; }
-.toc a:hover { text-decoration: underline; }
-.toc small { color: #9aa8a4; white-space: nowrap; }
-.vol { margin: 26px 0 8px; padding: 8px 12px; background: #f1f7f4; border-left: 4px solid #0f7a60;
-  font-family: -apple-system,"PingFang SC",sans-serif; font-size: 15px; font-weight: 600; color: #0b604c;
-  display: flex; justify-content: space-between; }
-.vol small { font-weight: 400; color: #7d8b88; }
-.navbar { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 12px; color: #7d8b88;
-  line-height: 2; margin: 10px 0 18px; }
-.navbar a { color: #1f5f50; text-decoration: none; margin-right: 10px; white-space: nowrap; display: inline-block; }
-.navbar a:hover { text-decoration: underline; }
-.pending { color: #9aa8a4; }
-.pending a { color: #6a8b80; }
-@media print {
-  body { padding: 0; max-width: none; }
-  .ctrl { display: none; }
-  .card, .prog, .figs figure { break-inside: avoid; page-break-inside: avoid; }
-  h1 { break-after: avoid; page-break-after: avoid; }
-  rt { color: #333; }
-  .foot a { color: #333; }
-}
-
-.booktoc { font-family: -apple-system,"PingFang SC",sans-serif; font-size: 13px;
-  columns: 2; column-gap: 30px; margin: 0 0 34px; }
-.booktoc a { display: block; color: #1f5f50; text-decoration: none; padding: 3px 0; break-inside: avoid; }
-.booktoc a:hover { text-decoration: underline; }
-.article { border-top: 1px solid #dfe7e3; padding-top: 24px; margin-top: 46px; }
-.article h1 { margin-top: 10px; }
-.article .card, .article .prog { margin-top: 22px; }
-.article .foot { margin-top: 22px; }
-@media print { .article { break-before: page; page-break-before: always; } }
-</style><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script></head><body class="pinyin-on">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>怎样计算用淘汰制进行的比赛场数？ · 数学</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../assets/book-shared-style.css"><link rel="stylesheet" href="../../assets/site.css?v=e9412397"><link rel="stylesheet" href="../../assets/assist.css?v=e9412397"><script defer src="../../assets/assist.js?v=e9412397"></script><script defer src="../../assets/site.js?v=e9412397"></script><link rel="stylesheet" href="../../assets/read-aloud.css"><script src="../../assets/read-aloud.js" defer></script>
+<link rel="stylesheet" href="../../assets/kids-answer.css">
+</head><body class="pinyin-on">
 <div class="ctrl">
 
   <button id="py">隐藏拼音</button><button onclick="window.print()">打印 / 另存为 PDF</button>
@@ -97,7 +14,8 @@ body.pinyin-on .body { line-height: 2.5; }
   document.getElementById('py').onclick=function(){set(!on);};
 })();
 </script>
-<div class="top"><span>十万个为什么 · 数学 · 第 39 篇</span><span>印刷页 97</span></div><h1>怎样计算用淘汰制进行的比赛场数？</h1>
+<div class="top"><span>十万个为什么 · 数学 · 原书顺序 第 46/135 篇 · 电子编号 039</span><span>印刷页 97</span></div><h1>怎样计算用淘汰制进行的比赛场数？</h1>
+<div class="swhy-speech" data-static-read><button type="button">听朗读</button><span role="status" aria-live="polite"></span></div>
 <div class="body">
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;计算&quot;,&quot;淘汰制&quot;,&quot;场数&quot;]}"><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>经<rt>jīng</rt></ruby><wbr><ruby>常<rt>cháng</rt></ruby><wbr><ruby>会<rt>huì</rt></ruby><wbr><ruby>遇<rt>yù</rt></ruby><wbr><ruby>到<rt>dào</rt></ruby><wbr><ruby>这<rt>zhè</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>问<rt>wèn</rt></ruby><wbr><ruby>题<rt>tí</rt></ruby><wbr>：<ruby>要<rt>yào</rt></ruby><wbr><ruby>举<rt>jǔ</rt></ruby><wbr><ruby>行<rt>xíng</rt></ruby><wbr><ruby>一<rt>yī</rt></ruby><wbr><ruby>次<rt>cì</rt></ruby><wbr><ruby>球<rt>qiú</rt></ruby><wbr><ruby>类<rt>lèi</rt></ruby><wbr><ruby>或<rt>huò</rt></ruby><wbr><ruby>者<rt>zhě</rt></ruby><wbr><ruby>棋<rt>qí</rt></ruby><wbr><ruby>类<rt>lèi</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>锦<rt>jǐn</rt></ruby><wbr><ruby>标<rt>biāo</rt></ruby><wbr><ruby>赛<rt>sài</rt></ruby><wbr>，<ruby>用<rt>yòng</rt></ruby><wbr><ruby>淘<rt>táo</rt></ruby><wbr><ruby>汰<rt>tài</rt></ruby><wbr><ruby>制<rt>zhì</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>行<rt>xíng</rt></ruby><wbr>，<ruby>应<rt>yīng</rt></ruby><wbr><ruby>该<rt>gāi</rt></ruby><wbr><ruby>怎<rt>zěn</rt></ruby><wbr><ruby>样<rt>yàng</rt></ruby><wbr><ruby>根<rt>gēn</rt></ruby><wbr><ruby>据<rt>jù</rt></ruby><wbr><ruby>报<rt>bào</rt></ruby><wbr><ruby>名<rt>míng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>人<rt>rén</rt></ruby><wbr><ruby>数<rt>shù</rt></ruby><wbr><ruby>来<rt>lái</rt></ruby><wbr><ruby>计<rt>jì</rt></ruby><wbr><ruby>算<rt>suàn</rt></ruby><wbr><ruby>比<rt>bǐ</rt></ruby><wbr><ruby>赛<rt>sài</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>场<rt>chǎng</rt></ruby><wbr><ruby>数<rt>shù</rt></ruby><wbr>，<ruby>并<rt>bìng</rt></ruby><wbr><ruby>进<rt>jìn</rt></ruby><wbr><ruby>行<rt>xíng</rt></ruby><wbr><ruby>具<rt>jù</rt></ruby><wbr><ruby>体<rt>tǐ</rt></ruby><wbr><ruby>安<rt>ān</rt></ruby><wbr><ruby>排<rt>pái</rt></ruby><wbr><ruby>呢<rt>ne</rt></ruby><wbr>？</p>
 <p data-anchors="{&quot;a&quot;:[],&quot;b&quot;:[&quot;首都北京&quot;,&quot;乒乓球&quot;,&quot;锦标赛&quot;]}"><ruby>让<rt>ràng</rt></ruby><wbr><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>们<rt>men</rt></ruby><wbr><ruby>看<rt>kàn</rt></ruby><wbr><ruby>看<rt>kàn</rt></ruby><wbr>1961<ruby>年<rt>nián</rt></ruby><wbr>4<ruby>月<rt>yuè</rt></ruby><wbr>，<ruby>在<rt>zài</rt></ruby><wbr><ruby>我<rt>wǒ</rt></ruby><wbr><ruby>国<rt>guó</rt></ruby><wbr><ruby>首<rt>shǒu</rt></ruby><wbr><ruby>都<rt>dū</rt></ruby><wbr><ruby>北<rt>běi</rt></ruby><wbr><ruby>京<rt>jīng</rt></ruby><wbr><ruby>举<rt>jǔ</rt></ruby><wbr><ruby>行<rt>xíng</rt></ruby><wbr><ruby>的<rt>de</rt></ruby><wbr><ruby>第<rt>dì</rt></ruby><wbr><ruby>二<rt>èr</rt></ruby><wbr><ruby>十<rt>shí</rt></ruby><wbr><ruby>六<rt>liù</rt></ruby><wbr><ruby>届<rt>jiè</rt></ruby><wbr><ruby>世<rt>shì</rt></ruby><wbr><ruby>界<rt>jiè</rt></ruby><wbr><ruby>乒<rt>pīng</rt></ruby><wbr><ruby>乓<rt>pāng</rt></ruby><wbr><ruby>球<rt>qiú</rt></ruby><wbr><ruby>锦<rt>jǐn</rt></ruby><wbr><ruby>标<rt>biāo</rt></ruby><wbr><ruby>赛<rt>sài</rt></ruby><wbr><ruby>吧<rt>ba</rt></ruby><wbr>。</p>
@@ -110,22 +28,13 @@ body.pinyin-on .body { line-height: 2.5; }
 <div class="author">（赵宪初）</div>
 
 </div>
-<div class="figs"><h2>本篇插图 · 2 幅</h2>
-<figure><img src="../../assets/illus/数学_1/p097_0.jpg" alt="插图"><figcaption>原页第 97 页</figcaption></figure>
-<figure><img src="../../assets/illus/数学_1/p098_0.jpg" alt="插图"><figcaption>原页第 98 页</figcaption></figure>
+<div class="figs"><h2>本篇插图 · 1 幅</h2>
+<figure><img src="../../assets/illus/数学_1/p098_0.jpg" alt="原书插图"><figcaption>原页第 98 页</figcaption></figure>
 </div>
-<div class="card"><h2><span>知识导读</span><span class="badge">低频友好</span></h2>
-<p style="font-size:14px;margin:0 0 10px">这样进行的比赛场数一共是：，恰恰比158少1。</p>
-<div>核心概念：<span class="tag">计算</span><span class="tag">淘汰制</span><span class="tag">比赛场</span></div>
-<div class="links">
-<div><a href="../数学_1/040.html">怎样计算用单循环制进行的比赛场数？</a><small>另见《数学》· 第 40 篇 · 关联「比赛场·淘汰制」</small></div>
-</div>
-</div>
-<div class="prog"><h2>当代科学进展 · 按主题补注</h2>
-<p class="src">本书成书于 1980 年代，以下补入此后确立的科学进展。</p>
-<p><span class="yr">2024</span><b>计算机成为数学新工具</b> · 数学与逻辑<br>2016 年 AlphaGo 战胜围棋世界冠军；2024 年诺贝尔物理学奖授予使人工神经网络机器学习成为可能的基础发现与发明，同年化学奖表彰蛋白质结构预测。今天大量数学与科学问题要靠算法和算力协同解决。<br><span class="src">来源：诺贝尔物理学奖、化学奖 2024</span></p>
-<p><span class="yr">2024</span><b>机器学习走进科学</b> · 信息与智能<br>2024 年诺贝尔物理学奖授予人工神经网络机器学习的基础性发现与发明，化学奖一半授予蛋白质结构预测。AI 如今已是天文巡天、气象预报、基因组分析和材料筛选的常规工具。<br><span class="src">来源：诺贝尔物理学奖、化学奖 2024</span></p>
-<p><span class="yr">2024</span><b>数学与计算这几十年</b><br>计算机证明、大规模数值模拟与机器学习（2024 年诺贝尔物理学奖）改变了数学与科学的工作方式，许多过去只能纸上推演的问题现在可以计算、可以验证。<br><span class="src">来源：诺贝尔物理学奖 2024</span></p>
-</div>
-<div class="foot"><span>《数学》第 39/119 篇 · 印刷页 97—100 · 版本 ac38c19224ec</span><a href="../../../《十万个为什么》数学_1.pdf#page=111">对照扫描原页 ↗</a></div>
-<div class="foot" style="font-size:12px"><a href="038.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="040.html">下一篇 →</a></div></body></html>
+<div class="card" data-topic-modern-guide><h2>知识导读</h2><p>别先画满一棵比赛树。每进行一场，恰好一人离开争冠队列；数最后有几人必须离开，比逐轮猜谁轮空更稳。要是另办季军赛，得另算，不能用同一个答案。</p><div>核心概念：<span class="tag">单败淘汰</span><span class="tag">轮空</span><span class="tag">场数与轮数</span></div></div>
+<div class="prog" data-topic-modern-progress><h2>当代科学进展 · 按主题补注</h2><p><span class="yr">2026 · 篮球赛制的例子</span>NCAA宣布男篮锦标赛从2027届改为76队：按公布的赛制，揭幕阶段24队打12场，凑成64强后再打63场，两段合计75场。这里数的是决出一位冠军的单败赛；轮空可以改变哪一轮谁上场，不增加淘汰人数。</p><p class="src">来源：<a href="https://www.ncaa.com/news/basketball-men/article/2026-05-07/how-ncaa-mens-basketball-tournament-has-evolved-through-years">NCAA官方：男篮锦标赛队数和首轮如何演变</a>；<a href="https://www.ncaa.com/news/basketball-men/bracketiq/2026-05-07/what-march-madness-ncaa-tournament-explained">NCAA官方：揭幕阶段与64队签表规则</a></p></div>
+<aside class="kids-answer-block" data-kids-answer><h2>讲给孩子听</h2><p>五只小动物比棋，每下一盘就有一只退出争冠军。最后只留一位，要有四只离开，所以一共是四盘。第一轮有人轮空，也不用多算一盘。</p></aside>
+<aside class="kids-answer-block" data-reading-lens><h2>想深一层</h2><p>50人参赛，决冠军要淘汰49人，所以是49场。若同时有足够的场地，可先让36人打18场，14人轮空，留下32人再用5轮决胜：这解释了49场为什么可以只用6轮。</p></aside>
+<div class="foot"><span>《数学》 · 原书顺序 第 46/135 篇 · 电子编号 039 · 印刷页 97—100</span><a href="https://mazingyu.github.io/shiwan-ge-weishenme-1980s/%E3%80%8A%E5%8D%81%E4%B8%87%E4%B8%AA%E4%B8%BA%E4%BB%80%E4%B9%88%E3%80%8B%E6%95%B0%E5%AD%A6_1.pdf#page=111">对照扫描原页 ↗</a></div>
+
+<div class="foot" style="font-size:12px"><a href="132.html">← 上一篇</a>　|　<a href="index.html">本册目录</a>　|　<a href="../index.html">全书总目录</a>　|　<a href="040.html">下一篇 →</a></div></body></html>

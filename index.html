@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>十万个为什么 · 1980 年代版 · 在线阅读</title>
-<meta name="description" content="《十万个为什么》1980 年代版电子化在线阅读：14 册、1828 篇，逐字拼音、原书插图、全书目录与检索。">
+<meta name="description" content="《十万个为什么》1980 年代版电子化在线阅读：14 册、1918 篇，逐字拼音、原书插图、全书目录与检索。">
 <link rel="icon" href="data:,">
 <style>
   :root {
@@ -68,6 +68,39 @@
     .vol { padding: 12px 2px; }
     .hint { line-height: 1.8; }
   }
+
+  .kids { margin: 21px 0 0; padding: 17px; border: 1px solid var(--line); border-radius: 16px; background: #fffdf7; }
+  .kids h2 { margin: 0; font-size: 1.32rem; color: var(--ink); letter-spacing: 0; }
+  .kids .lead { margin: 3px 0 12px; color: #554e3e; font-size: 1rem; }
+  .kids details { border-top: 1px solid var(--line); }
+  .kids summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 52px; padding: 8px 2px; color: var(--green-d); font-weight: 650; font-size: 1.1rem; list-style: none; }
+  .kids summary::-webkit-details-marker { display: none; }
+  .kids summary::after { content: "+"; font-size: 1.3rem; }
+  .kids details[open] summary::after { content: "−"; }
+  .kids summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  .kids details p { margin: 0 0 12px; font-size: 1rem; }
+  .kids .try { color: #5d503a; }
+  @media(max-width:620px) { header { padding-top: 26px; } }
+.kids audio { display:block; width:100%; max-width:390px; min-height:44px; margin:0 0 14px; }
+
+  .kids-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 12px; }
+  #kids-shuffle { min-height:44px; padding:.4rem .85rem; border:1px solid var(--green); border-radius:8px; color:var(--green-d); background:#e8f4ec; font:inherit; font-weight:650; cursor:pointer; }
+  #kids-shuffle:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+
+  .reading-stage { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem; margin:.45rem 0; }
+  .reading-stage label { font-weight:650; }
+  .reading-stage select { min-height:44px; max-width:100%; font:inherit; color:var(--green-d); background:white; border:1px solid var(--green); border-radius:.5rem; padding:.45rem .65rem; }
+  .reading-stage select:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+  .kids .draw { padding:11px 0; border-top:1px solid var(--line); }
+  .kids .draw h3 { margin:0 0 3px; font-size:1.17rem; line-height:1.48; color:var(--green-d); }
+  .kids .draw-source { color:#625949; font-size:.88rem; }
+  .kids .draw-actions { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; }
+  .kids .draw-actions a,.kids .draw-actions button { min-height:44px; display:inline-flex; align-items:center; font:inherit; color:var(--green-d); }
+  .kids .draw-actions button { border:0; background:none; padding:0; cursor:pointer; text-decoration:underline; }
+  .kids .draw-actions :focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+  .kids .draw-actions [role=status] { flex-basis:100%; font-size:.88rem; }
+  .kids .draw-answer { margin:.4rem 0 .2rem; font-size:1rem; line-height:1.65; color:#302d24; }
 </style>
 </head>
 <body>
@@ -76,9 +109,25 @@
     <div class="eyebrow">1980 年代版 · 电子化</div>
     <h1>十万个为什么</h1>
     <p class="sub">按篇重排的在线阅读版：正文逐字拼音、原书插图与当代科学进展，可对照扫描原页。</p>
-    <p class="meta">14 册<i>·</i>1828 篇<i>·</i>逐字拼音<i>·</i>原页可对照</p>
+    <p class="meta">14 册<i>·</i>1918 篇<i>·</i>逐字拼音<i>·</i>原页可对照</p>
+
+    <div class="kids" aria-labelledby="kids-title">
+      <div class="kids-heading"><h2 id="kids-title">今天想问哪个为什么？</h2><button type="button" id="kids-shuffle" hidden>换一组</button></div>
+      <div class="reading-stage">
+        <label for="reading-stage">阅读阶段</label>
+        <select id="reading-stage">
+          <option value="young">4–6 岁 · 亲子听读</option>
+          <option value="school">7–11 岁 · 自己找答案</option>
+          <option value="teen">12–16 岁 · 带着问题深读</option>
+        </select>
+      </div>
+      <p class="lead" id="reading-stage-note">每天选三个生活里的小问题，先听短答，再和大人看原文。</p>
+      <div id="kids-questions"><p class="lead">正在从原书挑题……</p></div>
+      <noscript><p>浏览器未开启脚本，仍可从下方全书目录选题。</p></noscript>
+      <div id="kids-shuffle-status" role="status" class="sr"> </div>
+    </div>
     <div class="entries">
-      <a class="btn" href="电子版/index.html">开始阅读</a>
+      <a class="btn" href="电子版/index.html">打开全书阅读器</a>
       <a class="btn ghost" href="电子版/export/index.html">全书总目录</a>
       <a class="quiet" href="电子版/export/books/index.html">分册审阅版</a>
     </div>
@@ -88,7 +137,7 @@
     <h2>按册浏览</h2>
     <p class="hint">目录可按册折叠与筛选（<b>/</b> 键）；篇页用 <b>← →</b> 翻页。</p>
     <div class="vols">
-      <a class="vol" href="电子版/export/动物_1/index.html"><span class="name">动物 · 上</span><span class="num">141 篇</span></a>
+      <a class="vol" href="电子版/export/动物_1/index.html"><span class="name">动物 · 上</span><span class="num">144 篇</span></a>
       <a class="vol" href="电子版/export/动物_2/index.html"><span class="name">动物 · 下</span><span class="num">141 篇</span></a>
       <a class="vol" href="电子版/export/化学_1/index.html"><span class="name">化学 · 上</span><span class="num">135 篇</span></a>
       <a class="vol" href="电子版/export/化学_2/index.html"><span class="name">化学 · 下</span><span class="num">120 篇</span></a>
@@ -109,5 +158,11 @@
     文本由 1980 年代版扫描件识别、校对后重排，保留原书用字；仅供学习研究使用。<a href="https://github.com/mazingyu/shiwan-ge-weishenme-1980s">GitHub 仓库 ↗</a>
   </footer>
 </div>
+<script defer src="电子版/assets/assist.js?v=localtts1"></script>
+<script defer src="电子版/assets/read-aloud.js"></script>
+<script defer src="kids-article-pool.js"></script>
+<script defer src="kids-stage-pool.js?v=reading-stage1"></script>
+<script defer src="电子版/assets/kids-answer.js?v=reading-stage1"></script>
+<script defer src="kids-article-draw.js?v=reading-stage1"></script>
 </body>
 </html>
