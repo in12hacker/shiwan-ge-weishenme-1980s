@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/059",
+    "volume": "物理_1",
+    "id": 59,
+    "index": 1640,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么薄壳型屋顶特别坚牢？",
+    "author": "林秀",
+    "page": 101,
+    "end": 103,
+    "pdf_page": 115,
+    "pdf_end": 117,
+    "path": "physics1-059.png",
+    "sha256": "1057bc776fcc3f65b245ace7272bec96160f9546b853cd01a29d12a25da7a6ec",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://capitalprojects.mit.edu/projects/kresge-building-w16",
+    "source_label": "MIT：Kresge建筑官方介绍",
+    "caption": "真实MIT Kresge Auditorium薄壳屋顶外景与三维球冠一般曲面传力示意。曲形可在多个方向传递作用，非应力测量或建筑设计。",
+    "alt": "曲面的形状为什么有时有利于传力？；真实MIT Kresge Auditorium薄壳屋顶外景与三维球冠一般曲面传力示意。曲形可在多个方向传递作用，非应力测量或建筑设计。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://listart.mit.edu/art-artists/kresge-auditorium-1955",
+        "label": "MIT：Kresge建筑文化介绍"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-059-shell.jpg",
+        "filename": "asset-059-shell.jpg",
+        "creator": "Kunalm",
+        "author": "Kunalm",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kresge_auditorium.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kresge_auditorium.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kresge_auditorium.JPG",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 2560,
+        "height": 1920,
+        "sha256": "0f73a10bb9a1f2deffd62130fbe3f6565a318dfc6f5d7dc196ebb226d85a37a5"
+      }
+    ],
+    "mobile_path": "physics1-059-390.png",
+    "mobile_sha256": "b4e07a91aa988a6d7d59623b5b7c240ff72194298f7a8a822dd44d5e3c2f66d3",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "1057bc776fcc3f65b245ace7272bec96160f9546b853cd01a29d12a25da7a6ec",
+      "mobile_sha256": "b4e07a91aa988a6d7d59623b5b7c240ff72194298f7a8a822dd44d5e3c2f66d3"
+    }
+  }
+]

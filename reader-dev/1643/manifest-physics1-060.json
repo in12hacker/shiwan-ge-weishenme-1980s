@@ -1,0 +1,66 @@
+[
+  {
+    "key": "物理_1/060",
+    "volume": "物理_1",
+    "id": 60,
+    "index": 1641,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么我国古代宫殿建筑的屋顶，都有翘曲的飞檐？",
+    "author": "林秀",
+    "page": 103,
+    "end": 105,
+    "pdf_page": 117,
+    "pdf_end": 119,
+    "path": "physics1-060.png",
+    "sha256": "7d239752fa1f74f53726aa64bc48195fb3e2646b5a0f2e9d940cb3ea93e4ff82",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.dpm.org.cn/explore/building/236465.html",
+    "source_label": "故宫博物院：太和殿",
+    "caption": "真实太和殿屋檐与普通外伸屋檐侧剖、墙身、雨水空间概念（非屋角上翘截面）。非屋面实际截面、构造方法或飞檐唯一成因。",
+    "alt": "传统飞檐与屋檐的形态为什么独特？；真实太和殿屋檐与普通外伸屋檐侧剖、墙身、雨水空间概念（非屋角上翘截面）。非屋面实际截面、构造方法或飞檐唯一成因。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://ich.unesco.org/en/RL/chinese-traditional-architectural-craftsmanship-for-timber-framed-structures-00223",
+        "label": "UNESCO：中国传统木结构建筑营造技艺"
+      },
+      {
+        "url": "https://magazine.wsu.edu/web-extra/a-new-kind-of-chop-suey-chinas-contemporary-urban-architecture/",
+        "label": "华盛顿州立大学：中国建筑文化"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-060-eaves.jpg",
+        "filename": "asset-060-eaves.jpg",
+        "creator": "Peter K Burian",
+        "author": "Peter K Burian",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_2018._Forbidden_City.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_2018._Forbidden_City.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hall_of_Supreme_Harmony_2018._Forbidden_City.jpg",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 2975,
+        "height": 1650,
+        "sha256": "2aa5970329548edaf2513cc82e6654752b9f90579e617331ba40df15e6ccb557"
+      }
+    ],
+    "mobile_path": "physics1-060-390.png",
+    "mobile_sha256": "4c3463aa34518396423e472f2f3dc897a3da19cf9ed094990a4f91c55632350d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "7d239752fa1f74f53726aa64bc48195fb3e2646b5a0f2e9d940cb3ea93e4ff82",
+      "mobile_sha256": "4c3463aa34518396423e472f2f3dc897a3da19cf9ed094990a4f91c55632350d"
+    }
+  }
+]

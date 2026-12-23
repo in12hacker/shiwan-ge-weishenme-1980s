@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/055",
+    "volume": "物理_1",
+    "id": 55,
+    "index": 1636,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么一座桥有几个桥孔？",
+    "author": "茅以升",
+    "page": 94,
+    "end": 95,
+    "pdf_page": 108,
+    "pdf_end": 109,
+    "path": "physics1-055.png",
+    "sha256": "a1552244d6b6e0513f7d18f84885492c1d4a5507d84094d16892fa9742df4fc5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.fhwa.dot.gov/BRIDGE/",
+    "source_label": "FHWA：桥梁公共科普资料",
+    "caption": "真实武汉长江大桥静态外景，右为桥面荷载经支承传递、桥孔保留水流空间概念。蓝点圈仅表示本图水流朝观察者，实际水流并非一定与桥正交。非工程尺寸和设计。",
+    "alt": "多跨桥梁的支承与水流有什么关系？；真实武汉长江大桥静态外景，右为桥面荷载经支承传递、桥孔保留水流空间概念。蓝点圈仅表示本图水流朝观察者，实际水流并非一定与桥正交。非工程尺寸和设计。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-055-bridge.jpg",
+        "filename": "asset-055-bridge.jpg",
+        "creator": "KongFu Wang",
+        "author": "KongFu Wang",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wuhan_Yangtze_River_Bridge.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wuhan_Yangtze_River_Bridge.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Wuhan_Yangtze_River_Bridge.jpg",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 1600,
+        "height": 1063,
+        "sha256": "054e7c323a3bfdd0fc7e3a978e7ae41043ffe1b3aa26e12395e475dff077f4a3"
+      }
+    ],
+    "mobile_path": "physics1-055-390.png",
+    "mobile_sha256": "d7f3bb8dbe3d4b240cd83c1216aa2c338c576066221b7b3a96a721ad3b9507a9",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 2.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "a1552244d6b6e0513f7d18f84885492c1d4a5507d84094d16892fa9742df4fc5",
+      "mobile_sha256": "d7f3bb8dbe3d4b240cd83c1216aa2c338c576066221b7b3a96a721ad3b9507a9"
+    }
+  }
+]

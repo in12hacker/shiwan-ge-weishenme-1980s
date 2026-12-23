@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/063",
+      "sha256": "fd6d4542327e0ba7279a513f8da0cc2c17391270ec10e244eb7524f6f27b4339",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真竹照片显示实际节间空腔和竹节；匿名同面积截面对照，更多材料远离中性轴，非结构尺寸及承重设计。"
+    },
+    {
+      "key": "物理_1/064",
+      "sha256": "e1f42988ed3b5c13a5f6dc80dcce391ecad75f76d2c6afdf12e42f950b769ef4",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真塑料应力双折射彩纹提供光学线索，不是直接应力图；理想线弹性应力-应变概念无假数据。"
+    },
+    {
+      "key": "物理_1/065",
+      "sha256": "7954e5c48a9523ceec8f6cb8235ab8ed16937952160718388631a3be11d807ae",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一匿名晶粒概念区的微裂纹萌生、继续延伸；循环受力损伤非必然，非显微实拍、试验或寿命判断。"
+    },
+    {
+      "key": "物理_1/066",
+      "sha256": "7d8c5a0a38b5760588c5f065a6fad41b416dbdeeab463732e8768cf53cf871ac",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真织物微距平纹，右同类经纬交织及断纱正确归色、着点连接；形状依材料受力，不必直角。"
+    },
+    {
+      "key": "物理_1/067",
+      "sha256": "cb8a00ac69aef25eff5eeab1e5179ea8e3dd3d77bc6a77db3c0a2d950c3d35d6",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名孔周传力概念线不交叠/穿孔，橙色只提示局部可能集中，非实际应力结果、倍数或修补。"
+    },
+    {
+      "key": "物理_1/068",
+      "sha256": "f48e27ec9695bda4703a020e5c4fb5b0b2480302576d8a6a121493345a3086d9",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "纯安全辅历史阅读标识，无油料器具、车罐结构、性能或操作；零科学覆盖。"
+    },
+    {
+      "key": "物理_1/069",
+      "sha256": "733529486fcdd47731b75a065b7693f70d6b1c16a567ac9cb451d70db6a1c4c9",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实胶合板横截面按原比缩小，原创五层交替纹理关于中层对称，奇数本身非性能决定因素；非制造指南。"
+    },
+    {
+      "key": "物理_1/070",
+      "sha256": "66d317c3a716a67d284539d4c6ca478898c24395c1365223faf62f1ccaac0f8b",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实静态民用螺母与三组同色相对平面，正六边形概念，无工具或扭矩使用。"
+    },
+    {
+      "key": "物理_1/071",
+      "sha256": "078f4d0d7fd02423d733fe5c849be092a2735492283b80147cd7305b04751fee",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "独立真荷叶水滴及自由球泡两照片，示意液面与叶接触、空气内外夹薄液膜，表面张力倾向减少面积，非实测。"
+    },
+    {
+      "key": "物理_1/072",
+      "sha256": "355e1833853a06622df9eb8814218843e31388bf45d4881065ae1b357879c77b",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "凸液面接触线落在杯口、定性界面邻分子作用示意不作合力测量，非盛水试验和最大凸起测量。"
+    }
+  ]
+}

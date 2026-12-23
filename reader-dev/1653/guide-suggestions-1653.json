@@ -1,0 +1,132 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 63,
+    "key": "物理_1/063",
+    "title": "为什么麦秆、竹子和芦苇等都是空心的？",
+    "child": "有些植物的茎里面有空腔，材料分布在外侧，也能抵抗弯曲。",
+    "guide": "真实切开竹茎外观，右为等截面材料面积的两匿名理想截面；同面积空心截面有更多材料远离中性轴，理想条件下抗弯刚度可以增加。不是实际结构尺寸、承重或设计。",
+    "modern": "竹茎可具有空心节间及节处隔膜，不同竹种并非都空心。比较相同材料、截面材料面积和长度的理想杆件时，材料离中性轴的分布会影响抗弯刚度；不意味着任意材料挖空都更强。",
+    "source": "https://www.mdpi.com/2071-1050/13/13/7376",
+    "source_label": "Chaowana等2021：竹茎材料研究",
+    "sources_additional": [
+      {
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/96d839b02e4a6c63cf8031800e89cccd_MIT3_11F99_bstress.pdf#page=3",
+        "label": "MIT：一般材料受弯关系"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 64,
+    "key": "物理_1/064",
+    "title": "为什么工程师的眼睛能“看见”材料内部的应力？",
+    "child": "材料受到力时，有时会出现可见变形或光学变化，科学家可以用这些线索研究它内部的受力。",
+    "guide": "Zephyris真实塑料应力双折射光学彩纹，右只为理想线弹性应力与应变关系，非数据或材料内部应力直接照片。无装置、重物或实验操作。",
+    "modern": "应力描述材料内部受力，应变描述相对形变。特定材料适用的模型可以用形变或某些光学变化作为线索估计内部应力。彩色条纹不是直接应力测量，弹性比例关系也只适用于一定范围。",
+    "source": "https://sciencedemonstrations.fas.harvard.edu/presentations/photoelasticity",
+    "source_label": "Harvard：光弹性自然现象",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+        "label": "OpenStax：应力和应变"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 65,
+    "key": "物理_1/065",
+    "title": "金属会疲劳吗？",
+    "child": "金属也可能像别的材料一样，在反复受力的过程中逐渐出现细小损伤。",
+    "guide": "匿名材料同一观察区域中细裂纹出现、可能延长的三个概念阶段，非微观实拍、试验、寿命预测或安全评估。",
+    "modern": "持续的循环受力可能使材料发生累积变化，某些微裂纹可能出现并继续发展。具体情况与材料、环境和受力有关，不是所有材料都必然断裂，也不能把旧书百分比当成通用统计。",
+    "source": "https://ae.msstate.edu/vlsm/materials/fatigue/fatigue.htm",
+    "source_label": "Mississippi State University：一般材料疲劳",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 66,
+    "key": "物理_1/066",
+    "title": "为什么衣服被钩破的地方总是成直角？",
+    "child": "织布有交错的线，破口有时会沿着线的方向发展，但并不总是直角。",
+    "guide": "Edal Anton Lefterov真实梭织物微距，以及青经棕纬和一个可能的裂口走向示意；不是织物实测撕裂轨迹。",
+    "modern": "经纬纱线的材料与组织结构会影响梭织物的受力与撕裂性质。实际裂口也受织物类型和受力影响，针织物或无纺布可能不同，不能断言都成直角。",
+    "source": "https://www.mdpi.com/1996-1944/17/7/1650",
+    "source_label": "Materials 2024：亚麻与麻混纺织物原研",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 67,
+    "key": "物理_1/067",
+    "title": "为什么说，“小洞不补，大洞吃苦”？",
+    "child": "一个小缺口会改变附近材料传递作用的方式，有些地方受力可能更集中。",
+    "guide": "有孔和无孔的匿名材料局部受力分布概念，绿色线为示意，橙色仅示意可能更集中的局部材料区域，非准确应力分布或实际计算、精确倍数或修补操作。",
+    "modern": "孔、裂纹及划痕附近的受力分布可能不均匀，导致局部应力较高。具体取决于材料、缺口形状及受力；织物还涉及纱线变化，不能把一种有限条件下的理论倍数套给所有衣物。",
+    "source": "https://lakeslab.ep.wisc.edu/CossSCF.html",
+    "source_label": "University of Wisconsin：普通应力集中研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 68,
+    "key": "物理_1/068",
+    "title": "为什么火车、汽车运输汽油都采用圆筒形容器？",
+    "child": "危险品运输是专业事务，不模仿历史场景，也不触碰危险品。",
+    "guide": "纯安全阅读辅助，仅匿名书页与日常安全，不展示危险品容器、结构、性能、运输设备或操作。不能计科学覆盖。",
+    "modern": "危险品运输涉及专业安全规范和人员。历史资料只保存为档案，不讨论容器选择、性能保证或处理操作。",
+    "source": "https://www.phmsa.dot.gov/about-phmsa/phmsas-mission",
+    "source_label": "PHMSA：危险品公共安全职责",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 69,
+    "key": "物理_1/069",
+    "title": "为什么胶合板都是单数层，而不用双数层？",
+    "child": "木材纹理方向不一样，变形也可能不同。胶合板常利用不同方向与对称结构。",
+    "guide": "真实胶合板窄幅截面（原生2816×520，按比例缩小，仅真实辅助照片），右概念为木纹方向关于中层对称；非制造工序、厚度或规格。",
+    "modern": "木材不同纹理方向的变形性质不同，胶合板通常交替布置纹理并采用对称铺层，奇数层是常见情况，而不是唯一选择。相同方向的数张木片还可能归为同一铺层。",
+    "source": "https://research.fs.usda.gov/download/treesearch/22049.pdf#page=4",
+    "source_label": "USDA Forest Products Laboratory：木材工程材料",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 70,
+    "key": "物理_1/070",
+    "title": "为什么机器上用的螺母总是六角形的？",
+    "child": "六边形有六条边，面对面的边形成三组，具有重复对称的形状。",
+    "guide": "真实静态普通螺母外观，右为抽象正六边形三组相对平行平面的颜色标记。不展示工具、摆角、操作、设计或加工。",
+    "modern": "正六边形有多组相对平行平面和重复对称性，是生活中常见外形之一。也有其他形态的普通民用紧固件，不能把旧书的某一种比较当作所有设计的唯一原因。",
+    "source": "https://etc.usf.edu/clipart/38600/38636/symhex_38636.htm",
+    "source_label": "University of South Florida：正六边形对称性",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 71,
+    "key": "物理_1/071",
+    "title": "肥皂泡和荷叶上的水滴，为什么都是球形的？",
+    "child": "小水滴和泡泡有时圆圆的，因为液体表面有缩小面积的趋势，但也会受到周围条件影响。",
+    "guide": "真实荷叶水滴、真实空气中肥皂泡两独立场景及概念截面。水滴底部接触叶面，肥皂泡的液膜有内外两个气液界面，两界面之间是薄液层，泡内是空气。同体积自由泡的球面面积最小；均非微观实拍或实验。",
+    "modern": "液体表面张力倾向减少界面面积；同体积的球具有最小表面积。因此自由的小泡、水滴常接近球形，实际形状还受重力、气流、接触表面及润湿性影响。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+    "source_label": "OpenStax：液体内聚、附着与表面张力",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 72,
+    "key": "物理_1/072",
+    "title": "泉水为什么能凸出杯口？",
+    "child": "水和其他液体的表面有一种缩小面积的趋势，杯口有时因此出现微微凸起的水面。",
+    "guide": "普通杯口与凸液面夸大示意、无规则分子排列与局部相互作用概念，橙箭仅示邻近分子间吸引概念，非实际力或合力测量；非分子实拍、泉水鉴别、试验、容量或测量。",
+    "modern": "普通液体也有表面张力，杯沿形状、液体与容器接触性质等共同影响液面能否稍凸起。并非必须有某种矿物质，也不能凭这现象鉴别泉水或饮用安全。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+    "source_label": "OpenStax：液体内聚、附着与表面张力",
+    "sources_additional": []
+  }
+]

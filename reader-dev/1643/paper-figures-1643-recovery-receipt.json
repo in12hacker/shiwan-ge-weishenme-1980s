@@ -1,0 +1,265 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 55,
+    "printedPage": 95,
+    "pdfLeaf1": 109,
+    "path": "physics1-055-paper-p095-bridge-types-historical.png",
+    "box": [
+      0.5,
+      0.145,
+      0.918,
+      0.548
+    ],
+    "pixelWidth": 889,
+    "pixelHeight": 1238,
+    "sha256": "ac8d3a97ae497c05fb01acfa796e60b4d90121f90841681b3583a8f06ce35711",
+    "caption": "原书四种桥梁类型历史静态图，非工程选型。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 56,
+    "printedPage": 97,
+    "pdfLeaf1": 111,
+    "path": "physics1-056-paper-p097-moveable-bridge-shapes-historical.png",
+    "box": [
+      0.585,
+      0.148,
+      0.88,
+      0.405
+    ],
+    "pixelWidth": 627,
+    "pixelHeight": 789,
+    "sha256": "4749e9b9a4a221500261494575261a417b12c8972e0b378d328615e6faeff17d",
+    "caption": "原书两种桥梁外形静态图，不作操作说明。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p097_0.jpg"
+    ],
+    "oldCurrentId": 57,
+    "countModern": false,
+    "old_sha256": "a56b3d571d2f05a495c6a48ca4433acd18c4e53370171c2f50e2cb4aa7c6ceae"
+  },
+  {
+    "volume": "物理_1",
+    "id": 57,
+    "printedPage": 98,
+    "pdfLeaf1": 112,
+    "path": "physics1-057-paper-p098-stone-arch-historical.png",
+    "box": [
+      0.59,
+      0.606,
+      0.837,
+      0.724
+    ],
+    "pixelWidth": 526,
+    "pixelHeight": 363,
+    "sha256": "5e62b07c4ce532af2f56d2c1a015803502c9c67bf6a493f2af7548c9641d5d94",
+    "caption": "原书抽象石块拱受力历史示意，非施工指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 58,
+    "printedPage": 101,
+    "pdfLeaf1": 115,
+    "path": "physics1-058-paper-p101-foundation-section-historical.png",
+    "box": [
+      0.57,
+      0.145,
+      0.895,
+      0.479
+    ],
+    "pixelWidth": 691,
+    "pixelHeight": 1026,
+    "sha256": "32c65f8fefa0bcce7fc87d7c2123aa194d3807bebf91bc9a8176688fef3befdd",
+    "caption": "原书房屋与地基概念历史示意，非施工或深度建议。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p101_0.jpg"
+    ],
+    "oldCurrentId": 59,
+    "countModern": false,
+    "old_sha256": "8092cdf9f80a17904fcb2098c086a8fa004adcbc3757ab8e3e4603cc6fc08c73"
+  },
+  {
+    "volume": "物理_1",
+    "id": 59,
+    "printedPage": 102,
+    "pdfLeaf1": 116,
+    "path": "physics1-059-paper-p102-curved-shell-force-historical.png",
+    "box": [
+      0.492,
+      0.397,
+      0.882,
+      0.515
+    ],
+    "pixelWidth": 829,
+    "pixelHeight": 363,
+    "sha256": "b6c1d02a267e251b849b130249fcc6fb488bd8d8a23f7fedf57e21c97253279a",
+    "caption": "原书弯曲壳面受力历史概念示意，非承载保证。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p102_0.jpg"
+    ],
+    "oldCurrentId": 59,
+    "countModern": false,
+    "old_sha256": "1ed18db231190d4e1c3ddac4cfd459e72bffeb6302a8d5d7fd370a3bffcffe42"
+  },
+  {
+    "volume": "物理_1",
+    "id": 59,
+    "printedPage": 102,
+    "pdfLeaf1": 116,
+    "path": "physics1-059-paper-p102-domed-building-historical.png",
+    "box": [
+      0.09,
+      0.728,
+      0.895,
+      0.9
+    ],
+    "pixelWidth": 1710,
+    "pixelHeight": 529,
+    "sha256": "8c5dbfc9a5030cda0c9fe14f6c099febe1328342aead70780665cfe83ac7dd5e",
+    "caption": "原书穹顶建筑历史外观示意，非工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p102_1.jpg"
+    ],
+    "oldCurrentId": 59,
+    "countModern": false,
+    "old_sha256": "33885a6b9baf444e6e3a0a3492d0d493ef4b18d97a09d1eb537f499a3c76a1e3"
+  },
+  {
+    "volume": "物理_1",
+    "id": 59,
+    "printedPage": 103,
+    "pdfLeaf1": 117,
+    "path": "physics1-059-paper-p103-double-roof-building-historical.png",
+    "box": [
+      0.22,
+      0.15,
+      0.8,
+      0.3
+    ],
+    "pixelWidth": 1232,
+    "pixelHeight": 461,
+    "sha256": "19e850ddd45e1f04e81fab2c9914453deef9d5c7e7646b4a0ec8f57521b90284",
+    "caption": "原书双跨弧形屋顶建筑外观历史图，非工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p103_0.jpg"
+    ],
+    "oldCurrentId": 60,
+    "countModern": false,
+    "old_sha256": "158f811bbb4b1f64825148b471f1e3a9793587b2310c1f9a2c3299d3444b9861"
+  },
+  {
+    "volume": "物理_1",
+    "id": 59,
+    "printedPage": 103,
+    "pdfLeaf1": 117,
+    "path": "physics1-059-paper-p103-shell-load-distribution-historical.png",
+    "box": [
+      0.52,
+      0.31,
+      0.88,
+      0.523
+    ],
+    "pixelWidth": 765,
+    "pixelHeight": 654,
+    "sha256": "5a2394513435a9af29646e54a8ac05aa99e5c36a53501a1bb44ffd8783f74811",
+    "caption": "原书薄壳受力分布历史概念图，非工程承载数据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p103_1.jpg"
+    ],
+    "oldCurrentId": 60,
+    "countModern": false,
+    "old_sha256": "b007ed99ca48a98396ecd54fe0db6b39f3122a0595711beef1dfd655ccb6ce1b"
+  },
+  {
+    "volume": "物理_1",
+    "id": 60,
+    "printedPage": 104,
+    "pdfLeaf1": 118,
+    "path": "physics1-060-paper-p104-eaves-rain-light-historical.png",
+    "box": [
+      0.095,
+      0.135,
+      0.42,
+      0.45
+    ],
+    "pixelWidth": 691,
+    "pixelHeight": 967,
+    "sha256": "e8b7d06a74b7999fbf5b9f624d7717b58f9a965221133282b96ffa843d9e851d",
+    "caption": "原书屋檐与雨水静态历史画，非工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p104_0.jpg"
+    ],
+    "oldCurrentId": 60,
+    "countModern": false,
+    "old_sha256": "e438ce338de353b564e40e9afd35e19f6844040ff7049a1d6bef7c78cbbe86e4"
+  },
+  {
+    "volume": "物理_1",
+    "id": 60,
+    "printedPage": 104,
+    "pdfLeaf1": 118,
+    "path": "physics1-060-paper-p104-palace-panorama-historical.png",
+    "box": [
+      0.085,
+      0.73,
+      0.85,
+      0.895
+    ],
+    "pixelWidth": 1625,
+    "pixelHeight": 508,
+    "sha256": "8ec224af8d4169a4f5bbe05c0a44708ec9fea9559ceefa66f5c561812cd377d4",
+    "caption": "原书宫殿建筑外观历史插画。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 62,
+    "printedPage": 109,
+    "pdfLeaf1": 123,
+    "path": "physics1-062-paper-p109-crystal-dislocation-historical.png",
+    "box": [
+      0.47,
+      0.34,
+      0.876,
+      0.429
+    ],
+    "pixelWidth": 863,
+    "pixelHeight": 274,
+    "sha256": "0dc63c27d98705de4b1a4b0149c1af80039b8e545a7ffc57fc474f2e26cdc61d",
+    "caption": "原书静态晶体位错示意，非分子实拍或真实承载数值。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  }
+]

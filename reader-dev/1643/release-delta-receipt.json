@@ -1,0 +1,202 @@
+[
+  {
+    "path": "电子版/data/vols/物理_1.js",
+    "previous_sha256": "68448bbe953c981a78c11817e3635eec74ffd95f2c6074d59c5403b6a55678e8",
+    "sha256": "5223507e2a141d4cfa2c8740df0e1200a2d4fcb200ce72d28110a1f9d9553dd6"
+  },
+  {
+    "path": "电子版/export/物理_1/060.html",
+    "previous_sha256": "4553bf69794c9f42a49893d7944801490fdb6b50e5aa76be4969d6ac36331c97",
+    "sha256": "e1c0f8d80b75007168ba34bb04f4b2e17a949a38241c33f0201e5666ed954e75"
+  },
+  {
+    "path": "电子版/export/books/物理_1.html",
+    "previous_sha256": "4c12beb5f480fa8c05cf3d07aa2121cc3f5f4ab1f953cd1eb1fe980bf507400e",
+    "sha256": "b5efb8a10261aa914e9047cac1adb56855cd1b24a10da65a1a70448ee4f5c05c"
+  },
+  {
+    "path": "电子版/export/物理_1/061.html",
+    "previous_sha256": "a4cdd61ba10c5278123878e2520994311ada8ed1c69aca6823577131c872d4c3",
+    "sha256": "df6a875dc7f3eee67a4694f1b7233995c445d6d17bc9e4f6e157688b5847997b"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-053-f33eaab1ab35.webp",
+    "previous_sha256": null,
+    "sha256": "d8a3bc12cafefd5221617c25e66c91e1de3d20d0a925a74f40698a7377171cfb"
+  },
+  {
+    "path": "电子版/export/物理_1/053.html",
+    "previous_sha256": "39b76ac51805323f1c3efc7f154b9f37e438fd71ebaff36eda6afa5b437020bc",
+    "sha256": "38cbdbfc39dac95ff9c4d838619d0591cd34a56c9a21b3d72af9147f90ddaf92"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-055-a1552244d6b6.webp",
+    "previous_sha256": null,
+    "sha256": "481a7aa7e7382e6295932fa8b07014f6bec1e367b7183ee7751b2eeecf60451b"
+  },
+  {
+    "path": "电子版/export/物理_1/055.html",
+    "previous_sha256": "84c2d19d8e4fc8e9c6e878792479261b1bd48f63f8f5b2c6256f6c292c2d226b",
+    "sha256": "81dd65272437450304b6ffdeb2156fe30758c26210a024bcc7be23580842c29e"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-056-13e97dc0faa4.webp",
+    "previous_sha256": null,
+    "sha256": "638851d1b5d48a5fec5ddc7b00c878b1ca10dbf99a0982a6597ee2175ecddd28"
+  },
+  {
+    "path": "电子版/export/物理_1/056.html",
+    "previous_sha256": "4ccb3ee59449e9d5481e1e943d3fce2516600ecb0df17251a1bd337d25e5ea4a",
+    "sha256": "f1f2b88a3ce7d8bd4e272f2eeb5b1d326351bf9f0ec76a678d4980907064ccfb"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-057-b1c1f9e9590f.webp",
+    "previous_sha256": null,
+    "sha256": "074fb82ace43f4663878fd4c53a35a48c9b0f9eaebd3e9c7ac48561f6c7c9b25"
+  },
+  {
+    "path": "电子版/export/物理_1/057.html",
+    "previous_sha256": "74ce39c321806970938d4daab005ee37f1d16820cfc7da9620e176a6ecfe984d",
+    "sha256": "c42662a7e08f9b1f0159297c2d0a8cae171486235e7f8e3da9dcc3983d4bf4ad"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-058-871e87ade90d.webp",
+    "previous_sha256": null,
+    "sha256": "145edda5273e1e530694cb545c8b3933a1bcdc8eaefbf953066452af6d359784"
+  },
+  {
+    "path": "电子版/export/物理_1/058.html",
+    "previous_sha256": "bc7707933adcae68bc75b7040a22f4c3631185ccf8dd7924a0dd0614fc8954b6",
+    "sha256": "b583d7f53da5d94fd8d42f02c7aa45c1b7ddd284b3a549bfe86984715ec7b6c8"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-059-1057bc776fcc.webp",
+    "previous_sha256": null,
+    "sha256": "245681b6dba3e1e1488b8179f0fc1da25303fba99aeb499aaa7bbd4f30baa42d"
+  },
+  {
+    "path": "电子版/export/物理_1/059.html",
+    "previous_sha256": "91ff2cd76dddff8eedfa77fd95fa145a9a2506f618bbbd6dbef1966d906b77fa",
+    "sha256": "ceacf0ca9f4b4230f71f1619ad98f9526fd15729599bad00bcf29bf3362591fc"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-060-7d239752fa1f.webp",
+    "previous_sha256": null,
+    "sha256": "46c23d3752f7474f1381ee0c0d7483497bd0855d9e5a6f37384296eb2325943b"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-061-dc2e839cc7e2.webp",
+    "previous_sha256": null,
+    "sha256": "076220e7c1a1869f41b1c9fdd20d8375b1e19dbecc2997004d97f850050be093"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-062-87494a7cca2d.webp",
+    "previous_sha256": null,
+    "sha256": "06ed204d85d3e267443a05bb75e2404639239750185065b066bbec47d6dbbd5f"
+  },
+  {
+    "path": "电子版/export/物理_1/062.html",
+    "previous_sha256": "fdcd42f3f3dbc626dfbf5442ac400c576005d4e4213f17a08e0aeaffb711385c",
+    "sha256": "f933b4e79c7d7adc28381d6b7e7ffe85d12dc530bb478f840d51034e43023e4a"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "32960fa008cf39dde5d2f03fa3f0c1956179723a99193f27f0c7d0f40c3a49af",
+    "sha256": "48b445bfd310006a3f94983ae2743b535e9aef6d6439b31c6e25bc88255f46f6"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-055-paper-p095-bridge-types-historical.png",
+    "previous_sha256": null,
+    "sha256": "ac8d3a97ae497c05fb01acfa796e60b4d90121f90841681b3583a8f06ce35711"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-056-paper-p097-moveable-bridge-shapes-historical.png",
+    "previous_sha256": null,
+    "sha256": "4749e9b9a4a221500261494575261a417b12c8972e0b378d328615e6faeff17d"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-057-paper-p098-stone-arch-historical.png",
+    "previous_sha256": null,
+    "sha256": "5e62b07c4ce532af2f56d2c1a015803502c9c67bf6a493f2af7548c9641d5d94"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-058-paper-p101-foundation-section-historical.png",
+    "previous_sha256": null,
+    "sha256": "32c65f8fefa0bcce7fc87d7c2123aa194d3807bebf91bc9a8176688fef3befdd"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-059-paper-p102-curved-shell-force-historical.png",
+    "previous_sha256": null,
+    "sha256": "b6c1d02a267e251b849b130249fcc6fb488bd8d8a23f7fedf57e21c97253279a"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-059-paper-p102-domed-building-historical.png",
+    "previous_sha256": null,
+    "sha256": "8c5dbfc9a5030cda0c9fe14f6c099febe1328342aead70780665cfe83ac7dd5e"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-059-paper-p103-double-roof-building-historical.png",
+    "previous_sha256": null,
+    "sha256": "19e850ddd45e1f04e81fab2c9914453deef9d5c7e7646b4a0ec8f57521b90284"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-059-paper-p103-shell-load-distribution-historical.png",
+    "previous_sha256": null,
+    "sha256": "5a2394513435a9af29646e54a8ac05aa99e5c36a53501a1bb44ffd8783f74811"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-060-paper-p104-eaves-rain-light-historical.png",
+    "previous_sha256": null,
+    "sha256": "e8b7d06a74b7999fbf5b9f624d7717b58f9a965221133282b96ffa843d9e851d"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-060-paper-p104-palace-panorama-historical.png",
+    "previous_sha256": null,
+    "sha256": "8ec224af8d4169a4f5bbe05c0a44708ec9fea9559ceefa66f5c561812cd377d4"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-062-paper-p109-crystal-dislocation-historical.png",
+    "previous_sha256": null,
+    "sha256": "0dc63c27d98705de4b1a4b0149c1af80039b8e545a7ffc57fc474f2e26cdc61d"
+  },
+  {
+    "path": "电子版/data/illus.js",
+    "previous_sha256": "da4ab53af2b6615f0da0dd57b14076952ddcccb17eb20402ce3d75a430c7edc6",
+    "sha256": "b0941040a0cab433d26574cba0873faec95c90a49c8bf7246d367e23eeb53977"
+  },
+  {
+    "path": "电子版/export/物理_1/054.html",
+    "previous_sha256": "5c9a3728182c054ce2c00bc5e9a41e8bcfa6712b502548184b7e44e73b65368c",
+    "sha256": "e83a8f5492e415726a1bc7c4b1c34b57b369b5c6fa8f653c4bbc247b7e362e22"
+  },
+  {
+    "path": "电子版/data/search.js",
+    "previous_sha256": "182a22d7791a7091b8cc2cc16498dda6553cc18ac2e91f4b453e9f870db50a8e",
+    "sha256": "fc3669d246fef656f62b016f89bc85273e2fee6da035ce71de93b112defae1b2"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/p093_0.jpg",
+    "previous_sha256": "b03daad193c2920d8bf862943ea7417e8395f57b231446b7a4792d513fcf89a4",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/p106_0.jpg",
+    "previous_sha256": "d5d3a4ad250f24531a8bf71cf2cecd46a1d9e13a81b08909f9a09d3002be2a5a",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/p107_0.jpg",
+    "previous_sha256": "300690cc1058924ca1c06e2f9463fbba74506a816a67055994bffd85956e05ef",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/p109_0.jpg",
+    "previous_sha256": "268a3bed373b46be80c75ad76fe6e4151b85ccd62d92e51007ee2ebc3a2113d5",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-054-safety-aux-a9c828dff2a3.webp",
+    "previous_sha256": null,
+    "sha256": "675b1bd597a6b2cd918414e84a7de472da44f073dcb4e45572a13f8378ac3da4"
+  }
+]

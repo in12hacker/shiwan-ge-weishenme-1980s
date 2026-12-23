@@ -1,0 +1,59 @@
+[
+  {
+    "key": "物理_1/069",
+    "volume": "物理_1",
+    "id": 69,
+    "index": 1650,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么胶合板都是单数层，而不用双数层？",
+    "author": "杨谋",
+    "page": 122,
+    "end": 123,
+    "pdf_page": 136,
+    "pdf_end": 137,
+    "path": "physics1-069.png",
+    "sha256": "733529486fcdd47731b75a065b7693f70d6b1c16a567ac9cb451d70db6a1c4c9",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://research.fs.usda.gov/download/treesearch/22049.pdf#page=4",
+    "source_label": "USDA Forest Products Laboratory：木材工程材料",
+    "caption": "真实胶合板窄幅截面（原生2816×520，按比例缩小，仅真实辅助照片），右概念为木纹方向关于中层对称；非制造工序、厚度或规格。",
+    "alt": "胶合板为什么常有奇数层？；真实胶合板窄幅截面（原生2816×520，按比例缩小，仅真实辅助照片），右概念为木纹方向关于中层对称；非制造工序、厚度或规格。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-069-ply.jpg",
+        "filename": "asset-069-ply.jpg",
+        "creator": "Mendaliv",
+        "author": "Mendaliv",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Plywood_cross_section.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Plywood_cross_section.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Plywood_cross_section.jpg",
+        "transformations": "2816×520原件窄幅，原比例缩小，仅真实辅助，未插值，独立1600×1120自绘解释主版",
+        "width": 2816,
+        "height": 520,
+        "sha256": "859122461231da346d6f7a37bcc6cca17db072126e0c58dcd583abf8404d9941",
+        "role": "licensed-reference-auxiliary",
+        "coverage_counted": false
+      }
+    ],
+    "mobile_path": "physics1-069-390.png",
+    "mobile_sha256": "0592c1d2a98e98e4f3056824c3cb085c7148e00f905072167cb5a47e60000f4d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "733529486fcdd47731b75a065b7693f70d6b1c16a567ac9cb451d70db6a1c4c9",
+      "mobile_sha256": "0592c1d2a98e98e4f3056824c3cb085c7148e00f905072167cb5a47e60000f4d"
+    }
+  }
+]

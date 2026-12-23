@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/053",
+      "sha256": "f33eaab1ab3561a8c41f1fafec093e1f24f8132d850e4e6e759569338e918fad",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同高同质匿名理想斜面，平行施力长短与路径取舍正确，明确匀速忽略摩擦，不作走路路线"
+    },
+    {
+      "key": "物理_1/054",
+      "sha256": "a9c828dff2a3c99870cd7c98a820d740ff858c554cd40c4aace5acd10b319fc8",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名圆润物件及纯安全阅读辅助，不涉刀具外形、锋刃或性能，零科学覆盖"
+    },
+    {
+      "key": "物理_1/055",
+      "sha256": "a1552244d6b6e0513f7d18f84885492c1d4a5507d84094d16892fa9742df4fc5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "武汉长江大桥真照，多跨桥墩支承及横穿桥孔的水流符号正确，非工程设计"
+    },
+    {
+      "key": "物理_1/056",
+      "sha256": "13e97dc0faa4b6cfecf195516d34151925269a648d7708fafa3c506a08f429f4",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实伦敦塔桥外景，净空刻线从同一水面至各桥底，非航行判断、开桥操作"
+    },
+    {
+      "key": "物理_1/057",
+      "sha256": "b1c1f9e9590f019c7ff663c4aeeea1ce592cf7c2eeb462c8b73637212db6359b",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实赵州桥原水印保，梁受荷下弯虚线及拱压沿弧传递方向正确，非结构模型"
+    },
+    {
+      "key": "物理_1/058",
+      "sha256": "871e87ade90df51e91acf076a7ff50c3b3254a1ddd75a8ca643b74da3670b20d",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "比萨斜塔真照独立匿名材料同等受力变形比较，照片不证明地下土层，不施工"
+    },
+    {
+      "key": "物理_1/059",
+      "sha256": "1057bc776fcc3f65b245ace7272bec96160f9546b853cd01a29d12a25da7a6ec",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "MIT Kresge真实薄壳屋顶，球冠多向曲面传力概念，非真实应力或工程参数"
+    },
+    {
+      "key": "物理_1/060",
+      "sha256": "7d239752fa1f74f53726aa64bc48195fb3e2646b5a0f2e9d940cb3ea93e4ff82",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实太和殿及普通外伸檐侧剖，水由屋面低边落下，明确不是屋角上翘截面；文化因素另限"
+    },
+    {
+      "key": "物理_1/061",
+      "sha256": "dc2e839cc7e210a8893fd9befdeda2258eb85f8bd86ce67046fbdd81bb233f4f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实流水别墅外景和匿名混凝土受拉、钢材黏结共同传力，区别材料性质，无配筋方案"
+    },
+    {
+      "key": "物理_1/062",
+      "sha256": "87494a7cca2deeb686926b3ad4539a24a158089658a75b0c3dfe82c2387eea68",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "示意晶体微缺陷及真实2021银纳米线尺寸效应非单调，非显微实照/数据曲线，不推承载"
+    }
+  ]
+}

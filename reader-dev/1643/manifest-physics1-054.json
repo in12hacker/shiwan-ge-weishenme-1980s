@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/054",
+    "volume": "物理_1",
+    "id": 54,
+    "index": 1635,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么劈柴刀的刀背要厚一些，切菜刀的刀背要薄一些？",
+    "author": "朱章",
+    "page": 92,
+    "end": 93,
+    "pdf_page": 106,
+    "pdf_end": 107,
+    "path": "physics1-054.png",
+    "sha256": "a9c828dff2a3c99870cd7c98a820d740ff858c554cd40c4aace5acd10b319fc8",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://openstax.org/books/physics/pages/1-introduction",
+    "source_label": "OpenStax：普通物理导论",
+    "caption": "纯安全辅助，匿名圆润生活物品和阅读保护提示，不出现刀具、锋刃、结构、劈切、性能或操作。不能计科学主图。",
+    "alt": "历史器具怎样安全阅读？；纯安全辅助，匿名圆润生活物品和阅读保护提示，不出现刀具、锋刃、结构、劈切、性能或操作。不能计科学主图。",
+    "technique": "原创纯安全阅读辅助，不是科学机制图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-054-390.png",
+    "mobile_sha256": "59014815d202fef4f982a33964b6fac1d71e2c320fd999235d616ce8941b2323",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-applicable-safety-only",
+      "explanatory_power": "not-applicable-safety-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "a9c828dff2a3c99870cd7c98a820d740ff858c554cd40c4aace5acd10b319fc8",
+      "mobile_sha256": "59014815d202fef4f982a33964b6fac1d71e2c320fd999235d616ce8941b2323"
+    }
+  }
+]

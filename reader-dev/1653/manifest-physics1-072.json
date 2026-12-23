@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/072",
+    "volume": "物理_1",
+    "id": 72,
+    "index": 1653,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "泉水为什么能凸出杯口？",
+    "author": "湜介",
+    "page": 127,
+    "end": 128,
+    "pdf_page": 141,
+    "pdf_end": 142,
+    "path": "physics1-072.png",
+    "sha256": "355e1833853a06622df9eb8814218843e31388bf45d4881065ae1b357879c77b",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+    "source_label": "OpenStax：液体内聚、附着与表面张力",
+    "caption": "普通杯口与凸液面夸大示意、无规则分子排列与局部相互作用概念，橙箭仅示邻近分子间吸引概念，非实际力或合力测量；非分子实拍、泉水鉴别、试验、容量或测量。",
+    "alt": "为什么杯口的液面有时呈凸形？；普通杯口与凸液面夸大示意、无规则分子排列与局部相互作用概念，橙箭仅示邻近分子间吸引概念，非实际力或合力测量；非分子实拍、泉水鉴别、试验、容量或测量。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-072-390.png",
+    "mobile_sha256": "2039860ffd48d11a1fbc6ff305571c126e231e86f67c439160cfd419d41bd9a0",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "355e1833853a06622df9eb8814218843e31388bf45d4881065ae1b357879c77b",
+      "mobile_sha256": "2039860ffd48d11a1fbc6ff305571c126e231e86f67c439160cfd419d41bd9a0"
+    }
+  }
+]

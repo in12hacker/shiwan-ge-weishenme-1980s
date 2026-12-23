@@ -1,0 +1,170 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 63,
+    "printedPage": 111,
+    "pdfLeaf1": 125,
+    "path": "physics1-063-paper-p111-solid-hollow-cylinders-historical.png",
+    "box": [
+      0.669,
+      0.45,
+      0.886,
+      0.58
+    ],
+    "pixelWidth": 462,
+    "pixelHeight": 400,
+    "sha256": "e30cf6ee506cf8f74bda36a54953a24a6a434b3d9185498f1dc789ac22b6f790",
+    "caption": "原书两种柱体截面历史示意，体积关系为视觉概念，非实测。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 66,
+    "printedPage": 116,
+    "pdfLeaf1": 130,
+    "path": "physics1-066-paper-p116-cloth-tear-force-historical.png",
+    "box": [
+      0.142,
+      0.716,
+      0.476,
+      0.867
+    ],
+    "pixelWidth": 710,
+    "pixelHeight": 464,
+    "sha256": "3088b2f196645e9769d295c1fca4766d80b9c146a473f7d4742189d327481935",
+    "caption": "原书织物裂口及分力历史概念示意，非实际裂口形状或操作指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 66,
+    "printedPage": 118,
+    "pdfLeaf1": 132,
+    "path": "physics1-066-paper-p118-weave-direction-historical.png",
+    "box": [
+      0.07,
+      0.43,
+      0.373,
+      0.59
+    ],
+    "pixelWidth": 644,
+    "pixelHeight": 492,
+    "sha256": "988c739d091f625a5c497912d5c69f454500e40b33d8024b660fea3f5ebccd90",
+    "caption": "原书织物经纬受力的历史概念图，非实测。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 67,
+    "printedPage": 119,
+    "pdfLeaf1": 133,
+    "path": "physics1-067-paper-p119-hole-stress-historical.png",
+    "box": [
+      0.445,
+      0.702,
+      0.91,
+      0.899
+    ],
+    "pixelWidth": 989,
+    "pixelHeight": 605,
+    "sha256": "9f23d5d206e28a4c979ae78fe00de4d4a71d839e01d8f9b4ff138892cc3c31f9",
+    "caption": "原书孔边应力线的历史概念图，非实际计算结果。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 70,
+    "printedPage": 124,
+    "pdfLeaf1": 138,
+    "path": "physics1-070-paper-p124-square-hexagonal-nuts-historical.png",
+    "box": [
+      0.085,
+      0.255,
+      0.337,
+      0.45
+    ],
+    "pixelWidth": 536,
+    "pixelHeight": 599,
+    "sha256": "a5ac59167180a368afaf76dc67134b107a2ccfc2fb0719f7faa11b624eead53f",
+    "caption": "原书四边与六边外形的历史静态图，非工具操作说明。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 71,
+    "printedPage": 126,
+    "pdfLeaf1": 140,
+    "path": "physics1-071-paper-p126-surface-tension-ring-historical.png",
+    "box": [
+      0.699,
+      0.149,
+      0.834,
+      0.23
+    ],
+    "pixelWidth": 287,
+    "pixelHeight": 249,
+    "sha256": "c14550bc6322c3baa00c1e43dcba85e83dc04103e555abf4dd6dc43cd4fae67a",
+    "caption": "原书液面小圆内向箭头历史概念，非真实微观力图或实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 71,
+    "printedPage": 126,
+    "pdfLeaf1": 140,
+    "path": "physics1-071-paper-p126-bubble-surface-ring-historical.png",
+    "box": [
+      0.294,
+      0.34,
+      0.43,
+      0.445
+    ],
+    "pixelWidth": 290,
+    "pixelHeight": 323,
+    "sha256": "5846341a724395c0b912756f3c336e812ebd4d554838246fc777556389967725",
+    "caption": "原书内外双圆与表面作用历史概念，非微观实测或实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 72,
+    "printedPage": 128,
+    "pdfLeaf1": 142,
+    "path": "physics1-072-paper-p128-convex-liquid-historical.png",
+    "box": [
+      0.1,
+      0.134,
+      0.355,
+      0.327
+    ],
+    "pixelWidth": 542,
+    "pixelHeight": 593,
+    "sha256": "f3b46a4b3eb2ab9830b86b1cc7aea8a29da07d33bf5b4f39b76c268007bc34f0",
+    "caption": "原书静态杯口与拟人分子历史艺术示意，非真实分子结构或实验。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  }
+]

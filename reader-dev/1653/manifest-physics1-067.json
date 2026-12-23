@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/067",
+    "volume": "物理_1",
+    "id": 67,
+    "index": 1648,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么说，“小洞不补，大洞吃苦”？",
+    "author": "林秀",
+    "page": 119,
+    "end": 120,
+    "pdf_page": 133,
+    "pdf_end": 134,
+    "path": "physics1-067.png",
+    "sha256": "cb8a00ac69aef25eff5eeab1e5179ea8e3dd3d77bc6a77db3c0a2d950c3d35d6",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://lakeslab.ep.wisc.edu/CossSCF.html",
+    "source_label": "University of Wisconsin：普通应力集中研究",
+    "caption": "有孔和无孔的匿名材料局部受力分布概念，绿色线为示意，橙色仅示意可能更集中的局部材料区域，非准确应力分布或实际计算、精确倍数或修补操作。",
+    "alt": "缺口为什么会改变附近材料的受力？；有孔和无孔的匿名材料局部受力分布概念，绿色线为示意，橙色仅示意可能更集中的局部材料区域，非准确应力分布或实际计算、精确倍数或修补操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-067-390.png",
+    "mobile_sha256": "2cf95a6bb81db9a6b2fd973d640cc32f46d3481960fea2b15bd42432516e7d58",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "cb8a00ac69aef25eff5eeab1e5179ea8e3dd3d77bc6a77db3c0a2d950c3d35d6",
+      "mobile_sha256": "2cf95a6bb81db9a6b2fd973d640cc32f46d3481960fea2b15bd42432516e7d58"
+    }
+  }
+]

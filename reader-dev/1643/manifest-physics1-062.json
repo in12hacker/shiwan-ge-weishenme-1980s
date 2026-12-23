@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/062",
+    "volume": "物理_1",
+    "id": 62,
+    "index": 1643,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "头发那样细的金属丝，为什么能吊起很重的物件？",
+    "author": "王燮山",
+    "page": 107,
+    "end": 109,
+    "pdf_page": 121,
+    "pdf_end": 123,
+    "path": "physics1-062.png",
+    "sha256": "87494a7cca2deeb686926b3ad4539a24a158089658a75b0c3dfe82c2387eea68",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nature.com/articles/s41467-021-25542-2",
+    "source_label": "Nature Communications 2021：纳米线尺寸效应原研",
+    "caption": "抽象微观缺陷和强度变化趋势概念，非晶体显微照片或数据曲线。2021年真实银纳米线研究表明极小尺寸屈服强度也可能降低。无承载值、尺寸阈值、吊挂或测试。",
+    "alt": "微小晶体的强度为什么可能不同？；抽象微观缺陷和强度变化趋势概念，非晶体显微照片或数据曲线。2021年真实银纳米线研究表明极小尺寸屈服强度也可能降低。无承载值、尺寸阈值、吊挂或测试。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-062-390.png",
+    "mobile_sha256": "7ef90cafd1fd0de8dbef3e48649fb62f585c14766eabd4b854475e1d4b3363b5",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "87494a7cca2deeb686926b3ad4539a24a158089658a75b0c3dfe82c2387eea68",
+      "mobile_sha256": "7ef90cafd1fd0de8dbef3e48649fb62f585c14766eabd4b854475e1d4b3363b5"
+    }
+  }
+]

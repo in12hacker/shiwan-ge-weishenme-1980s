@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/064",
+    "volume": "物理_1",
+    "id": 64,
+    "index": 1645,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么工程师的眼睛能“看见”材料内部的应力？",
+    "author": "林秀",
+    "page": 112,
+    "end": 114,
+    "pdf_page": 126,
+    "pdf_end": 128,
+    "path": "physics1-064.png",
+    "sha256": "e1f42988ed3b5c13a5f6dc80dcce391ecad75f76d2c6afdf12e42f950b769ef4",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://sciencedemonstrations.fas.harvard.edu/presentations/photoelasticity",
+    "source_label": "Harvard：光弹性自然现象",
+    "caption": "Zephyris真实塑料应力双折射光学彩纹，右只为理想线弹性应力与应变关系，非数据或材料内部应力直接照片。无装置、重物或实验操作。",
+    "alt": "材料的哪些变化让应力可以被间接了解？；Zephyris真实塑料应力双折射光学彩纹，右只为理想线弹性应力与应变关系，非数据或材料内部应力直接照片。无装置、重物或实验操作。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+        "label": "OpenStax：应力和应变"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-064-optic.jpg",
+        "filename": "asset-064-optic.jpg",
+        "creator": "Zephyris",
+        "author": "Zephyris",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Birefringence_Stress_Plastic.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Birefringence_Stress_Plastic.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Birefringence_Stress_Plastic.JPG",
+        "transformations": "原比例缩小，完整光弹性真实外观",
+        "width": 4272,
+        "height": 2848,
+        "sha256": "225de4f63843ebef291839a9103931390793f31818007d2107f350dd94dff5aa"
+      }
+    ],
+    "mobile_path": "physics1-064-390.png",
+    "mobile_sha256": "de1a7add7a6d2b4dec23b1894b6bc67f420adf33ccb2547e014b3477a20c287e",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "e1f42988ed3b5c13a5f6dc80dcce391ecad75f76d2c6afdf12e42f950b769ef4",
+      "mobile_sha256": "de1a7add7a6d2b4dec23b1894b6bc67f420adf33ccb2547e014b3477a20c287e"
+    }
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_1/061",
+    "volume": "物理_1",
+    "id": 61,
+    "index": 1642,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么有些混凝土建筑材料中要加钢筋？",
+    "author": "林秀",
+    "page": 106,
+    "end": 107,
+    "pdf_page": 120,
+    "pdf_end": 121,
+    "path": "physics1-061.png",
+    "sha256": "dc2e839cc7e210a8893fd9befdeda2258eb85f8bd86ce67046fbdd81bb233f4f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+    "source_label": "OpenStax：应力与应变",
+    "caption": "真实Fallingwater钢筋混凝土建筑外景与匿名混凝土受拉、两种材料黏结共同传力示意。不是建筑真实剖面，不提供配筋、选材强度或施工。",
+    "alt": "不同材料如何共同传力？；真实Fallingwater钢筋混凝土建筑外景与匿名混凝土受拉、两种材料黏结共同传力示意。不是建筑真实剖面，不提供配筋、选材强度或施工。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://fallingwater.org/fallingwater-opens-75th-anniversary-year/",
+        "label": "Fallingwater官方：钢筋混凝土建筑实例"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-061-fallingwater.jpg",
+        "filename": "asset-061-fallingwater.jpg",
+        "creator": "Sailko",
+        "author": "Sailko",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Casa_sulla_cascata,_di_frank_lloyd_wright_04.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Casa_sulla_cascata,_di_frank_lloyd_wright_04.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Casa_sulla_cascata%2C_di_frank_lloyd_wright_04.jpg",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 3456,
+        "height": 2304,
+        "sha256": "7beb9c6264b089b035591602a894badf26d9c1706b3ac5d2027e0cf557ad668a"
+      }
+    ],
+    "mobile_path": "physics1-061-390.png",
+    "mobile_sha256": "0f3ae83e8b92cbb7d045f8eef981082f3b1dc1b3e478065d7c156285b1c43e0d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "dc2e839cc7e210a8893fd9befdeda2258eb85f8bd86ce67046fbdd81bb233f4f",
+      "mobile_sha256": "0f3ae83e8b92cbb7d045f8eef981082f3b1dc1b3e478065d7c156285b1c43e0d"
+    }
+  }
+]

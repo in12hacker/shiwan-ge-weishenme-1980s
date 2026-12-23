@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/065",
+    "volume": "物理_1",
+    "id": 65,
+    "index": 1646,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "金属会疲劳吗？",
+    "author": "王燮山",
+    "page": 114,
+    "end": 115,
+    "pdf_page": 128,
+    "pdf_end": 129,
+    "path": "physics1-065.png",
+    "sha256": "7954e5c48a9523ceec8f6cb8235ab8ed16937952160718388631a3be11d807ae",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://ae.msstate.edu/vlsm/materials/fatigue/fatigue.htm",
+    "source_label": "Mississippi State University：一般材料疲劳",
+    "caption": "匿名材料同一观察区域中细裂纹出现、可能延长的三个概念阶段，非微观实拍、试验、寿命预测或安全评估。",
+    "alt": "金属受力反复变化时为何可能积累损伤？；匿名材料同一观察区域中细裂纹出现、可能延长的三个概念阶段，非微观实拍、试验、寿命预测或安全评估。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-065-390.png",
+    "mobile_sha256": "725d3fb910fee9826099993ab29c6d58e505c8fcf85361fab2081c17af8ae033",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "7954e5c48a9523ceec8f6cb8235ab8ed16937952160718388631a3be11d807ae",
+      "mobile_sha256": "725d3fb910fee9826099993ab29c6d58e505c8fcf85361fab2081c17af8ae033"
+    }
+  }
+]

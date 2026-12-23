@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/070",
+    "volume": "物理_1",
+    "id": 70,
+    "index": 1651,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么机器上用的螺母总是六角形的？",
+    "author": "曹富津",
+    "page": 124,
+    "end": 125,
+    "pdf_page": 138,
+    "pdf_end": 139,
+    "path": "physics1-070.png",
+    "sha256": "66d317c3a716a67d284539d4c6ca478898c24395c1365223faf62f1ccaac0f8b",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://etc.usf.edu/clipart/38600/38636/symhex_38636.htm",
+    "source_label": "University of South Florida：正六边形对称性",
+    "caption": "真实静态普通螺母外观，右为抽象正六边形三组相对平行平面的颜色标记。不展示工具、摆角、操作、设计或加工。",
+    "alt": "常见六角螺母具有怎样的对称性？；真实静态普通螺母外观，右为抽象正六边形三组相对平行平面的颜色标记。不展示工具、摆角、操作、设计或加工。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-070-nut.jpg",
+        "filename": "asset-070-nut.jpg",
+        "creator": "Wasiul Bahar",
+        "author": "Wasiul Bahar",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hexagon_nut.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hexagon_nut.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hexagon_nut.jpg",
+        "transformations": "保留主体，居中裁取并缩小真实普通螺母外观",
+        "width": 1920,
+        "height": 2560,
+        "sha256": "4c583638c9adacc80128f0477534228aad588fe4ddb33b984f781b251759a73d"
+      }
+    ],
+    "mobile_path": "physics1-070-390.png",
+    "mobile_sha256": "4ffe55c33100db1b4dd0f76538c99587af03d44112b5260ac326854cc2348a81",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "66d317c3a716a67d284539d4c6ca478898c24395c1365223faf62f1ccaac0f8b",
+      "mobile_sha256": "4ffe55c33100db1b4dd0f76538c99587af03d44112b5260ac326854cc2348a81"
+    }
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_1/063",
+    "volume": "物理_1",
+    "id": 63,
+    "index": 1644,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么麦秆、竹子和芦苇等都是空心的？",
+    "author": "王燮山",
+    "page": 110,
+    "end": 111,
+    "pdf_page": 124,
+    "pdf_end": 125,
+    "path": "physics1-063.png",
+    "sha256": "fd6d4542327e0ba7279a513f8da0cc2c17391270ec10e244eb7524f6f27b4339",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.mdpi.com/2071-1050/13/13/7376",
+    "source_label": "Chaowana等2021：竹茎材料研究",
+    "caption": "真实切开竹茎外观，右为等截面材料面积的两匿名理想截面；同面积空心截面有更多材料远离中性轴，理想条件下抗弯刚度可以增加。不是实际结构尺寸、承重或设计。",
+    "alt": "有些植物茎为什么有空腔？；真实切开竹茎外观，右为等截面材料面积的两匿名理想截面；同面积空心截面有更多材料远离中性轴，理想条件下抗弯刚度可以增加。不是实际结构尺寸、承重或设计。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/96d839b02e4a6c63cf8031800e89cccd_MIT3_11F99_bstress.pdf#page=3",
+        "label": "MIT：一般材料受弯关系"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-063-bamboo.jpg",
+        "filename": "asset-063-bamboo.jpg",
+        "creator": "Trevershick",
+        "author": "Trevershick",
+        "license": "Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cut_Bamboo.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cut_Bamboo.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Cut_Bamboo.jpg",
+        "transformations": "原比例缩小，完整竹茎外观",
+        "width": 2304,
+        "height": 1728,
+        "sha256": "2c773f57e714cbb32ac6f6097bccb35a08b31ec0ff446af1af38a4096d9674e5"
+      }
+    ],
+    "mobile_path": "physics1-063-390.png",
+    "mobile_sha256": "27726c0592fc91a3ce3255ed8873da2db7e973ca066db2ff0bafcb494fe8b85d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "fd6d4542327e0ba7279a513f8da0cc2c17391270ec10e244eb7524f6f27b4339",
+      "mobile_sha256": "27726c0592fc91a3ce3255ed8873da2db7e973ca066db2ff0bafcb494fe8b85d"
+    }
+  }
+]

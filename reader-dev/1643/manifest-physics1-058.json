@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_1/058",
+    "volume": "物理_1",
+    "id": 58,
+    "index": 1639,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么造房屋要打很深的地基？",
+    "author": "林秀",
+    "page": 99,
+    "end": 101,
+    "pdf_page": 113,
+    "pdf_end": 115,
+    "path": "physics1-058.png",
+    "sha256": "871e87ade90df51e91acf076a7ff50c3b3254a1ddd75a8ca643b74da3670b20d",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://ce.berkeley.edu/news/945",
+    "source_label": "UC Berkeley：比萨斜塔历史研究",
+    "caption": "真实比萨斜塔外景与相同荷载下两种匿名地层变形对照。照片仅展示历史建筑状态，不能由外观诊断地层。非地基设计、施工与安全评估。",
+    "alt": "地层的变形为什么会影响建筑？；真实比萨斜塔外景与相同荷载下两种匿名地层变形对照。照片仅展示历史建筑状态，不能由外观诊断地层。非地基设计、施工与安全评估。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-058-pisa.jpg",
+        "filename": "asset-058-pisa.jpg",
+        "creator": "Lo Sky",
+        "author": "Lo Sky",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Leaning_Tower_Pisa_-_Front_view.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Leaning_Tower_Pisa_-_Front_view.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Leaning_Tower_Pisa_-_Front_view.jpg",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 3474,
+        "height": 4604,
+        "sha256": "e97fd3a5d44c0085e912c1a07724868899215951de7f215f47d2683815da6eed"
+      }
+    ],
+    "mobile_path": "physics1-058-390.png",
+    "mobile_sha256": "258cb197a48a62dee21b145bfa59c41c2b5eea58d30f26922684ab83a374e030",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "871e87ade90df51e91acf076a7ff50c3b3254a1ddd75a8ca643b74da3670b20d",
+      "mobile_sha256": "258cb197a48a62dee21b145bfa59c41c2b5eea58d30f26922684ab83a374e030"
+    }
+  }
+]

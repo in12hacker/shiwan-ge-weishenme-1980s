@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/056",
+    "volume": "物理_1",
+    "id": 56,
+    "index": 1637,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么有的桥造得高，有的造得矮？",
+    "author": "茅以升",
+    "page": 96,
+    "end": 97,
+    "pdf_page": 110,
+    "pdf_end": 111,
+    "path": "physics1-056.png",
+    "sha256": "13e97dc0faa4b6cfecf195516d34151925269a648d7708fafa3c506a08f429f4",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.towerbridge.org.uk/stories/why-was-tower-bridge-built",
+    "source_label": "伦敦塔桥官方：建桥历史",
+    "caption": "真实伦敦塔桥外景与相同水面上不同桥底高度的静态对照。非航行准入、开桥操作或工程参数。",
+    "alt": "桥底离水面的高度为什么不同？；真实伦敦塔桥外景与相同水面上不同桥底高度的静态对照。非航行准入、开桥操作或工程参数。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-056-towerbridge.jpg",
+        "filename": "asset-056-towerbridge.jpg",
+        "creator": "WikJonah",
+        "author": "WikJonah",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_Side_View.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_Side_View.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tower_Bridge_Side_View.jpg",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 4032,
+        "height": 3024,
+        "sha256": "81c419ad567969fd1f267f3cc33e53fe4686a94a1f62ddc9d2c15ef5f253c551"
+      }
+    ],
+    "mobile_path": "physics1-056-390.png",
+    "mobile_sha256": "3d30c76f0bc5d624c1ec65dda777286c8df7715f07bca06a38ac4c511f516758",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "13e97dc0faa4b6cfecf195516d34151925269a648d7708fafa3c506a08f429f4",
+      "mobile_sha256": "3d30c76f0bc5d624c1ec65dda777286c8df7715f07bca06a38ac4c511f516758"
+    }
+  }
+]

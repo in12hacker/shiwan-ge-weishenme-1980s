@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_1/053",
+    "volume": "物理_1",
+    "id": 53,
+    "index": 1634,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "用什么方法走上斜坡最省力？",
+    "author": "吴麟初",
+    "page": 90,
+    "end": 91,
+    "pdf_page": 104,
+    "pdf_end": 105,
+    "path": "physics1-053.png",
+    "sha256": "f33eaab1ab3561a8c41f1fafec093e1f24f8132d850e4e6e759569338e918fad",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+    "source_label": "OpenStax：普通简单机械",
+    "caption": "同一高度的两理想斜面与沿斜面的作用力概念，忽略摩擦、保持匀速。不是步行、驾驶、攀爬或路径建议。",
+    "alt": "斜面上的力与行程有什么取舍？；同一高度的两理想斜面与沿斜面的作用力概念，忽略摩擦、保持匀速。不是步行、驾驶、攀爬或路径建议。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-053-390.png",
+    "mobile_sha256": "83a31e687605f2a5235c85e522fcc03015d26a1cc3f6cacbb9910f9bd5738294",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "f33eaab1ab3561a8c41f1fafec093e1f24f8132d850e4e6e759569338e918fad",
+      "mobile_sha256": "83a31e687605f2a5235c85e522fcc03015d26a1cc3f6cacbb9910f9bd5738294"
+    }
+  }
+]

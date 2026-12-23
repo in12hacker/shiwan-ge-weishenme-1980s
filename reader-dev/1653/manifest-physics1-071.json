@@ -1,0 +1,73 @@
+[
+  {
+    "key": "物理_1/071",
+    "volume": "物理_1",
+    "id": 71,
+    "index": 1652,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "肥皂泡和荷叶上的水滴，为什么都是球形的？",
+    "author": "贾冰如",
+    "page": 125,
+    "end": 127,
+    "pdf_page": 139,
+    "pdf_end": 141,
+    "path": "physics1-071.png",
+    "sha256": "078f4d0d7fd02423d733fe5c849be092a2735492283b80147cd7305b04751fee",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+    "source_label": "OpenStax：液体内聚、附着与表面张力",
+    "caption": "真实荷叶水滴、真实空气中肥皂泡两独立场景及概念截面。水滴底部接触叶面，肥皂泡的液膜有内外两个气液界面，两界面之间是薄液层，泡内是空气。同体积自由泡的球面面积最小；均非微观实拍或实验。",
+    "alt": "为什么有些小水滴与肥皂泡接近球形？；真实荷叶水滴、真实空气中肥皂泡两独立场景及概念截面。水滴底部接触叶面，肥皂泡的液膜有内外两个气液界面，两界面之间是薄液层，泡内是空气。同体积自由泡的球面面积最小；均非微观实拍或实验。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-071-lotus.jpg",
+        "filename": "asset-071-lotus.jpg",
+        "creator": "Aathavan jaffna",
+        "author": "Aathavan jaffna",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Water_droplets_in_a_lotus_leaf.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Water_droplets_in_a_lotus_leaf.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Water_droplets_in_a_lotus_leaf.JPG",
+        "transformations": "原比例缩小，真实荷叶及水滴",
+        "width": 2880,
+        "height": 1620,
+        "sha256": "886a65540a166f14be5069596a9fd9c1340fcd5f4d157e8d41c50334fd1c918a"
+      },
+      {
+        "path": "asset-071-round.jpg",
+        "filename": "asset-071-round.jpg",
+        "creator": "Sebastian Pichler",
+        "author": "Sebastian Pichler",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Soap_bubble_reflection_(Unsplash).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Soap_bubble_reflection_(Unsplash).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Soap_bubble_reflection_(Unsplash).jpg",
+        "transformations": "原比例缩小，真实自然泡泡外观",
+        "width": 5184,
+        "height": 3456,
+        "sha256": "66018c6abcc7cbea3c8c8da9b96f93c00c1f1341861914a6425ba8412ef2f13c"
+      }
+    ],
+    "mobile_path": "physics1-071-390.png",
+    "mobile_sha256": "76a0c8c7167774ed8cac7051cc382c2e5f711d4394e9c6f7f3206c5ba9f1c2f9",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "078f4d0d7fd02423d733fe5c849be092a2735492283b80147cd7305b04751fee",
+      "mobile_sha256": "76a0c8c7167774ed8cac7051cc382c2e5f711d4394e9c6f7f3206c5ba9f1c2f9"
+    }
+  }
+]

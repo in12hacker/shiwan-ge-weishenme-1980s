@@ -1,0 +1,141 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 53,
+    "key": "物理_1/053",
+    "title": "用什么方法走上斜坡最省力？",
+    "child": "普通物体升到同样高处时，力和移动距离可以有不同的搭配。",
+    "guide": "同一高度的两理想斜面与沿斜面的作用力概念，忽略摩擦、保持匀速。不是步行、驾驶、攀爬或路径建议。",
+    "modern": "在理想条件下，同样升高需要增加相同的重力势能。沿较长斜面施力时所需力可能较小，但移动距离增加；摩擦和实际情况会改变结果。",
+    "source": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+    "source_label": "OpenStax：普通简单机械",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 54,
+    "key": "物理_1/054",
+    "title": "为什么劈柴刀的刀背要厚一些，切菜刀的刀背要薄一些？",
+    "child": "刀具相关历史只作档案阅读，我们只观察适龄安全的日常科学，不尝试使用刀具。",
+    "guide": "纯安全辅助，匿名圆润生活物品和阅读保护提示，不出现刀具、锋刃、结构、劈切、性能或操作。不能计科学主图。",
+    "modern": "危险器具题只保留历史档案，不展开器具形态与性能，不模仿其中的动作。",
+    "source": "https://openstax.org/books/physics/pages/1-introduction",
+    "source_label": "OpenStax：普通物理导论",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 55,
+    "key": "物理_1/055",
+    "title": "为什么一座桥有几个桥孔？",
+    "child": "桥的多个孔并不只是为了好看，它们同时联系着桥的支承和下面的空间。",
+    "guide": "真实武汉长江大桥静态外景，右为桥面荷载经支承传递、桥孔保留水流空间概念。蓝点圈仅表示本图水流朝观察者，实际水流并非一定与桥正交。非工程尺寸和设计。",
+    "modern": "桥梁需要承担自重和使用荷载，也需考虑地形、水流、交通等因素。多个桥跨和中间支承是常见形式，不表示桥孔越多越好。",
+    "source": "https://www.fhwa.dot.gov/BRIDGE/",
+    "source_label": "FHWA：桥梁公共科普资料",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 56,
+    "key": "物理_1/056",
+    "title": "为什么有的桥造得高，有的造得矮？",
+    "child": "不同的桥要照顾不同的地形、交通和下面的空间，所以外形会不一样。",
+    "guide": "真实伦敦塔桥外景与相同水面上不同桥底高度的静态对照。非航行准入、开桥操作或工程参数。",
+    "modern": "桥梁高度需要兼顾道路、地形、河流、防洪、航道和其他用途。历史上的伦敦塔桥也是兼顾交通需求的实例。水位可变，不可依图判断实际通行。",
+    "source": "https://www.towerbridge.org.uk/stories/why-was-tower-bridge-built",
+    "source_label": "伦敦塔桥官方：建桥历史",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 57,
+    "key": "物理_1/057",
+    "title": "为什么桥孔的上部有的是平直的，有的是弯曲的？",
+    "child": "桥的形状不一样，重量传到支承的方式也会不同。",
+    "guide": "真实石拱赵州桥外景与普通梁弯曲（虚线夸大形变）、拱体主要受压传力示意。非实际工程模型、材料规格或尺寸。",
+    "modern": "不同形态的结构会通过不同方式传递作用。普通梁承载时可弯曲，拱体中主要的压力可沿弧形传至支承。真实安全还受材料、荷载、支承等因素影响。",
+    "source": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge",
+    "source_label": "ASCE：赵州桥历史工程地标",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 58,
+    "key": "物理_1/058",
+    "title": "为什么造房屋要打很深的地基？",
+    "child": "房子下面的土和石头会受力，如果不同地方变化不一样，建筑物也可能发生变化。",
+    "guide": "真实比萨斜塔外景与相同荷载下两种匿名地层变形对照。照片仅展示历史建筑状态，不能由外观诊断地层。非地基设计、施工与安全评估。",
+    "modern": "地层在荷载作用下可能发生变形，不同位置的变形也可能不同。比萨斜塔是历史研究实例。实际基础方案需要综合地质和建筑要求，并非所有房屋都要很深。",
+    "source": "https://ce.berkeley.edu/news/945",
+    "source_label": "UC Berkeley：比萨斜塔历史研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 59,
+    "key": "物理_1/059",
+    "title": "为什么薄壳型屋顶特别坚牢？",
+    "child": "弯弯的屋顶能以不同方向把作用传开，但形状并不是决定牢固的唯一因素。",
+    "guide": "真实MIT Kresge Auditorium薄壳屋顶外景与三维球冠一般曲面传力示意。曲形可在多个方向传递作用，非应力测量或建筑设计。",
+    "modern": "曲面薄壳可利用空间形状分散和传递作用。结构可靠性还取决于材料、荷载与支承，不是曲面一定坚固。",
+    "source": "https://capitalprojects.mit.edu/projects/kresge-building-w16",
+    "source_label": "MIT：Kresge建筑官方介绍",
+    "sources_additional": [
+      {
+        "url": "https://listart.mit.edu/art-artists/kresge-auditorium-1955",
+        "label": "MIT：Kresge建筑文化介绍"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 60,
+    "key": "物理_1/060",
+    "title": "为什么我国古代宫殿建筑的屋顶，都有翘曲的飞檐？",
+    "child": "我国古代建筑的飞檐不只关乎雨水和空间，也体现了传统工艺与审美。",
+    "guide": "真实太和殿屋檐与普通外伸屋檐侧剖、墙身、雨水空间概念（非屋角上翘截面）。非屋面实际截面、构造方法或飞檐唯一成因。",
+    "modern": "外伸屋檐会影响雨水落下位置、遮阳和建筑外观。传统宫殿的飞檐还与历史工艺、审美和文化有关，不能只归为一种力学或用途。",
+    "source": "https://www.dpm.org.cn/explore/building/236465.html",
+    "source_label": "故宫博物院：太和殿",
+    "sources_additional": [
+      {
+        "url": "https://ich.unesco.org/en/RL/chinese-traditional-architectural-craftsmanship-for-timber-framed-structures-00223",
+        "label": "UNESCO：中国传统木结构建筑营造技艺"
+      },
+      {
+        "url": "https://magazine.wsu.edu/web-extra/a-new-kind-of-chop-suey-chinas-contemporary-urban-architecture/",
+        "label": "华盛顿州立大学：中国建筑文化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 61,
+    "key": "物理_1/061",
+    "title": "为什么有些混凝土建筑材料中要加钢筋？",
+    "child": "不同材料有不同的本领，有时把它们结合起来能让它们共同承担作用。",
+    "guide": "真实Fallingwater钢筋混凝土建筑外景与匿名混凝土受拉、两种材料黏结共同传力示意。不是建筑真实剖面，不提供配筋、选材强度或施工。",
+    "modern": "混凝土通常擅长受压，但受拉时可能开裂；钢材通常具有较好的受拉性能。两种材料黏结可共同传递作用，真实结构还取决于多因素。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+    "source_label": "OpenStax：应力与应变",
+    "sources_additional": [
+      {
+        "url": "https://fallingwater.org/fallingwater-opens-75th-anniversary-year/",
+        "label": "Fallingwater官方：钢筋混凝土建筑实例"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 62,
+    "key": "物理_1/062",
+    "title": "头发那样细的金属丝，为什么能吊起很重的物件？",
+    "child": "材料的强弱不只跟大小有关。科学家发现有些非常小的材料也可能变弱。",
+    "guide": "抽象微观缺陷和强度变化趋势概念，非晶体显微照片或数据曲线。2021年真实银纳米线研究表明极小尺寸屈服强度也可能降低。无承载值、尺寸阈值、吊挂或测试。",
+    "modern": "材料强度与晶体缺陷、尺寸和表面过程等共同有关，一项2021年原研指出极小尺度银纳米线可能出现屈服强度下降。不能把越细越强当普遍规律，更不能从微观研究推算普通物件的承重能力。",
+    "source": "https://www.nature.com/articles/s41467-021-25542-2",
+    "source_label": "Nature Communications 2021：纳米线尺寸效应原研",
+    "sources_additional": []
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_1/066",
+    "volume": "物理_1",
+    "id": 66,
+    "index": 1647,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么衣服被钩破的地方总是成直角？",
+    "author": "路明",
+    "page": 116,
+    "end": 118,
+    "pdf_page": 130,
+    "pdf_end": 132,
+    "path": "physics1-066.png",
+    "sha256": "7d8c5a0a38b5760588c5f065a6fad41b416dbdeeab463732e8768cf53cf871ac",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.mdpi.com/1996-1944/17/7/1650",
+    "source_label": "Materials 2024：亚麻与麻混纺织物原研",
+    "caption": "Edal Anton Lefterov真实梭织物微距，以及青经棕纬和一个可能的裂口走向示意；不是织物实测撕裂轨迹。",
+    "alt": "经纬纱线排列会怎样影响布的裂口？；Edal Anton Lefterov真实梭织物微距，以及青经棕纬和一个可能的裂口走向示意；不是织物实测撕裂轨迹。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-066-plain.jpg",
+        "filename": "asset-066-plain.jpg",
+        "creator": "Edal Anton Lefterov",
+        "author": "Edal Anton Lefterov",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Simple-textile-magnified.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simple-textile-magnified.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Simple-textile-magnified.jpg",
+        "transformations": "原比例缩小，完整真实织物微距",
+        "width": 2000,
+        "height": 1333,
+        "sha256": "95547e7343c525e9270df7859aac66d6d4f630995eaa5ab7fccf9e60f1e1546a"
+      }
+    ],
+    "mobile_path": "physics1-066-390.png",
+    "mobile_sha256": "5989d597a06947925f3d91d9e80db4da4fcc21582b29d3f1008b505ca0118521",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "7d8c5a0a38b5760588c5f065a6fad41b416dbdeeab463732e8768cf53cf871ac",
+      "mobile_sha256": "5989d597a06947925f3d91d9e80db4da4fcc21582b29d3f1008b505ca0118521"
+    }
+  }
+]

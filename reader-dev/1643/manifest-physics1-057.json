@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_1/057",
+    "volume": "物理_1",
+    "id": 57,
+    "index": 1638,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么桥孔的上部有的是平直的，有的是弯曲的？",
+    "author": "茅以升",
+    "page": 97,
+    "end": 99,
+    "pdf_page": 111,
+    "pdf_end": 113,
+    "path": "physics1-057.png",
+    "sha256": "b1c1f9e9590f019c7ff663c4aeeea1ce592cf7c2eeb462c8b73637212db6359b",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge",
+    "source_label": "ASCE：赵州桥历史工程地标",
+    "caption": "真实石拱赵州桥外景与普通梁弯曲（虚线夸大形变）、拱体主要受压传力示意。非实际工程模型、材料规格或尺寸。",
+    "alt": "平梁和拱形为什么有不同的传力方式？；真实石拱赵州桥外景与普通梁弯曲（虚线夸大形变）、拱体主要受压传力示意。非实际工程模型、材料规格或尺寸。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-057-arch.jpg",
+        "filename": "asset-057-arch.jpg",
+        "creator": "crazlei",
+        "author": "crazlei",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Anji_(Zhaozhou)_Bridge_2011.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anji_(Zhaozhou)_Bridge_2011.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Anji_%28Zhaozhou%29_Bridge_2011.jpg",
+        "transformations": "保持原始画面比例缩小，保留真实外观及原署名；右侧自主绘制独立概念，非实际工程研究图。",
+        "width": 2144,
+        "height": 1424,
+        "sha256": "8d323126f929f7f3254182560f92ed303755cb158eb12ccc5fd5ccb25a681e97"
+      }
+    ],
+    "mobile_path": "physics1-057-390.png",
+    "mobile_sha256": "004a8688be8e8dcbfdb14b8d8df8ff3422dda19ba7b63ce901cd4cbfdab01e4f",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "b1c1f9e9590f019c7ff663c4aeeea1ce592cf7c2eeb462c8b73637212db6359b",
+      "mobile_sha256": "004a8688be8e8dcbfdb14b8d8df8ff3422dda19ba7b63ce901cd4cbfdab01e4f"
+    }
+  }
+]
