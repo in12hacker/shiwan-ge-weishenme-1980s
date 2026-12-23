@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/130",
+    "volume": "气象_1",
+    "id": 130,
+    "index": 1574,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么在高压中心附近一般都是晴好天气？",
+    "author": "戴期",
+    "page": 250,
+    "end": 251,
+    "pdf_page": 265,
+    "pdf_end": 266,
+    "path": "weather1-130.png",
+    "sha256": "4b715c508c90883a77896d1588e1504af025fcce3ecf36d830d72df2b36afd59",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.weather.gov/crp/weather_education",
+    "source_label": "NWS：自然空气运动",
+    "caption": "自然下沉增温、相对湿度减少和云滴逐渐蒸发。并非高压必晴。",
+    "alt": "高压中心为什么往往少云？；自然下沉增温、相对湿度减少和云滴逐渐蒸发。并非高压必晴。",
+    "technique": "原创科学原理示意，非实拍或实测",
+    "sources_additional": [
+      {
+        "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure",
+        "label": "英国气象局：高低压"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-130-390.png",
+    "mobile_sha256": "caed291faa43be8d23d83603ca7e7214eef83d6cc1d582836320e2a5f81f55c7",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4b715c508c90883a77896d1588e1504af025fcce3ecf36d830d72df2b36afd59",
+      "mobile_sha256": "caed291faa43be8d23d83603ca7e7214eef83d6cc1d582836320e2a5f81f55c7",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

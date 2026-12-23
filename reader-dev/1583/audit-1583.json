@@ -1,0 +1,123 @@
+{
+  "recovery_stage": "1583",
+  "science_main_original": 9,
+  "science_main_restored": 1,
+  "safety_aux": 1,
+  "unique_true_mothers": 4,
+  "paper_order": [
+    "气象_1/130",
+    "气象_1/131",
+    "气象_1/132",
+    "气象_1/133",
+    "气象_1/134",
+    "气象_1/135",
+    "气象_1/136",
+    "气象_1/137",
+    "物理_1/128",
+    "物理_1/001",
+    "物理_1/002"
+  ],
+  "guide_sha256": "8a0773d5a431faec2b2e7fba29c4c289f3bf4a321fb3e30a61c12ce38fc97c4b",
+  "entries": [
+    {
+      "key": "物理_1/001",
+      "manifest": "manifest-physics1-001.json",
+      "manifest_sha256": "f8f93c982920e24791670feb093b979f44d56d3c23750d240c6421c31ce489a8",
+      "image_sha256": "49cf600ef0cb28b8e3b18a82abbf8996d773ebedd621a3f9af89aa343e8adec2",
+      "mobile_sha256": "e5e8d2e8d21bc3c4a1ca700ad0c3746828826a1f12bcad77e49045d0afd98b81",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "物理_1/002",
+      "manifest": "manifest-physics1-002.json",
+      "manifest_sha256": "37a7dca6fd9650585cb498da87926daaabd0f746ee975157f8c627db69b3a921",
+      "image_sha256": "42912129b3ef9dcb5d0f83d249ccd3446077eb83680736c7e75ba0058bbc25bb",
+      "mobile_sha256": "27e4ab6630e9cfed82620edffd4d88d84b821da1dd61bbcda4adf6137bb479e8",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "物理_1/128",
+      "manifest": "manifest-physics1-128.json",
+      "manifest_sha256": "73e0cdfa685a6f695c3f67514c9927b599c196ffbf3ba7d66c3f03d4197d8d2c",
+      "image_sha256": "d16193e6b2f6bf3e5c18aa895a7a87b28374c8ca94c63c21738dc2f09385236a",
+      "mobile_sha256": "479e94bc8e22d3df1faee03244a8343131a9958e4c4ffe0a472ac197da778d7a",
+      "original_order_count": false,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/130",
+      "manifest": "manifest-weather1-130.json",
+      "manifest_sha256": "218122ccd3f7f6b83709089c0b98e8fa810a1a0fffc44befa1902b82f1f21499",
+      "image_sha256": "4b715c508c90883a77896d1588e1504af025fcce3ecf36d830d72df2b36afd59",
+      "mobile_sha256": "caed291faa43be8d23d83603ca7e7214eef83d6cc1d582836320e2a5f81f55c7",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/131",
+      "manifest": "manifest-weather1-131.json",
+      "manifest_sha256": "dc000c8f24a6f62de35d7a3f8084694181db4e68c9bf200c157ab353cdc86a47",
+      "image_sha256": "83c08435d3991b7669533ff8c4a60faea54a4082935898b631012b3a29b9c48d",
+      "mobile_sha256": "4f146ad3f6690beab204665fed38baf53144784a256f829172d7e8a86ecfedf6",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/132",
+      "manifest": "manifest-weather1-132.json",
+      "manifest_sha256": "293f723f345d4b4a5bee7727ab764f3935a7ebccb2cb8af5fade155f3ef67560",
+      "image_sha256": "f960b2fe61b7a62c13b4167bce1ce04f4ea6c638af033a9482f397669e169586",
+      "mobile_sha256": "4a308e5497cc6290bc2ea10539ebfeb9f20dcbb37b1b80dbd311392f476b0aec",
+      "original_order_count": true,
+      "role": "safety-educational"
+    },
+    {
+      "key": "气象_1/133",
+      "manifest": "manifest-weather1-133.json",
+      "manifest_sha256": "b05c6f158d386d4933a95814a78451af7681e41dc6cb2c93cf460d01d35753cb",
+      "image_sha256": "cbed15e870df4a6567f01c66b01a30c67db73b2d1a0a1c8bf8a19a91e18e6304",
+      "mobile_sha256": "d59c11d8bd6fdc168082830c2768caa3d18379576cf223b70a5f2442de6e74f3",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/134",
+      "manifest": "manifest-weather1-134.json",
+      "manifest_sha256": "9294479ffbf1985fe6a820bfc9c13b537df3518de89700c0ea4d96d33e9680bd",
+      "image_sha256": "117cdfd81ceff05e3d32f9c48abd48528131efdad4b7cb9b6804ecc5f0b8f847",
+      "mobile_sha256": "3ae1bf8c15af188689ef77de22aa9fb86fd6e05f8b6567dac08fd961b2f82433",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/135",
+      "manifest": "manifest-weather1-135.json",
+      "manifest_sha256": "51773d43e2558de2c27ce2dd6e700b41a598567cc1fd9daf9211f9572ed40b0e",
+      "image_sha256": "eae02793c1009d25867cc70e15c1e72ec4511d80555291c5dc1faba480b89c70",
+      "mobile_sha256": "f948e9e4d5340a3b446c1046908cfa9aafae413b5d334c15077c7fe8fc974921",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/136",
+      "manifest": "manifest-weather1-136.json",
+      "manifest_sha256": "ee2b8612c5abe8de0087985e2df5f902bf832787bab1db8c653a15dc4ebf19c5",
+      "image_sha256": "9a902e68f371eb41c4a35dedf84d391374e0e582b6331a4c990caeddd2efce95",
+      "mobile_sha256": "908d629c13b94d61afaac6b8582b1bddf6a22285b47aad9b2b9238a6455cdec5",
+      "original_order_count": true,
+      "role": "science-main"
+    },
+    {
+      "key": "气象_1/137",
+      "manifest": "manifest-weather1-137.json",
+      "manifest_sha256": "953f3ff840494707d82863419120842b9fe44f9af0dce569e3288201c81f3522",
+      "image_sha256": "2223ef90d0fc3ad71b9492e6e7607d249f98d33c31aa7144934d8cfb9309fa99",
+      "mobile_sha256": "6d062b120b2be3abf985e6e757ecfc62fdbe255c4e19ba5861ba98e8884bfcae",
+      "original_order_count": true,
+      "role": "science-main"
+    }
+  ],
+  "result": "newly produced and independently reviewed; no earlier lost stage SHA claimed"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "key": "物理_1/128",
+    "volume": "物理_1",
+    "id": 128,
+    "index": null,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "物质除了固态、液态和气态以外，还有其他形态吗？",
+    "author": "王燮山",
+    "page": 1,
+    "end": 3,
+    "pdf_page": 15,
+    "pdf_end": 17,
+    "path": "physics1-128.png",
+    "sha256": "d16193e6b2f6bf3e5c18aa895a7a87b28374c8ca94c63c21738dc2f09385236a",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.energy.gov/science/doe-explainsplasma",
+    "source_label": "DOE：等离子体",
+    "caption": "NASA/SDO 2012-02-26太阳光球着色强度图与带电粒子概念。非离子、内部物质或太阳日冕实拍。",
+    "alt": "除了固液气，物质还有其他状态；NASA/SDO 2012-02-26太阳光球着色强度图与带电粒子概念。非离子、内部物质或太阳日冕实拍。",
+    "technique": "真实授权母图与原创科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/news-events/news/2001/10/bose-einstein-condensate-new-form-matter",
+        "label": "NIST：玻色-爱因斯坦凝聚"
+      },
+      {
+        "url": "https://science.nasa.gov/universe/stories/quick-reads/whats-inside-a-dead-star/",
+        "label": "NASA：致密星内部研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-128-sun.jpg",
+        "filename": "asset-128-sun.jpg",
+        "author": "NASA / SDO HMI science team",
+        "creator": "NASA / SDO HMI science team",
+        "license": "Public domain (NASA)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:SDO_20120226_000000_4096_HMIIC_(HMI).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SDO_20120226_000000_4096_HMIIC_(HMI).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SDO_20120226_000000_4096_HMIIC_%28HMI%29.jpg",
+        "width": 4096,
+        "height": 4096,
+        "sha256": "4f58814a1476d6ff543d329b6ce36b9c4ad7a62c8f474f1412ce288ea8ee7bd9",
+        "transformations": "保持完整原画面和比例缩小到独立主板；不裁切、不插值冒称原分辨率。"
+      }
+    ],
+    "mobile_path": "physics1-128-390.png",
+    "mobile_sha256": "479e94bc8e22d3df1faee03244a8343131a9958e4c4ffe0a472ac197da778d7a",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d16193e6b2f6bf3e5c18aa895a7a87b28374c8ca94c63c21738dc2f09385236a",
+      "mobile_sha256": "479e94bc8e22d3df1faee03244a8343131a9958e4c4ffe0a472ac197da778d7a",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

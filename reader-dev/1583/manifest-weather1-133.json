@@ -1,0 +1,65 @@
+[
+  {
+    "key": "气象_1/133",
+    "volume": "气象_1",
+    "id": 133,
+    "index": 1577,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么人工可以消雹？",
+    "author": "王鹏飞",
+    "page": 256,
+    "end": 258,
+    "pdf_page": 271,
+    "pdf_end": 273,
+    "path": "weather1-133.png",
+    "sha256": "cbed15e870df4a6567f01c66b01a30c67db73b2d1a0a1c8bf8a19a91e18e6304",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+    "source_label": "NOAA/NSSL：冰雹",
+    "caption": "雷雨云内冰粒与水滴的自然生长概念；真冰雹剖面一枚，非按比尺。",
+    "alt": "自然冰雹怎样长大？；雷雨云内冰粒与水滴的自然生长概念；真冰雹剖面一枚，非按比尺。",
+    "technique": "真实授权母图与原创科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-133-hail.jpg",
+        "filename": "asset-133-hail.jpg",
+        "author": "ERZ",
+        "creator": "ERZ",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hagelkorn_mit_Anlagerungsschichten.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hagelkorn_mit_Anlagerungsschichten.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hagelkorn_mit_Anlagerungsschichten.jpg",
+        "width": 1635,
+        "height": 1226,
+        "sha256": "b85cf7ad2310034b4587862a278b678276560c9daa0da5a624aec4c175c709d5",
+        "transformations": "保持完整原画面和比例缩小到独立主板；不裁切、不插值冒称原分辨率。"
+      }
+    ],
+    "mobile_path": "weather1-133-390.png",
+    "mobile_sha256": "d59c11d8bd6fdc168082830c2768caa3d18379576cf223b70a5f2442de6e74f3",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "license_scope": "整张合板按 CC BY-SA 3.0 公开，真母明确ERZ署名。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "cbed15e870df4a6567f01c66b01a30c67db73b2d1a0a1c8bf8a19a91e18e6304",
+      "mobile_sha256": "d59c11d8bd6fdc168082830c2768caa3d18379576cf223b70a5f2442de6e74f3",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

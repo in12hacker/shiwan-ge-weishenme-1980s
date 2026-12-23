@@ -1,0 +1,52 @@
+[
+  {
+    "key": "气象_1/136",
+    "volume": "气象_1",
+    "id": 136,
+    "index": 1580,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么人工可以消雾？",
+    "author": "王鹏飞",
+    "page": 262,
+    "end": 264,
+    "pdf_page": 277,
+    "pdf_end": 279,
+    "path": "weather1-136.png",
+    "sha256": "9a902e68f371eb41c4a35dedf84d391374e0e582b6331a4c990caeddd2efce95",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.weather.gov/source/zhu/ZHU_Training_Page/clouds/clouds_dissipation/cloud_dissipation.htm",
+    "source_label": "NWS：云自然消散",
+    "caption": "相近滴径条件下，贴地雾中水滴多时能见度较低、少时可能提高。示意不是操作或人为处理方法。",
+    "alt": "雾为什么会变浓或变淡？；相近滴径条件下，贴地雾中水滴多时能见度较低、少时可能提高。示意不是操作或人为处理方法。",
+    "technique": "原创科学原理示意，非实拍或实测",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/ggw/GlossaryF",
+        "label": "NWS：雾定义"
+      },
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-136-390.png",
+    "mobile_sha256": "908d629c13b94d61afaac6b8582b1bddf6a22285b47aad9b2b9238a6455cdec5",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9a902e68f371eb41c4a35dedf84d391374e0e582b6331a4c990caeddd2efce95",
+      "mobile_sha256": "908d629c13b94d61afaac6b8582b1bddf6a22285b47aad9b2b9238a6455cdec5",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

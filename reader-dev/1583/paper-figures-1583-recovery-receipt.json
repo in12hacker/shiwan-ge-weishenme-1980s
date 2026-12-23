@@ -1,0 +1,65 @@
+[
+  {
+    "volume": "气象_1",
+    "id": 130,
+    "printedPage": 250,
+    "pdfLeaf1": 265,
+    "path": "weather1-130-paper-p250-high-pressure-historical.png",
+    "box": [
+      0.081,
+      0.619,
+      0.386,
+      0.897
+    ],
+    "pixelWidth": 649,
+    "pixelHeight": 851,
+    "sha256": "7c7fddf530d0fe0c5dbba6eb1fe618e8f1ffcbc62872495d91cb6e3d03eded41",
+    "caption": "原书高气压常见气流下沉、向外辐散的历史概念图；不是某地天气预报。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》气象_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "气象_1",
+    "id": 130,
+    "printedPage": 251,
+    "pdfLeaf1": 266,
+    "path": "weather1-130-paper-p251-low-pressure-historical.png",
+    "box": [
+      0.55,
+      0.136,
+      0.904,
+      0.405
+    ],
+    "pixelWidth": 753,
+    "pixelHeight": 824,
+    "sha256": "650d9945b921a4ff5a35c580c48f0f4bf70f66f65d3f6c58161d3a5dd41ed6b7",
+    "caption": "原书低气压附近气流辐合上升及可能成云降雨的历史概念图；不是必然下雨的规律。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》气象_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 1,
+    "printedPage": 5,
+    "pdfLeaf1": 19,
+    "path": "phys1-001-paper-p005-gravity-rotation-historical.png",
+    "box": [
+      0.56,
+      0.443,
+      0.904,
+      0.653
+    ],
+    "pixelWidth": 731,
+    "pixelHeight": 645,
+    "sha256": "f844ae5c7ead80f9f45b9695c6a162fc8fadd3a8f7a3feab84d71cad964358ea",
+    "caption": "原书地心引力与地球自转离心效应的历史合力示意，非精密地球形状或量值。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "countModern": false
+  }
+]

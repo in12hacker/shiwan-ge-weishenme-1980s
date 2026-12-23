@@ -1,0 +1,59 @@
+[
+  {
+    "key": "气象_1/137",
+    "volume": "气象_1",
+    "id": 137,
+    "index": 1581,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "大气中蕴藏的巨大能量能利用吗？",
+    "author": "许以平",
+    "page": 264,
+    "end": 266,
+    "pdf_page": 279,
+    "pdf_end": 281,
+    "path": "weather1-137.png",
+    "sha256": "2223ef90d0fc3ad71b9492e6e7607d249f98d33c31aa7144934d8cfb9309fa99",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.energy.gov/cmei/systems/wind-energy-basics",
+    "source_label": "美国能源部：风能基础",
+    "caption": "真实风力发电景物与一般动能转为电能概念；非设备构造。",
+    "alt": "大气中的能量怎样被利用？；真实风力发电景物与一般动能转为电能概念；非设备构造。",
+    "technique": "真实授权母图与原创科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-137-turbines.jpg",
+        "filename": "asset-137-turbines.jpg",
+        "author": "Mbrickn",
+        "creator": "Mbrickn",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Turbines_in_Field.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Turbines_in_Field.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Turbines_in_Field.jpg",
+        "width": 4032,
+        "height": 3024,
+        "sha256": "77e7079289543ad8d2cc128d6c8add7040248f7f4424b1df4b032e341da36460",
+        "transformations": "保持完整原画面和比例缩小到独立主板；不裁切、不插值冒称原分辨率。"
+      }
+    ],
+    "mobile_path": "weather1-137-390.png",
+    "mobile_sha256": "6d062b120b2be3abf985e6e757ecfc62fdbe255c4e19ba5861ba98e8884bfcae",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2223ef90d0fc3ad71b9492e6e7607d249f98d33c31aa7144934d8cfb9309fa99",
+      "mobile_sha256": "6d062b120b2be3abf985e6e757ecfc62fdbe255c4e19ba5861ba98e8884bfcae",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

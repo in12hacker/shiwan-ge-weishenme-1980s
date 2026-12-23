@@ -77,7 +77,7 @@ def apply(repo,rows,review,manifest_root,base=None):
         put(Path('电子版/assets/supplement-figures')/name,buf.getvalue())
         cap=esc(x['caption']);alt=esc(x.get('alt') or x['caption'])
         source=x['source'];source_label=x.get('source_label') or '查阅科学参考'
-        figure=(f'<figure class="swhy-added-fig swhy-evidence" data-new-illustration data-mechanism-reviewed data-after-paragraph="{after}"><div class="swhy-evidence-piece"><div class="swhy-mechanism-art"><img src="../../assets/supplement-figures/{name}" width="{w}" height="{h}" loading="lazy" alt="{alt}"></div><p><strong>{cap}</strong> {credit(x)} {link(source,source_label)}。</p></div><figcaption>新增科普图｜科学主图｜{esc(title)} {srcs(x)}</figcaption></figure>')
+        figure=(f'<figure class="swhy-added-fig swhy-evidence" data-new-illustration data-mechanism-reviewed data-after-paragraph="{after}"><div class="swhy-evidence-piece"><div class="swhy-mechanism-art"><img src="../../assets/supplement-figures/{name}" width="{w}" height="{h}" loading="lazy" alt="{alt}"></div><p><strong>{cap}</strong> {credit(x)} {link(source,source_label)}。 {srcs(x)}</p></div><figcaption>新增科普图｜科学主图｜{esc(title)}</figcaption></figure>')
         article=Path('电子版/export')/vol/(n+'.html')
         old=get(article).decode();new=insert(old,figure,after);assert new.replace(figure,'',1)==old
         put(article,new.encode())

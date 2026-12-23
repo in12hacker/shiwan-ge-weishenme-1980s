@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/131",
+    "volume": "气象_1",
+    "id": 131,
+    "index": 1575,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么副热带高压控制的地区天气较暖和？",
+    "author": "戴期",
+    "page": 252,
+    "end": 253,
+    "pdf_page": 267,
+    "pdf_end": 268,
+    "path": "weather1-131.png",
+    "sha256": "83c08435d3991b7669533ff8c4a60faea54a4082935898b631012b3a29b9c48d",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.hko.gov.hk/tc/education/weather/hot-and-cold-weather/00046-a-chat-of-very-hot-weather.html",
+    "source_label": "香港天文台：酷热天气",
+    "caption": "空气下沉受压增温与少云时的日照；自然形势，非天气预报。",
+    "alt": "副热带高压下的暖和天气；空气下沉受压增温与少云时的日照；自然形势，非天气预报。",
+    "technique": "原创科学原理示意，非实拍或实测",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/Miscellaneous/Heights_Thicknesses/thickness_temperature.htm",
+        "label": "NWS：气压层厚度与温度"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-131-390.png",
+    "mobile_sha256": "4f146ad3f6690beab204665fed38baf53144784a256f829172d7e8a86ecfedf6",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "83c08435d3991b7669533ff8c4a60faea54a4082935898b631012b3a29b9c48d",
+      "mobile_sha256": "4f146ad3f6690beab204665fed38baf53144784a256f829172d7e8a86ecfedf6",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "key": "气象_1/134",
+    "volume": "气象_1",
+    "id": 134,
+    "index": 1578,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么人工可以降雨？",
+    "author": "叶永烈、王鹏飞",
+    "page": 258,
+    "end": 260,
+    "pdf_page": 273,
+    "pdf_end": 275,
+    "path": "weather1-134.png",
+    "sha256": "117cdfd81ceff05e3d32f9c48abd48528131efdad4b7cb9b6804ecc5f0b8f847",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+    "source_label": "NASA：水循环",
+    "caption": "云滴或冰晶自然长大后有些形成降水。普通自然水循环概念，不是干预流程。",
+    "alt": "自然降雨怎样发生？；云滴或冰晶自然长大后有些形成降水。普通自然水循环概念，不是干预流程。",
+    "technique": "原创科学原理示意，非实拍或实测",
+    "sources_additional": [
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "weather1-134-390.png",
+    "mobile_sha256": "3ae1bf8c15af188689ef77de22aa9fb86fd6e05f8b6567dac08fd961b2f82433",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "117cdfd81ceff05e3d32f9c48abd48528131efdad4b7cb9b6804ecc5f0b8f847",
+      "mobile_sha256": "3ae1bf8c15af188689ef77de22aa9fb86fd6e05f8b6567dac08fd961b2f82433",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

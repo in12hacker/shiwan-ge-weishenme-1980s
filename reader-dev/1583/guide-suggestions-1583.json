@@ -1,0 +1,182 @@
+[
+  {
+    "volume": "气象_1",
+    "id": 130,
+    "key": "气象_1/130",
+    "title": "为什么在高压中心附近一般都是晴好天气？",
+    "child": "高压指比周围气压高，不必超过某个固定数值。下沉增温可降低相对湿度；蒸发的是已有云滴，不是“水汽蒸发”。",
+    "guide": "自然下沉增温、相对湿度减少和云滴逐渐蒸发。并非高压必晴。",
+    "modern": "高压中常有空气下沉。下沉增温可使相对湿度减小，已有云滴可能蒸发。但晴夜也可能发生近地雾，不能把高压当作绝对晴天。",
+    "source": "https://www.weather.gov/crp/weather_education",
+    "source_label": "NWS：自然空气运动",
+    "sources_additional": [
+      {
+        "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure",
+        "label": "英国气象局：高低压"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 131,
+    "key": "气象_1/131",
+    "title": "为什么副热带高压控制的地区天气较暖和？",
+    "child": "副热带高压影响当地气温，既有空气下沉时的增温，也有少云时强日照的作用。靠近其边缘时，水汽和升降运动可能不同。",
+    "guide": "空气下沉受压增温与少云时的日照；自然形势，非天气预报。",
+    "modern": "副热带高压影响附近空气的下沉和日照条件，但温度还取决于季节、地表、水汽等因素。",
+    "source": "https://www.hko.gov.hk/tc/education/weather/hot-and-cold-weather/00046-a-chat-of-very-hot-weather.html",
+    "source_label": "香港天文台：酷热天气",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/Miscellaneous/Heights_Thicknesses/thickness_temperature.htm",
+        "label": "NWS：气压层厚度与温度"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 132,
+    "key": "气象_1/132",
+    "title": "气象与战争有什么关系？",
+    "child": "这篇文章从20世纪的历史事件谈天气。放到今天的日常生活，天气观测帮助我们了解风、云和降水，预报则说明未来可能出现什么变化；预报会随新观测更新。",
+    "guide": "安全辅助阅读图：自然天气对日常生活的意义，不解释战争或军事用途。仅安全辅助，不计科学主图覆盖。",
+    "modern": "保留历史原文作档案，不提供军事天气应用；民用观测与预报是认识自然、生活所需的公共信息。",
+    "source": "https://public.wmo.int/themes/weather",
+    "source_label": "WMO：天气与民用生活",
+    "sources_additional": []
+  },
+  {
+    "volume": "气象_1",
+    "id": 133,
+    "key": "气象_1/133",
+    "title": "为什么人工可以消雹？",
+    "child": "冰雹是在雷雨云里长大的冰块。科学家研究能不能让落下来的冰雹变少，但雷雨本来就会变化，并不是每次都能控制。",
+    "guide": "雷雨云内冰粒与水滴的自然生长概念；真冰雹剖面一枚，非按比尺。",
+    "modern": "天然冰雹形成与雷雨云中冰粒和过冷水滴的冻结生长有关。冰雹天然变异很大，WMO指出尚难可靠量化人为干预的效果；不复述历史干预技术。",
+    "source": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+    "source_label": "NOAA/NSSL：冰雹",
+    "sources_additional": [
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 134,
+    "key": "气象_1/134",
+    "title": "为什么人工可以降雨？",
+    "child": "区分对已有云的局部影响和凭空造云；自然降水变化很大，单看一次“随后下雨”不能说明有效。",
+    "guide": "云滴或冰晶自然长大后有些形成降水。普通自然水循环概念，不是干预流程。",
+    "modern": "云中水滴和冰晶自然生长可形成降水；现有研究成果只适用于特定云况，不能凭空制造雨云。只保留科学证据范围，不展开过程技术。",
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+    "source_label": "NASA：水循环",
+    "sources_additional": [
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 135,
+    "key": "气象_1/135",
+    "title": "人工能影响台风吗？",
+    "child": "分清观察、预测和控制。要证明人为干预使台风减弱，得排除其自然变化；预报可帮助减灾，不等于可以操控风暴。",
+    "guide": "2007-07-12真实Man-Yi卫星图与自然海洋—大气交换、凝结释放热量概念，不表示可操控台风。",
+    "modern": "暖海向大气提供水汽，水汽凝结释放热量。天气系统自然变化巨大，目前没有可靠科学证据表明人能控制或消除大型风暴。",
+    "source": "https://oceanexplorer.noaa.gov/ocean-fact/hurricanes/",
+    "source_label": "NOAA：海洋与热带气旋",
+    "sources_additional": [
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 136,
+    "key": "气象_1/136",
+    "title": "为什么人工可以消雾？",
+    "child": "雾像一朵贴着地面的云。小水滴多的时候，看不清远处的树；水滴变少，树就又露出来了。科学家发现，并不是每一种雾都一样容易散。",
+    "guide": "相近滴径条件下，贴地雾中水滴多时能见度较低、少时可能提高。示意不是操作或人为处理方法。",
+    "modern": "雾是贴近地面的悬浮液滴，随着自然大气条件变化水滴会增减；能见度还受滴径、光线等影响。不同类型雾不能以同一方法一概而论，不展开原旧实践。",
+    "source": "https://www.weather.gov/source/zhu/ZHU_Training_Page/clouds/clouds_dissipation/cloud_dissipation.htm",
+    "source_label": "NWS：云自然消散",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/ggw/GlossaryF",
+        "label": "NWS：雾定义"
+      },
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ]
+  },
+  {
+    "volume": "气象_1",
+    "id": 137,
+    "key": "气象_1/137",
+    "title": "大气中蕴藏的巨大能量能利用吗？",
+    "child": "先分清功率是能量传递的快慢，能量还要乘时间。风力发电能利用部分气流动能，不表示闪电或风暴能量同样适合取用。",
+    "guide": "真实风力发电景物与一般动能转为电能概念；非设备构造。",
+    "modern": "风力发电利用部分流动空气的动能。能量是可转化的量，功率表示能量转化快慢，不能把瞬时功率当成长期发电量，也不能据此认为雷电、风暴都适合取用。",
+    "source": "https://www.energy.gov/cmei/systems/wind-energy-basics",
+    "source_label": "美国能源部：风能基础",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 128,
+    "key": "物理_1/128",
+    "title": "物质除了固态、液态和气态以外，还有其他形态吗？",
+    "child": "旧书先从水的三态谈起，再用霓虹灯、白矮星和中子星说明物质还有别的状态。读到白矮星的“超固态”，要与今天物理学中的同名概念区分开。",
+    "guide": "NASA/SDO 2012-02-26太阳光球着色强度图与带电粒子概念。非离子、内部物质或太阳日冕实拍。",
+    "modern": "等离子体含离子和自由电子，不必完全电离。物质还有如1995年实现的玻色-爱因斯坦凝聚等量子状态。白矮星与中子星的致密物质不宜简单归入新的一般状态，原书“超固态”不是现代同名物理概念。",
+    "source": "https://www.energy.gov/science/doe-explainsplasma",
+    "source_label": "DOE：等离子体",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/news-events/news/2001/10/bose-einstein-condensate-new-form-matter",
+        "label": "NIST：玻色-爱因斯坦凝聚"
+      },
+      {
+        "url": "https://science.nasa.gov/universe/stories/quick-reads/whats-inside-a-dead-star/",
+        "label": "NASA：致密星内部研究"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 1,
+    "key": "物理_1/001",
+    "title": "物体的重量会变化吗？",
+    "child": "同一块石头到了月球，石头没少一口。只是月球拉它的劲儿比地球小，拿起来就会轻一些。",
+    "guide": "同一1千克物体地球重力约9.81N、月球约1.62N；同力尺度箭头，质量不变。",
+    "modern": "质量用千克、重力用牛顿。相同质量在不同重力环境中所受重力不同；地球附近约9.81N，月球附近约1.62N（1千克物体）。",
+    "source": "https://science.nasa.gov/moon/by-the-numbers/",
+    "source_label": "NASA：月球数值",
+    "sources_additional": [
+      {
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/weight-equation/",
+        "label": "NASA：重量公式"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 2,
+    "key": "物理_1/002",
+    "title": "1公斤重的铁，正在自由降落的时候，有多少重？",
+    "child": "重力问的是地球拉多大劲，秤问的是铁块压它多大劲。在地表附近，一千克铁受到的重力约为9.8牛顿；它和秤一起理想自由落体时，视重却为零。",
+    "guide": "理想近地两种条件：静止时支持力与重力平衡，理想自由落体时重力仍在、支持力为零。不做任何坠落实验。",
+    "modern": "自由落体不是重力消失，而是物体和支承一同下落，理想无支持压力。空气阻力存在时不一定精确读零。",
+    "source": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+    "source_label": "NASA：微重力",
+    "sources_additional": []
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "key": "气象_1/135",
+    "volume": "气象_1",
+    "id": 135,
+    "index": 1579,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "人工能影响台风吗？",
+    "author": "王鹏飞",
+    "page": 260,
+    "end": 261,
+    "pdf_page": 275,
+    "pdf_end": 276,
+    "path": "weather1-135.png",
+    "sha256": "eae02793c1009d25867cc70e15c1e72ec4511d80555291c5dc1faba480b89c70",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://oceanexplorer.noaa.gov/ocean-fact/hurricanes/",
+    "source_label": "NOAA：海洋与热带气旋",
+    "caption": "2007-07-12真实Man-Yi卫星图与自然海洋—大气交换、凝结释放热量概念，不表示可操控台风。",
+    "alt": "台风为什么蕴藏巨大能量？；2007-07-12真实Man-Yi卫星图与自然海洋—大气交换、凝结释放热量概念，不表示可操控台风。",
+    "technique": "真实授权母图与原创科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://wmo.int/content/wmo-statement-weather-modification",
+        "label": "WMO：2025年天气干预科学声明"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-135-manyi.jpg",
+        "filename": "asset-135-manyi.jpg",
+        "author": "Jeff Schmaltz / NASA GSFC MODIS Rapid Response",
+        "creator": "Jeff Schmaltz / NASA GSFC MODIS Rapid Response",
+        "license": "Public domain (NASA)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://science.nasa.gov/earth/earth-observatory/typhoon-man-yi-18683/",
+        "source_url": "https://science.nasa.gov/earth/earth-observatory/typhoon-man-yi-18683/",
+        "original_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/18000/18683/manyi_amo_2007193_lrg.jpg",
+        "width": 6000,
+        "height": 7800,
+        "sha256": "dee7c3132d4842913f0fdc494f840930cb968aa9412c90d813968c56342c8266",
+        "transformations": "保持完整原画面和比例缩小到独立主板；不裁切、不插值冒称原分辨率。"
+      }
+    ],
+    "mobile_path": "weather1-135-390.png",
+    "mobile_sha256": "f948e9e4d5340a3b446c1046908cfa9aafae413b5d334c15077c7fe8fc974921",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "eae02793c1009d25867cc70e15c1e72ec4511d80555291c5dc1faba480b89c70",
+      "mobile_sha256": "f948e9e4d5340a3b446c1046908cfa9aafae413b5d334c15077c7fe8fc974921",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

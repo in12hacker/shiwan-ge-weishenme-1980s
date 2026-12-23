@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/002",
+    "volume": "物理_1",
+    "id": 2,
+    "index": 1583,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "1公斤重的铁，正在自由降落的时候，有多少重？",
+    "author": "山边石",
+    "page": 6,
+    "end": 8,
+    "pdf_page": 20,
+    "pdf_end": 22,
+    "path": "physics1-002.png",
+    "sha256": "42912129b3ef9dcb5d0f83d249ccd3446077eb83680736c7e75ba0058bbc25bb",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+    "source_label": "NASA：微重力",
+    "caption": "理想近地两种条件：静止时支持力与重力平衡，理想自由落体时重力仍在、支持力为零。不做任何坠落实验。",
+    "alt": "自由落体时重力消失了吗？；理想近地两种条件：静止时支持力与重力平衡，理想自由落体时重力仍在、支持力为零。不做任何坠落实验。",
+    "technique": "原创科学原理示意，非实拍或实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-002-390.png",
+    "mobile_sha256": "27e4ab6630e9cfed82620edffd4d88d84b821da1dd61bbcda4adf6137bb479e8",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "42912129b3ef9dcb5d0f83d249ccd3446077eb83680736c7e75ba0058bbc25bb",
+      "mobile_sha256": "27e4ab6630e9cfed82620edffd4d88d84b821da1dd61bbcda4adf6137bb479e8",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

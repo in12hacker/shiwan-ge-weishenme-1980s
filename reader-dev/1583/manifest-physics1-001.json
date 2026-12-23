@@ -1,0 +1,48 @@
+[
+  {
+    "key": "物理_1/001",
+    "volume": "物理_1",
+    "id": 1,
+    "index": 1582,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "物体的重量会变化吗？",
+    "author": "山边石",
+    "page": 4,
+    "end": 6,
+    "pdf_page": 18,
+    "pdf_end": 20,
+    "path": "physics1-001.png",
+    "sha256": "49cf600ef0cb28b8e3b18a82abbf8996d773ebedd621a3f9af89aa343e8adec2",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/moon/by-the-numbers/",
+    "source_label": "NASA：月球数值",
+    "caption": "同一1千克物体地球重力约9.81N、月球约1.62N；同力尺度箭头，质量不变。",
+    "alt": "物体的重量为什么会变化？；同一1千克物体地球重力约9.81N、月球约1.62N；同力尺度箭头，质量不变。",
+    "technique": "原创科学原理示意，非实拍或实测",
+    "sources_additional": [
+      {
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/weight-equation/",
+        "label": "NASA：重量公式"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-001-390.png",
+    "mobile_sha256": "e5e8d2e8d21bc3c4a1ca700ad0c3746828826a1f12bcad77e49045d0afd98b81",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "49cf600ef0cb28b8e3b18a82abbf8996d773ebedd621a3f9af89aa343e8adec2",
+      "mobile_sha256": "e5e8d2e8d21bc3c4a1ca700ad0c3746828826a1f12bcad77e49045d0afd98b81",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

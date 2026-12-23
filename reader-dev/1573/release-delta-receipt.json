@@ -1,0 +1,162 @@
+[
+  {
+    "path": "电子版/data/vols/气象_1.js",
+    "previous_sha256": "183ae5c6dbcbb62790a005fef6466fd6ece6f4d3a2a514fe2cff84b35a5502dc",
+    "sha256": "e3ed7081abaf759e9be918384c9097c9837fdc32de9dee14583fa75f4ed437aa"
+  },
+  {
+    "path": "电子版/data/search.js",
+    "previous_sha256": "68a5a0e7488a670c50976adc22ebc4e15053e2a58d05d1044dfe12f8410133fa",
+    "sha256": "e0c47aabc27b99a3811cf472bb30ed53c5184ead06ae019958b268c631b6f59f"
+  },
+  {
+    "path": "电子版/data/illus.js",
+    "previous_sha256": "b767f60c00fd0d3f847dce84886fddfe23be9f2cd30d37a4c17773f509823652",
+    "sha256": "bf9b10259c77cd3b36ce0796a63573fb1b5cf0d6604bc4d8a8fe33b52ddcab60"
+  },
+  {
+    "path": "电子版/export/气象_1/120.html",
+    "previous_sha256": "b6168c90c870b7afe095980128b0afa9208c4a26ac7163d843e0afca22a5cec8",
+    "sha256": "b72c85be5542f3fedbecf13739ba904ed2963166c1d61ada4a86f475a36fea2d"
+  },
+  {
+    "path": "电子版/export/气象_1/123.html",
+    "previous_sha256": "9bce0cba24f6f088cd8898c9722096baea3273a34b8d21382485160f1c287d0b",
+    "sha256": "212b7232157edae8de1c2076ad59134fc8086efca6af4bb92ff0b37d67d145ef"
+  },
+  {
+    "path": "电子版/export/气象_1/126.html",
+    "previous_sha256": "affcf20b9d31c43090b8a044f091db5729fceadbc7ece6315795d6b2ce1378eb",
+    "sha256": "41fe0fba999fa1e512ac5fc64e030eff4873577d3ca03f115c38f33235f2113f"
+  },
+  {
+    "path": "电子版/export/气象_1/128.html",
+    "previous_sha256": "671f5dde643b3947034068badd9e027813d39c810654158acffc9fbd81d2886a",
+    "sha256": "9605fa561d33a0c95380633b10533f9b3b2d63e3f429c6961fdab61ffa6f48d5"
+  },
+  {
+    "path": "电子版/export/books/气象_1.html",
+    "previous_sha256": "ea6fba87a855fd6ba3bcb7aa039e8209748824499c389686c5a562b224e17285",
+    "sha256": "56a00e175a7bc5b779864096d50984b2cceebbff6f3f0eef2be903dc2fb9333e"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/p247_0.jpg",
+    "previous_sha256": "e037d19e73f9872817ee1b7efe105cc291d9987573d0aadd782a9f8adc54010a",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-120-b142a6c4863e.webp",
+    "previous_sha256": null,
+    "sha256": "a5d1e875d3739c9f1a946cfb82d5c404478829956cf9927a198956cc3d57150f"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-121-89269137d9e0.webp",
+    "previous_sha256": null,
+    "sha256": "b620d1255d8a501b318de2c7b2dbbde70c2362962f216a5402a879d7806dfae1"
+  },
+  {
+    "path": "电子版/export/气象_1/121.html",
+    "previous_sha256": "2eb484b25b7fc7947a5de175f3ea01e70ddcc31a2b3bcc403eae553e449ead1e",
+    "sha256": "da35eca575796645cb78c20702841e055ed635c4b87052a5d15c4c734a84ac79"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-122-3b5b2e28a7e3.webp",
+    "previous_sha256": null,
+    "sha256": "0b689db114013f0cd15ef4e800aefaa9d122448e5e210d2f486f2fe9e937422d"
+  },
+  {
+    "path": "电子版/export/气象_1/122.html",
+    "previous_sha256": "50de3ebe974d24827f4bf781fa23eaad29fb343734e94d85f72c282ffc242da9",
+    "sha256": "c4076f32fd50b68dcce075d7c8b2876c08a0e039e5e5bf8dda00029fb11a6e5e"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-123-dc1b44d4d5ad.webp",
+    "previous_sha256": null,
+    "sha256": "7eabe125a354f14b0a67e0d1cc574c2506376bd694f71425f77d03225f9c26c7"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-124-863a9dd711b7.webp",
+    "previous_sha256": null,
+    "sha256": "2c1878f99ebf56c6e15f4d75c99e8fe5c70a314eec6f799609d009806192e631"
+  },
+  {
+    "path": "电子版/export/气象_1/124.html",
+    "previous_sha256": "0d2f74c60c5fb19ca117b89f46dcc879d1860abe26e44de16f9c72725b0f6692",
+    "sha256": "9372e8bcbe27db0dcb02bdc6eac4cc25bad5e92551bf256df849b06ac4575aa9"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-125-04ac94a94d4c.webp",
+    "previous_sha256": null,
+    "sha256": "2fe3f490af9ef6d60f6c20a49ff4b14c3e3cffce1bb3dfdf8be6c31084c28e07"
+  },
+  {
+    "path": "电子版/export/气象_1/125.html",
+    "previous_sha256": "c2eb03ab8243ff0ae5ef2a5287f631217d478081e79654269db007e23e8372da",
+    "sha256": "8b4b23709cafbf3997eea7243e00fe02c76ec8e5e8886ab9a2dfd908d784183e"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-126-d4a261c254a1.webp",
+    "previous_sha256": null,
+    "sha256": "f834ea4bde28bc2f109da5aefa1ecd535b7844f55131ad223828ae36824d9604"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-127-8ba47115b8c3.webp",
+    "previous_sha256": null,
+    "sha256": "6b049b49a5ffa348fa8e5d809a351af058b6d5963d7ea6d76942bf7a6cebae65"
+  },
+  {
+    "path": "电子版/export/气象_1/127.html",
+    "previous_sha256": "702e02031f5ff3a5adbcbcd2b2b9719a36b407fad6298b5fc77bd3d6f3252b3c",
+    "sha256": "33dac2791a09a54712f75aa13c1c43dc788b8b6c948a63fd0743d4187cb85dfc"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-128-ba0756849baf.webp",
+    "previous_sha256": null,
+    "sha256": "ab65e0f8ab76967e1f0bb73417d7cff81d865e3f52ff0d876d484794f96d97c6"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-129-75fa65d97790.webp",
+    "previous_sha256": null,
+    "sha256": "6f32ec8954e292e3810a7bfa40233da7de14500d18f423696857695465bfc397"
+  },
+  {
+    "path": "电子版/export/气象_1/129.html",
+    "previous_sha256": "750ba63fd672ed8accbce063871b193e2bee5015d4fbb21406474ffe69685bff",
+    "sha256": "7f666e82a578dc78961bcc2cd32b7369a651b885c624d92d75341268995288f3"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-weather1-143-c2b1347ed297.webp",
+    "previous_sha256": null,
+    "sha256": "5cb9899f3eb03a50776071c95c60244430bf65e9d693124d7bc76246f0a7bf1d"
+  },
+  {
+    "path": "电子版/export/气象_1/143.html",
+    "previous_sha256": "feafa9bd7f7915074a0bc38723fd6d5c7851dfbd61ada10035cc8a0980db06dd",
+    "sha256": "914a313c500de80f4f72236e32cafbd97b5734c5b4f3115d7d831a93e1403552"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "e366bf361d6acd7e06d45d9b994bb06c49f082cbba4ab12a629bf913d09c7b1a",
+    "sha256": "38c915fc7206eb4ae9ea5ebac3214c423d6204ba83b845f12197b13588c86518"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/weather1-121-paper-p231-satellite-ionosphere-historical.png",
+    "previous_sha256": null,
+    "sha256": "d75f83b20cdcf40a586073ede638daba475be2ad82a450e3dcc081462f6b6bdc"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/weather1-122-paper-p234-global-observation-historical.png",
+    "previous_sha256": null,
+    "sha256": "041efe0d4dabf2cc456f90c5070cdd4014997abf61119c6509b78c212a2c533b"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/weather1-143-paper-p239-weather-map-historical.png",
+    "previous_sha256": null,
+    "sha256": "4e8a339fa15d9875184c561a80cbea9ec007ca59eb586e8fc903348e6febfe6d"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/weather1-124-paper-p241-computer-historical.png",
+    "previous_sha256": null,
+    "sha256": "dbfdc02eb8bfd796edc70dae4d933effafbe1b662b0118cef3dc8cbd4da5483d"
+  }
+]

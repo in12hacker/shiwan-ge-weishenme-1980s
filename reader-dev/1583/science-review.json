@@ -1,0 +1,114 @@
+{
+  "images": [
+    {
+      "key": "气象_1/130",
+      "sha256": "4b715c508c90883a77896d1588e1504af025fcce3ecf36d830d72df2b36afd59",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "高压空气下沉受压增温，云滴可能蒸发；两侧箭与云边保持净空。"
+    },
+    {
+      "key": "气象_1/131",
+      "sha256": "83c08435d3991b7669533ff8c4a60faea54a4082935898b631012b3a29b9c48d",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "副热带高压下沉增温与少云日照，箭在真实地表结束，非高压必热。"
+    },
+    {
+      "key": "气象_1/132",
+      "sha256": "f960b2fe61b7a62c13b4167bce1ce04f4ea6c638af033a9482f397669e169586",
+      "verdict": "PASS",
+      "role": "safety-educational",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自然天气日常阅读提示，安全辅助，绝不解释战争或军事用途；不计科学覆盖。"
+    },
+    {
+      "key": "气象_1/133",
+      "sha256": "cbed15e870df4a6567f01c66b01a30c67db73b2d1a0a1c8bf8a19a91e18e6304",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自然冰粒增长与ERZ真实冰雹剖面，整体CC BY-SA3、非尺寸及干预技术。"
+    },
+    {
+      "key": "气象_1/134",
+      "sha256": "117cdfd81ceff05e3d32f9c48abd48528131efdad4b7cb9b6804ecc5f0b8f847",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自然云滴或冰晶增长与降水，雨线至地面；非人为干预。"
+    },
+    {
+      "key": "气象_1/135",
+      "sha256": "eae02793c1009d25867cc70e15c1e72ec4511d80555291c5dc1faba480b89c70",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "2007 Man-Yi真实NASA云带与自然海气能量交换凝结释热，不讲操控。"
+    },
+    {
+      "key": "气象_1/136",
+      "sha256": "9a902e68f371eb41c4a35dedf84d391374e0e582b6331a4c990caeddd2efce95",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "相近滴径的多寡及可见性概念，两组同形自然树景渐淡，不提供消雾方法。"
+    },
+    {
+      "key": "气象_1/137",
+      "sha256": "2223ef90d0fc3ad71b9492e6e7607d249f98d33c31aa7144934d8cfb9309fa99",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "Mbrickn真实风电场和普通能量转换；箭头独立，不画设备内部。"
+    },
+    {
+      "key": "物理_1/001",
+      "sha256": "49cf600ef0cb28b8e3b18a82abbf8996d773ebedd621a3f9af89aa343e8adec2",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一质量1kg、近地表与近月表9.81N/1.62N按同箭尺度比较；非天体尺寸比较。"
+    },
+    {
+      "key": "物理_1/002",
+      "sha256": "42912129b3ef9dcb5d0f83d249ccd3446077eb83680736c7e75ba0058bbc25bb",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "理想物体静止与自由落体自由体力图，同垂线同箭尺度，支持力为零时重力仍在。"
+    },
+    {
+      "key": "物理_1/128",
+      "sha256": "d16193e6b2f6bf3e5c18aa895a7a87b28374c8ca94c63c21738dc2f09385236a",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实2012-02-26着色HMI光球与抽象正离子自由电子，非粒子实拍。"
+    }
+  ]
+}

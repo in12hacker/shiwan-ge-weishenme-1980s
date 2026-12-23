@@ -1,0 +1,43 @@
+[
+  {
+    "key": "气象_1/132",
+    "volume": "气象_1",
+    "id": 132,
+    "index": 1576,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "气象与战争有什么关系？",
+    "author": "",
+    "page": 253,
+    "end": 255,
+    "pdf_page": 268,
+    "pdf_end": 270,
+    "path": "weather1-132.png",
+    "sha256": "f960b2fe61b7a62c13b4167bce1ce04f4ea6c638af033a9482f397669e169586",
+    "width": 1600,
+    "height": 1120,
+    "role": "safety-educational",
+    "coverage_counted": false,
+    "source": "https://public.wmo.int/themes/weather",
+    "source_label": "WMO：天气与民用生活",
+    "caption": "安全辅助阅读图：自然天气对日常生活的意义，不解释战争或军事用途。仅安全辅助，不计科学主图覆盖。",
+    "alt": "天气关系到日常生活；安全辅助阅读图：自然天气对日常生活的意义，不解释战争或军事用途。仅安全辅助，不计科学主图覆盖。",
+    "technique": "原创民用安全阅读辅助，非科学主图",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "weather1-132-390.png",
+    "mobile_sha256": "4a308e5497cc6290bc2ea10539ebfeb9f20dcbb37b1b80dbd311392f476b0aec",
+    "review_state": "independent-review-passed-safety-only",
+    "recovery": "新盘重新制作及重新审查，不冒称先前丢失稿SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "not-scientific-main",
+      "explanatory_power": "safety-context-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "f960b2fe61b7a62c13b4167bce1ce04f4ea6c638af033a9482f397669e169586",
+      "mobile_sha256": "4a308e5497cc6290bc2ea10539ebfeb9f20dcbb37b1b80dbd311392f476b0aec",
+      "recovery_newly_reviewed": true
+    }
+  }
+]
