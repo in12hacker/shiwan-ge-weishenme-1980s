@@ -377,7 +377,7 @@
     $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· ' + orderLabel(data,state.n) + ' · ' + pages + '</span>' +
       (a && pdfUrl(v, a.page) ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
     $('bottom-label').textContent = a ? orderLabel(data,a.n) : cat.name;
-    $('side-foot').textContent = '文本由扫描件识别生成 · 可对照原页 · 版本 ' + (M.stamp || '—');
+    $('side-foot').textContent = '文本由扫描件识别生成' + (a && pdfUrl(v, a.page) ? ' · 可对照原页' : '') + ' · 版本 ' + (M.stamp || '—');
     $('layout').className = 'layout' + (state.toc ? '' : ' no-toc');
     $('btn-pinyin').className = 'tool' + ((state.py || state.kids) ? ' on' : '');
     $('btn-notes').className = 'tool' + (state.notes ? ' primary' : '');
