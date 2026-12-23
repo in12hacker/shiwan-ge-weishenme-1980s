@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/017",
+    "volume": "物理_1",
+    "id": 17,
+    "index": 1598,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "骑自行车转弯时，为什么要把身体向弯道里侧倾斜？",
+    "author": "吴惟龙",
+    "page": 31,
+    "end": 33,
+    "pdf_page": 45,
+    "pdf_end": 47,
+    "path": "physics1-017.png",
+    "sha256": "5fffa6170334594684d0385d7139688c435dd2ce9cf0404429e50807e785c7b5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://van.physics.illinois.edu/ask/listing/21552",
+    "source_label": "伊利诺伊大学：普通力学平衡与转弯",
+    "caption": "匿名物体的重力、等效地面合力以及真实向弯心水平合力；不涉及骑行姿势、速度角度或练习方法。",
+    "alt": "转弯时，合力为什么朝向弯心？；匿名物体的重力、等效地面合力以及真实向弯心水平合力；不涉及骑行姿势、速度角度或练习方法。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-017-390.png",
+    "mobile_sha256": "26559286b7d20989ad3e07e1c66510e5bf4a4ebf043b7e55855164f551a6a7bb",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "5fffa6170334594684d0385d7139688c435dd2ce9cf0404429e50807e785c7b5",
+      "mobile_sha256": "26559286b7d20989ad3e07e1c66510e5bf4a4ebf043b7e55855164f551a6a7bb",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

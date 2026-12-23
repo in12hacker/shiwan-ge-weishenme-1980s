@@ -1,0 +1,482 @@
+{
+  "sourceGit": "44df2eabd23afe85d8b2fe1d5eb6695cb9a575ab",
+  "sourceTree": "7bc8817b27879dbb2d1f46dc0728ae13c70e5807",
+  "scope": "Fresh recovery-stage paper proof and independent isolated patch/rehearsal, not published results. Old lost plan digest is separate, no old artifact assumed available.",
+  "ledger": {
+    "path": "source-range-ledger-1564-1829.json",
+    "sha256": "fe7aeb5a17f1886e073087a4c6d2e88f68e1e8bbd19df566f9d957bb8ef418e2",
+    "originalOrdinals": 266,
+    "recoveredIndependentStableIDs": 14,
+    "rows": 280
+  },
+  "freshRehearsals": [
+    {
+      "receipt": "apply-confirmed-1593-1613-isolation-rehearsal.json",
+      "receiptSHA256": "04794cecb4d5a20513e8b4421940d8c95ac2f52f6cf431f0abd00902d15b6fdc",
+      "script": "apply-confirmed-1593-1613.py",
+      "scriptSHA256": "5fcdb5b5a051b47aaca8165060ead0a47736de497f452b863727160b1d96691c",
+      "recordedCounts": {
+        "dryRun": 13,
+        "isolatedApply": 13,
+        "secondDryRun": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-1623-isolation-rehearsal.json",
+      "receiptSHA256": "a6a2b776a463328c5ef44cef887bf5cc27cbcdd1e0820ee003877743649a53a0",
+      "script": "apply-confirmed-1623-1643.py",
+      "scriptSHA256": "7c575da5cf77fdaad894acc27129a4d7d7f89d8da9faaf0b4f631abe129940a2",
+      "recordedCounts": {
+        "batch": 1623,
+        "apply": 7,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-1633-isolation-rehearsal.json",
+      "receiptSHA256": "ac008b065e3dd2cd73e21794c77935176bb0308d9e71ba6a9ca2d228d1465e5f",
+      "script": "apply-confirmed-1623-1643.py",
+      "scriptSHA256": "7c575da5cf77fdaad894acc27129a4d7d7f89d8da9faaf0b4f631abe129940a2",
+      "recordedCounts": {
+        "batch": 1633,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-1643-isolation-rehearsal.json",
+      "receiptSHA256": "4dd3c1dc4d13d75a3fea64fc4865f422429f51daba188413e0e55fe06e33aaf2",
+      "script": "apply-confirmed-1623-1643.py",
+      "scriptSHA256": "7c575da5cf77fdaad894acc27129a4d7d7f89d8da9faaf0b4f631abe129940a2",
+      "recordedCounts": {
+        "batch": 1643,
+        "apply": 10,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1633-isolation-rehearsal.json",
+      "receiptSHA256": "154acb1af813ff0d72942db5a1f4111865794b26c167e6bc39ed34224365a827",
+      "script": "apply-confirmed-body-1633-1663.py",
+      "scriptSHA256": "fcf5befefcd8fcf4fb0a44f60764a352182736e330ff9a54a7a0476d1241005a",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1643-isolation-rehearsal.json",
+      "receiptSHA256": "587fcc08ff16eb99d83402783807445c9a89386429b323714c0e534690f2b9ea",
+      "script": "apply-confirmed-body-1633-1663.py",
+      "scriptSHA256": "fcf5befefcd8fcf4fb0a44f60764a352182736e330ff9a54a7a0476d1241005a",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1653-isolation-rehearsal.json",
+      "receiptSHA256": "9a835ebc23ae60faa1d290511abea7c4ef3d3c905bf3a48a69f640c3b0f02df3",
+      "script": "apply-confirmed-body-1653.py",
+      "scriptSHA256": "67e5711925a90815461bba98ae869e7ff66b8c90c00e91a6384ff696b5468f01",
+      "recordedCounts": {
+        "dry": 7,
+        "apply": 7,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1663-isolation-rehearsal.json",
+      "receiptSHA256": "e750b79818e8eadb89fa11b341492e950ab15c3d236b560995931c9d85454849",
+      "script": "apply-confirmed-body-1633-1663.py",
+      "scriptSHA256": "fcf5befefcd8fcf4fb0a44f60764a352182736e330ff9a54a7a0476d1241005a",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1683-isolation-rehearsal.json",
+      "receiptSHA256": "7f7df5a2e861abcc843f21d8a0a1459f3e1d303573e59ba3ea8ca53a074320b0",
+      "script": "apply-confirmed-body-1683-1703.py",
+      "scriptSHA256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956",
+      "recordedCounts": {
+        "dry": 8,
+        "apply": 8,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1693-isolation-rehearsal.json",
+      "receiptSHA256": "d745b9858c463b3450477263ed3b6b8ee174fc40acee0d6d876c5fe34755ce0c",
+      "script": "apply-confirmed-body-1683-1703.py",
+      "scriptSHA256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-body-1703-isolation-rehearsal.json",
+      "receiptSHA256": "004136ce80534b2f01ff62f223d2077a36dbe58caebbb9c19b937c6990efccd3",
+      "script": "apply-confirmed-body-1683-1703.py",
+      "scriptSHA256": "19233293e94dea95e59163120cfaf3deef1c8fe0a9d42a6625f5a467dc9ee956",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-early-body-1593-isolation-rehearsal.json",
+      "receiptSHA256": "c6c0c7652432e7cfd0d46addce793a5a14c80c49a24eab2cd0c5e9bbac1eeb93",
+      "script": "apply-confirmed-body-1593-1603.py",
+      "scriptSHA256": "4ed0abd735efd6f8f36ec213d30de64af4fe7249d2642097d02900989992baac",
+      "recordedCounts": {
+        "dry": 6,
+        "apply": 6,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-early-body-1603-isolation-rehearsal.json",
+      "receiptSHA256": "6b580c09442990e8ae304863da2096ff2d93a48037afc5439260c2bab24106e2",
+      "script": "apply-confirmed-body-1593-1603.py",
+      "scriptSHA256": "4ed0abd735efd6f8f36ec213d30de64af4fe7249d2642097d02900989992baac",
+      "recordedCounts": {
+        "dry": 6,
+        "apply": 6,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-1693-isolation-rehearsal.json",
+      "receiptSHA256": "01e93cbc74a9015a70a9786c3604f8ef9b79f27d641957a3b002bbe1f5a239db",
+      "script": "apply-confirmed-later-metadata.py",
+      "scriptSHA256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-1743-isolation-rehearsal.json",
+      "receiptSHA256": "d21f09358fa81396076340eb5fdd720edc24cda87888e5dafab7c5224be83232",
+      "script": "apply-confirmed-later-metadata.py",
+      "scriptSHA256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-1753-isolation-rehearsal.json",
+      "receiptSHA256": "e8ea2f3beba01eecb5dabdbf9517c968cc02b37a468d27873118c24adb5647a0",
+      "script": "apply-confirmed-later-metadata.py",
+      "scriptSHA256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-1793-isolation-rehearsal.json",
+      "receiptSHA256": "daf98b00159a5401df313f0e45f2c124f8e586712527b12b9381b89a8319ad9c",
+      "script": "apply-confirmed-later-metadata.py",
+      "scriptSHA256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-1803-isolation-rehearsal.json",
+      "receiptSHA256": "4047b325845aa584be591afa12e239d03ad1c5148572e52ec1bbf2f8ed982851",
+      "script": "apply-confirmed-later-metadata.py",
+      "scriptSHA256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-1829-isolation-rehearsal.json",
+      "receiptSHA256": "2e7a8e933f515c136cb5c2a84033004244e843f4b5ef33c521b78b1e68f64a24",
+      "script": "apply-confirmed-later-metadata.py",
+      "scriptSHA256": "aa303bc53193e7324e8423dbeed26eaa126e8cfb99800cc08664042b3f42fa13",
+      "recordedCounts": {
+        "dry": 5,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-images-1693-isolation-rehearsal.json",
+      "receiptSHA256": "242449295710863e215908d3eea8af1515a7b5f3ca3e1a5cc2ce05b87ac112cf",
+      "script": "apply-confirmed-later-images.py",
+      "scriptSHA256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-images-1703-isolation-rehearsal.json",
+      "receiptSHA256": "b227d361739314c0dbd5f3b71616762df37f6a6dcb19e5f093a6e54b766606ea",
+      "script": "apply-confirmed-later-images.py",
+      "scriptSHA256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-images-1713-isolation-rehearsal.json",
+      "receiptSHA256": "c4c7a01b45b89b7bf25e039a0565da3244ffd3aede7e31dc880c01e94e54ed6e",
+      "script": "apply-confirmed-later-images.py",
+      "scriptSHA256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-images-1733-isolation-rehearsal.json",
+      "receiptSHA256": "e3d4f31324242ec4a32f1957bc653d690ef31283115839bc4e70350db49dc620",
+      "script": "apply-confirmed-later-images.py",
+      "scriptSHA256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2",
+      "recordedCounts": {
+        "dry": 6,
+        "apply": 6,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-images-1743-isolation-rehearsal.json",
+      "receiptSHA256": "b158aabeee73eaf146826025f16c56b2bce4d3247e356a514171c0b683aaeb03",
+      "script": "apply-confirmed-later-images.py",
+      "scriptSHA256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2",
+      "recordedCounts": {
+        "dry": 6,
+        "apply": 6,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-later-images-1823-isolation-rehearsal.json",
+      "receiptSHA256": "3416fa42abe983fe15932f3adcbba815622cc6a9a7407d385c3522c1d987ea82",
+      "script": "apply-confirmed-later-images.py",
+      "scriptSHA256": "f4bab8586589a2c775c5f1d7f10ec3581545696029125ef6965516a8dc54c6c2",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1703-isolation-rehearsal.json",
+      "receiptSHA256": "ca5288c47f4a512326d84a385a7de1fabf5e615d7ce961ead1b888c22e9198d7",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1713-isolation-rehearsal.json",
+      "receiptSHA256": "d026d3cecccf935ba603fee155ec8af3816029f9aa7be393cd0d54872dfb416b",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 3,
+        "apply": 3,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1733-isolation-rehearsal.json",
+      "receiptSHA256": "95b006de102f98dcbe7fe96d27030bc49a35a4ad108bea939e09d9e25d2f82f6",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 5,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1743-isolation-rehearsal.json",
+      "receiptSHA256": "3ddb83e4d6f43c9778740af3e545412fee5173a0be35f5bfe0a9e6a56f7c7d18",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1753-isolation-rehearsal.json",
+      "receiptSHA256": "2dab85835bd7e54dbec0c8d59fbeb8a50cffaa7c03ab9852ca9e880745212993",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 5,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1763-isolation-rehearsal.json",
+      "receiptSHA256": "08141d22572a534080b0fc65a30658d1286d869d5f2090127bf53ea31f89bedc",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1773-isolation-rehearsal.json",
+      "receiptSHA256": "f8bea458f64a76a5bb4f3464db45e135418a7caa1275c167c351c557caea79ff",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 4,
+        "apply": 4,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1813-isolation-rehearsal.json",
+      "receiptSHA256": "fd69f7e461e95c0c01f5f49f94134c17652903eb1528ae49057119baa17e0242",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 5,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-body-1823-isolation-rehearsal.json",
+      "receiptSHA256": "97dc039be42fd1b9316cd3f6dd0bd82ba2d23d02bc894f392317ca252ab342f5",
+      "script": "apply-confirmed-lower-body.py",
+      "scriptSHA256": "42295bc2376dcb1986739e6891b9d398ccf8288ef2c018cf8e3c14c79ccd6f0a",
+      "recordedCounts": {
+        "dry": 5,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-title-1723-isolation-rehearsal.json",
+      "receiptSHA256": "e9290a7277ff782edcc3e402187d68633523b138386918a55b75829f8a598ae8",
+      "script": "apply-confirmed-lower-titles.py",
+      "scriptSHA256": "47d41336cb47eb4fd65df386d59093de809a170d512f97c3d889132823ebfac8",
+      "recordedCounts": {
+        "dry": 5,
+        "apply": 5,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "apply-confirmed-lower-title-1763-isolation-rehearsal.json",
+      "receiptSHA256": "2a8e17f5ec3d52ec7767662e8c48c2ffd0ec3b413d62c96b5ed34d3f0a2ce2b9",
+      "script": "apply-confirmed-lower-titles.py",
+      "scriptSHA256": "47d41336cb47eb4fd65df386d59093de809a170d512f97c3d889132823ebfac8",
+      "recordedCounts": {
+        "dry": 6,
+        "apply": 6,
+        "repeat": 0
+      }
+    },
+    {
+      "receipt": "overlay1593-paper-body-rehearsal.json",
+      "receiptSHA256": "ae25bacf0bf761126a39daa2bef16a7a89a29feadcbfa0676e7da5c200b0b308",
+      "script": "overlay1593-paper-body.py",
+      "scriptSHA256": "b6be492746c9d4ff807395ab4b106a7b88bb9d6ac854f1e6f8cb87b02138e026",
+      "recordedCounts": {
+        "repeat": 0,
+        "count": 6
+      }
+    },
+    {
+      "receipt": "sync-confirmed-search-companion-rehearsal.json",
+      "receiptSHA256": "531b053b81248caaac46eba107118db583be2ca5c5e284a8644a4296502671a5",
+      "script": "sync-confirmed-search-companion.py",
+      "scriptSHA256": "706063c222cda135de3bdcd632b2527baaecf02ea829f209065f686f818d3f1d",
+      "recordedCounts": {}
+    }
+  ],
+  "archiveOnlyNotApplied": [
+    "物理_1/p122_0.jpg",
+    "物理_2/p031_0.jpg",
+    "物理_2/p088_0.jpg",
+    "物理_2/p155_0.jpg",
+    "物理_2/p159_0.jpg"
+  ],
+  "ageProtection": "Archive-only notes and screenshot-derived source metadata; no technical additions. All reader projection guards and actual overlay must be rechecked before new master/Pages.",
+  "other1573FourCrops": {
+    "pdfSHA256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "fitzZeroBasedOffset": 14,
+    "crops": [
+      [
+        121,
+        231,
+        [
+          0.441,
+          0.109,
+          0.913,
+          0.496
+        ]
+      ],
+      [
+        122,
+        234,
+        [
+          0.066,
+          0.132,
+          0.829,
+          0.467
+        ]
+      ],
+      [
+        143,
+        239,
+        [
+          0.241,
+          0.124,
+          0.826,
+          0.397
+        ]
+      ],
+      [
+        124,
+        241,
+        [
+          0.363,
+          0.126,
+          0.897,
+          0.402
+        ]
+      ]
+    ]
+  },
+  "status": "Batch-level editor proofs are freshly validated. Whole post-reset volume-level fresh page-by-page OCR proofreading is not represented by this manifest; earlier full original range pre-audit existed but its disk artifacts were lost."
+}

@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/013",
+      "sha256": "982c9f984f695ab1366b616e8192d29f504c94816fdb66301945da9b41089372",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实货运列车静态照片仅作外形，普通相同速度同大小反向净力的质量差概念；方向明确，无制动距离或行为方法。"
+    },
+    {
+      "key": "物理_1/014",
+      "sha256": "15440af748e488f6f30c4979d1e4ff5b3bdc2f233f9e580226ef33ada3b0026f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实桥梁附加防护轨与静态区分运行轨承载导向和异常偏移辅助防护；无尺寸位置参数或事故模拟，授权原相片明确。"
+    },
+    {
+      "key": "物理_1/015",
+      "sha256": "49b3fd45f70c46149262f115741c8ab9cc8ca793eeea3d72227e3ac8bf2f6b54",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一匿名小球与车厢的三个时刻，初末实际着支撑面及同一固定地面参照，解释相对运动、惯性，不做列车跳跃。"
+    },
+    {
+      "key": "物理_1/016",
+      "sha256": "0c5266022ae40af9a3d875ce82524a7663c4620fe501b5e81f6547127951ae5a",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两同数量12质量符号分布同轴近/远，转动惯量比较准确，不提供机械设计。"
+    },
+    {
+      "key": "物理_1/017",
+      "sha256": "5fffa6170334594684d0385d7139688c435dd2ce9cf0404429e50807e785c7b5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "普通匀速弯曲状态同一质点示意，地面作用与重力之水平合力朝内，实体接触与等效作用线相容；不画骑行姿势/参数。"
+    },
+    {
+      "key": "物理_1/018",
+      "sha256": "cce769105e5dd65786762786addf7c08464b34f871d1bad1c01ec8191d66e049",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名斜面物体实体贴面，支持力垂直面并向内水平分量清楚，和重力独立；非铁路工程设计。"
+    },
+    {
+      "key": "物理_1/019",
+      "sha256": "8877a83312c47db274dd3327f2766f0a5d00a516e23954c9873d85a932189c8d",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实轮胎沟槽及水空间独立概念，箭沿沟槽，不提供轮胎阈值、选型或驾驶方法。"
+    },
+    {
+      "key": "物理_1/020",
+      "sha256": "186035de7e0f83db6c34e40d5339574d64a35fe25179213e95817773d93bfe75",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实滚珠轴承静态，普通物体滑动与滚珠接触，说明滚动阻力一般较小，仍有损耗，不教装配。"
+    },
+    {
+      "key": "物理_1/021",
+      "sha256": "70f90d9cb053665b02c36d439de66f7aa8c7a75ba1f1e1d9914f556b5d96d18c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实博物馆轮对照片复用既有原母，普通硬轮硬轨形变较小及滚动阻力较低，非实际负载或轨道技术。"
+    },
+    {
+      "key": "物理_1/022",
+      "sha256": "2f5fbe476c0edb2c994feeb2ff2a08e1407d76e1bc6d61732f8907aedcac86ba",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实枕木/道床照片，独立匿名碎石示意中橙力链实际接触到基底，蓝水箭在空隙内；空隙夸大，非工程设计或实测。"
+    }
+  ]
+}

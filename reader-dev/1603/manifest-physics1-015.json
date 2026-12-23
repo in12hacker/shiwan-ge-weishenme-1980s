@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/015",
+    "volume": "物理_1",
+    "id": 15,
+    "index": 1596,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "在高速开行的火车里，向上跳起的人，为什么仍旧落在原地？",
+    "author": "贾冰如",
+    "page": 28,
+    "end": 29,
+    "pdf_page": 42,
+    "pdf_end": 43,
+    "path": "physics1-015.png",
+    "sha256": "49b3fd45f70c46149262f115741c8ab9cc8ca793eeea3d72227e3ac8bf2f6b54",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement",
+    "source_label": "OpenStax：相对运动",
+    "caption": "抽象封闭车厢内物体的三个状态；固定地面参照点表示相对于地面的水平运动，三时刻物体相对车厢同一水平位置，不示跳跃动作。",
+    "alt": "平稳行驶中，物体离开支承面仍会一起向前；抽象封闭车厢内物体的三个状态；固定地面参照点表示相对于地面的水平运动，三时刻物体相对车厢同一水平位置，不示跳跃动作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-015-390.png",
+    "mobile_sha256": "a0204306e8d69cd055419151973a75b4b0c2f574c6ac792eec42a2a287dbb4d4",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "49b3fd45f70c46149262f115741c8ab9cc8ca793eeea3d72227e3ac8bf2f6b54",
+      "mobile_sha256": "a0204306e8d69cd055419151973a75b4b0c2f574c6ac792eec42a2a287dbb4d4",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

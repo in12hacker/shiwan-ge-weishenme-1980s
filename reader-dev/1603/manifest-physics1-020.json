@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/020",
+    "volume": "物理_1",
+    "id": 20,
+    "index": 1601,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么车轮装上了滚珠轴承，就变得轻便了？",
+    "author": "杨谋",
+    "page": 37,
+    "end": 38,
+    "pdf_page": 51,
+    "pdf_end": 52,
+    "path": "physics1-020.png",
+    "sha256": "186035de7e0f83db6c34e40d5339574d64a35fe25179213e95817773d93bfe75",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://ntnamericas.com/wp-content/uploads/2020/04/9012E.pdf#page=55",
+    "source_label": "NTN：滚动与滑动摩擦普通事实",
+    "caption": "真实完整滚珠轴承的外观，及独立匿名载体滑动与滚动接触对比。不画轴承内部装配过程、机械构造参数。",
+    "alt": "滚珠轴承为什么让运动较轻便？；真实完整滚珠轴承的外观，及独立匿名载体滑动与滚动接触对比。不画轴承内部装配过程、机械构造参数。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://astro.pas.rochester.edu/~aquillen/phy141/labs/roll_friction_lab.pdf#page=2",
+        "label": "罗切斯特大学：普通滚动阻力解释"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-020-bearing.jpg",
+        "filename": "asset-020-bearing.jpg",
+        "creator": "Solaris2006",
+        "author": "Solaris2006",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ball_bearing.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ball_bearing.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ball_bearing.jpg",
+        "transformations": "保持比例缩小，保留完整原照片，无人工上采样或重绘。",
+        "width": 1109,
+        "height": 1083,
+        "sha256": "05b88a4187c86f2bd6aa6982b19548fb981e92f847099d96a135ab955d9e1ff1"
+      }
+    ],
+    "mobile_path": "physics1-020-390.png",
+    "mobile_sha256": "e0fbbc0b0c1796db6065f9df7c18ab7755c1fc1cbf3ee74366c50cd613c07af2",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "186035de7e0f83db6c34e40d5339574d64a35fe25179213e95817773d93bfe75",
+      "mobile_sha256": "e0fbbc0b0c1796db6065f9df7c18ab7755c1fc1cbf3ee74366c50cd613c07af2",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

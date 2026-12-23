@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/013",
+    "volume": "物理_1",
+    "id": 13,
+    "index": 1594,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么汽车容易刹车，火车不容易刹车？",
+    "author": "王變山",
+    "page": 24,
+    "end": 26,
+    "pdf_page": 38,
+    "pdf_end": 40,
+    "path": "physics1-013.png",
+    "sha256": "982c9f984f695ab1366b616e8192d29f504c94816fdb66301945da9b41089372",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://oli.org/about-us/news/operation-lifesaver-inc-reminds-public-make-safe-choices-around-tracks-and-trains",
+    "source_label": "Operation Lifesaver：铁路公共安全",
+    "caption": "真实货运列车景物，不证明速度或制动结果；同速度同大小净力时，较大质量的运动状态变化较慢。一般物理概念，不提供距离、时机或通行判断。",
+    "alt": "汽车和火车的运动为何难易不同？；真实货运列车景物，不证明速度或制动结果；同速度同大小净力时，较大质量的运动状态变化较慢。一般物理概念，不提供距离、时机或通行判断。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+        "label": "OpenStax：牛顿第二定律"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-013-freight.jpg",
+        "filename": "asset-013-freight.jpg",
+        "creator": "Oxam Hartog",
+        "author": "Oxam Hartog",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Freight_train_Villemomble_fr-01.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Freight_train_Villemomble_fr-01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Freight_train_Villemomble_fr-01.jpg",
+        "transformations": "保持比例缩小，保留完整原照片，无人工上采样或重绘。",
+        "width": 2048,
+        "height": 1536,
+        "sha256": "6404b5ca33e036466bdfc2ea7d88016f6a0a0b41dda940799a74424257de0230"
+      }
+    ],
+    "mobile_path": "physics1-013-390.png",
+    "mobile_sha256": "aa1d0402d2245d71da4a91ee847ced231ba850c066853a94134d199aec4c5aae",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 2.5 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "982c9f984f695ab1366b616e8192d29f504c94816fdb66301945da9b41089372",
+      "mobile_sha256": "aa1d0402d2245d71da4a91ee847ced231ba850c066853a94134d199aec4c5aae",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

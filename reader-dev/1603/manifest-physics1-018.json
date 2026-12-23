@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/018",
+    "volume": "物理_1",
+    "id": 18,
+    "index": 1599,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "铁路转弯的地方，为什么外轨要比里轨垫得高些？",
+    "author": "贾冰如",
+    "page": 33,
+    "end": 35,
+    "pdf_page": 47,
+    "pdf_end": 49,
+    "path": "physics1-018.png",
+    "sha256": "cce769105e5dd65786762786addf7c08464b34f871d1bad1c01ec8191d66e049",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+    "source_label": "OpenStax：向心力与倾斜表面",
+    "caption": "通用斜面上匿名物体，支持力垂直于坡面，有向内水平分量，不提供轨道坡度参数或设计。",
+    "alt": "弯道的倾斜表面为什么会产生向内作用力？；通用斜面上匿名物体，支持力垂直于坡面，有向内水平分量，不提供轨道坡度参数或设计。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-018-390.png",
+    "mobile_sha256": "0bad0226082052479b59e541aec7af4382b0f932a87d80d4befa22861539f6c0",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "cce769105e5dd65786762786addf7c08464b34f871d1bad1c01ec8191d66e049",
+      "mobile_sha256": "0bad0226082052479b59e541aec7af4382b0f932a87d80d4befa22861539f6c0",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

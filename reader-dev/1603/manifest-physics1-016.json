@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/016",
+    "volume": "物理_1",
+    "id": 16,
+    "index": 1597,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "飞轮的边缘为什么要做得特别厚？",
+    "author": "曹富津",
+    "page": 29,
+    "end": 31,
+    "pdf_page": 43,
+    "pdf_end": 45,
+    "path": "physics1-016.png",
+    "sha256": "0c5266022ae40af9a3d875ce82524a7663c4620fe501b5e81f6547127951ae5a",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "source_label": "OpenStax：转动惯量",
+    "caption": "相同12个匿名质量符号分别靠近或远离转轴；相同质量离轴越远，转动惯量越大。非真实尺寸或工业装置。",
+    "alt": "转动质量分布为何影响飞轮？；相同12个匿名质量符号分别靠近或远离转轴；相同质量离轴越远，转动惯量越大。非真实尺寸或工业装置。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-016-390.png",
+    "mobile_sha256": "c6a4dff62effa35cd0539e74020f18a59cf1ab408fa5c3ae959bedb17da16fad",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "0c5266022ae40af9a3d875ce82524a7663c4620fe501b5e81f6547127951ae5a",
+      "mobile_sha256": "c6a4dff62effa35cd0539e74020f18a59cf1ab408fa5c3ae959bedb17da16fad",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

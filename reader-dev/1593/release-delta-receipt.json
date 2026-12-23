@@ -1,0 +1,217 @@
+[
+  {
+    "path": "电子版/data/vols/气象_1.js",
+    "previous_sha256": "a5c1c6cbccca68ca4d2cc67f15cae8204ee366dcd7cb0e9f0507c1b26be8ffaa",
+    "sha256": "66ceb3e5cbae53ba87f9c854024e6bf28a149c74fe2899b5b729c9f5d3dd141a"
+  },
+  {
+    "path": "电子版/data/search.js",
+    "previous_sha256": "52487ff7560199303d7f179d724be536be323ef8f94b463a61b609e6cf5a16e8",
+    "sha256": "d0f161c8b716e5e40601f6cb2f7c046a4faae8077e7dbe11158c9da3c616275f"
+  },
+  {
+    "path": "电子版/data/illus.js",
+    "previous_sha256": "7302c90cf03aa16c51925db3ad26cac5d120b5c259ce7c28d8555f672b05b6eb",
+    "sha256": "df6ac2ca7a006c1881fed86affa9edf9b24e12f4c386a5ccda4736f1366ec912"
+  },
+  {
+    "path": "电子版/export/气象_1/089.html",
+    "previous_sha256": "0901cc48405140fafacee4c47b45520cd5bbd4c4cd020e49e2e24fe708704f57",
+    "sha256": "4aedfcfecfab7459787dd3d72fd9a70b19fc33ccbe4f58c7d3a1773b1ff49637"
+  },
+  {
+    "path": "电子版/export/books/气象_1.html",
+    "previous_sha256": "3a4a45310ff0ae83d32f3a05d0471525222e8aa52f73dc62e2168c6b2e4fb1db",
+    "sha256": "8d8bcab026d1838207148384f4a4ab16bd38ad29aee8f9aef28f8c58c560d8d4"
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/p168_wind-scale-table-first-paper-archive.png",
+    "previous_sha256": "b7c2de07f1f6358feff465793c37d87448ea16223fb62511c43d5668c25684e4",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/p169_wind-scale-table-second-paper-archive.png",
+    "previous_sha256": "5d65b0f3951fb781347b0b3eb67225ccd8ae512dab09bd6e53591f426165f83d",
+    "sha256": null
+  },
+  {
+    "path": "电子版/assets/illus/气象_1/p169_0.jpg",
+    "previous_sha256": "295530c2c92025887af3ee24a220da1189fc1c35259a5ba7a181814fad5a890b",
+    "sha256": null
+  },
+  {
+    "path": "kids-stage-pool.js",
+    "previous_sha256": "e773425c8fb693b603f08323b0d460798717ef6d0aec02a9c9088320774c78bd",
+    "sha256": "d67a7cbf29a9b5386c2c4d2f726b5e9ed565faf95bbab398ee9d43466d6b343b"
+  },
+  {
+    "path": "电子版/export/物理_1/005.html",
+    "previous_sha256": "fd7f918a0253c9fbdba2bc583d408da0dad1b004a1ddc84ba98c9b1923474efd",
+    "sha256": "12ac221aac09dccfc062de5f63b2f84bf5f57758d94d03a3e20804123ac894e9"
+  },
+  {
+    "path": "电子版/export/物理_1/012.html",
+    "previous_sha256": "afc8b8e6dba46474e6b5d975e25e42f5728442857907502a1a828a5f1e5e0424",
+    "sha256": "a0342c3cbe4e8e561ee7b042ebdfd968fbcc880e2b7722c2a49e7fa13433ea10"
+  },
+  {
+    "path": "电子版/data/vols/物理_1.js",
+    "previous_sha256": "ca9666699e15afc9ae395dc155716207a1852721bc8d13cd73bedfa5aeb0fbac",
+    "sha256": "b320b104391fcf581e957161c2c600cd1d2a9407cd5b21422f58daf7309a3bea"
+  },
+  {
+    "path": "电子版/export/books/物理_1.html",
+    "previous_sha256": "d1e96f97dc6b83fe21c175ae8db2b496740b2d8422e4f2e3ef3a18afad8a2365",
+    "sha256": "55fd402dc60fe1c5540176a2a0c8558dea77f7a010478cf04ea6ecfce9089af1"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/p023_0.jpg",
+    "previous_sha256": "0085a7abc4b9ef9409a81840bd486c001c8b45eb1c8c7fec681898f884d6cc58",
+    "sha256": null
+  },
+  {
+    "path": "电子版/export/物理_1/004.html",
+    "previous_sha256": "9abd884e92dd902a89a63910bca92aa3344f02b7566bc6a90cd0568fb0ab5daa",
+    "sha256": "392417344bee18e8c1ede464ac32c0aa02b171adc15194f8714b2771244d831d"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-003-da0b61323152.webp",
+    "previous_sha256": null,
+    "sha256": "af3a7fcae00653d3c7c038ca27a9f2854cdc00d3916dd013fd2dd2625b9875b1"
+  },
+  {
+    "path": "电子版/export/物理_1/003.html",
+    "previous_sha256": "c2ae926530af8356b53f78d19a6b7bfe4f0923c73ea2f2ebeb2e2dd872e8102a",
+    "sha256": "913274cb49256e4e17868879fb101719c1683ceafc80871720cf518e7f85f2ea"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-004-5e6e418984ab.webp",
+    "previous_sha256": null,
+    "sha256": "8fe7daee56394915a1cd74f9f90ab4d7f17dcde9cc3a073add134fa3d0edc7ef"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-005-96acedd5af6c.webp",
+    "previous_sha256": null,
+    "sha256": "66d1039b9ffb9bf72bf3e6a5ccea78c0e9c38ca5c5e5540f722958c535804bb6"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-006-41d4f6b335cd.webp",
+    "previous_sha256": null,
+    "sha256": "622d6bbac33b24397293df3644eecc5ed224733786eb57899ff3abc78f054889"
+  },
+  {
+    "path": "电子版/export/物理_1/006.html",
+    "previous_sha256": "9c548e4c29ed50564f699dc6e5741288b7934887bb688ab71767695a2dedf0d4",
+    "sha256": "ac4bf6cec24779302b9dee45f78839f637b648f10f5b67eed2468c75ff3fd387"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-007-23bc95e231ce.webp",
+    "previous_sha256": null,
+    "sha256": "b3d14f715897d1921b05e0952f495b4c01d6c86aa78953e0b8414456a659ba17"
+  },
+  {
+    "path": "电子版/export/物理_1/007.html",
+    "previous_sha256": "54a5c3b809faa54fbc79f71ae65e8047d88325db41f6b9d7292088c5ad12fb2e",
+    "sha256": "f69011eb9884f12539504e6143a817115fcc103718afe2ad9dd9aa5a4bc1d7b2"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-008-2a116b99c65b.webp",
+    "previous_sha256": null,
+    "sha256": "242b40d55a0a718d5ee6f3dc3c1f6dda7ca5fb30bd800c5806b68b10afc763e4"
+  },
+  {
+    "path": "电子版/export/物理_1/008.html",
+    "previous_sha256": "601a98b9c21f6e41cdca96f61d445ec7b9901828cd9391728a1f75e868608240",
+    "sha256": "ed1697a2de3e9a60bd834876d9bacfe751f29cf42ac5c150c8e78c52b0c9a0e1"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-009-3450138be17e.webp",
+    "previous_sha256": null,
+    "sha256": "649c1b3824910d3cd148cded28afa978159b0b3070d0c0989e1014cfb5732425"
+  },
+  {
+    "path": "电子版/export/物理_1/009.html",
+    "previous_sha256": "acea0c9e9cdf5f12f52c6b4f9b942cddab7b96ae37f23bc2c278f4e859b9784e",
+    "sha256": "09cb1916e52242dbd8d00b2ea3e87a157bcdced255559ff62cc0221c3bfb18b6"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-010-ddad85b49a3d.webp",
+    "previous_sha256": null,
+    "sha256": "f91e22e5cbc158ecb222d22d3a6653a6772c31219edcc4f58349d47358038334"
+  },
+  {
+    "path": "电子版/export/物理_1/010.html",
+    "previous_sha256": "0e7de5f61ec10b084b0fc290397e5f7d116913c229c2b1fd5b490217adcc042e",
+    "sha256": "2ab9cf8c0473fb37391bc54010581a75ea3fe80b554381c80a55964e73fea0e7"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-011-08081f78a22d.webp",
+    "previous_sha256": null,
+    "sha256": "c7ef0d98f23fcbeac14c368f71da7936232c05ce3b26fe7f04c9102003eb0725"
+  },
+  {
+    "path": "电子版/export/物理_1/011.html",
+    "previous_sha256": "015cee9cc6c9b830baaa2c1997b30604787dd3b858e4877ae80b04ecaf1ec099",
+    "sha256": "f350d62e2be0443644e232c9c1a20bc49e0bbaf37c0794f7dc62ff968c018576"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics1-012-3563cdcab7a9.webp",
+    "previous_sha256": null,
+    "sha256": "c6a7107c2a03e74c1281566429dbf472704d886fe77836221d650d0cfba531e4"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "674ad98729f5db7d8a213cca3f128375fa85d75dd29a5e7065ed6b2dcc67f426",
+    "sha256": "82be05860f1bc4bd4fc9ec70ab7151aecbc7ecbb8c66a8a14366c93d44ddb18d"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-003-paper-p009-air-vacuum-historical.png",
+    "previous_sha256": null,
+    "sha256": "d369aa1ea730cfe54ea541678c73662cb420e06539fc4fb0eed9e5154ab07bbe"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-004-paper-p011-meter-bar-historical.png",
+    "previous_sha256": null,
+    "sha256": "bbd1d2a20525c88675aa88a25ac56cf153a464663a9837ec9ee7c77ec4cf6f2b"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-005-paper-p013-filmstrip-historical.png",
+    "previous_sha256": null,
+    "sha256": "17cd76b167d29b12a1a98e542f572050f8c9ae0ead39200c1a3268fdad1d291d"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-007-paper-p016-dam-landscape-historical.png",
+    "previous_sha256": null,
+    "sha256": "f8572301c494c66734e4a0e2433d92470b3cce151b372c5ffc5a94a1759e870c"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-007-paper-p016-dam-sections-historical.png",
+    "previous_sha256": null,
+    "sha256": "90ee6f4c0a9f90975a2f776923c48ed4a275172f0352fc688427160b769decf5"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-008-paper-p018-skis-historical.png",
+    "previous_sha256": null,
+    "sha256": "fbbbd37e5b37e3700b9c24a7b9698de4ddc4c10d9328fa3cd95d4626b2740fe5"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-009-paper-p019-wheel-mud-historical.png",
+    "previous_sha256": null,
+    "sha256": "20f5c4ccaee5a07702865c5b5389e487891400e3d9b8b0d958bdbf801995bbc3"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-010-paper-p020-load-traction-historical.png",
+    "previous_sha256": null,
+    "sha256": "d2a4a3794504d38574fd9e8263056baadb2bcd6640c83f0a807ba1f69f9accad"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-011-paper-p022-tractor-side-historical.png",
+    "previous_sha256": null,
+    "sha256": "7a90b875d806ed2d63c6b52cf23e1fbb4a35ef028ca6f9cb48bfc9bb1e96a74a"
+  },
+  {
+    "path": "电子版/assets/illus/物理_1/physics1-011-paper-p022-tractor-rear-historical.png",
+    "previous_sha256": null,
+    "sha256": "714fdebd6e3277b38ecd3ff3c4205a9288dedd6204fa486576ee8da48a1d2e1e"
+  }
+]

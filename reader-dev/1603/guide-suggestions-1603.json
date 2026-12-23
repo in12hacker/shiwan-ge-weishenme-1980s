@@ -1,0 +1,137 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 13,
+    "key": "物理_1/013",
+    "title": "为什么汽车容易刹车，火车不容易刹车？",
+    "child": "火车能不能及时停住，不只看列车重量。初速度、车轮和钢轨间能传递多大制动力、制动系统与线路条件也都重要。历史例子的刹停距离不是通用数字。",
+    "guide": "真实货运列车景物，不证明速度或制动结果；同速度同大小净力时，较大质量的运动状态变化较慢。一般物理概念，不提供距离、时机或通行判断。",
+    "modern": "列车运动改变与质量、初速度、可用净力、制动系统和线路条件等相关。同样净力作用下，较大的质量改变运动状态较慢；实际刹停距离并非仅由质量确定。",
+    "source": "https://oli.org/about-us/news/operation-lifesaver-inc-reminds-public-make-safe-choices-around-tracks-and-trains",
+    "source_label": "Operation Lifesaver：铁路公共安全",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/5-4-newtons-second-law",
+        "label": "OpenStax：牛顿第二定律"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 14,
+    "key": "物理_1/014",
+    "title": "铁路通过桥梁时，为什么在钢轨内侧要多铺两条钢轨？",
+    "child": "分清走车的钢轨和内侧的护轮轨。后者是脱轨时限制车轮横向偏移的防护构造，不是额外车道，也不能保证任何事故都不会发生。",
+    "guide": "真实既存防护轨静态照片；独立抽象双类轨道只表示承载、导向及防护职责，不画尺寸参数或脱轨过程。",
+    "modern": "护轮轨等是部分铁路设置的安全构件，可在异常偏移时提供额外防护；不能保证任何事故均不发生。原文只保档，不扩展成轨道设计或安全行动方法。",
+    "source": "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=pdf&FileName=Tempe+Arizona+Bridge+Group+Chairman%27s+Factual+Report+post-review+with+Parties+%28007%29-Rel.pdf&ID=12541050#page=23",
+    "source_label": "NTSB公开报告：铁路防护构件",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 15,
+    "key": "物理_1/015",
+    "title": "在高速开行的火车里，向上跳起的人，为什么仍旧落在原地？",
+    "child": "坐在平稳的列车里，你和身边的小熊原本都跟车一起向前。就算小熊短短离开座垫，它也不会突然忘掉向前的速度。",
+    "guide": "抽象封闭车厢内物体的三个状态；固定地面参照点表示相对于地面的水平运动，三时刻物体相对车厢同一水平位置，不示跳跃动作。",
+    "modern": "匀速参考系中，物体和车原有的水平速度相同。在理想情况中，短时间离开支面不改变已有水平运动。不进行车内跳跃或危险演示。",
+    "source": "https://openstax.org/books/physics/pages/2-1-relative-motion-distance-and-displacement",
+    "source_label": "OpenStax：相对运动",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 16,
+    "key": "物理_1/016",
+    "title": "飞轮的边缘为什么要做得特别厚？",
+    "child": "飞轮把不少重量放在最外圈。它转起来后不容易一下子忽快忽慢，像给机器留了一小份转动的劲儿。",
+    "guide": "相同12个匿名质量符号分别靠近或远离转轴；相同质量离轴越远，转动惯量越大。非真实尺寸或工业装置。",
+    "modern": "转动惯量不仅取决于质量，也与质量相对于转轴的分布有关。在质量相同的抽象比较里，较多质量远离轴使转动状态更难改变。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "source_label": "OpenStax：转动惯量",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 17,
+    "key": "物理_1/017",
+    "title": "骑自行车转弯时，为什么要把身体向弯道里侧倾斜？",
+    "child": "自行车想拐弯，地面得把它往弯心方向推。人和车稍稍朝弯里倾，转弯时才容易保持平衡。",
+    "guide": "匿名物体的重力、等效地面合力以及真实向弯心水平合力；不涉及骑行姿势、速度角度或练习方法。",
+    "modern": "转弯需要合力具有朝向弯心的分量，重力与地面作用力共同影响平衡和运动。实际运动还有多种因素；不从历史读物提取骑行技巧。",
+    "source": "https://van.physics.illinois.edu/ask/listing/21552",
+    "source_label": "伊利诺伊大学：普通力学平衡与转弯",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 18,
+    "key": "物理_1/018",
+    "title": "铁路转弯的地方，为什么外轨要比里轨垫得高些？",
+    "child": "轨道拐弯时，有时把外面那根铁轨垫高一点。这样轨道往上托车的时候，也能顺便把车往弯里推一点。",
+    "guide": "通用斜面上匿名物体，支持力垂直于坡面，有向内水平分量，不提供轨道坡度参数或设计。",
+    "modern": "倾斜支承面向上的法向支持力可以同时具有横向分量，帮助解释弯曲运动中向内的力。实际轨道设计是专业工作，不从示意图估算角度、速度或尺寸。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+    "source_label": "OpenStax：向心力与倾斜表面",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 19,
+    "key": "物理_1/019",
+    "title": "橡胶轮胎上，为什么要有凹凸不平的花纹？",
+    "child": "胎面的沟槽不只是让外表粗糙。湿路上，轮胎要把水从接触区域挤出去；不同路面、橡胶配方和花纹形状各有取舍。",
+    "guide": "真实轮胎胎面纹理与独立抽象沟槽留出水空间的概念。没有真实排水测量，不提供驾驶或选型。",
+    "modern": "轮胎沟槽为水等提供空间，胎面材料、花纹与路面共同影响轮胎特性。没有通用于所有路况的单一花纹效果。",
+    "source": "https://www.nhtsa.gov/vehicle-safety/tires",
+    "source_label": "NHTSA：轮胎与安全基础",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 20,
+    "key": "物理_1/020",
+    "title": "为什么车轮装上了滚珠轴承，就变得轻便了？",
+    "child": "看清轴承的内圈、外圈和中间的滚珠：力量沿着接触处传递，主要相对运动由滑动变为滚动。不是把大件变轻，更不是得到一台永远不停的机器。",
+    "guide": "真实完整滚珠轴承的外观，及独立匿名载体滑动与滚动接触对比。不画轴承内部装配过程、机械构造参数。",
+    "modern": "滚珠轴承使用滚动接触来减少部分滑动损耗；滚动仍有摩擦和能量损失，不能使物体失去重量，也不是永动机。",
+    "source": "https://ntnamericas.com/wp-content/uploads/2020/04/9012E.pdf#page=55",
+    "source_label": "NTN：滚动与滑动摩擦普通事实",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 21,
+    "key": "物理_1/021",
+    "title": "为什么火车要在钢轨上行驶？",
+    "child": "钢轮在坚硬轨面上滚动时形变较小，滚动阻力小只是钢轨的一项好处。左右钢轨还给轮组导向，并通过轨枕和基础把重量分散开。",
+    "guide": "复用1593已验静态铁路博物馆轮对原母，不代表实际负载。硬轮轨接触变形通常较小，滚动阻力通常较低，并承担导向传力。",
+    "modern": "钢轨支承并引导轮对；坚硬接触的变形通常较小，可以减少滚动中的一部分能量损耗。还需要轨枕、地基等完整支承系统。",
+    "source": "https://www.networkrail.co.uk/our-work/looking-after-the-railway/track/",
+    "source_label": "Network Rail：铁路轨道的作用",
+    "sources_additional": [
+      {
+        "url": "https://astro.pas.rochester.edu/~aquillen/phy141/labs/roll_friction_lab.pdf#page=2",
+        "label": "罗切斯特大学：滚动阻力普通物理"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 22,
+    "key": "物理_1/022",
+    "title": "为什么钢轨和枕木不直接铺设在地面上？",
+    "child": "铁轨下的石头可不是随便撒的。它们托住一根根枕木，也给雨水留出往下流的空隙。",
+    "guide": "真实钢轨、枕木和碎石道床，右独立概念示意碎石颗粒接触传力及其间隙排水。为清晰而夸大空隙，非真实石粒排列或力链测量；无工程规格、结构尺寸或方案。",
+    "modern": "碎石层利用颗粒互相接触传递并分配荷载，也保有空隙，使水可以流动。实际铁路工程不是把石子随意堆放，也不能从普通示意图反推工程参数。",
+    "source": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/18060/Discrete%20Element%20Modeling%20of%20Railroad%20Ballast%20Behavior_v4_2-b.pdf#page=13",
+    "source_label": "FRA：碎石道床力学",
+    "sources_additional": [
+      {
+        "url": "https://www.networkrail.co.uk/our-work/looking-after-the-railway/track/",
+        "label": "Network Rail：轨道支承系统"
+      }
+    ]
+  }
+]

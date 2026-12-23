@@ -1,0 +1,96 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 20,
+    "printedPage": 37,
+    "pdfLeaf1": 51,
+    "path": "physics1-020-paper-p037-wheel-bearing-historical.png",
+    "box": [
+      0.145,
+      0.66,
+      0.37,
+      0.885
+    ],
+    "pixelWidth": 479,
+    "pixelHeight": 691,
+    "sha256": "7865992dcba1d63c20bd88b87659083f71264d43bc37bc710928a205c66d874f",
+    "caption": "原书车轮轴承静态放大示意，非装配指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p037_1.jpg"
+    ],
+    "oldCurrentId": 20,
+    "countModern": false,
+    "old_sha256": "524b123ced865df568ec6222799c04e32c9a66be469523d6626ae1eab9d16998"
+  },
+  {
+    "volume": "物理_1",
+    "id": 21,
+    "printedPage": 39,
+    "pdfLeaf1": 53,
+    "path": "physics1-021-paper-p039-wheel-rail-historical.png",
+    "box": [
+      0.618,
+      0.307,
+      0.872,
+      0.501
+    ],
+    "pixelWidth": 540,
+    "pixelHeight": 596,
+    "sha256": "74237adb6d9a11b43a69a3e12130f8dbfdef881c34b400412d9d01bcdbbe86e9",
+    "caption": "原书轮轨外形历史示意，非铁路操作指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p039_0.jpg"
+    ],
+    "oldCurrentId": 21,
+    "countModern": false,
+    "old_sha256": "a47b6c64c9dd18aa7e6838724dbe171cf5f660e98ede24e834b944ba922d2401"
+  },
+  {
+    "volume": "物理_1",
+    "id": 22,
+    "printedPage": 40,
+    "pdfLeaf1": 54,
+    "path": "physics1-022-paper-p040-ballast-section-historical.png",
+    "box": [
+      0.105,
+      0.383,
+      0.421,
+      0.474
+    ],
+    "pixelWidth": 672,
+    "pixelHeight": 280,
+    "sha256": "9541c75dbfd2534d88a55a558c21c1c13a41a7bd30f3211b1bbab1ada8555ba7",
+    "caption": "原书道床承力示意，非建设尺寸或施工指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 22,
+    "printedPage": 41,
+    "pdfLeaf1": 55,
+    "path": "physics1-022-paper-p041-train-ballast-historical.png",
+    "box": [
+      0.18,
+      0.15,
+      0.86,
+      0.41
+    ],
+    "pixelWidth": 1445,
+    "pixelHeight": 799,
+    "sha256": "faae079a38d342de39794cc9f68a5f89277979afc7b97d1ead5343724be9d49d",
+    "caption": "原书火车轨道静景，非进入线路建议。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  }
+]

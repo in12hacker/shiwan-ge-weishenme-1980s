@@ -1,0 +1,60 @@
+[
+  {
+    "key": "物理_1/014",
+    "volume": "物理_1",
+    "id": 14,
+    "index": 1595,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "铁路通过桥梁时，为什么在钢轨内侧要多铺两条钢轨？",
+    "author": "吴惟龙",
+    "page": 26,
+    "end": 27,
+    "pdf_page": 40,
+    "pdf_end": 41,
+    "path": "physics1-014.png",
+    "sha256": "15440af748e488f6f30c4979d1e4ff5b3bdc2f233f9e580226ef33ada3b0026f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=pdf&FileName=Tempe+Arizona+Bridge+Group+Chairman%27s+Factual+Report+post-review+with+Parties+%28007%29-Rel.pdf&ID=12541050#page=23",
+    "source_label": "NTSB公开报告：铁路防护构件",
+    "caption": "真实既存防护轨静态照片；独立抽象双类轨道只表示承载、导向及防护职责，不画尺寸参数或脱轨过程。",
+    "alt": "桥梁铁路为什么另有护轮轨？；真实既存防护轨静态照片；独立抽象双类轨道只表示承载、导向及防护职责，不画尺寸参数或脱轨过程。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-014-guardrails.jpg",
+        "filename": "asset-014-guardrails.jpg",
+        "creator": "LosHawlos",
+        "author": "LosHawlos",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:F%C3%BChrungsschienen_100_0880.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%BChrungsschienen_100_0880.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/F%C3%BChrungsschienen_100_0880.JPG",
+        "transformations": "保持比例缩小，保留完整原照片，无人工上采样或重绘。",
+        "width": 2400,
+        "height": 1750,
+        "sha256": "0088ea7822ab7e420f2a0887154e35e7c1752a7e465eceecbbcb79155b15bcba"
+      }
+    ],
+    "mobile_path": "physics1-014-390.png",
+    "mobile_sha256": "194bcb4b8f2af44666098f8a0783b386a9f75831c73903a64443d2ab0c01e565",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "15440af748e488f6f30c4979d1e4ff5b3bdc2f233f9e580226ef33ada3b0026f",
+      "mobile_sha256": "194bcb4b8f2af44666098f8a0783b386a9f75831c73903a64443d2ab0c01e565",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

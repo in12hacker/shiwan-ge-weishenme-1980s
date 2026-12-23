@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/021",
+    "volume": "物理_1",
+    "id": 21,
+    "index": 1602,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么火车要在钢轨上行驶？",
+    "author": "茅以升",
+    "page": 38,
+    "end": 40,
+    "pdf_page": 52,
+    "pdf_end": 54,
+    "path": "physics1-021.png",
+    "sha256": "70f90d9cb053665b02c36d439de66f7aa8c7a75ba1f1e1d9914f556b5d96d18c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.networkrail.co.uk/our-work/looking-after-the-railway/track/",
+    "source_label": "Network Rail：铁路轨道的作用",
+    "caption": "复用1593已验静态铁路博物馆轮对原母，不代表实际负载。硬轮轨接触变形通常较小，滚动阻力通常较低，并承担导向传力。",
+    "alt": "为什么火车在钢轨上行驶？；复用1593已验静态铁路博物馆轮对原母，不代表实际负载。硬轮轨接触变形通常较小，滚动阻力通常较低，并承担导向传力。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://astro.pas.rochester.edu/~aquillen/phy141/labs/roll_friction_lab.pdf#page=2",
+        "label": "罗切斯特大学：滚动阻力普通物理"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-006-wheelsets.jpg",
+        "filename": "asset-006-wheelsets.jpg",
+        "creator": "Ranjithsiji",
+        "author": "Ranjithsiji",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mysore_Rail_Museum_Train_Wheels.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mysore_Rail_Museum_Train_Wheels.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mysore_Rail_Museum_Train_Wheels.JPG",
+        "transformations": "保持比例缩小，保留完整原照片，无人工上采样或重绘。复用1593已审母件，不重复下载。",
+        "width": 2592,
+        "height": 1944,
+        "sha256": "87b9ae38051279a367c51a3050df15db62efd321c71c28361d02f89f171bbb1c"
+      }
+    ],
+    "mobile_path": "physics1-021-390.png",
+    "mobile_sha256": "673f346033cc023fa6fca1d9007b2b33955bce3f914f997ff8ee838cddb25409",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "70f90d9cb053665b02c36d439de66f7aa8c7a75ba1f1e1d9914f556b5d96d18c",
+      "mobile_sha256": "673f346033cc023fa6fca1d9007b2b33955bce3f914f997ff8ee838cddb25409",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

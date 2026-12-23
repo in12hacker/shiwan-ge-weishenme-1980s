@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/022",
+    "volume": "物理_1",
+    "id": 22,
+    "index": 1603,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么钢轨和枕木不直接铺设在地面上？",
+    "author": "杨谋",
+    "page": 40,
+    "end": 41,
+    "pdf_page": 54,
+    "pdf_end": 55,
+    "path": "physics1-022.png",
+    "sha256": "2f5fbe476c0edb2c994feeb2ff2a08e1407d76e1bc6d61732f8907aedcac86ba",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/18060/Discrete%20Element%20Modeling%20of%20Railroad%20Ballast%20Behavior_v4_2-b.pdf#page=13",
+    "source_label": "FRA：碎石道床力学",
+    "caption": "真实钢轨、枕木和碎石道床，右独立概念示意碎石颗粒接触传力及其间隙排水。为清晰而夸大空隙，非真实石粒排列或力链测量；无工程规格、结构尺寸或方案。",
+    "alt": "枕木下的碎石为什么重要？；真实钢轨、枕木和碎石道床，右独立概念示意碎石颗粒接触传力及其间隙排水。为清晰而夸大空隙，非真实石粒排列或力链测量；无工程规格、结构尺寸或方案。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.networkrail.co.uk/our-work/looking-after-the-railway/track/",
+        "label": "Network Rail：轨道支承系统"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-022-ballast.jpg",
+        "filename": "asset-022-ballast.jpg",
+        "creator": "Bidgee",
+        "author": "Bidgee",
+        "license": "CC BY-SA 2.5 Australia",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/au/",
+        "source": "https://commons.wikimedia.org/wiki/File:Concrete_sleepers_on_the_Main_Southern_railway_line.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Concrete_sleepers_on_the_Main_Southern_railway_line.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Concrete_sleepers_on_the_Main_Southern_railway_line.jpg",
+        "transformations": "保持比例缩小，保留完整原照片，无人工上采样或重绘。",
+        "width": 2000,
+        "height": 1298,
+        "sha256": "212568f0a3762f0a5c5245157295eb64eaf426282723c8b8f09640c0b1465310"
+      }
+    ],
+    "mobile_path": "physics1-022-390.png",
+    "mobile_sha256": "4c53b529f406128470fb8f706cbe850db6b44ffaaccd6c2c5ecd081c2d5dcf28",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 2.5 Australia ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2f5fbe476c0edb2c994feeb2ff2a08e1407d76e1bc6d61732f8907aedcac86ba",
+      "mobile_sha256": "4c53b529f406128470fb8f706cbe850db6b44ffaaccd6c2c5ecd081c2d5dcf28",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

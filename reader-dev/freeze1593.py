@@ -24,6 +24,9 @@ r=json.loads((stage/'science-review.json').read_text());r=r['images'] if isinsta
 assert len(m)==len(r)==10 and all(x['role']=='science-main' for x in m)
 d.update(apply_reviewed_batch.apply(repo,m,r,stage,base=base))
 d.update(apply_paper_batch.apply(repo,stage/'paper-figures-1593-recovery-receipt.json',base=base))
+import runpy
+body=runpy.run_path(str(here/'boundaries/overlay1593-paper-body.py'))
+d.update(body['update'](base));assert not body['update'](base)
 out.mkdir(exist_ok=True);records=[]
 for p,b in d.items():
  old=read(p);assert old!=b,p

@@ -1,0 +1,59 @@
+[
+  {
+    "key": "物理_1/019",
+    "volume": "物理_1",
+    "id": 19,
+    "index": 1600,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "橡胶轮胎上，为什么要有凹凸不平的花纹？",
+    "author": "山边石",
+    "page": 35,
+    "end": 37,
+    "pdf_page": 49,
+    "pdf_end": 51,
+    "path": "physics1-019.png",
+    "sha256": "8877a83312c47db274dd3327f2766f0a5d00a516e23954c9873d85a932189c8d",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nhtsa.gov/vehicle-safety/tires",
+    "source_label": "NHTSA：轮胎与安全基础",
+    "caption": "真实轮胎胎面纹理与独立抽象沟槽留出水空间的概念。没有真实排水测量，不提供驾驶或选型。",
+    "alt": "轮胎花纹为什么有沟槽？；真实轮胎胎面纹理与独立抽象沟槽留出水空间的概念。没有真实排水测量，不提供驾驶或选型。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-019-tire.jpg",
+        "filename": "asset-019-tire.jpg",
+        "creator": "Clearly Ambiguous",
+        "author": "Clearly Ambiguous",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Tire_tread.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tire_tread.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Tire_tread.jpg",
+        "transformations": "保持比例缩小，保留完整原照片，无人工上采样或重绘。",
+        "width": 3456,
+        "height": 2304,
+        "sha256": "dac0968638863f164ef390e48e2bceae63979e92a68b221d71e986279c6995bd"
+      }
+    ],
+    "mobile_path": "physics1-019-390.png",
+    "mobile_sha256": "2610a2df2951e32d462fbe13928f6fdc56cb4d8a2311b815aa7f36aac1738839",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "8877a83312c47db274dd3327f2766f0a5d00a516e23954c9873d85a932189c8d",
+      "mobile_sha256": "2610a2df2951e32d462fbe13928f6fdc56cb4d8a2311b815aa7f36aac1738839",
+      "recovery_newly_reviewed": true
+    }
+  }
+]
