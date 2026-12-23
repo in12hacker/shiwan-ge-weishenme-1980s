@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/028",
+    "volume": "物理_1",
+    "id": 28,
+    "index": 1609,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "轮船为什么总是逆水靠岸？",
+    "author": "湜介",
+    "page": 48,
+    "end": 49,
+    "pdf_page": 62,
+    "pdf_end": 63,
+    "path": "physics1-028.png",
+    "sha256": "7cce3b2545a1aeb38e347479398a55034a811ef680cdf8f56093de05dd727de5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+    "source_label": "OpenStax：相对运动",
+    "caption": "匿名矢量概念：物体相对流体的运动与流体相对地面的运动合成。同一示意尺度，不给具体速度、航路、操作。",
+    "alt": "相对运动：同向与反向怎么合成？；匿名矢量概念：物体相对流体的运动与流体相对地面的运动合成。同一示意尺度，不给具体速度、航路、操作。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-028-390.png",
+    "mobile_sha256": "ce170799e904a9a9f9ee95ffcc2f6a06004f14fadb6f3f1eec38467e1c1942a7",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "7cce3b2545a1aeb38e347479398a55034a811ef680cdf8f56093de05dd727de5",
+      "mobile_sha256": "ce170799e904a9a9f9ee95ffcc2f6a06004f14fadb6f3f1eec38467e1c1942a7",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

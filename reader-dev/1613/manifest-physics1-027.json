@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/027",
+    "volume": "物理_1",
+    "id": 27,
+    "index": 1608,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "河流中为什么有的地方会出现旋涡？",
+    "author": "王燮山",
+    "page": 46,
+    "end": 48,
+    "pdf_page": 60,
+    "pdf_end": 62,
+    "path": "physics1-027.png",
+    "sha256": "aa09d935deca594860a7c04fd0a6c0d24ae68416e68d1a0abddf67f200672a75",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.usgs.gov/publications/flow-structures-and-sandbar-dynamics-a-canyon-river-during-a-controlled-flood-colorado",
+    "source_label": "USGS 2011：河流回旋与主流自然结构",
+    "caption": "真实Niagara河旋纹与独立普通岩后涡旋概念，不同尺度和地点；右细纹仅水面纹理、非实测流线，不是从真照片确定同一成因或真实速度。",
+    "alt": "自然河流中为什么会出现旋涡？；真实Niagara河旋纹与独立普通岩后涡旋概念，不同尺度和地点；右细纹仅水面纹理、非实测流线，不是从真照片确定同一成因或真实速度。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://sos.noaa.gov/catalog/datasets/sea-surface-currents/",
+        "label": "NOAA：自然流动"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-027-river.jpg",
+        "filename": "asset-027-river.jpg",
+        "creator": "Gogerr",
+        "author": "Gogerr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Niagara_River_Whirlpool.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Niagara_River_Whirlpool.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Niagara_River_Whirlpool.jpg",
+        "transformations": "保持比例缩小，完整原照片，未修改原科学影像。",
+        "width": 4032,
+        "height": 3024,
+        "sha256": "f8af038b7c044adbf722054ab9d627b3b3725e8a2198f75d0d1d89c7d56a4eaa"
+      }
+    ],
+    "mobile_path": "physics1-027-390.png",
+    "mobile_sha256": "3ec7e1e8041cd03e4a9df1551ac4a1619f93e439a7c789324a5e08856f8ada20",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "aa09d935deca594860a7c04fd0a6c0d24ae68416e68d1a0abddf67f200672a75",
+      "mobile_sha256": "3ec7e1e8041cd03e4a9df1551ac4a1619f93e439a7c789324a5e08856f8ada20",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

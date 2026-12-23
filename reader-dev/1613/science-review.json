@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "key": "物理_1/023",
+      "sha256": "2e27a93017734ebe0605fa93e6765853853b241e43756fdba5e81c80199f75ed",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真钢轨馆藏完整且工字截面普通弯曲上下相反，明确示意非尺寸"
+    },
+    {
+      "key": "物理_1/024",
+      "sha256": "b27789cb4502b5152dd8f06e89d6f32377b9e12604840669aca6c0cf62443a08",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真列车远景与一般物体周围尾流；不提供任何铁路操作或距离"
+    },
+    {
+      "key": "物理_1/025",
+      "sha256": "3e628d39625efc02d0645ea3d2fd127fcd613edf5cec7d7a693069c88f0381cc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真东帝汶公车可见扬尘，普通轮胎颗粒扰动和空气作用"
+    },
+    {
+      "key": "物理_1/026",
+      "sha256": "544a69a0326091a5b60fc5f8d93e9918eec3a1fd536b4693e3e4580ef4674822",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名岩石流动与压力水平分量；不涉及船舶航线和事故处置"
+    },
+    {
+      "key": "物理_1/027",
+      "sha256": "aa09d935deca594860a7c04fd0a6c0d24ae68416e68d1a0abddf67f200672a75",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真Niagara河旋涡和独立一般回流，非同场因果或观测方法"
+    },
+    {
+      "key": "物理_1/028",
+      "sha256": "7cce3b2545a1aeb38e347479398a55034a811ef680cdf8f56093de05dd727de5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "不同参考对象的两段相对速度方向及共同尺度正确合成，无航行指导"
+    },
+    {
+      "key": "物理_1/029",
+      "sha256": "2bf23abb95851018e501017e28d6de5df33be2f0591d03c90a642c8ba8631dfd",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真货轮与匿名空隙体同线等长浮力重力，静态平衡"
+    },
+    {
+      "key": "物理_1/030",
+      "sha256": "23cd63c61ad79fe0646a4efa5d7cb73b72482c4e052cf67cadddf6854bf52e1f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真尾迹与匿名物体相对运动阻力方向对照，非实测速度或工程"
+    },
+    {
+      "key": "物理_1/031",
+      "sha256": "4251d673a105216760630d5fb0f8d8864e6afa9097e8d2955ee25238db45b991",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真民用气垫船外景及普通气体压强差产生合力，无器件设计"
+    },
+    {
+      "key": "物理_1/032",
+      "sha256": "6b360a548baa202944ea5eab01239e4204294b96bcf538341daf4c1d0632b6ed",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同体积匿名球完全浸没，同液体中等浮力不同重力，无潜艇设备或操作"
+    }
+  ]
+}

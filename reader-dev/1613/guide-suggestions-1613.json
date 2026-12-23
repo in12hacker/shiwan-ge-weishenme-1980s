@@ -1,0 +1,142 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 23,
+    "key": "物理_1/023",
+    "title": "铁路上的钢轨为什么要做成工字形？",
+    "child": "常见的平底钢轨有轨头、轨腰和轨底，三部分用途不同。说它像“工”字，是提醒看横截面；钢轨上部和下部的形状并不相同。",
+    "guide": "真实铁路馆藏钢轨截面与独立通用梁受弯应力分布图，上下材料离中性层较远，橙蓝仅表示一种弯曲方向下的示例，不是真实工程钢轨尺寸或设计。",
+    "modern": "同类材料在受弯时，离中性层较远的区域应力较明显。工字形等截面可使更多材料位于较远处；真实钢轨的头腰底各有功能，不能用单一梁模型概括全部设计。",
+    "source": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/96d839b02e4a6c63cf8031800e89cccd_MIT3_11F99_bstress.pdf#page=3",
+    "source_label": "MIT：普通材料受弯应力",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 24,
+    "key": "物理_1/024",
+    "title": "火车快速前进的时候，为什么人不能站在离路轨很近的地方？",
+    "child": "跑得快的火车会带起一股忽强忽弱的风。等车时和大人站在安全线后面看，不要靠近车身或轨道。",
+    "guide": "真实货列景物复用1603已验真母；右图匿名物体在相对运动参考系中的外部空气流动变化、尾区可能产生旋涡，仅一般自然科学。",
+    "modern": "快速物体可显著扰动周围空气，尤其存在压力变化与不均匀尾流。铁路危险不能依照简单吸力、风势或图中距离判断，必须遵从正式铁路安全规定。",
+    "source": "https://railroads.fra.dot.gov/sites/fra.dot.gov/files/2024-05/Arup%20Aero-A%20Revision.pdf#page=53",
+    "source_label": "FRA：列车与空气相互作用",
+    "sources_additional": [
+      {
+        "url": "https://oli.org/about-us/news/operation-lifesaver-inc-reminds-public-make-safe-choices-around-tracks-and-trains",
+        "label": "Operation Lifesaver：铁路公共安全"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 25,
+    "key": "物理_1/025",
+    "title": "为什么公共汽车后面的尘土特别多？",
+    "child": "车尾的灰尘要有两个条件：地面有可扬起的颗粒，经过的轮子和气流又把它们带起来。空气仍在流动，并不意味着每辆车尾后都一定有尘柱。",
+    "guide": "2018年真实东帝汶公车扬尘与普通地表颗粒被车轮扰动、气流再带起的概念，真照不表示颗粒浓度、速度或安全。",
+    "modern": "路面颗粒可以被滚动车轮扰动，并随车辆产生的气流再次进入空气。路面干湿、颗粒来源、天气和车辆运动均影响扬尘，不能说车尾尘土只是尾气。",
+    "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100VW2D.TXT",
+    "source_label": "EPA：道路颗粒再悬浮与车辆气流",
+    "sources_additional": [
+      {
+        "url": "https://www.epa.gov/sites/production/files/2020-10/documents/ap-42_13.2.2_background_report_unpaved_roads.pdf#page=12",
+        "label": "EPA：道路扬尘背景研究"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 26,
+    "key": "物理_1/026",
+    "title": "两艘平行向前疾驶的大轮船，为什么会相撞？",
+    "child": "船的周围有不同压力的区域，两船相近时会有侧向力，也可能产生使船首偏转的转矩。不是所有并行船都会互相吸近，更不能把复杂事故简单归因于一个公式。",
+    "guide": "匿名自然岩石周围流动与不均衡压力示意，右侧仅压力的水平分量；不绘船形布置、相撞过程或操作，不是实际流场计算。",
+    "modern": "流体中的物体彼此靠近时局部流动可能相互影响，压强分布不均可能带来合力。理想流动假设不能直接说明复杂的船舶事故。原书历史事件年份应理解为1911年，不扩展现场或操纵。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+    "source_label": "OpenStax：普通流体能量与压强",
+    "sources_additional": [
+      {
+        "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-1148398",
+        "label": "Royal Museums Greenwich：1911年历史事件馆藏记录"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 27,
+    "key": "物理_1/027",
+    "title": "河流中为什么有的地方会出现旋涡？",
+    "child": "旋涡不一定是向下吸的漏斗。水流遇到障碍、河宽变化或河岸弯曲，可能局部脱离边界，在相邻区域形成回流与旋转。",
+    "guide": "真实Niagara河旋纹与独立普通岩后涡旋概念，不同尺度和地点；右细纹仅水面纹理、非实测流线，不是从真照片确定同一成因或真实速度。",
+    "modern": "河流遇到岸线弯曲、横截面变化或障碍时，局部流动可与主流分离，出现旋转与回流。旋涡不一定是向下吸的漏斗，不据此作涉水判断。",
+    "source": "https://www.usgs.gov/publications/flow-structures-and-sandbar-dynamics-a-canyon-river-during-a-controlled-flood-colorado",
+    "source_label": "USGS 2011：河流回旋与主流自然结构",
+    "sources_additional": [
+      {
+        "url": "https://sos.noaa.gov/catalog/datasets/sea-surface-currents/",
+        "label": "NOAA：自然流动"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 28,
+    "key": "物理_1/028",
+    "title": "轮船为什么总是逆水靠岸？",
+    "child": "分清船相对水的速度、水相对岸的速度、船相对岸的速度。相反方向的两个速度可以部分抵消。这解释了一种常见现象，不是教人操船。",
+    "guide": "匿名矢量概念：物体相对流体的运动与流体相对地面的运动合成。同一示意尺度，不给具体速度、航路、操作。",
+    "modern": "参考系不同，速度的方向和大小需要分别说明。相同方向的速度相加；反向可以部分抵消。原题历史船舶经验不是普遍规则，也不是操船教程。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions",
+    "source_label": "OpenStax：相对运动",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 29,
+    "key": "物理_1/029",
+    "title": "为什么很重的大轮船能浮在水面上？",
+    "child": "船能浮，不是因为钢板自己比水轻，而是空心船体能在进水前排开足够多的水。稳定漂浮时，浮力和船及船上货物的总重量大小相等。",
+    "guide": "真实货轮外景与匿名漂浮空心体概念，等长相反箭表示静态平衡的重力与浮力。内部空隙使整体平均密度较低；非船形结构或货量测量。",
+    "modern": "漂浮物排开水后受到与所排开水重量相等的向上浮力。静态稳定漂浮时，浮力与总重量大小相等。空心物体的整体平均密度可比材料本身小。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德浮力原理",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 30,
+    "key": "物理_1/030",
+    "title": "在现代各种交通工具中，为什么轮船的速度最慢？",
+    "child": "水的密度不能直接换算成船与飞机的阻力之比。看船怎么受阻，要同时看船身与水的摩擦、船形造成的水流变化和船激起的波浪；题目的速度排名也不是普遍定律。",
+    "guide": "2017年真实渡轮尾迹与抽象物体带来水流改变、波浪的概念。朝向箭表示运动方向，不代表载体速度或实际阻力大小。",
+    "modern": "船在水中运动时阻力包括摩擦和水流、波浪等影响，不能直接从空气与水的密度比换算阻力比，也不能据此给所有现代交通工具排列速度。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed",
+    "source_label": "OpenStax：流体阻力一般原理",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 31,
+    "key": "物理_1/031",
+    "title": "气垫船为什么能离开水面行驶？",
+    "child": "围裙不是密封气球。它减少空气流失，让气垫保持高于外界的平均压力；托起船身和推动船往前，是两件事。",
+    "guide": "真实民用气垫渡轮外景，仅说明普通载具存在；右匿名平面在下方气体压力高于上方时受到向上净压力，不展示内部、构造、参数或操纵。",
+    "modern": "空气能够对表面施加压力。较大的向上压力合力可与重量平衡，是普通气垫支承的物理概念；这不意味着完全没有阻力，也不展开任何技术设置。",
+    "source": "https://openstax.org/books/college-physics/pages/11-3-pressure",
+    "source_label": "OpenStax：普通压强和流体作用力",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_1",
+    "id": 32,
+    "key": "物理_1/032",
+    "title": "潜水艇为什么能够沉下去、浮上来？",
+    "child": "物体浸在水里时，水对它向上的合力叫浮力。浮力的大小等于被排开的水的重量；同体积不一定同重量，这正是有的东西浮、有的沉的原因。",
+    "guide": "同一液体静水中，相同体积、完全浸没的匿名物体受到同样大小浮力；重量不同造成不同方向净力（未计水阻）。这是普通力学，不描述潜艇结构、浮沉程序或控制。",
+    "modern": "浸没体积相同且周围液体相同的物体所受浮力相同，但重量可能不同。浮力大于重量时净力向上，反之向下。只讨论自然一般物理，不补充原书设备原理或操作。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德浮力原理",
+    "sources_additional": []
+  }
+]

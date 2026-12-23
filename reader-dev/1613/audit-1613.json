@@ -1,0 +1,92 @@
+{
+  "recovery_stage": "1613",
+  "science_main_original": 10,
+  "science_main_restored": 0,
+  "safety_aux": 0,
+  "unique_true_mothers": 6,
+  "reused_true_mothers": 1,
+  "guide_sha256": "0d49c2148f861474e55b249793f1b6952dd7fab1030a5df7e97e5d7dcd9d7995",
+  "entries": [
+    {
+      "id": 23,
+      "manifest": "manifest-physics1-023.json",
+      "manifest_sha256": "9178d1ccde40673129a2a96e7a54161992f827a03c3d27aec096430442adfb6d",
+      "image_sha256": "2e27a93017734ebe0605fa93e6765853853b241e43756fdba5e81c80199f75ed",
+      "mobile_sha256": "1e69180fd6be4804ddba04f3e02dff0bb45fadb04e3feebf4f5da98f967a8b99",
+      "role": "science-main"
+    },
+    {
+      "id": 24,
+      "manifest": "manifest-physics1-024.json",
+      "manifest_sha256": "985c9b72ad13ca01aab319a8ba9f940d69d07ffd2d121c4cffdb9a261aefe57b",
+      "image_sha256": "b27789cb4502b5152dd8f06e89d6f32377b9e12604840669aca6c0cf62443a08",
+      "mobile_sha256": "84b562f3a03719c156298517fcb8581d2bda710a3ef7ec8eb2cc644c83a4e789",
+      "role": "science-main"
+    },
+    {
+      "id": 25,
+      "manifest": "manifest-physics1-025.json",
+      "manifest_sha256": "c6634ee1eb510968f3a38b68ecf30d76103387176c4e34582b32011be1788163",
+      "image_sha256": "3e628d39625efc02d0645ea3d2fd127fcd613edf5cec7d7a693069c88f0381cc",
+      "mobile_sha256": "b9805fe36defd26bf372e7293802cba5fde4e7600d5d002cc3dec54c5a7bb74e",
+      "role": "science-main"
+    },
+    {
+      "id": 26,
+      "manifest": "manifest-physics1-026.json",
+      "manifest_sha256": "a2c334ae75ae737ed865e48711271ad3654f6556bdb190ebab0bcd1243a433ad",
+      "image_sha256": "544a69a0326091a5b60fc5f8d93e9918eec3a1fd536b4693e3e4580ef4674822",
+      "mobile_sha256": "45aab6b576e589e43c2e8544664d0b90b8d6dde1c4b827a8626424bd9cb4ccbb",
+      "role": "science-main"
+    },
+    {
+      "id": 27,
+      "manifest": "manifest-physics1-027.json",
+      "manifest_sha256": "25dd5a3abd2246691590da269e69e388897c564aeffacce16e6ac70c8f3f6b4a",
+      "image_sha256": "aa09d935deca594860a7c04fd0a6c0d24ae68416e68d1a0abddf67f200672a75",
+      "mobile_sha256": "3ec7e1e8041cd03e4a9df1551ac4a1619f93e439a7c789324a5e08856f8ada20",
+      "role": "science-main"
+    },
+    {
+      "id": 28,
+      "manifest": "manifest-physics1-028.json",
+      "manifest_sha256": "0eb3c69961a934783ddebce81e37ceabb86859416d1851554bceea3f21091174",
+      "image_sha256": "7cce3b2545a1aeb38e347479398a55034a811ef680cdf8f56093de05dd727de5",
+      "mobile_sha256": "ce170799e904a9a9f9ee95ffcc2f6a06004f14fadb6f3f1eec38467e1c1942a7",
+      "role": "science-main"
+    },
+    {
+      "id": 29,
+      "manifest": "manifest-physics1-029.json",
+      "manifest_sha256": "d8ef5bb57205c02d7246ecdd2f5dbe712f565abd8b65cb699e8248958cde91c9",
+      "image_sha256": "2bf23abb95851018e501017e28d6de5df33be2f0591d03c90a642c8ba8631dfd",
+      "mobile_sha256": "2b088dc60d5e97bbb74a09691bd37576c112b3547d269c312585c42583c59a1b",
+      "role": "science-main"
+    },
+    {
+      "id": 30,
+      "manifest": "manifest-physics1-030.json",
+      "manifest_sha256": "c18bf21cdf1ab2302e63fc5acf211db0d8e54bce9c1cc1598236c71fad33e1c3",
+      "image_sha256": "23cd63c61ad79fe0646a4efa5d7cb73b72482c4e052cf67cadddf6854bf52e1f",
+      "mobile_sha256": "1e47d535607c3e2aac3ea7c376abc89b40b9960a49de876449207855c55da24a",
+      "role": "science-main"
+    },
+    {
+      "id": 31,
+      "manifest": "manifest-physics1-031.json",
+      "manifest_sha256": "14e26b19630d343e385552a6eced43b17a5d60f615903a096d0aeb228a59a6a6",
+      "image_sha256": "4251d673a105216760630d5fb0f8d8864e6afa9097e8d2955ee25238db45b991",
+      "mobile_sha256": "c338e2423555b7ea1d832c3432be3656be70d67a9fbf9ff02aae5b7c914377d3",
+      "role": "science-main"
+    },
+    {
+      "id": 32,
+      "manifest": "manifest-physics1-032.json",
+      "manifest_sha256": "a94cb101ef9cf6c06a00ff018a0c8b15e5e88f4880aec8c5a02f397454e54cd8",
+      "image_sha256": "6b360a548baa202944ea5eab01239e4204294b96bcf538341daf4c1d0632b6ed",
+      "mobile_sha256": "3a15791cdf75dcb644a6512a0fc02a627c9813bea958ac860004cb85c91bea8c",
+      "role": "science-main"
+    }
+  ],
+  "result": "independent reviewed newly produced recovery batch; no earlier lost stage hashes claimed"
+}

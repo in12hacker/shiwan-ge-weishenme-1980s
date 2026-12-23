@@ -1,0 +1,237 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 23,
+    "printedPage": 42,
+    "pdfLeaf1": 56,
+    "path": "physics1-023-paper-p042-rail-profile-historical.png",
+    "box": [
+      0.11,
+      0.152,
+      0.295,
+      0.284
+    ],
+    "pixelWidth": 394,
+    "pixelHeight": 406,
+    "sha256": "504da7d02231a01b7a990f4ee037914ad2c919938d2575ccc9580d52e9571d0e",
+    "caption": "原书历史钢轨静态截面，非工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 23,
+    "printedPage": 42,
+    "pdfLeaf1": 56,
+    "path": "physics1-023-paper-p042-bending-and-sections-historical.png",
+    "box": [
+      0.64,
+      0.436,
+      0.837,
+      0.678
+    ],
+    "pixelWidth": 420,
+    "pixelHeight": 744,
+    "sha256": "c29d82bc4c47b12a1aae65d0a6f356d4feb32390c7c0202cd302621d5cb160c7",
+    "caption": "原书历史弯曲与截面对照，非工程设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 25,
+    "printedPage": 45,
+    "pdfLeaf1": 59,
+    "path": "physics1-025-paper-p045-bus-dust-historical.png",
+    "box": [
+      0.257,
+      0.345,
+      0.797,
+      0.451
+    ],
+    "pixelWidth": 1148,
+    "pixelHeight": 326,
+    "sha256": "056fa88be6ade283ab875ffe560bedba45271f4b30e2336411e51e4c90a4c631",
+    "caption": "原书公交车后尘的旧画，非行车指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p045_0.jpg"
+    ],
+    "oldCurrentId": 26,
+    "countModern": false,
+    "old_sha256": "bcc85536fc23e85af991fc1e7c1f3fc339aae9232b4a5f1a4d16acd09037068f"
+  },
+  {
+    "volume": "物理_1",
+    "id": 27,
+    "printedPage": 47,
+    "pdfLeaf1": 61,
+    "path": "physics1-027-paper-p047-flow-inset-historical.png",
+    "box": [
+      0.65,
+      0.552,
+      0.87,
+      0.636
+    ],
+    "pixelWidth": 468,
+    "pixelHeight": 259,
+    "sha256": "1648a2f13e4fd5eede9dba908cef06513f9daf15d81968e0d5d2879934fde041",
+    "caption": "原书旧水流拐弯概念，非涉水操作。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 27,
+    "printedPage": 47,
+    "pdfLeaf1": 61,
+    "path": "physics1-027-paper-p047-river-eddy-historical.png",
+    "box": [
+      0.45,
+      0.69,
+      0.886,
+      0.903
+    ],
+    "pixelWidth": 927,
+    "pixelHeight": 654,
+    "sha256": "f1df2ce19457e6360932df5f6ae1fc43fe1897e168572362b29eab89ae6fbb51",
+    "caption": "原书自然河旋涡示意，非涉水观察或安全依据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p047_1.jpg"
+    ],
+    "oldCurrentId": 27,
+    "countModern": false,
+    "old_sha256": "7425ab63afbd238e6fb0aff7f78534461aee43fd31d9091a0769af1d4cd6ac39"
+  },
+  {
+    "volume": "物理_1",
+    "id": 29,
+    "printedPage": 50,
+    "pdfLeaf1": 64,
+    "path": "physics1-029-paper-p050-floating-ship-historical.png",
+    "box": [
+      0.18,
+      0.687,
+      0.69,
+      0.88
+    ],
+    "pixelWidth": 1084,
+    "pixelHeight": 593,
+    "sha256": "0d06e4c2e686f4671da42a61d27f0494ceb8e9ef8bd1d7db5eddd19502912d0c",
+    "caption": "原书旧船浮水示意，非船舶设计。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p050_0.jpg"
+    ],
+    "oldCurrentId": 29,
+    "countModern": false,
+    "old_sha256": "e881cc7ca577a2c44c39388ed5a89865b68218c80f291739c665fbe93300c2b3"
+  },
+  {
+    "volume": "物理_1",
+    "id": 29,
+    "printedPage": 51,
+    "pdfLeaf1": 65,
+    "path": "physics1-029-paper-p051-buoyancy-balance-historical.png",
+    "box": [
+      0.58,
+      0.353,
+      0.9,
+      0.509
+    ],
+    "pixelWidth": 680,
+    "pixelHeight": 479,
+    "sha256": "4810229ba4e537e93195a579a14d16a7f0af986c1e038498b400489d21588bef",
+    "caption": "原书旧浮力天平静态概念，非操作指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p051_0.jpg"
+    ],
+    "oldCurrentId": 30,
+    "countModern": false,
+    "old_sha256": "e2858164d170e54c6e00973866197e75572c2f12f7642268aa54c476e0ac5d04"
+  },
+  {
+    "volume": "物理_1",
+    "id": 30,
+    "printedPage": 52,
+    "pdfLeaf1": 66,
+    "path": "physics1-030-paper-p052-aircraft-car-drag-historical.png",
+    "box": [
+      0.17,
+      0.248,
+      0.523,
+      0.397
+    ],
+    "pixelWidth": 751,
+    "pixelHeight": 459,
+    "sha256": "4b20fb73a7f56bfa25ac600f160b025b34390567358fc258c9d9e6ba2b690de4",
+    "caption": "原书旧飞机与汽车阻力示意，非实测。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 30,
+    "printedPage": 52,
+    "pdfLeaf1": 66,
+    "path": "physics1-030-paper-p052-ship-drag-historical.png",
+    "box": [
+      0.235,
+      0.665,
+      0.69,
+      0.761
+    ],
+    "pixelWidth": 968,
+    "pixelHeight": 296,
+    "sha256": "3f02bf0f24852f3c20aa600b8b75ec4aca65f64f0c70dfcf901601a79019af48",
+    "caption": "原书旧轮船阻力示意，非航行指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false
+  },
+  {
+    "volume": "物理_1",
+    "id": 31,
+    "printedPage": 54,
+    "pdfLeaf1": 68,
+    "path": "physics1-031-paper-p054-hovercraft-historical.png",
+    "box": [
+      0.15,
+      0.44,
+      0.75,
+      0.617
+    ],
+    "pixelWidth": 1275,
+    "pixelHeight": 544,
+    "sha256": "555a433c8ae735acebacda5a0d9dbba82059ec3a376ba3d7373fd3781f267eb4",
+    "caption": "原书静态历史气垫船外形，非结构或操作指南。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_1.pdf",
+    "oldReplace": [
+      "p054_0.jpg"
+    ],
+    "oldCurrentId": 31,
+    "countModern": false,
+    "old_sha256": "c0b408292768295fa11cc8f019653f52c38ffb0b42933892683704a6cb65d44d"
+  }
+]

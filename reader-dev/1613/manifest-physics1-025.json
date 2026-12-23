@@ -1,0 +1,65 @@
+[
+  {
+    "key": "物理_1/025",
+    "volume": "物理_1",
+    "id": 25,
+    "index": 1606,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么公共汽车后面的尘土特别多？",
+    "author": "山边石",
+    "page": 44,
+    "end": 45,
+    "pdf_page": 58,
+    "pdf_end": 59,
+    "path": "physics1-025.png",
+    "sha256": "3e628d39625efc02d0645ea3d2fd127fcd613edf5cec7d7a693069c88f0381cc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100VW2D.TXT",
+    "source_label": "EPA：道路颗粒再悬浮与车辆气流",
+    "caption": "2018年真实东帝汶公车扬尘与普通地表颗粒被车轮扰动、气流再带起的概念，真照不表示颗粒浓度、速度或安全。",
+    "alt": "为什么有的公共汽车后面尘土多？；2018年真实东帝汶公车扬尘与普通地表颗粒被车轮扰动、气流再带起的概念，真照不表示颗粒浓度、速度或安全。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.epa.gov/sites/production/files/2020-10/documents/ap-42_13.2.2_background_report_unpaved_roads.pdf#page=12",
+        "label": "EPA：道路扬尘背景研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-025-bus.jpg",
+        "filename": "asset-025-bus.jpg",
+        "creator": "Bahnfrend",
+        "author": "Bahnfrend",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bus,_National_Highway_1_(East_Timor),_2018_(01).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bus,_National_Highway_1_(East_Timor),_2018_(01).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bus%2C_National_Highway_1_%28East_Timor%29%2C_2018_%2801%29.jpg",
+        "transformations": "保持比例缩小，完整原照片，未修改原科学影像。",
+        "width": 4011,
+        "height": 2254,
+        "sha256": "5d8cc6c8e4d4ce26bbdb45db8e621ec684a78af2e3f86646cdad48b3d01c2877"
+      }
+    ],
+    "mobile_path": "physics1-025-390.png",
+    "mobile_sha256": "b9805fe36defd26bf372e7293802cba5fde4e7600d5d002cc3dec54c5a7bb74e",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "3e628d39625efc02d0645ea3d2fd127fcd613edf5cec7d7a693069c88f0381cc",
+      "mobile_sha256": "b9805fe36defd26bf372e7293802cba5fde4e7600d5d002cc3dec54c5a7bb74e",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

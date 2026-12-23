@@ -1,0 +1,48 @@
+[
+  {
+    "key": "物理_1/026",
+    "volume": "物理_1",
+    "id": 26,
+    "index": 1607,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "两艘平行向前疾驶的大轮船，为什么会相撞？",
+    "author": "山边石",
+    "page": 45,
+    "end": 46,
+    "pdf_page": 59,
+    "pdf_end": 60,
+    "path": "physics1-026.png",
+    "sha256": "544a69a0326091a5b60fc5f8d93e9918eec3a1fd536b4693e3e4580ef4674822",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+    "source_label": "OpenStax：普通流体能量与压强",
+    "caption": "匿名自然岩石周围流动与不均衡压力示意，右侧仅压力的水平分量；不绘船形布置、相撞过程或操作，不是实际流场计算。",
+    "alt": "邻近物体会不会改变周围流动？；匿名自然岩石周围流动与不均衡压力示意，右侧仅压力的水平分量；不绘船形布置、相撞过程或操作，不是实际流场计算。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-1148398",
+        "label": "Royal Museums Greenwich：1911年历史事件馆藏记录"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-026-390.png",
+    "mobile_sha256": "45aab6b576e589e43c2e8544664d0b90b8d6dde1c4b827a8626424bd9cb4ccbb",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "544a69a0326091a5b60fc5f8d93e9918eec3a1fd536b4693e3e4580ef4674822",
+      "mobile_sha256": "45aab6b576e589e43c2e8544664d0b90b8d6dde1c4b827a8626424bd9cb4ccbb",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

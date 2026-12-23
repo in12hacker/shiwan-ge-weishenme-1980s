@@ -1,0 +1,43 @@
+[
+  {
+    "key": "物理_1/032",
+    "volume": "物理_1",
+    "id": 32,
+    "index": 1613,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "潜水艇为什么能够沉下去、浮上来？",
+    "author": "奚根勇",
+    "page": 55,
+    "end": 56,
+    "pdf_page": 69,
+    "pdf_end": 70,
+    "path": "physics1-032.png",
+    "sha256": "6b360a548baa202944ea5eab01239e4204294b96bcf538341daf4c1d0632b6ed",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德浮力原理",
+    "caption": "同一液体静水中，相同体积、完全浸没的匿名物体受到同样大小浮力；重量不同造成不同方向净力（未计水阻）。这是普通力学，不描述潜艇结构、浮沉程序或控制。",
+    "alt": "为什么物体有的会上浮，有的会下沉？；同一液体静水中，相同体积、完全浸没的匿名物体受到同样大小浮力；重量不同造成不同方向净力（未计水阻）。这是普通力学，不描述潜艇结构、浮沉程序或控制。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics1-032-390.png",
+    "mobile_sha256": "3a15791cdf75dcb644a6512a0fc02a627c9813bea958ac860004cb85c91bea8c",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6b360a548baa202944ea5eab01239e4204294b96bcf538341daf4c1d0632b6ed",
+      "mobile_sha256": "3a15791cdf75dcb644a6512a0fc02a627c9813bea958ac860004cb85c91bea8c",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

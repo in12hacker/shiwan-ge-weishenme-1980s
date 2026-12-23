@@ -1,0 +1,59 @@
+[
+  {
+    "key": "物理_1/031",
+    "volume": "物理_1",
+    "id": 31,
+    "index": 1612,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "气垫船为什么能离开水面行驶？",
+    "author": "杨槱",
+    "page": 53,
+    "end": 54,
+    "pdf_page": 67,
+    "pdf_end": 68,
+    "path": "physics1-031.png",
+    "sha256": "4251d673a105216760630d5fb0f8d8864e6afa9097e8d2955ee25238db45b991",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics/pages/11-3-pressure",
+    "source_label": "OpenStax：普通压强和流体作用力",
+    "caption": "真实民用气垫渡轮外景，仅说明普通载具存在；右匿名平面在下方气体压力高于上方时受到向上净压力，不展示内部、构造、参数或操纵。",
+    "alt": "气垫船为何能受到空气支承？；真实民用气垫渡轮外景，仅说明普通载具存在；右匿名平面在下方气体压力高于上方时受到向上净压力，不展示内部、构造、参数或操纵。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-031-hovercraft.jpg",
+        "filename": "asset-031-hovercraft.jpg",
+        "creator": "ITookSomePhotos",
+        "author": "ITookSomePhotos",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hovercraft_crossing_Ryde_sands,_Isle_of_Wight,_England.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hovercraft_crossing_Ryde_sands,_Isle_of_Wight,_England.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Hovercraft_crossing_Ryde_sands%2C_Isle_of_Wight%2C_England.jpg",
+        "transformations": "保持比例缩小，完整原照片，未修改原科学影像。",
+        "width": 3049,
+        "height": 1947,
+        "sha256": "0b4f971c5621cde37cbf3287c5cb86fe4ca99b30fc42a8e3071251db569af34d"
+      }
+    ],
+    "mobile_path": "physics1-031-390.png",
+    "mobile_sha256": "c338e2423555b7ea1d832c3432be3656be70d67a9fbf9ff02aae5b7c914377d3",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4251d673a105216760630d5fb0f8d8864e6afa9097e8d2955ee25238db45b991",
+      "mobile_sha256": "c338e2423555b7ea1d832c3432be3656be70d67a9fbf9ff02aae5b7c914377d3",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

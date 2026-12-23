@@ -1,0 +1,60 @@
+[
+  {
+    "key": "物理_1/030",
+    "volume": "物理_1",
+    "id": 30,
+    "index": 1611,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "在现代各种交通工具中，为什么轮船的速度最慢？",
+    "author": "奚根勇",
+    "page": 51,
+    "end": 53,
+    "pdf_page": 65,
+    "pdf_end": 67,
+    "path": "physics1-030.png",
+    "sha256": "23cd63c61ad79fe0646a4efa5d7cb73b72482c4e052cf67cadddf6854bf52e1f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed",
+    "source_label": "OpenStax：流体阻力一般原理",
+    "caption": "2017年真实渡轮尾迹与抽象物体带来水流改变、波浪的概念。朝向箭表示运动方向，不代表载体速度或实际阻力大小。",
+    "alt": "物体在水中运动会遇到哪些阻力？；2017年真实渡轮尾迹与抽象物体带来水流改变、波浪的概念。朝向箭表示运动方向，不代表载体速度或实际阻力大小。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-030-wake.jpg",
+        "filename": "asset-030-wake.jpg",
+        "creator": "メルビル",
+        "author": "メルビル",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wake_behind_a_ferry.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wake_behind_a_ferry.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wake_behind_a_ferry.jpg",
+        "transformations": "保持比例缩小，完整原照片，未修改原科学影像。",
+        "width": 4032,
+        "height": 3024,
+        "sha256": "75bb2fa79f796cca66a1ef913169ac6d7cf8d3dc76f8629325ad201878c07709"
+      }
+    ],
+    "mobile_path": "physics1-030-390.png",
+    "mobile_sha256": "1e47d535607c3e2aac3ea7c376abc89b40b9960a49de876449207855c55da24a",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "23cd63c61ad79fe0646a4efa5d7cb73b72482c4e052cf67cadddf6854bf52e1f",
+      "mobile_sha256": "1e47d535607c3e2aac3ea7c376abc89b40b9960a49de876449207855c55da24a",
+      "recovery_newly_reviewed": true
+    }
+  }
+]

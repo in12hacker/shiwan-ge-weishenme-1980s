@@ -1,0 +1,60 @@
+[
+  {
+    "key": "物理_1/029",
+    "volume": "物理_1",
+    "id": 29,
+    "index": 1610,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么很重的大轮船能浮在水面上？",
+    "author": "杨槱",
+    "page": 49,
+    "end": 51,
+    "pdf_page": 63,
+    "pdf_end": 65,
+    "path": "physics1-029.png",
+    "sha256": "2bf23abb95851018e501017e28d6de5df33be2f0591d03c90a642c8ba8631dfd",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：阿基米德浮力原理",
+    "caption": "真实货轮外景与匿名漂浮空心体概念，等长相反箭表示静态平衡的重力与浮力。内部空隙使整体平均密度较低；非船形结构或货量测量。",
+    "alt": "很重的物体为什么也能漂浮？；真实货轮外景与匿名漂浮空心体概念，等长相反箭表示静态平衡的重力与浮力。内部空隙使整体平均密度较低；非船形结构或货量测量。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-029-cargo.jpg",
+        "filename": "asset-029-cargo.jpg",
+        "creator": "Wilfredo Rodríguez (Wilfredor)",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Aerial_photograph_of_a_cargo_ship.jpg",
+        "transformations": "保持比例缩小，完整原照片，未修改原科学影像。",
+        "width": 3105,
+        "height": 2163,
+        "sha256": "3e492b3d25bea47ed93f39955403bab57674765b0e034aa783e79737071e1073"
+      }
+    ],
+    "mobile_path": "physics1-029-390.png",
+    "mobile_sha256": "2b088dc60d5e97bbb74a09691bd37576c112b3547d269c312585c42583c59a1b",
+    "review_state": "independent-review-passed",
+    "recovery": "新盘重新制作；不冒称旧失盘像素或SHA",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0 ，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2bf23abb95851018e501017e28d6de5df33be2f0591d03c90a642c8ba8631dfd",
+      "mobile_sha256": "2b088dc60d5e97bbb74a09691bd37576c112b3547d269c312585c42583c59a1b",
+      "recovery_newly_reviewed": true
+    }
+  }
+]
