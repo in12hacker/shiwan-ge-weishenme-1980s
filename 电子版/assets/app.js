@@ -503,6 +503,11 @@
     var d = volCache[state.v], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
     var v = state.v, num = a.n;
+    var archiveAsset1673 = a.publicArchiveOnly && v==='《十万个为什么》物理_1' && {"83":"review-physics1-083-safety-aux-72077effc91b.webp","84":"review-physics1-084-safety-aux-06c18bf59594.webp","86":"review-physics1-086-safety-aux-f4232732a143.webp"}[String(num)];
+    if (archiveAsset1673 && !a.publicSafeView && window.SWHY_KIDS_ANSWER) return window.SWHY_KIDS_ANSWER.load(v,num).then(function(data) {
+      var cur=currentArticle(volCache[state.v]); if (state.v!==v || !cur || cur.n!==num) return;
+      return compose(((data && data.images)||[]).filter(x=>x.safeAux1673===true && new URL(x.src,location.href).pathname.endsWith('/'+archiveAsset1673)));
+    });
     var archive045 = !!a.publicArchiveOnly && v==='《十万个为什么》物理_1' && num===45;
     if (archive045 && !a.publicSafeView && window.SWHY_KIDS_ANSWER) return window.SWHY_KIDS_ANSWER.load(v,num).then(function(data) {
       var cur=currentArticle(volCache[state.v]); if (state.v!==v || !cur || cur.n!==num) return;
