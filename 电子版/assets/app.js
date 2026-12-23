@@ -503,11 +503,13 @@
     var d = volCache[state.v], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
     var v = state.v, num = a.n;
-    if (a.publicSafeView || a.publicArchiveOnly || !window.SWHY_KIDS_ANSWER) return compose([]);
+    var archive132 = !!a.publicArchiveOnly && v==='《十万个为什么》气象_1' && num===132;
+    if (a.publicSafeView || (a.publicArchiveOnly && !archive132) || !window.SWHY_KIDS_ANSWER) return compose([]);
     return window.SWHY_KIDS_ANSWER.load(v,num).then(function (data) {
       var cur = currentArticle(volCache[state.v]);
       if (state.v!==v || !cur || cur.n!==num) return;
-      if (!data) { toast('本篇尚未读入，请稍后再试打印'); return; }
+      if (!data) { if (archive132) return compose([]); toast('本篇尚未读入，请稍后再试打印'); return; }
+      if (archive132) return compose((data.images || []).filter(x=>x.safeAux132===true && new URL(x.src,location.href).pathname.endsWith('/review-weather1-132-safety-aux-f960b2fe61b7.webp')));
       return compose(data.images || [], data);
     });
     function compose(approvedPictures, cards) { /* print-approved-science; print-paragraph-anchored */
