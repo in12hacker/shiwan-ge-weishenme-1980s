@@ -38,6 +38,65 @@ function play(text,opts){
 window.SWHY_LOCAL_TTS={play,stop};
 window.addEventListener('pagehide',stop);
 })();
+
+/* Curated short-answer speech: only actual article answer boxes on existing assessed age pools. */
+(function(){
+'use strict';
+const engine=window.SWHY_LOCAL_TTS, tokens=new WeakMap();
+let eligible=null, speakingRoot=null;
+function bookPath(){
+  try {const p=decodeURI(location.pathname), i=p.lastIndexOf('/电子版/');return i<0?null:{prefix:p.slice(0,i),rest:p.slice(i+5)};}catch(_){return null;}
+}
+function keys(){
+  if(!eligible){const b=bookPath();if(!b)return Promise.resolve(new Set());
+    const u=new URL(b.prefix+'/kids-stage-pool.js',location.origin);
+    if(u.origin!==location.origin)return Promise.resolve(new Set());
+    eligible=fetch(u.href,{credentials:'same-origin'}).then(r=>{if(!r.ok)throw Error('eligibility unavailable');return r.text();})
+      .then(text=>{const m=/^\s*window\.SWHY_READING_STAGES\s*=\s*([\s\S]+?)\s*;?\s*$/.exec(text);if(!m)throw Error('bad pool');
+        const pools=JSON.parse(m[1]),out=new Set();for(const rows of Object.values(pools))for(const row of rows)if(typeof row[1]==='string'&&Number.isInteger(row[2]))out.add(row[1]+':'+row[2]);return out;
+      }).catch(()=>new Set());
+  }return eligible;
+}
+function clear(root){
+  if(!root)return;tokens.delete(root);
+  if(speakingRoot===root)engine.stop();
+  root.querySelector('[data-short-answer-tts]')?.remove();
+}
+function mount(root,volume,n){
+  if(!root||!engine||!Number.isInteger(n)||!volume)return;
+  const token={};tokens.set(root,token);
+  keys().then(set=>{
+    if(tokens.get(root)!==token||!set.has(volume+':'+n)||root.hidden||!root.querySelector('p')?.textContent.trim())return;
+    if(root.querySelector('[data-short-answer-tts]'))return;
+    const control=document.createElement('span'),button=document.createElement('button'),status=document.createElement('span');
+    control.className='swhy-speech';control.setAttribute('data-short-answer-tts','');
+    button.type='button';button.textContent='听短答';status.setAttribute('role','status');status.setAttribute('aria-live','polite');
+    control.append(button,status);root.append(control);
+    function release(message){if(speakingRoot===root)speakingRoot=null;button.textContent='听短答';status.textContent=message||'';}
+    button.addEventListener('click',()=>{
+      if(tokens.get(root)!==token||root.hidden)return;
+      if(speakingRoot===root){engine.stop();return;}
+      const text=root.querySelector('p')?.textContent.trim();if(!text){status.textContent='短答还在加载，请稍后再点。';return;}
+      // Stop previous playback before setting the new local control state.
+      engine.stop();speakingRoot=root;button.textContent='停止短答';
+      engine.play(text,{rate:.85,start(){status.textContent='正在朗读短答';},waiting(){status.textContent='正在查找本机普通话语音…';},
+        cancel(){release('已停止');},end(){release('读完了');},error:release});
+    });
+  });
+}
+function staticMount(){
+  const b=bookPath();if(!b)return;
+  let m=/^export\/([^/]+)\/(\d{3})(?:\.html)?\/?$/.exec(b.rest);
+  if(m&&m[1]!=='books'){document.querySelectorAll('[data-kids-answer]').forEach(root=>mount(root,'《十万个为什么》'+m[1],Number(m[2])));return;}
+  m=/^export\/books\/([^/]+?)(?:\.html)?\/?$/.exec(b.rest);
+  if(m)document.querySelectorAll('section.article[id^="a"] [data-kids-answer]').forEach(root=>{
+    const n=/^a(\d{3})$/.exec(root.closest('section.article').id);if(n)mount(root,'《十万个为什么》'+m[1],Number(n[1]));
+  });
+}
+window.SWHY_SHORT_TTS={mount,clear};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',staticMount,{once:true});else staticMount();
+})();
+
 /* 阅读辅助（ADHD 友好）—— 阅读器与静态书页共用。
    参照 Microsoft Immersive Reader / Chrome 阅读模式 / BeeLine Reader / W3C COGA：
    字体·字号·间距·栏宽可调，行聚焦窗口（固定或跟随光标），语义锚点着色，

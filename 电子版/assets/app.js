@@ -288,7 +288,7 @@
     if (!pyOn) out += rareHtml(a);
     return out;
   }
-  var readKey = '', readText = '';
+  var readKey = '', readText = '', readLabel = '听原文';
   var readBound = false;
   function render() {
     var v = state.v, data = volCache[v];
@@ -297,14 +297,18 @@
     var nextReadKey = a ? v + ':' + a.n : '';
     if (window.SWHY_READ) {
       if (!readBound) {
-        window.SWHY_READ.install($('reader-speech'), function () { return readText; });
+        window.SWHY_READ.install($('reader-speech'), function () { return readText; }, function () { return readLabel; });
         readBound = true;
       }
       if (readKey !== nextReadKey) window.SWHY_READ.stop();
     }
+    var readChanged = readKey !== nextReadKey;
     readKey = nextReadKey;
     var safeNote = a && (a.notes || []).find(function(n){ return n.kind === 'safety' && n.speakOnly; });
     readText = safeNote ? (safeNote.text || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
+    readLabel = safeNote ? '听安全提示' : '听原文';
+    var originalSpeech = $('reader-speech').querySelector('button');
+    if (readChanged || originalSpeech.textContent !== '停止朗读') originalSpeech.textContent = readLabel;
     $('vol-name').textContent = cat.name;
     var sel = $('vol-select');
     if (!sel.options.length) {
@@ -349,6 +353,7 @@
     }
     if (window.SWHY_KIDS_ANSWER) {
       var kidsAnswer = $('reader-kids-answer'), extraNote = $('reader-new-note'), lens = $('reader-deep-question');
+      window.SWHY_SHORT_TTS?.clear(kidsAnswer);
       kidsAnswer.hidden = true;
       extraNote.hidden = true;
       if (lens) lens.hidden = true;
@@ -357,6 +362,7 @@
         if (data.answer) {
           kidsAnswer.querySelector('p').textContent = data.answer;
           kidsAnswer.hidden = false;
+          window.SWHY_SHORT_TTS?.mount(kidsAnswer, v, a.n);
         }
         if (data.images && data.images.length && !content.querySelector('.swhy-added-fig')) {
           var paras = Array.prototype.filter.call(content.children, function (el) { return el.tagName === 'P'; });
