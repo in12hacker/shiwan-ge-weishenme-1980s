@@ -1,0 +1,66 @@
+[
+  {
+    "key": "物理_2/068",
+    "volume": "物理_2",
+    "id": 68,
+    "index": 1769,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "灯为什么会发光？",
+    "author": "李海沧",
+    "page": 106,
+    "end": 107,
+    "pdf_page": 120,
+    "pdf_end": 121,
+    "path": "physics2-068.png",
+    "sha256": "9f8736cf5cd03c70e8924706b214cc3408c066ad61864a7ab639f446474a5f44",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.energy.gov/cmei/ssl/led-basics",
+    "source_label": "DOE：普通发光的能量机制",
+    "caption": "真实日常白炽灯发光外观不作为温度或效率测量；右热辐射与材料能量状态变化发光的普通概念，非实际灯具结构、功率、接线或操作。",
+    "alt": "普通发光与能量转化；真实日常白炽灯发光外观不作为温度或效率测量；右热辐射与材料能量状态变化发光的普通概念，非实际灯具结构、功率、接线或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.energy.gov/quiz-test-your-lighting-iq",
+        "label": "DOE：不同日常灯的发光原理"
+      },
+      {
+        "url": "https://origin.oceanexplorer.noaa.gov/ocean-fact/bioluminescence/",
+        "label": "NOAA：自然生物发光"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-068-lamp.jpg",
+        "filename": "asset-068-lamp.jpg",
+        "creator": "J. M. Pearson",
+        "author": "J. M. Pearson",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Illuminated_Incandescent_Bulb.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Illuminated_Incandescent_Bulb.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Illuminated_Incandescent_Bulb.jpg",
+        "transformations": "原比例缩小，真实日常白炽灯发光静景，不作为电学或热学测量",
+        "width": 3216,
+        "height": 4040,
+        "sha256": "fa40cef2f582dc34fcd45730f1a44c5615fe7743230c827c58378fa26c75145b"
+      }
+    ],
+    "mobile_path": "physics2-068-390.png",
+    "mobile_sha256": "af70c5bafae5c82e166e1625197b0b43e620a535b9917d517f6cfd97d7ac5686",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9f8736cf5cd03c70e8924706b214cc3408c066ad61864a7ab639f446474a5f44",
+      "mobile_sha256": "af70c5bafae5c82e166e1625197b0b43e620a535b9917d517f6cfd97d7ac5686"
+    }
+  }
+]

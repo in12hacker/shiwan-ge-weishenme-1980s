@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/066",
+    "volume": "物理_2",
+    "id": 66,
+    "index": 1767,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么光可以用来控制电路？",
+    "author": "俞乐",
+    "page": 102,
+    "end": 104,
+    "pdf_page": 116,
+    "pdf_end": 118,
+    "path": "physics2-066.png",
+    "sha256": "1fdf1fa3058a411c7efe8c14eeb7efabec7d8bfb9dcb88fdd0b5733942e25e52",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://goldbook.iupac.org/terms/view/P04591/pdf#page=1",
+    "source_label": "IUPAC Gold Book：光电导的普通定义",
+    "caption": "同一种匿名材料受光前后可移动电荷载流子的定性概念，灰点为背景材料，正号为空穴、负号为电子，表示成对光生载流子；符号数非测量，无实际器件、电路、控制、设置或参数。",
+    "alt": "受光可改变某些材料电学性质；同一种匿名材料受光前后可移动电荷载流子的定性概念，灰点为背景材料，正号为空穴、负号为电子，表示成对光生载流子；符号数非测量，无实际器件、电路、控制、设置或参数。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://goldbook.iupac.org/terms/view/P04591",
+        "label": "IUPAC：光电导术语"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-066-390.png",
+    "mobile_sha256": "c63a9b011e693535697887c84fc2d30605662d49957682245643b5c889e4c8fc",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "1fdf1fa3058a411c7efe8c14eeb7efabec7d8bfb9dcb88fdd0b5733942e25e52",
+      "mobile_sha256": "c63a9b011e693535697887c84fc2d30605662d49957682245643b5c889e4c8fc"
+    }
+  }
+]

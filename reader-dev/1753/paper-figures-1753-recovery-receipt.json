@@ -1,0 +1,86 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 45,
+    "printedPage": 67,
+    "pdfLeaf1": 81,
+    "path": "physics2-045-paper-p067-sea-colour-historical.png",
+    "box": [
+      0.235,
+      0.126,
+      0.846,
+      0.331
+    ],
+    "pixelWidth": 1299,
+    "pixelHeight": 642,
+    "sha256": "d4c1a9092d8466ece970a6bed01fe7115769298dcdfb277d2fed76dfa3811100",
+    "caption": "原书海水光传播的历史示意，非实际光谱或水深测量；海蓝现代主要与水对红端选择性吸收有关。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics2-045-paper-p067-sea-colour-historical-390.png",
+    "mobile_sha256": "4bd34fc8c2933dfeb1342cd22caa66c89fe54ad7ab51797173baa03deb896cce",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 193
+  },
+  {
+    "volume": "物理_2",
+    "id": 47,
+    "printedPage": 71,
+    "pdfLeaf1": 85,
+    "path": "physics2-047-paper-p071-illumination-historical.png",
+    "box": [
+      0.185,
+      0.698,
+      0.85,
+      0.89
+    ],
+    "pixelWidth": 1413,
+    "pixelHeight": 602,
+    "sha256": "91718dfdf1af1e76f60eb6d9d308517d1b44885db4c6bb6928bd87042410b3f2",
+    "caption": "原书同一画作在不同照明下的历史示意，光谱视实际光源而异，非实测。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics2-047-paper-p071-illumination-historical-390.png",
+    "mobile_sha256": "7aec3f0c3982464aa4f797a144e052ad41b51ba68c86cc710b3f5150e783b836",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 166
+  },
+  {
+    "volume": "物理_2",
+    "id": 51,
+    "printedPage": 76,
+    "pdfLeaf1": 90,
+    "path": "physics2-051-paper-p076-blackboard-historical.png",
+    "box": [
+      0.105,
+      0.51,
+      0.49,
+      0.688
+    ],
+    "pixelWidth": 819,
+    "pixelHeight": 558,
+    "sha256": "1edb1bde01e22d01b2458c2b8de540cc4dbf3d5750390689caadd4ceaa8cda06",
+    "caption": "原书普通课堂黑板反光历史示意，非实际反射角或反射率测定。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [
+      "p076_0.jpg"
+    ],
+    "oldCurrentId": 51,
+    "countModern": false,
+    "mobile_path": "physics2-051-paper-p076-blackboard-historical-390.png",
+    "mobile_sha256": "1e5664036bab7f4f8f7387b0499b574f69a217e750b209aef82074d3ef089618",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 266,
+    "old_sha256": "d12682463bb87a8514e7083aff60e331910c7f2aa81d95939048c74bfaa343eb"
+  }
+]

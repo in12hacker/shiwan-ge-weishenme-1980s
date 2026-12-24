@@ -1,0 +1,24 @@
+{
+  "filename": "asset-044-snow.jpg",
+  "original_bytes": 11763605,
+  "original_sha256": "aabd8df00b4fd393815b56f87a95056a93116ebb5185b22e7f0a183e80521d8e",
+  "original_git_blob": "5b5b53e6a0d305c4414ecec3f9b97bb7de4dab30",
+  "parts": [
+    {
+      "path": "asset-044-snow.jpg.part01",
+      "length": 4500000,
+      "sha256": "ec69e231e31f8356fb3a148b86fa8e4126319aeb9c8aa400c6c566931b08be12"
+    },
+    {
+      "path": "asset-044-snow.jpg.part02",
+      "length": 4500000,
+      "sha256": "862085162b95813232403c0f0621fd67c4fd26fc771145f15ebfa68b6c53faed"
+    },
+    {
+      "path": "asset-044-snow.jpg.part03",
+      "length": 2763605,
+      "sha256": "f0b73347af4e1a3a64537df7424cee0544eb7fd22bbba5dbba713f6086b9b7d8"
+    }
+  ],
+  "note": "Original licensed photograph preserved byte-for-byte as ordered transport chunks. Concatenate the listed parts and verify original SHA256 to restore. The final science plate is unchanged."
+}

@@ -1,0 +1,86 @@
+{
+  "images": [
+    {
+      "key": "物理_2/053",
+      "sha256": "c7bed6e6eb62bac48acb1f2238785911e003a2f54a615d31e1fa78cf94e9aadc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "上海博物馆真实西汉指定透光镜馆藏及可见展陈圆形图样；匿名微表面反射明暗分布解释非透射、不制法。"
+    },
+    {
+      "key": "物理_2/054",
+      "sha256": "ef053d2bea9c5e8f13aa94383d34bf33175ba0ae81286e8a2569b89188d35a56",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实静置皮鞋高光，匿名粗/平滑表面反射方向对照，不示用品、配方或操作。"
+    },
+    {
+      "key": "物理_2/055",
+      "sha256": "186848961497110cdb10701fa042f4203c813dd20ac162da35ada275df9fc2df",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同入射光，浅/深匿名表面反射吸收定性比较；不作为固定配色或装修指导。"
+    },
+    {
+      "key": "物理_2/056",
+      "sha256": "1e76bf3f430ab32f2ff9caa6c8b740ce7a0d54632b5a0e890861207908a468fb",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实天空景物及北温带一般正午自然直射与天空散射方向差示意，无建筑工程。"
+    },
+    {
+      "key": "物理_2/059",
+      "sha256": "30bd3532a1fad5a553bb0ed9da7f3686b55b2c7aaa854011cb929fdb456e66db",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实M51哈勃可见光处理影像，匿名会聚及两点分辨概念解释天体可见细节，无设备配置。"
+    },
+    {
+      "key": "物理_2/060",
+      "sha256": "9d1754dc9c4083320b0340e5456f56dc956cf3c813eeb907a1b1c79636229c7e",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名会聚薄透镜三光线同一倒立实像点，限适宜较远物距，不示投影器或操作。"
+    },
+    {
+      "key": "物理_2/061",
+      "sha256": "99b393fe51f8386e34ed774c662ad8e0360ff590ece4b7f5e201284421d317ab",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两种大小普通发光区与同遮挡物，清晰本影和半影宽度的定性几何，不涉及照明设计。"
+    },
+    {
+      "key": "物理_2/062",
+      "sha256": "411416bf25bc3dcde8e89772e38d24c943cbc136b7090a4802c3db8a7a78a42e",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自公开真实医学手X片，匿名辐射吸收差说明骨通常较亮，不给诊断、设备、剂量、操作。"
+    }
+  ],
+  "scope": "approved-safe-science-main-only",
+  "full_receipt_sha256": "c5ab661d5e14b9b2875d59eceb26ee2f91ada4027179701a0022e585729a626b"
+}

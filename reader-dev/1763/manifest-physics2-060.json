@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/060",
+    "volume": "物理_2",
+    "id": 60,
+    "index": 1761,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "放映幻灯时，幻灯片为什么一定要倒插？",
+    "author": "吴惟龙",
+    "page": 92,
+    "end": 93,
+    "pdf_page": 106,
+    "pdf_end": 107,
+    "path": "physics2-060.png",
+    "sha256": "9d1754dc9c4083320b0340e5456f56dc956cf3c813eeb907a1b1c79636229c7e",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses",
+    "source_label": "OpenStax：会聚透镜与成像",
+    "caption": "匿名物体、会聚透镜与倒立实像的理想光路概念，不是实际放映设备、尺寸、焦距参数、观日或操作。",
+    "alt": "普通会聚透镜的倒立实像；匿名物体、会聚透镜与倒立实像的理想光路概念，不是实际放映设备、尺寸、焦距参数、观日或操作。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-060-390.png",
+    "mobile_sha256": "d350b5e41edad23da7de1ae56229ef5ed6622c4eebb34f3259a580d874e45fec",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9d1754dc9c4083320b0340e5456f56dc956cf3c813eeb907a1b1c79636229c7e",
+      "mobile_sha256": "d350b5e41edad23da7de1ae56229ef5ed6622c4eebb34f3259a580d874e45fec"
+    }
+  }
+]

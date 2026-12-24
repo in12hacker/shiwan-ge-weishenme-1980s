@@ -1,0 +1,78 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 63,
+    "key": "物理_2/063",
+    "title": "为什么用红光来表示危险的讯号？",
+    "child": "红色是可见光的一种，波长比较长。在公共环境中，人们也常约定用红色表达提醒或危险的意思。",
+    "guide": "真实静态红色警示灯照片仅外观，非交通信号或行为指导。右光谱与概念波形表示红端波长较长、空气分子散射长波通常较弱，不适用于所有天气，非实际波长、传输或能见度测量。",
+    "modern": "红光处于可见光谱较长波长一端。在空气分子散射的情况下，较短波长的光通常散射较强；雾等情况下的散射并不一定遵循相同趋势。公共危险色也是建立在约定和视觉辨识基础上的，不能把红色说成任何背景下都最醒目。",
+    "source": "https://science.nasa.gov/ems/09_visiblelight/",
+    "source_label": "NASA：可见光谱",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/crepuscular-rays-and-light-scattering-150090/",
+        "label": "NASA：空气中的光散射"
+      },
+      {
+        "url": "https://www.iso.org/es/contents/news/2015/11/Ref2022.html",
+        "label": "ISO：公共信号色的约定"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 64,
+    "key": "物理_2/064",
+    "title": "宽银幕电影的银幕为什么是弧形的？",
+    "child": "平直的画面和弧形的画面，在眼睛看来可能有不同的视觉范围。弧面可以改变边缘与中央的相对距离。",
+    "guide": "真实2005年Seattle Cinerama影院照片中可见弯曲幕帘外观，原图800×532只辅窗原比例缩小、没有人为放大；非裸银幕曲率实测。右同一中央参考距离与近似水平宽度的匿名曲面/平面视觉几何，非影院设计、器材、尺寸配置或座位指导。",
+    "modern": "某些历史宽银幕电影院采用弧面的银幕形式。在普通几何示意中，弧面可以改变边缘与中央相对视点的距离及视角，由此影响观众的视觉范围和沉浸感。现代影院银幕形态因条件而异。",
+    "source": "https://blog.scienceandmediamuseum.org.uk/cinerama-in-the-uk-the-history-of-3-strip-cinema-in-pictureville-cinema/",
+    "source_label": "National Science and Media Museum：历史宽银幕影院",
+    "sources_additional": [
+      {
+        "url": "https://cinema.ucla.edu/blog/this-is-cinerama/",
+        "label": "UCLA 电影档案：历史宽银幕体验"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 66,
+    "key": "物理_2/066",
+    "title": "为什么光可以用来控制电路？",
+    "child": "光也有能量。某些物质吸收光后，里面能移动的电荷可能变多，导电性质也可能发生改变。",
+    "guide": "同一种匿名材料受光前后可移动电荷载流子的定性概念，灰点为背景材料，正号为空穴、负号为电子，表示成对光生载流子；符号数非测量，无实际器件、电路、控制、设置或参数。",
+    "modern": "某些物质吸收光能时，可产生额外的电子和空穴等可移动载流子。载流子可以影响物质的电学性质，产生光电导现象。不同材料反应不一样，不涉及实际电路、控制方式或设备。",
+    "source": "https://goldbook.iupac.org/terms/view/P04591/pdf#page=1",
+    "source_label": "IUPAC Gold Book：光电导的普通定义",
+    "sources_additional": [
+      {
+        "url": "https://goldbook.iupac.org/terms/view/P04591",
+        "label": "IUPAC：光电导术语"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 68,
+    "key": "物理_2/068",
+    "title": "灯为什么会发光？",
+    "child": "灯能够把一部分能量转成光。有的物质变得足够热就会发光，还有一些材料的能量状态改变时，也会发光。",
+    "guide": "真实日常白炽灯发光外观不作为温度或效率测量；右热辐射与材料能量状态变化发光的普通概念，非实际灯具结构、功率、接线或操作。",
+    "modern": "足够热的物质可以发出可见光，白炽灯涉及热辐射。某些发光材料的能量状态变化也会发出光；自然生物发光还涉及化学能转化。不同光源的具体机制和能效不同，此处只理解普通能量转化。",
+    "source": "https://www.energy.gov/cmei/ssl/led-basics",
+    "source_label": "DOE：普通发光的能量机制",
+    "sources_additional": [
+      {
+        "url": "https://www.energy.gov/quiz-test-your-lighting-iq",
+        "label": "DOE：不同日常灯的发光原理"
+      },
+      {
+        "url": "https://origin.oceanexplorer.noaa.gov/ocean-fact/bioluminescence/",
+        "label": "NOAA：自然生物发光"
+      }
+    ]
+  }
+]

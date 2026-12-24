@@ -1,0 +1,18 @@
+{
+  "approved_keys": [
+    "物理_2/053",
+    "物理_2/054",
+    "物理_2/055",
+    "物理_2/056",
+    "物理_2/059",
+    "物理_2/060",
+    "物理_2/061",
+    "物理_2/062"
+  ],
+  "image_count": 8,
+  "historical_count": 5,
+  "release_paths": 28,
+  "classification": "Only independently signed ordinary science figure and approved ordinary historical scope; no pending images, guides or source bodies.",
+  "unique_mother_count": 5,
+  "source_audit_sha256": "5136d305fe5bec5b3e6edb8586bef36d0cce74a961e881eb9c326d352477b5c3"
+}

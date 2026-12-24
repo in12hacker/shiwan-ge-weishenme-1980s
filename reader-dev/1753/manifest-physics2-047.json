@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/047",
+    "volume": "物理_2",
+    "id": 47,
+    "index": 1748,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "同样一幅画，为什么白天和晚上看起来颜色却不同？",
+    "author": "路明",
+    "page": 70,
+    "end": 72,
+    "pdf_page": 84,
+    "pdf_end": 86,
+    "path": "physics2-047.png",
+    "sha256": "ba4ec4100d0d8eea35a0028a400bb8646f2f92290653da503ba9a93906579756",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.cns.nyu.edu/~david/courses/perception/lecturenotes/color/color.html",
+    "source_label": "NYU：色觉、反射光谱和颜色恒常性",
+    "caption": "相同四块抽象反射色块在两种一般照明条件下的定性视觉差异，非实际画作、色度测量或照明操作。",
+    "alt": "照明光谱与物体反射；相同四块抽象反射色块在两种一般照明条件下的定性视觉差异，非实际画作、色度测量或照明操作。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-047-390.png",
+    "mobile_sha256": "6c8b29f8b169318cbdfe4634ca38697fe4c6df75bc6661ac3183563637833925",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ba4ec4100d0d8eea35a0028a400bb8646f2f92290653da503ba9a93906579756",
+      "mobile_sha256": "6c8b29f8b169318cbdfe4634ca38697fe4c6df75bc6661ac3183563637833925"
+    }
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 53,
+    "key": "物理_2/053",
+    "title": "为什么西汉“透光镜”会产生奇异的透光现象？",
+    "child": "这面古镜并不是真的透明。镜面有些很细微的变化，反射光的方向与亮暗不同，于是可以出现图案。",
+    "guide": "上海博物馆西汉见日之光铜镜真实馆藏展陈，上方可见展陈圆形图样，照片仅记录展陈状况，不是反射光精确测量；右匿名表面细微起伏的夸张反射概念，非制作、实验照明设置或复原。",
+    "modern": "古代所谓透光镜并不是光真正穿过铜镜。镜面上肉眼不易分辨的极细微形态变化可以改变反射光分布，使亮暗不同并显现图案。此处只解释普通反射光学，不涉及镜的制造。",
+    "source": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000342",
+    "source_label": "上海博物馆：西汉见日之光镜",
+    "sources_additional": [
+      {
+        "url": "https://cincinnatiartmuseum.org/about/blog/a-new-discovery-in-cam-a-magic-mirror/",
+        "label": "Cincinnati Art Museum：魔镜光学现象"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 54,
+    "key": "物理_2/054",
+    "title": "皮鞋涂上油后，为什么越擦越亮？",
+    "child": "表面如果比较平滑，反射光可能更集中。某些方向看起来就特别亮。",
+    "guide": "实际静置普通皮鞋仅显示皮面外观，不是处理前后同物测量；右匿名粗糙与平滑表面反射方向的概念，非用品、配方或涂擦操作。",
+    "modern": "粗糙表面常把入射光反射到多个方向，较平滑的表面可能使反射方向较集中，形成比较明亮的高光。实际光泽还取决于材质与光照。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+    "source_label": "OpenStax：光的反射与漫反射",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 55,
+    "key": "物理_2/055",
+    "title": "为什么室内天花板涂白色，而四壁最好不涂白色？",
+    "child": "浅色表面常反射较多光，深色表面可能吸收更多光。实际明暗还要看光线和材料。",
+    "guide": "同样入射光在两类匿名表面的反射、吸收差异，仅定性箭和亮度概念，非照明测量或住宅装修指导。",
+    "modern": "通常浅色表面会比深色表面反射较多可见光，但材料粗糙度、光谱、周围环境及视知觉都影响真实观感。不能把旧书所述颜色组合当成所有室内空间的唯一正确配色。",
+    "source": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-01-light-and-physics.html",
+    "source_label": "MIT：光、表面与亮度物理",
+    "sources_additional": [
+      {
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations",
+        "label": "DOE：建筑围护中的普通光反射因素"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 56,
+    "key": "物理_2/056",
+    "title": "为什么住宅宜朝南，工厂锯齿形车间却要朝北？",
+    "child": "有些阳光直接照过来，有些光在空气中散射后从四面八方到来。它们带来的明暗也可能不同。",
+    "guide": "复用1723天然积云真实天空景观，非日照方向或照度测量；右仅北温带自然正午太阳常在南侧天空与北侧散射光概念，不涉及建筑、生产或布局建议。",
+    "modern": "在北温带，太阳正午一般位于南侧天空，但位置随纬度和季节而变。直射太阳光方向相对集中，散射天空光来自多个方向，北侧的散射成分通常较多。真实光环境随天气和周边环境而变，不从中给出建筑朝向或工业设计。",
+    "source": "https://www.energy.gov/articles/energy-101-daylighting",
+    "source_label": "DOE：自然直射和散射光",
+    "sources_additional": [
+      {
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "label": "NASA：季节和自然日照"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 59,
+    "key": "物理_2/059",
+    "title": "为什么望远镜能使我们看清远处的东西？",
+    "child": "远处星体发来的光很微弱。收集更多光并将它们形成图像，有时就能分辨出远处更多细节。",
+    "guide": "NASA/ESA真实M51天文可见光处理影像，不是裸眼对照或实际光路；右匿名会聚介质与两点分辨概念，不含观日、仪器设计、配置、精确距离或操作。",
+    "modern": "天文观测可以汇聚来自远处物体的光并形成图像。要看清相邻的细节，还与光学系统分辨能力、环境等条件有关。照片是实际仪器观测记录，不是人眼直接看到的景象。",
+    "source": "https://science.nasa.gov/mission/hubble/overview/why-have-a-telescope-in-space/",
+    "source_label": "NASA：Hubble望远镜观测科学",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/astronomy/pages/6-1-telescopes",
+        "label": "OpenStax：天文观测的一般原理"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 60,
+    "key": "物理_2/060",
+    "title": "放映幻灯时，幻灯片为什么一定要倒插？",
+    "child": "光经过会聚透镜后，可能在另一边形成图像。在一些情况下，图像上下方向会倒过来。",
+    "guide": "匿名物体、会聚透镜与倒立实像的理想光路概念，不是实际放映设备、尺寸、焦距参数、观日或操作。",
+    "modern": "物体位于适当较远位置时，普通会聚透镜可使来自物体不同部位的光经折射后会聚并交叉，形成倒立的实像。并不是所有情况下透镜都形成倒立像，不包含任何实际设备使用步骤。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses",
+    "source_label": "OpenStax：会聚透镜与成像",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 61,
+    "key": "物理_2/061",
+    "title": "为什么电灯下面的影子很清楚，日光灯下的影子却不太清楚？",
+    "child": "小光源的光常从较少方向来，影子边缘可能清楚。大一些的光源从更多方向发光，影子边缘可能有逐渐变亮的半影。",
+    "guide": "同一匿名遮挡物与两类一般发光区域几何，暗区本影和浅区半影的示意；非实测照明、灯具结构或配置。",
+    "modern": "较小的发光区域、较大的发光区域在被不透明物体挡住时，可产生不同的半影宽度。完全遮住直达光的区域为本影，只有一些方向被遮挡的区域为半影。实际影子还受环境反射和相对位置影响，不能概括所有电灯和日光灯。",
+    "source": "https://www.nasa.gov/image-article/diagram-of-umbra-penumbra/",
+    "source_label": "NASA：本影和半影的自然几何",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 62,
+    "key": "物理_2/062",
+    "title": "X射线为什么能透过人体？",
+    "child": "X射线可以穿过一些物质，不同物质吸收它的多少也不同。这能让医学影像显示组织之间的明暗差别。",
+    "guide": "医师作者公开自身真实医学手部X射线影像，灰阶仅专业影像外观，不用于诊断。右匿名材料对辐射的相对吸收概念，箭数非透过率实测、不含照射、设备、剂量、操作。",
+    "modern": "X射线与物质相互作用，部分可透过，部分被吸收或散射。不同组织对其相对吸收程度不同，通常灰阶X线影像中的骨骼较亮。医学影像应由专业人员解释，这里不提供检查或诊断建议。",
+    "source": "https://www.nibib.nih.gov/sites/default/files/X-ray_Fact_Sheet.pdf#page=1",
+    "source_label": "NIH NIBIB：医学X射线的一般吸收原理",
+    "sources_additional": []
+  }
+]

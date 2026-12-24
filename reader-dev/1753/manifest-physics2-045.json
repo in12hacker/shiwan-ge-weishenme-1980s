@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/045",
+    "volume": "物理_2",
+    "id": 45,
+    "index": 1746,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "海水为什么是蓝色的？",
+    "author": "路明",
+    "page": 66,
+    "end": 67,
+    "pdf_page": 80,
+    "pdf_end": 81,
+    "path": "physics2-045.png",
+    "sha256": "4aaf147a85994b6bcc4fb0bb4859d4820e811198f582e0378ada79ede0fcd931",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.usgs.gov/water-science-school/science/water-color",
+    "source_label": "USGS：水的颜色",
+    "caption": "真实深蓝海景仅显示当时外观；图中不同颜色的传播与散射返回是定性概念，箭长度非实测传播距离、颜色或深度。",
+    "alt": "水的选择性吸收与散射；真实深蓝海景仅显示当时外观；图中不同颜色的传播与散射返回是定性概念，箭长度非实测传播距离、颜色或深度。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.usgs.gov/media/images/color-and-water",
+        "label": "USGS：水中色光吸收与散射"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-045-sea.jpg",
+        "filename": "asset-045-sea.jpg",
+        "creator": "Deepak2017ind",
+        "author": "Deepak2017ind",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Deep_Blue_Ocean.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Deep_Blue_Ocean.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Deep_Blue_Ocean.jpg",
+        "transformations": "原比例缩小，真自然海景",
+        "width": 5312,
+        "height": 2988,
+        "sha256": "95f8aaf448355a11717e2e3417da0df9f6eb4281c8358a01d47fc956b1759630"
+      }
+    ],
+    "mobile_path": "physics2-045-390.png",
+    "mobile_sha256": "e10123ac88d530cc87e00cdc4f500b0d550896844e55ddc7144567908ab8d78b",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4aaf147a85994b6bcc4fb0bb4859d4820e811198f582e0378ada79ede0fcd931",
+      "mobile_sha256": "e10123ac88d530cc87e00cdc4f500b0d550896844e55ddc7144567908ab8d78b"
+    }
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/050",
+    "volume": "物理_2",
+    "id": 50,
+    "index": 1751,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么从竹帘外向内看，什么都看不见？",
+    "author": "曹富津",
+    "page": 75,
+    "end": 76,
+    "pdf_page": 89,
+    "pdf_end": 90,
+    "path": "physics2-050.png",
+    "sha256": "dda8fd9e1640b3efe1e706c9605b0cdce8dc69f762536a1b83231bb94ae65688",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-01-light-and-physics.html",
+    "source_label": "MIT：光照与亮度的一般科学",
+    "caption": "真实竹席编材为一般植物编织纹理，非竹帘及其透光实测；右同一匿名植物轮廓在不同照明下的可见性概念，无观察位置、隐蔽或布置方法。",
+    "alt": "光量与明暗对比影响可见性；真实竹席编材为一般植物编织纹理，非竹帘及其透光实测；右同一匿名植物轮廓在不同照明下的可见性概念，无观察位置、隐蔽或布置方法。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.cns.nyu.edu/~david/courses/perception/lecturenotes/color/color.html",
+        "label": "NYU：人眼颜色与亮度感知"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "../1743/asset-033-bamboo.jpg",
+        "filename": "asset-033-bamboo.jpg",
+        "creator": "BhuyanBhaskar",
+        "author": "BhuyanBhaskar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bamboo_mat,_Lakhimpur,_Assam.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_bamboo_mat,_Lakhimpur,_Assam.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/A_bamboo_mat%2C_Lakhimpur%2C_Assam.jpg",
+        "transformations": "复用1743已核竹席母，原比例缩小，仅普通竹编纹理，非竹帘或透光测量",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "e036a33f689f0d7640cc2395baf92c4386bddf796f9526aaa2d66369fa2a6ec9",
+        "reuse_batch": "1743"
+      }
+    ],
+    "mobile_path": "physics2-050-390.png",
+    "mobile_sha256": "991befd95399b9d4c6c9cd4e6bae9be7c349e3f15fbd45b8986a0ac9894a6c92",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "dda8fd9e1640b3efe1e706c9605b0cdce8dc69f762536a1b83231bb94ae65688",
+      "mobile_sha256": "991befd95399b9d4c6c9cd4e6bae9be7c349e3f15fbd45b8986a0ac9894a6c92"
+    }
+  }
+]

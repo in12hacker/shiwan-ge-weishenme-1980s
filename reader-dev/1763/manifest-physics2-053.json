@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/053",
+    "volume": "物理_2",
+    "id": 53,
+    "index": 1754,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么西汉“透光镜”会产生奇异的透光现象？",
+    "author": "陈佩芬",
+    "page": 79,
+    "end": 83,
+    "pdf_page": 93,
+    "pdf_end": 97,
+    "path": "physics2-053.png",
+    "sha256": "c7bed6e6eb62bac48acb1f2238785911e003a2f54a615d31e1fa78cf94e9aadc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000342",
+    "source_label": "上海博物馆：西汉见日之光镜",
+    "caption": "上海博物馆西汉见日之光铜镜真实馆藏展陈，上方可见展陈圆形图样，照片仅记录展陈状况，不是反射光精确测量；右匿名表面细微起伏的夸张反射概念，非制作、实验照明设置或复原。",
+    "alt": "透光镜的细微形态与反射光；上海博物馆西汉见日之光铜镜真实馆藏展陈，上方可见展陈圆形图样，照片仅记录展陈状况，不是反射光精确测量；右匿名表面细微起伏的夸张反射概念，非制作、实验照明设置或复原。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://cincinnatiartmuseum.org/about/blog/a-new-discovery-in-cam-a-magic-mirror/",
+        "label": "Cincinnati Art Museum：魔镜光学现象"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-053-mirror.jpg",
+        "filename": "asset-053-mirror.jpg",
+        "creator": "Gary Todd",
+        "author": "Gary Todd",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Western_Han_%22Transparent%22_Bronze_Mirror_%E8%A7%81%E6%97%A5%E4%B9%8B%E5%85%89%E9%93%9C%E9%95%9C_%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Western_Han_%22Transparent%22_Bronze_Mirror_%E8%A7%81%E6%97%A5%E4%B9%8B%E5%85%89%E9%93%9C%E9%95%9C_%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Western_Han_%22Transparent%22_Bronze_Mirror_%E8%A7%81%E6%97%A5%E4%B9%8B%E5%85%89%E9%93%9C%E9%95%9C_%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+        "transformations": "原比例缩小，真实西汉见日之光镜馆藏展览静景",
+        "width": 2592,
+        "height": 3888,
+        "sha256": "715a6a1384141dfd0dba2102d50569751b7179f5e348368b73ba52c7673ea51b"
+      }
+    ],
+    "mobile_path": "physics2-053-390.png",
+    "mobile_sha256": "d235e3a7cfe7fe9e06e599accfcf9f5b847db63af412e74bfba7ba84b3bff849",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c7bed6e6eb62bac48acb1f2238785911e003a2f54a615d31e1fa78cf94e9aadc",
+      "mobile_sha256": "d235e3a7cfe7fe9e06e599accfcf9f5b847db63af412e74bfba7ba84b3bff849"
+    }
+  }
+]

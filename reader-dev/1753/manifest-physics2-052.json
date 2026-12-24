@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/052",
+    "volume": "物理_2",
+    "id": 52,
+    "index": 1753,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么磨砂玻璃淋湿后会透明？",
+    "author": "贾冰如",
+    "page": 77,
+    "end": 79,
+    "pdf_page": 91,
+    "pdf_end": 93,
+    "path": "physics2-052.png",
+    "sha256": "2515c998a4c3fce2f46bd7603318041565ff7d3fa45f2b32314fffb21def4bbb",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://phylab.fudan.edu.cn/lib/exe/fetch.php?media=course%3Ainteresting_problems%3A2015%3Atopic16%3Areflectance_and_albedo_difference_between_wet_and_dry_surface.pdf#page=7",
+    "source_label": "复旦大学物理教学存档：湿润粗糙表面反射与光散射研究",
+    "caption": "真实干磨砂玻璃表面微照（原图所示视野约3×3毫米）只显示材料形貌；右匿名粗糙界面两种介质折射率差异及方向改变概念，非实测、玻璃实际透光性能或操作。",
+    "alt": "粗糙界面与折射率差；真实干磨砂玻璃表面微照（原图所示视野约3×3毫米）只显示材料形貌；右匿名粗糙界面两种介质折射率差异及方向改变概念，非实测、玻璃实际透光性能或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/20416695241279929",
+        "label": "湿润材料光学现象原研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-052-glass.jpg",
+        "filename": "asset-052-glass.jpg",
+        "creator": "Jan1959 (J. Koopstra)",
+        "author": "Jan1959 (J. Koopstra)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frosted_glass_surface.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frosted_glass_surface.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Frosted_glass_surface.jpg",
+        "transformations": "原比例缩小，干磨砂玻璃表面微照，原视野约3×3毫米",
+        "width": 2656,
+        "height": 2656,
+        "sha256": "35f1e60f95332f21c6d19fdd6c22eb8d8770bc15eeb4bb98189eab9880ef6463"
+      }
+    ],
+    "mobile_path": "physics2-052-390.png",
+    "mobile_sha256": "67dd1997c7f160481129b2e033c46ae9e3819798ec2ee2de8daf15742196c46b",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2515c998a4c3fce2f46bd7603318041565ff7d3fa45f2b32314fffb21def4bbb",
+      "mobile_sha256": "67dd1997c7f160481129b2e033c46ae9e3819798ec2ee2de8daf15742196c46b"
+    }
+  }
+]

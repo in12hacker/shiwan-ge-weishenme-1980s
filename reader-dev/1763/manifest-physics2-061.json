@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/061",
+    "volume": "物理_2",
+    "id": 61,
+    "index": 1762,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么电灯下面的影子很清楚，日光灯下的影子却不太清楚？",
+    "author": "吴惟龙",
+    "page": 94,
+    "end": 95,
+    "pdf_page": 108,
+    "pdf_end": 109,
+    "path": "physics2-061.png",
+    "sha256": "99b393fe51f8386e34ed774c662ad8e0360ff590ece4b7f5e201284421d317ab",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nasa.gov/image-article/diagram-of-umbra-penumbra/",
+    "source_label": "NASA：本影和半影的自然几何",
+    "caption": "同一匿名遮挡物与两类一般发光区域几何，暗区本影和浅区半影的示意；非实测照明、灯具结构或配置。",
+    "alt": "小发光区和延展光源的半影；同一匿名遮挡物与两类一般发光区域几何，暗区本影和浅区半影的示意；非实测照明、灯具结构或配置。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-061-390.png",
+    "mobile_sha256": "3ca8463666390a7e93af33f466af81c83248be5d95f0a58b9a6b8862cbb1441b",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "99b393fe51f8386e34ed774c662ad8e0360ff590ece4b7f5e201284421d317ab",
+      "mobile_sha256": "3ca8463666390a7e93af33f466af81c83248be5d95f0a58b9a6b8862cbb1441b"
+    }
+  }
+]

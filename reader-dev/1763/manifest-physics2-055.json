@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/055",
+    "volume": "物理_2",
+    "id": 55,
+    "index": 1756,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么室内天花板涂白色，而四壁最好不涂白色？",
+    "author": "山边石",
+    "page": 84,
+    "end": 85,
+    "pdf_page": 98,
+    "pdf_end": 99,
+    "path": "physics2-055.png",
+    "sha256": "186848961497110cdb10701fa042f4203c813dd20ac162da35ada275df9fc2df",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-01-light-and-physics.html",
+    "source_label": "MIT：光、表面与亮度物理",
+    "caption": "同样入射光在两类匿名表面的反射、吸收差异，仅定性箭和亮度概念，非照明测量或住宅装修指导。",
+    "alt": "浅色和深色表面的反射；同样入射光在两类匿名表面的反射、吸收差异，仅定性箭和亮度概念，非照明测量或住宅装修指导。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://www.energy.gov/cmei/buildings/zeb-technologies-building-envelope-architectural-considerations",
+        "label": "DOE：建筑围护中的普通光反射因素"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-055-390.png",
+    "mobile_sha256": "eff73d640b98271b6dc2c8233ad747194a3ee47a6f345711e2e9ba0fa84d0bba",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "186848961497110cdb10701fa042f4203c813dd20ac162da35ada275df9fc2df",
+      "mobile_sha256": "eff73d640b98271b6dc2c8233ad747194a3ee47a6f345711e2e9ba0fa84d0bba"
+    }
+  }
+]

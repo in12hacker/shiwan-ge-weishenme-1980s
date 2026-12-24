@@ -1,0 +1,67 @@
+[
+  {
+    "key": "物理_2/063",
+    "volume": "物理_2",
+    "id": 63,
+    "index": 1764,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么用红光来表示危险的讯号？",
+    "author": "吴麟初",
+    "page": 98,
+    "end": 99,
+    "pdf_page": 112,
+    "pdf_end": 113,
+    "path": "physics2-063.png",
+    "sha256": "dac497ed171f701a90d7afd8a7d1c2d02bc43f9006fd50093f3a17dae97b8d03",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/ems/09_visiblelight/",
+    "source_label": "NASA：可见光谱",
+    "caption": "真实静态红色警示灯照片仅外观，非交通信号或行为指导。右光谱与概念波形表示红端波长较长、空气分子散射长波通常较弱，不适用于所有天气，非实际波长、传输或能见度测量。",
+    "alt": "红光波长与公共色彩约定；真实静态红色警示灯照片仅外观，非交通信号或行为指导。右光谱与概念波形表示红端波长较长、空气分子散射长波通常较弱，不适用于所有天气，非实际波长、传输或能见度测量。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/crepuscular-rays-and-light-scattering-150090/",
+        "label": "NASA：空气中的光散射"
+      },
+      {
+        "url": "https://www.iso.org/es/contents/news/2015/11/Ref2022.html",
+        "label": "ISO：公共信号色的约定"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-063-red.jpg",
+        "filename": "asset-063-red.jpg",
+        "creator": "TeWeBs",
+        "author": "TeWeBs",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Warning_Light.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Red_Warning_Light.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Red_Warning_Light.JPG",
+        "transformations": "原比例缩小，真实静态红色警示灯外观，非实际交通信息",
+        "width": 3264,
+        "height": 4352,
+        "sha256": "29e66f1bdaafb17cf2cb631354f2d69c80327619b2d66330a1687efd43403053"
+      }
+    ],
+    "mobile_path": "physics2-063-390.png",
+    "mobile_sha256": "ff6dde43657432c58e727158baef4646459e99c95864604dd5423147ca05e655",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "dac497ed171f701a90d7afd8a7d1c2d02bc43f9006fd50093f3a17dae97b8d03",
+      "mobile_sha256": "ff6dde43657432c58e727158baef4646459e99c95864604dd5423147ca05e655"
+    }
+  }
+]

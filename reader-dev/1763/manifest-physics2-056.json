@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/056",
+    "volume": "物理_2",
+    "id": 56,
+    "index": 1757,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么住宅宜朝南，工厂锯齿形车间却要朝北？",
+    "author": "杨谋",
+    "page": 86,
+    "end": 87,
+    "pdf_page": 100,
+    "pdf_end": 101,
+    "path": "physics2-056.png",
+    "sha256": "1e76bf3f430ab32f2ff9caa6c8b740ce7a0d54632b5a0e890861207908a468fb",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.energy.gov/articles/energy-101-daylighting",
+    "source_label": "DOE：自然直射和散射光",
+    "caption": "复用1723天然积云真实天空景观，非日照方向或照度测量；右仅北温带自然正午太阳常在南侧天空与北侧散射光概念，不涉及建筑、生产或布局建议。",
+    "alt": "自然光的直射与散射；复用1723天然积云真实天空景观，非日照方向或照度测量；右仅北温带自然正午太阳常在南侧天空与北侧散射光概念，不涉及建筑、生产或布局建议。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "label": "NASA：季节和自然日照"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "../1723/asset-020-cloud.jpg",
+        "filename": "asset-020-cloud.jpg",
+        "creator": "Hoodedwarbler12",
+        "author": "Hoodedwarbler12",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cumulus_Cloud.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_Cloud.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Cumulus_Cloud.jpg",
+        "transformations": "复用1723原母，原比例缩小，真实自然积云天气景观",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "293a0ed0f7100139f75b716166313b033c127d07c3807b1891ca56f64b4da354",
+        "reuse_batch": "1723"
+      }
+    ],
+    "mobile_path": "physics2-056-390.png",
+    "mobile_sha256": "48097ff4d7fb9097b6d857597f9efcafedfe82cc764ef19eaaee31c59ec06487",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "1e76bf3f430ab32f2ff9caa6c8b740ce7a0d54632b5a0e890861207908a468fb",
+      "mobile_sha256": "48097ff4d7fb9097b6d857597f9efcafedfe82cc764ef19eaaee31c59ec06487"
+    }
+  }
+]

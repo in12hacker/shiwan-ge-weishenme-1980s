@@ -1,0 +1,52 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-063-dac497ed171f.webp",
+    "previous_sha256": null,
+    "sha256": "a09b573744d403b54985db9ae13a15e3d896d2199a7f5a45fb4ef1ff9271f19b"
+  },
+  {
+    "path": "电子版/export/物理_2/063.html",
+    "previous_sha256": "9fe37bbaf9c213d51cb37af5e0c37b303451c79a1e12940e56ec22b350c20186",
+    "sha256": "54706996a817c2d789e68f298bed79be24a13de1ef0dd69d525b90634665e359"
+  },
+  {
+    "path": "电子版/export/books/物理_2.html",
+    "previous_sha256": "be3c8c0d6343b2110f9fedf440ad717c9f261a9f76069bbfa20be246a38dd6b0",
+    "sha256": "e7e73eda962586f3e2d5b446c6910ec468bee57d3cce4fc40f90d899a2e77e89"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-064-5f4104ba8d0a.webp",
+    "previous_sha256": null,
+    "sha256": "89d54b759bf451d7456836e8b9ab23956a4cbf88171f5490777521486a610207"
+  },
+  {
+    "path": "电子版/export/物理_2/064.html",
+    "previous_sha256": "081c795d030258abe450a719f2c5b82348343ef6f2680334b556ab76db40fa17",
+    "sha256": "8e7d08281acf17eef2b996b59f283456ac68260e5de65a077484b9ecfe84e69b"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-066-1fdf1fa3058a.webp",
+    "previous_sha256": null,
+    "sha256": "6fa9dd9ff3291ae0968ff77f5f4d3477bbfb632bd4514ea7fb72f4be6e259c53"
+  },
+  {
+    "path": "电子版/export/物理_2/066.html",
+    "previous_sha256": "530789bcf3dbc63c608fa64c01ff0d3b1dab11134f7c02436fa555a46fc7c91f",
+    "sha256": "574a4adda8e68df7055ac1a9ecc9475263eb029dd7e1a39a723c6b6bcd93877a"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-068-9f8736cf5cd0.webp",
+    "previous_sha256": null,
+    "sha256": "0c22ba488a6862c5eb4e15c59ad4bf108321a84f51da8258bb7d77999b47c2d1"
+  },
+  {
+    "path": "电子版/export/物理_2/068.html",
+    "previous_sha256": "7e36fdb6dd7ac2c0e61cf71d8f2498b0e58ba79dd4d4820ccd4eed34eb336c09",
+    "sha256": "de86a51e77e9145f98e7bfa44c98c3554b6403e4b63b5aba1c2c8345fcb5f2ae"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "c82ccb5b6302d1c9b1ae9a6ae56a3693e8d2f3680d2ca233495150958b469be8",
+    "sha256": "0b1e9c398324c2ed986c6495cede7309ac4589f55ef7e90b4219be621dbdfa23"
+  }
+]

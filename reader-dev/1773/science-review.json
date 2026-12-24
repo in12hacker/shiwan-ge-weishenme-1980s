@@ -1,0 +1,46 @@
+{
+  "images": [
+    {
+      "key": "物理_2/063",
+      "sha256": "dac497ed171f701a90d7afd8a7d1c2d02bc43f9006fd50093f3a17dae97b8d03",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实红灯外观及概念波长长短清楚，空气分子散射长波较弱而安全色为人为约定，不外推天气或行为。源、许可及手机清楚。"
+    },
+    {
+      "key": "物理_2/064",
+      "sha256": "5f4104ba8d0abb16266928f9b62bd36b49245d60b9ef3d61274033ba7b207092",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实2005 Seattle弧形幕帘辅助800×532原生缩小，平/弧匿名视觉几何中心距及横宽近同、有限曲弧张角更宽，标签净空；非屏实测、工程或座位指导。"
+    },
+    {
+      "key": "物理_2/066",
+      "sha256": "1fdf1fa3058a411c7efe8c14eeb7efabec7d8bfb9dcb88fdd0b5733942e25e52",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同匿名材料受光前后成对光生电子及空穴数量变化，仅一般材料光电导性质，IUPAC术语定义，明确灰点背景和定性示意，不含电路或控制组件、设备、构造、条件参数；原生390清楚。"
+    },
+    {
+      "key": "物理_2/068",
+      "sha256": "9f8736cf5cd03c70e8924706b214cc3408c066ad61864a7ab639f446474a5f44",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实日常灯静态及两种普通发光机制，足够热的物质热辐射、材料状态能量释放可见光，标签清楚，不测温或效率，无接线、设备、操作。"
+    }
+  ],
+  "scope": "approved-safe-science-main-only",
+  "full_receipt_sha256": "47cc954fcfb9ec2e131a53a85057b565ab2d12b5ff296c55508854475e5c6248"
+}

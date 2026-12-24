@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_2/054",
+    "volume": "物理_2",
+    "id": 54,
+    "index": 1755,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "皮鞋涂上油后，为什么越擦越亮？",
+    "author": "山边石",
+    "page": 83,
+    "end": 84,
+    "pdf_page": 97,
+    "pdf_end": 98,
+    "path": "physics2-054.png",
+    "sha256": "ef053d2bea9c5e8f13aa94383d34bf33175ba0ae81286e8a2569b89188d35a56",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+    "source_label": "OpenStax：光的反射与漫反射",
+    "caption": "实际静置普通皮鞋仅显示皮面外观，不是处理前后同物测量；右匿名粗糙与平滑表面反射方向的概念，非用品、配方或涂擦操作。",
+    "alt": "平滑表面的反射；实际静置普通皮鞋仅显示皮面外观，不是处理前后同物测量；右匿名粗糙与平滑表面反射方向的概念，非用品、配方或涂擦操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-054-shoe.jpg",
+        "filename": "asset-054-shoe.jpg",
+        "creator": "Nick-D",
+        "author": "Nick-D",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Loake_Ledbury_oxford_shoes.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Loake_Ledbury_oxford_shoes.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Loake_Ledbury_oxford_shoes.jpg",
+        "transformations": "原比例缩小，真实静态皮鞋外观，非产品推荐",
+        "width": 3699,
+        "height": 2774,
+        "sha256": "36b591fe10c94673db469e06de2a15d39636d9abaa20cc611eddf4def5cdbc31"
+      }
+    ],
+    "mobile_path": "physics2-054-390.png",
+    "mobile_sha256": "566129642da9a0dd61f452b8c9c92ae4e0dfd01609e7a8ccb0916eb59435fc0a",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ef053d2bea9c5e8f13aa94383d34bf33175ba0ae81286e8a2569b89188d35a56",
+      "mobile_sha256": "566129642da9a0dd61f452b8c9c92ae4e0dfd01609e7a8ccb0916eb59435fc0a"
+    }
+  }
+]

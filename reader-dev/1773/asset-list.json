@@ -1,0 +1,46 @@
+[
+  {
+    "path": "asset-063-red.jpg",
+    "sha256": "29e66f1bdaafb17cf2cb631354f2d69c80327619b2d66330a1687efd43403053"
+  },
+  {
+    "path": "asset-064-screen.jpg",
+    "sha256": "b3f88025f7319284400dabe8bba31bf2b3d04125f9fa0f7ac15dd48ffaac9e4d"
+  },
+  {
+    "path": "asset-068-lamp.jpg",
+    "sha256": "fa40cef2f582dc34fcd45730f1a44c5615fe7743230c827c58378fa26c75145b"
+  },
+  {
+    "path": "physics2-063-390.png",
+    "sha256": "ff6dde43657432c58e727158baef4646459e99c95864604dd5423147ca05e655"
+  },
+  {
+    "path": "physics2-063.png",
+    "sha256": "dac497ed171f701a90d7afd8a7d1c2d02bc43f9006fd50093f3a17dae97b8d03"
+  },
+  {
+    "path": "physics2-064-390.png",
+    "sha256": "a95f3f5bbd43ee0770825f2b412cd744fd1e0f055cdbe23a422f897b4c8a1199"
+  },
+  {
+    "path": "physics2-064.png",
+    "sha256": "5f4104ba8d0abb16266928f9b62bd36b49245d60b9ef3d61274033ba7b207092"
+  },
+  {
+    "path": "physics2-066-390.png",
+    "sha256": "c63a9b011e693535697887c84fc2d30605662d49957682245643b5c889e4c8fc"
+  },
+  {
+    "path": "physics2-066.png",
+    "sha256": "1fdf1fa3058a411c7efe8c14eeb7efabec7d8bfb9dcb88fdd0b5733942e25e52"
+  },
+  {
+    "path": "physics2-068-390.png",
+    "sha256": "af70c5bafae5c82e166e1625197b0b43e620a535b9917d517f6cfd97d7ac5686"
+  },
+  {
+    "path": "physics2-068.png",
+    "sha256": "9f8736cf5cd03c70e8924706b214cc3408c066ad61864a7ab639f446474a5f44"
+  }
+]

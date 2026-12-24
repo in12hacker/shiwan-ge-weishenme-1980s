@@ -1,0 +1,20 @@
+{
+  "stage": "1829",
+  "review_state": "independent-metadata-only-pass",
+  "science_main_original": 0,
+  "science_main_restored": 0,
+  "safety_aux": 0,
+  "deferred_safety_count": 7,
+  "deferred_safety_original": 6,
+  "deferred_safety_restored": 1,
+  "pending_review_sha256": "f8db59a0e8958160653b4d2072f874d60f41381f8f4cb699935373949fab44c5",
+  "metadata_review_sha256": "d74aed4bfc55380074350b32007fdfb13be298c0ddfa643d4b20619e2345fef8",
+  "unique_true_photos": 0,
+  "historical_paper_count": 0,
+  "historical_status": "deferred-no-new-crop",
+  "guide_sha256": null,
+  "science_review_sha256": null,
+  "remaining_stage_ledger_sha256": "e3c6d39a03bb751c27f73771e1cabd74f7e42422f41e03b936cbdf85ed11d6e4",
+  "global_registration_metadata_sha256": "08b988c5a76cb4dd8f379f9f762676dd6aaab876c515a9f9e62a75a777597b0d",
+  "entries": []
+}

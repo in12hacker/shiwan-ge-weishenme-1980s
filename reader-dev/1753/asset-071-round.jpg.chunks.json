@@ -1,0 +1,19 @@
+{
+  "filename": "asset-071-round.jpg",
+  "original_bytes": 8020127,
+  "original_sha256": "66018c6abcc7cbea3c8c8da9b96f93c00c1f1341861914a6425ba8412ef2f13c",
+  "original_git_blob": "05fd17d27722ebf0fc3b9e430342c70c1edb8cf1",
+  "parts": [
+    {
+      "path": "asset-071-round.jpg.part01",
+      "length": 4500000,
+      "sha256": "9186bb9b6b1812034801711fff5309e834b1b987929dbf7b6d9a715e78fa1d02"
+    },
+    {
+      "path": "asset-071-round.jpg.part02",
+      "length": 3520127,
+      "sha256": "2ddf576970726962dcaba5ab751278ee083b1bcaed570507b8f22bf1e2e89d97"
+    }
+  ],
+  "note": "Original licensed photograph preserved byte-for-byte as ordered transport chunks. Concatenate the listed parts and verify original SHA256 to restore. The final science plate is unchanged."
+}

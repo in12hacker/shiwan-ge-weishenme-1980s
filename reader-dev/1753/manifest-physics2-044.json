@@ -1,0 +1,77 @@
+[
+  {
+    "key": "物理_2/044",
+    "volume": "物理_2",
+    "id": 44,
+    "index": 1745,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "水是无色的，为什么浪花和雪却是白色的？",
+    "author": "湜介",
+    "page": 65,
+    "end": 66,
+    "pdf_page": 79,
+    "pdf_end": 80,
+    "path": "physics2-044.png",
+    "sha256": "534a3522eb16aa56b0a38f8352fe25cfb6ced28d5ce763bdf04be460975d7303",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+    "source_label": "NSIDC：雪的光学性质",
+    "caption": "真实自然海泡沫和雪地外观，两种普通界面散射概念与真实照片各自独立；路径非显微或实测。",
+    "alt": "多界面散射使浪花和雪呈白色；真实自然海泡沫和雪地外观，两种普通界面散射概念与真实照片各自独立；路径非显微或实测。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://oceanservice.noaa.gov/facts/seafoam.html",
+        "label": "NOAA：自然海泡沫"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-044-foam.jpg",
+        "filename": "asset-044-foam.jpg",
+        "creator": "Elena Campos Cea",
+        "author": "Elena Campos Cea",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sea_foam_on_the_shore.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sea_foam_on_the_shore.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sea_foam_on_the_shore.jpg",
+        "transformations": "原比例缩小，真实海泡沫，辅原件1278×766不放大",
+        "width": 1278,
+        "height": 766,
+        "sha256": "ab420aa6e8a4e091fc3e5176e74f6622d383bc5661879a9248561279370cf813"
+      },
+      {
+        "path": "asset-044-snow.jpg",
+        "filename": "asset-044-snow.jpg",
+        "creator": "Tom Koerner / USFWS Mountain-Prairie",
+        "author": "Tom Koerner / USFWS Mountain-Prairie",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Snow_covered_sage_steppe_(39826800592).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snow_covered_sage_steppe_(39826800592).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Snow_covered_sage_steppe_%2839826800592%29.jpg",
+        "transformations": "原比例缩小，真实天然雪地",
+        "width": 6000,
+        "height": 4000,
+        "sha256": "aabd8df00b4fd393815b56f87a95056a93116ebb5185b22e7f0a183e80521d8e"
+      }
+    ],
+    "mobile_path": "physics2-044-390.png",
+    "mobile_sha256": "9bf861939de481e95bb1c50fb02f1b903ab664534f04ca329667eed8947cdb49",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "534a3522eb16aa56b0a38f8352fe25cfb6ced28d5ce763bdf04be460975d7303",
+      "mobile_sha256": "9bf861939de481e95bb1c50fb02f1b903ab664534f04ca329667eed8947cdb49"
+    }
+  }
+]

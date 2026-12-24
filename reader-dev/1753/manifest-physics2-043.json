@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_2/043",
+    "volume": "物理_2",
+    "id": 43,
+    "index": 1744,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么滴在湿马路上的汽油，会形成瑰丽的五彩颜色？",
+    "author": "王燮山",
+    "page": 63,
+    "end": 64,
+    "pdf_page": 77,
+    "pdf_end": 78,
+    "path": "physics2-043.png",
+    "sha256": "90f711c93bf1e10f5d081bb270af29bd970239367277a864597d9aa56927a352",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films",
+    "source_label": "OpenStax：薄膜干涉",
+    "caption": "真实肥皂泡虹彩，为独立生活中可见自然薄膜现象；右匿名两个界面返向光的叠加概念，非膜厚测量、危险液体、接触或操作。",
+    "alt": "自然薄膜干涉的虹彩；真实肥皂泡虹彩，为独立生活中可见自然薄膜现象；右匿名两个界面返向光的叠加概念，非膜厚测量、危险液体、接触或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-071-round.jpg",
+        "filename": "asset-071-round.jpg",
+        "creator": "Sebastian Pichler",
+        "author": "Sebastian Pichler",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Soap_bubble_reflection_(Unsplash).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Soap_bubble_reflection_(Unsplash).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Soap_bubble_reflection_(Unsplash).jpg",
+        "transformations": "复用1653已签母，原比例缩小，真实肥皂泡虹彩",
+        "width": 5184,
+        "height": 3456,
+        "sha256": "66018c6abcc7cbea3c8c8da9b96f93c00c1f1341861914a6425ba8412ef2f13c",
+        "reuse_batch": "1653"
+      }
+    ],
+    "mobile_path": "physics2-043-390.png",
+    "mobile_sha256": "a0727bcefca2d858c009969abaac6955d35cc7c7ba2b3024b232cc6436fce4fe",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "90f711c93bf1e10f5d081bb270af29bd970239367277a864597d9aa56927a352",
+      "mobile_sha256": "a0727bcefca2d858c009969abaac6955d35cc7c7ba2b3024b232cc6436fce4fe"
+    }
+  }
+]

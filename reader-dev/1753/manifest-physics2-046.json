@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/046",
+    "volume": "物理_2",
+    "id": 46,
+    "index": 1747,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "装满水的脸盆，斜看时为什么觉得水变浅了？",
+    "author": "吴惟龙",
+    "page": 68,
+    "end": 70,
+    "pdf_page": 82,
+    "pdf_end": 84,
+    "path": "physics2-046.png",
+    "sha256": "eadfa56c0603011a44b0c2fab641342586dbb10145d6c771312de7e3dc377d21",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/2-3-images-formed-by-refraction",
+    "source_label": "OpenStax：折射形成的像",
+    "caption": "抽象水面、空气水界面与真实/表观位置。实线光路、虚线反向延长关系定性示意，非实际水深、靠近水面或测量方法。",
+    "alt": "折射和虚像的视深；抽象水面、空气水界面与真实/表观位置。实线光路、虚线反向延长关系定性示意，非实际水深、靠近水面或测量方法。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-046-390.png",
+    "mobile_sha256": "0e2d8caff85d9b593bb85f31a423da10bc71a41e2575e05597959549d63b3edc",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "eadfa56c0603011a44b0c2fab641342586dbb10145d6c771312de7e3dc377d21",
+      "mobile_sha256": "0e2d8caff85d9b593bb85f31a423da10bc71a41e2575e05597959549d63b3edc"
+    }
+  }
+]

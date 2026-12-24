@@ -1,0 +1,106 @@
+{
+  "images": [
+    {
+      "key": "物理_2/043",
+      "sha256": "90f711c93bf1e10f5d081bb270af29bd970239367277a864597d9aa56927a352",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实日常肥皂泡虹彩与匿名薄膜两个界面反射叠加，解释不同颜色增强/减弱，无危险液体。"
+    },
+    {
+      "key": "物理_2/044",
+      "sha256": "534a3522eb16aa56b0a38f8352fe25cfb6ced28d5ce763bdf04be460975d7303",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "独立真实海泡、积雪景物；两类界面多次散射光路确接颗粒边缘，非实际显微或测量。"
+    },
+    {
+      "key": "物理_2/045",
+      "sha256": "4aaf147a85994b6bcc4fb0bb4859d4820e811198f582e0378ada79ede0fcd931",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实蓝色海景；定性红端吸收较强、部分蓝光散射返回水面外，箭非实测深度。"
+    },
+    {
+      "key": "物理_2/046",
+      "sha256": "eadfa56c0603011a44b0c2fab641342586dbb10145d6c771312de7e3dc377d21",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "抽象水与空气两相邻折射光路及回投交点显示较浅虚像，非测深或近水建议。"
+    },
+    {
+      "key": "物理_2/047",
+      "sha256": "ba4ec4100d0d8eea35a0028a400bb8646f2f92290653da503ba9a93906579756",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一四块反射色块两种照明的概念颜色差异，不改变物体本身、非色彩实测。"
+    },
+    {
+      "key": "物理_2/048",
+      "sha256": "c7bb2648cfa8663741819efa6b23ae3c5c59c1904058f2b710abf97e0112059c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "代表颜色通过匿名介质、不同透过率概念，弱透过非零，不提供摄影器材或操作。"
+    },
+    {
+      "key": "物理_2/049",
+      "sha256": "76627591a4c4b63eb9cfffd04a9e5b08657ec84b4261d772b67bbcb493a69b67",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实雪面非紫外测量；自然可见光与不可见紫外可反射，过强紫外伤眼、深色与防紫外不同，无登山/购置指导。"
+    },
+    {
+      "key": "物理_2/050",
+      "sha256": "dda8fd9e1640b3efe1e706c9605b0cdce8dc69f762536a1b83231bb94ae65688",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实竹席仅编材纹理；匿名同一植物在不同背景明暗中的可见性概念，无窥视/隐蔽/位置。"
+    },
+    {
+      "key": "物理_2/051",
+      "sha256": "f3f9ca625611e486deb3ac355e14cf42b506b4736543bc25db22c5e7588bd3c5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实普通黑板静态；较粗糙面反射方向较分散，较光滑较集中，黑色仍反射。"
+    },
+    {
+      "key": "物理_2/052",
+      "sha256": "2515c998a4c3fce2f46bd7603318041565ff7d3fa45f2b32314fffb21def4bbb",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "磨砂玻璃真实微照原视野；两匿名粗糙界面折射率差异影响定性方向，非玻璃处理或观察指导。"
+    }
+  ],
+  "scope": "approved-safe-science-main-only",
+  "full_receipt_sha256": "be0e1d0f6db6808812a4e8ff14579d49fbd5d9f31a5918ebcb3492a13f70711e"
+}

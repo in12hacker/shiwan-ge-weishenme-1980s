@@ -1,0 +1,142 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 43,
+    "key": "物理_2/043",
+    "title": "为什么滴在湿马路上的汽油，会形成瑰丽的五彩颜色？",
+    "child": "肥皂泡有时会发出彩虹般的颜色，这是因为很薄的液膜能够使反射光相互叠加，不同颜色出现不同变化。",
+    "guide": "真实肥皂泡虹彩，为独立生活中可见自然薄膜现象；右匿名两个界面返向光的叠加概念，非膜厚测量、危险液体、接触或操作。",
+    "modern": "透明薄膜的前后界面均可反射光，反射光相互叠加时，对不同波长可以有增强或减弱效应，从而出现虹彩。肥皂泡也会呈现这种普通光学现象。这里不展示或处理旧题中的危险物质。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films",
+    "source_label": "OpenStax：薄膜干涉",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 44,
+    "key": "物理_2/044",
+    "title": "水是无色的，为什么浪花和雪却是白色的？",
+    "child": "浪花里有很多小气泡，雪里有许多冰晶和空气。光被反复散射后，各种颜色混在一起，就往往看起来是白色。",
+    "guide": "真实自然海泡沫和雪地外观，两种普通界面散射概念与真实照片各自独立；路径非显微或实测。",
+    "modern": "水和冰通常在一定范围内透明。很多水—气界面或冰—空气界面能够使可见光多重散射，许多颜色混合成白光，所以浪花和许多雪景呈白色。颜色还可能受杂质、厚度等影响。",
+    "source": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+    "source_label": "NSIDC：雪的光学性质",
+    "sources_additional": [
+      {
+        "url": "https://oceanservice.noaa.gov/facts/seafoam.html",
+        "label": "NOAA：自然海泡沫"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 45,
+    "key": "物理_2/045",
+    "title": "海水为什么是蓝色的？",
+    "child": "海水会吸收一些颜色的光。红端的光相对较容易被吸收，一些蓝光散射回来，所以海水常显蓝色。",
+    "guide": "真实深蓝海景仅显示当时外观；图中不同颜色的传播与散射返回是定性概念，箭长度非实测传播距离、颜色或深度。",
+    "modern": "纯净水体相对更强地吸收可见光中红端的波长，部分蓝光可经散射回到观察者一侧。海水颜色还会受深度、悬浮物、浮游生物和天空反射等影响，并非只因倒映蓝天。",
+    "source": "https://www.usgs.gov/water-science-school/science/water-color",
+    "source_label": "USGS：水的颜色",
+    "sources_additional": [
+      {
+        "url": "https://www.usgs.gov/media/images/color-and-water",
+        "label": "USGS：水中色光吸收与散射"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 46,
+    "key": "物理_2/046",
+    "title": "装满水的脸盆，斜看时为什么觉得水变浅了？",
+    "child": "来自水下物体的光穿出水面时会改变方向。我们觉得它在较近的位置，所以水看起来浅了一些。",
+    "guide": "抽象水面、空气水界面与真实/表观位置。实线光路、虚线反向延长关系定性示意，非实际水深、靠近水面或测量方法。",
+    "modern": "光从水进入空气，会改变传播方向。人眼或其他普通观察系统通常根据进入眼睛的光线方向感知来源，水下物体可能呈现较浅的虚像位置。实际表观位置受观察方向等影响，不能据此判断水深。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/2-3-images-formed-by-refraction",
+    "source_label": "OpenStax：折射形成的像",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 47,
+    "key": "物理_2/047",
+    "title": "同样一幅画，为什么白天和晚上看起来颜色却不同？",
+    "child": "同一幅画在不同的光线下，反射到眼睛的光可能不同，所以颜色看起来也可能不一样。",
+    "guide": "相同四块抽象反射色块在两种一般照明条件下的定性视觉差异，非实际画作、色度测量或照明操作。",
+    "modern": "物体表面反射哪些波长的光，取决于物质反射谱与照明光谱。人类颜色知觉有一定颜色恒常性，但照明变化仍然可能改变视觉感受。图中偏暖效果只是概念，而非所有白天或晚上光线的固定差别。",
+    "source": "https://www.cns.nyu.edu/~david/courses/perception/lecturenotes/color/color.html",
+    "source_label": "NYU：色觉、反射光谱和颜色恒常性",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 48,
+    "key": "物理_2/048",
+    "title": "为什么拍风景照时，常常要在镜头前加一块有色玻璃？",
+    "child": "有颜色的透明材料可能让某些颜色的光通过得比较多，使透过后的光的颜色成分发生变化。",
+    "guide": "匿名透明介质与不同颜色光的定性透过、吸收概念；箭数量和强度不是实测，不绘镜头、器材选择、参数或操作。",
+    "modern": "有色透明材料的透过率可以随波长而不同，一些色光透过得较多，其他波段可能被吸收或反射。不同介质差异很大，不以此作为具体摄影器材或使用建议。",
+    "source": "https://micro.magnet.fsu.edu/primer/lightandcolor/primarycolorsintro.html",
+    "source_label": "Florida State University：光色与选择性透过",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 49,
+    "key": "物理_2/049",
+    "title": "为什么登山运动员都要戴一副黑眼镜？",
+    "child": "太阳光中有眼睛看不见的紫外线，雪也会反射其中一部分。紫外线过多可能伤害眼睛。",
+    "guide": "真实自然雪面照片（复用1743授权母件）非紫外实测；右仅自然雪面对部分可见光、紫外线的反射概念，不涉及登山行为、产品、性能承诺或选择建议。",
+    "modern": "自然光中还有不可见的紫外线，雪面可以反射一部分紫外辐射。过量紫外线可能损伤眼睛。普通有色材料的可见光透过率不等于紫外线透过率，因此看起来深色并不能证明其紫外线阻挡效果。这里只说明自然光学和健康常识，不作装备或登山建议。",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+    "source_label": "WHO：紫外辐射与自然反射及健康影响",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 50,
+    "key": "物理_2/050",
+    "title": "为什么从竹帘外向内看，什么都看不见？",
+    "child": "如果一个物体反射来的光很少，和周围的明暗差也很小，它的细节就可能不容易看清。",
+    "guide": "真实竹席编材为一般植物编织纹理，非竹帘及其透光实测；右同一匿名植物轮廓在不同照明下的可见性概念，无观察位置、隐蔽或布置方法。",
+    "modern": "编织材料可以遮挡部分光；物体反射光较少或与背景对比较小，细节可能较难分辨。视觉还受眼睛适应、光照和材质等影响，不能声称任何编材均有单向可见性。",
+    "source": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-01-light-and-physics.html",
+    "source_label": "MIT：光照与亮度的一般科学",
+    "sources_additional": [
+      {
+        "url": "https://www.cns.nyu.edu/~david/courses/perception/lecturenotes/color/color.html",
+        "label": "NYU：人眼颜色与亮度感知"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 51,
+    "key": "物理_2/051",
+    "title": "黑板是黑色的，为什么也会反光？",
+    "child": "黑色物体可以吸收较多光，但也能反射一部分光。所以黑板有时仍然会出现亮光。",
+    "guide": "真实黑板和粉笔静态外观，仅真实物体；右一般表面粗糙度影响反射方向的定性概念，非实测反射率、精确光路或操作。",
+    "modern": "黑色或深色表面对许多可见光吸收较多，但并非完全吸收。较光滑表面反射方向可能较集中，粗糙表面常有多方向反射。两种现象也可以同时出现。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+    "source_label": "OpenStax：反射定律及漫反射",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 52,
+    "key": "物理_2/052",
+    "title": "为什么磨砂玻璃淋湿后会透明？",
+    "child": "磨砂玻璃有许多细小起伏，会把光散开。如果界面的光学性质变得更接近，散开的光也可能少一些。",
+    "guide": "真实干磨砂玻璃表面微照（原图所示视野约3×3毫米）只显示材料形貌；右匿名粗糙界面两种介质折射率差异及方向改变概念，非实测、玻璃实际透光性能或操作。",
+    "modern": "磨砂面的细小起伏使光的传播方向更分散。介质之间的折射率差如果减小，界面光路方向变化可能变弱，使透过的光更集中。实际效果受磨砂结构、介质等影响，并非任何玻璃都变得完全透明。",
+    "source": "https://phylab.fudan.edu.cn/lib/exe/fetch.php?media=course%3Ainteresting_problems%3A2015%3Atopic16%3Areflectance_and_albedo_difference_between_wet_and_dry_surface.pdf#page=7",
+    "source_label": "复旦大学物理教学存档：湿润粗糙表面反射与光散射研究",
+    "sources_additional": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/20416695241279929",
+        "label": "湿润材料光学现象原研究"
+      }
+    ]
+  }
+]

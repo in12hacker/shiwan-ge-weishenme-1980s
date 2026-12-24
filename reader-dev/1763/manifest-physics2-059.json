@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/059",
+    "volume": "物理_2",
+    "id": 59,
+    "index": 1760,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么望远镜能使我们看清远处的东西？",
+    "author": "吴惟龙",
+    "page": 90,
+    "end": 92,
+    "pdf_page": 104,
+    "pdf_end": 106,
+    "path": "physics2-059.png",
+    "sha256": "30bd3532a1fad5a553bb0ed9da7f3686b55b2c7aaa854011cb929fdb456e66db",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/mission/hubble/overview/why-have-a-telescope-in-space/",
+    "source_label": "NASA：Hubble望远镜观测科学",
+    "caption": "NASA/ESA真实M51天文可见光处理影像，不是裸眼对照或实际光路；右匿名会聚介质与两点分辨概念，不含观日、仪器设计、配置、精确距离或操作。",
+    "alt": "天文光学汇聚与图像分辨；NASA/ESA真实M51天文可见光处理影像，不是裸眼对照或实际光路；右匿名会聚介质与两点分辨概念，不含观日、仪器设计、配置、精确距离或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/astronomy/pages/6-1-telescopes",
+        "label": "OpenStax：天文观测的一般原理"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-059-space.jpg",
+        "filename": "asset-059-space.jpg",
+        "creator": "NASA/ESA/S. Beckwith (STScI), Hubble Heritage Team (STScI/AURA)",
+        "author": "NASA/ESA/S. Beckwith (STScI), Hubble Heritage Team (STScI/AURA)",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hubble_ACS_visible_image_of_M51_(opo1103c).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hubble_ACS_visible_image_of_M51_(opo1103c).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hubble_ACS_visible_image_of_M51_%28opo1103c%29.jpg",
+        "transformations": "原比例缩小，真实Hubble可见光处理观测影像",
+        "width": 2685,
+        "height": 3617,
+        "sha256": "3551754e9604ba2f0efdcb60d5b661b26d3f52ac7f60ac0f09877a37b0f6858b"
+      }
+    ],
+    "mobile_path": "physics2-059-390.png",
+    "mobile_sha256": "ecc56eb201b5b592cc72f19c543cf512ecebac046a36a3675744536ff3c36d4f",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "30bd3532a1fad5a553bb0ed9da7f3686b55b2c7aaa854011cb929fdb456e66db",
+      "mobile_sha256": "ecc56eb201b5b592cc72f19c543cf512ecebac046a36a3675744536ff3c36d4f"
+    }
+  }
+]

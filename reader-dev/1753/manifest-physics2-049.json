@@ -1,0 +1,59 @@
+[
+  {
+    "key": "物理_2/049",
+    "volume": "物理_2",
+    "id": 49,
+    "index": 1750,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么登山运动员都要戴一副黑眼镜？",
+    "author": "张秉德",
+    "page": 73,
+    "end": 75,
+    "pdf_page": 87,
+    "pdf_end": 89,
+    "path": "physics2-049.png",
+    "sha256": "76627591a4c4b63eb9cfffd04a9e5b08657ec84b4261d772b67bbcb493a69b67",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+    "source_label": "WHO：紫外辐射与自然反射及健康影响",
+    "caption": "真实自然雪面照片（复用1743授权母件）非紫外实测；右仅自然雪面对部分可见光、紫外线的反射概念，不涉及登山行为、产品、性能承诺或选择建议。",
+    "alt": "自然雪面与不可见紫外线；真实自然雪面照片（复用1743授权母件）非紫外实测；右仅自然雪面对部分可见光、紫外线的反射概念，不涉及登山行为、产品、性能承诺或选择建议。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "../1743/asset-036-snow-alternate.jpg",
+        "filename": "asset-036-snow-alternate.jpg",
+        "creator": "Perduejn",
+        "author": "Perduejn",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Snow_Roller.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snow_Roller.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Snow_Roller.jpg",
+        "transformations": "复用1743真自然雪面已核母，原比例缩小，非紫外测量",
+        "width": 1000,
+        "height": 1500,
+        "sha256": "590316251aa16c6518b81002d78cdaf71c7aa4f3df0ee37f66836d27b574946d",
+        "reuse_batch": "1743"
+      }
+    ],
+    "mobile_path": "physics2-049-390.png",
+    "mobile_sha256": "9920f7b71659f82f53adb6a32f37777182d6f74ea978e8ac9b7cc2d8b37fc33d",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "76627591a4c4b63eb9cfffd04a9e5b08657ec84b4261d772b67bbcb493a69b67",
+      "mobile_sha256": "9920f7b71659f82f53adb6a32f37777182d6f74ea978e8ac9b7cc2d8b37fc33d"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_2/062",
+    "volume": "物理_2",
+    "id": 62,
+    "index": 1763,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "X射线为什么能透过人体？",
+    "author": "贾冰如",
+    "page": 96,
+    "end": 97,
+    "pdf_page": 110,
+    "pdf_end": 111,
+    "path": "physics2-062.png",
+    "sha256": "411416bf25bc3dcde8e89772e38d24c943cbc136b7090a4802c3db8a7a78a42e",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nibib.nih.gov/sites/default/files/X-ray_Fact_Sheet.pdf#page=1",
+    "source_label": "NIH NIBIB：医学X射线的一般吸收原理",
+    "caption": "医师作者公开自身真实医学手部X射线影像，灰阶仅专业影像外观，不用于诊断。右匿名材料对辐射的相对吸收概念，箭数非透过率实测、不含照射、设备、剂量、操作。",
+    "alt": "X射线的相对透过和吸收；医师作者公开自身真实医学手部X射线影像，灰阶仅专业影像外观，不用于诊断。右匿名材料对辐射的相对吸收概念，箭数非透过率实测、不含照射、设备、剂量、操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-062-xray.jpg",
+        "filename": "asset-062-xray.jpg",
+        "creator": "Mikael Häggström MD",
+        "author": "Mikael Häggström MD",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+        "transformations": "原比例缩小，医师作者公开自身真实医学影像，非诊断",
+        "width": 1466,
+        "height": 2082,
+        "sha256": "fc625315086c915ab0170a6bcb1fc93ffc58ab1cd2bdf331ec2710ee03192b35"
+      }
+    ],
+    "mobile_path": "physics2-062-390.png",
+    "mobile_sha256": "f2ef940d6ed6a2e1eddaabaec69bc75206c12c5389c5b8f09d3e0b8ce997f0c0",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "411416bf25bc3dcde8e89772e38d24c943cbc136b7090a4802c3db8a7a78a42e",
+      "mobile_sha256": "f2ef940d6ed6a2e1eddaabaec69bc75206c12c5389c5b8f09d3e0b8ce997f0c0"
+    }
+  }
+]
