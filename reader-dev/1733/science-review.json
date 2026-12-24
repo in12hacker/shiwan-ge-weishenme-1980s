@@ -1,0 +1,127 @@
+{
+  "images": [
+    {
+      "key": "物理_2/023",
+      "sha256": "6e43a0298a83caf66c30d08c40d8a888851247e0b509246b3b9914402593e116",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名水平冷热温差，持续不均匀热交换时自然对流的闭合概念，非稳定暖上冷下分层，不给食物摆放、冷却法。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/024",
+      "sha256": "d77485f00f76bb95be0aa60af56d413a531c60c6897ee0c0766bb94fc651a051",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实池塘冰面，淡水约4℃密度最大、冰密度较小，水面散热及自然分层，水面线非实测、不作安全判断。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/025",
+      "sha256": "de1498014f0d06277cd91989d110f8cfcc178f20e3ad133293d0d2a59f3638b6",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实自然冰柱，表面水膜沿冰柱向下流动及冻结放热概念，不涉及接近采冰或人为制作。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/026",
+      "sha256": "9dcdef580cbe027c36cb6a4c51d909363af3f28a080a77a8f80167a32a61b741",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同类组织内水分向生长冰晶迁移与冰晶消退后孔隙对应，定性非实测、非加工方法。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/027",
+      "sha256": "0a43722b5188aa9accdbb8d11cbb8b3f401cde56784e6b44b4c14ddbe5696e41",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真冬日背影呼出白雾清楚，蒸气不可见与凝结微滴散射光，原件见实、不作测温检测。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/028",
+      "sha256": "239c782ccf6f37246c82a3b88e5049d7bbb2f1d77159bbb1a450da748bbb7776",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实冰棒外观非白雾实摄；周围水汽遇冷凝滴，不是冷物自身蒸发或操作。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/029",
+      "sha256": "4ae046d537f5ca797a40e8886d5ae49d6ec500a720ad4755be7ecb5e423220ff",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "匿名皮肤相同汗滴、不同空气流动及近表面空气更新影响蒸发定性，不提供酷热保障。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/030",
+      "sha256": "ff16fbb18055ee398b6770e56c65c7c18935aea25976c64f0e7f72bd90f67649",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "土层周年温度曲线衰减与相位滞后定性，非井水实际测量或取水、接近井口。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/031",
+      "sha256": "d18e0f06ef31fd43b1fa6b5554152f655f5a6a868f172eab9c2ea11c359b9927",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "皮肤热交换与感觉神经游离末梢概念，较强冷刺激可能出现冷痛，非人体测试或阈值。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/032",
+      "sha256": "275a1f7e17ef0d6622c4ec96fcb202f82e7d3e5131100413fe8ea6a8b84c41d2",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同初始温度材料与较暖匿名物体接触热流差别，非触摸实验或测试温度。",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/130",
+      "sha256": "82450339b170d1927c739d1c77e2e94a4fbc42f591b33223dcf299a36140301f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真窗霜叶脉状晶体，多起点、局部湿热影响分支长度和形态的定性示意，非显微分子或形成实测。",
+      "restored_article": true
+    }
+  ],
+  "scope": "ordinary-approved-subset",
+  "full_receipt_sha256": "219cc37646a86ce33978e66e536cc833e79d4fc133cf1b147c8ac3b8e132fe32"
+}

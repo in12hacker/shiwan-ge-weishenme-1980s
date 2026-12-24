@@ -1,0 +1,140 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 33,
+    "key": "物理_2/033",
+    "title": "为什么竹席比草席凉快？",
+    "child": "有些席子的表面与空气间隙不同，带走热量的快慢也可能不同。",
+    "guide": "两真实植物纤维席的静态照片，非同规格、同温度的热感测量；右橙箭表示较暖皮肤向材料传递热量的概念，匿名连续接触与空气间隙对短时热交换影响概念，无触摸试验。",
+    "modern": "竹席、草席的材质、编织结构、实际接触面积、空气间隙等会影响热量传递。不同材料与表面湿度也会影响感觉，不能把所有竹席都说成必然更凉。",
+    "source": "https://www.jstage.jst.go.jp/article/jssdj/60/6/60_6_55/_article/-char/en",
+    "source_label": "J-STAGE：植物纤维席的热与感觉研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 35,
+    "key": "物理_2/035",
+    "title": "为什么脏雪比干净的雪先融化？",
+    "child": "干净的白雪反射很多光。如果雪面变暗，可能吸收更多热量，融化也可能更快。",
+    "guide": "NASA真实2009年San Juan山区含尘雪的遥感影像；暗色无雪地表不等于尘染雪。右为同样入射光的定性反照率与吸收概念，非测得热流或融雪速度。",
+    "modern": "较洁净的雪通常能反射较多太阳辐射。一些暗色颗粒降低雪面反照率，可能使雪吸收更多能量而加快融化。较厚的覆盖物也可能隔热，实际效果依情况而异。",
+    "source": "https://science.nasa.gov/earth/earth-observatory/dust-accelerates-snow-melt-in-san-juan-mountains-39164/",
+    "source_label": "NASA：圣胡安山区尘埃与融雪观测",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/painted-glaciers-examining-debris-on-top-of-earths-icy-white-canvases/",
+        "label": "NASA：冰川碎屑覆盖和热量影响"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 36,
+    "key": "物理_2/036",
+    "title": "雪球为什么越滾越大？",
+    "child": "一些雪颗粒可以黏在一起。雪团在自然运动中碰到更多这样的雪，可能变得更大。",
+    "guide": "真实自然雪卷景物（原件1000×1500仅插入辅窗、按原比例缩小，不人工放大）；右抽象不同大小雪团与周围雪颗粒接触，不是同一雪卷实测时间序列或人的操作。",
+    "modern": "雪颗粒可以因局部含水、形态等因素互相黏连。有些较湿的雪在自然运动中会继续聚集，形成越来越大的雪团；并非任何雪质都容易黏连。",
+    "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow",
+    "source_label": "英国气象局：不同自然雪况",
+    "sources_additional": [
+      {
+        "url": "https://www.metoffice.gov.uk/blog/2026/weird-weather-nine-unusual-phenomena-explained-",
+        "label": "英国气象局：自然雪卷现象"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 37,
+    "key": "物理_2/037",
+    "title": "为什么公路爱在春天翻浆？",
+    "child": "地面下的冰在春季可能逐渐变成水。如果水留在土里，土就可能变得松软。",
+    "guide": "匿名地表和自然土层，冬季冻水与春季上层融水、较深未解冻层的概念；非实际公路、载荷、施工或驾驶方法。",
+    "modern": "含水土壤冬季冻结，春季上层可能先解冻。若较深一层仍未解冻，水的排出可能受阻，使上层含水增加、土壤变软。其他地质、天气条件也会影响实际现象。",
+    "source": "https://www.fhwa.dot.gov/publications/research/infrastructure/geotechnical/98139/04.cfm",
+    "source_label": "FHWA：自然冻融与地表水分变化研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 38,
+    "key": "物理_2/038",
+    "title": "为什么超低温会改变物质的性质？",
+    "child": "同一种物质在不同环境里可能有不同状态。冥王星非常寒冷，那里甚至有自然形成的氮冰。",
+    "guide": "NASA/JHUAPL/SwRI自然冥王星影像；其Sputnik Planitia含氮冰由NASA科学解释（心形亮区并非整片均为氮），不能凭照片测温。右氮分子气态与固态热运动和排列概念，固态中仍有热振动，非实测氮晶格、低温技术、参数或操作。",
+    "modern": "温度与粒子的热运动及物态有关。自然极冷的冥王星地表存在固态氮，而氮在日常环境中常呈气态；粒子在固态也仍然有热运动。不同物质响应不同，不能认为一切物质都发生同样变化。",
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "source_label": "NASA：冥王星的自然氮冰地表",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "label": "OpenStax：普通物态变化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 39,
+    "key": "物理_2/039",
+    "title": "为什么超高压能够改变物质的性质？",
+    "child": "石墨和金刚石都含碳，但碳原子连接方式不同，所以外观和性质也很不同。自然深部环境会影响矿物形成。",
+    "guide": "真实天然石墨及金刚石外观，非实际原子的观察；下部为层状碳连接与局部四邻空间连接的理想化概念，非自然压力实测、工业制备或转化路径。",
+    "modern": "自然环境中的压力和温度可能影响晶体结构的稳定性。石墨与金刚石都由碳组成，但原子排列不同（石墨层间较易滑动，金刚石三维连接使硬度较高），许多物理性质也不同；不把这种自然矿物差异简化为单一原因。",
+    "source": "https://naturalhistory.si.edu/education/teaching-resources/earth-science/gems-and-minerals-beauties-and-building-blocks",
+    "source_label": "Smithsonian：天然矿物与晶体结构",
+    "sources_additional": [
+      {
+        "url": "https://qrius.si.edu/browse/object/10019235",
+        "label": "Smithsonian：天然矿物科学实物"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 40,
+    "key": "物理_2/040",
+    "title": "为什么阳光透过三棱镜后，会变成七色光带？",
+    "child": "白光里有许多不同颜色的光。它们经过透明材料时的偏折可能不同，就能分成一条连续彩色光带。",
+    "guide": "白光经过匿名透明介质时，各颜色折射趋向不同；图内色差夸张，连续色带非实际测角、实验装置或观日方法。",
+    "modern": "白光包含许多波长的可见光。透明介质的折射率随波长变化，因而不同颜色的光可能发生不同程度的偏折。光谱实际上是连续的，常见七色是人为的颜色区分。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion",
+    "source_label": "OpenStax：光的色散",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 41,
+    "key": "物理_2/041",
+    "title": "法国国旗上的三色带，宽度为什么不一样？",
+    "child": "平常法国国旗的蓝、白、红三条一样宽。明暗不同的图案有时看起来大小不同，需要区分看起来和实际大小。",
+    "guide": "通常法国国旗根据政府公开历史规定绘三条等宽，仅比例概念；右黑白反转两个几何大小相同的方块，是独立明暗视觉现象，不证明某个旗制比例因果。",
+    "modern": "法国政府公开历史说明通常三色国旗由等宽垂直色带构成。不同历史用途和场合另有制度背景，不能泛称所有法国国旗色带不等宽。明暗反差有时会影响所感知的大小，但不应直接推断旗制成因。",
+    "source": "https://www.info.gouv.fr/actualite/la-petite-histoire-du-drapeau-tricolore",
+    "source_label": "法国政府：三色旗历史与规定",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3188404/",
+        "label": "明暗反差产生视觉大小差异的研究"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 42,
+    "key": "物理_2/042",
+    "title": "为什么雨中路灯有一圈圈光环？",
+    "child": "空气里的小水滴会改变光传播的方向。灯光周围有时就出现亮晕，也可能看到淡淡的彩色光环。",
+    "guide": "真实雾中灯光照片仅显示光晕外观，并非颜色或粒径实测；右中心明晕与淡色环为普通光学概念，非实际光场或夜间行动指导。",
+    "modern": "雨雾中的小水滴会使光散射；在一些雾滴大小较均一的情况下，衍射可以产生彩色光环，常见各环组内蓝紫在内、红色在外。看见的宽亮晕和清晰彩环并不总是同一现象。",
+    "source": "https://cloudatlas.wmo.int/en/corona.html",
+    "source_label": "WMO：光冠的形成",
+    "sources_additional": [
+      {
+        "url": "https://www.montana.edu/jshaw/corona.html",
+        "label": "Montana State University：自然光冠物理"
+      }
+    ]
+  }
+]

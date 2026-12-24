@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/040",
+    "volume": "物理_2",
+    "id": 40,
+    "index": 1741,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么阳光透过三棱镜后，会变成七色光带？",
+    "author": "吴惟龙",
+    "page": 58,
+    "end": 60,
+    "pdf_page": 72,
+    "pdf_end": 74,
+    "path": "physics2-040.png",
+    "sha256": "0e6817c72d1b63a29daf7fc9e094611409625c66db7d976f18fb1068926cc842",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion",
+    "source_label": "OpenStax：光的色散",
+    "caption": "白光经过匿名透明介质时，各颜色折射趋向不同；图内色差夸张，连续色带非实际测角、实验装置或观日方法。",
+    "alt": "自然白光的色散；白光经过匿名透明介质时，各颜色折射趋向不同；图内色差夸张，连续色带非实际测角、实验装置或观日方法。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-040-390.png",
+    "mobile_sha256": "e87f28ae17a52c684d13c4803526caa2cd6e12f2628e7042923f0a12b53110be",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "0e6817c72d1b63a29daf7fc9e094611409625c66db7d976f18fb1068926cc842",
+      "mobile_sha256": "e87f28ae17a52c684d13c4803526caa2cd6e12f2628e7042923f0a12b53110be"
+    }
+  }
+]

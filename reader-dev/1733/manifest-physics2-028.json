@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/028",
+    "volume": "物理_2",
+    "id": 28,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "夏天，为什么棒冰会冒汽？",
+    "author": "徐青山",
+    "page": 41,
+    "end": 41,
+    "pdf_page": 55,
+    "pdf_end": 55,
+    "path": "physics2-028.png",
+    "sha256": "239c782ccf6f37246c82a3b88e5049d7bbb2f1d77159bbb1a450da748bbb7776",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.weather.gov/fgz/cloudscontrails",
+    "source_label": "NWS：水汽凝结形成小液滴",
+    "caption": "真实冰棒静态成品照片非白雾实拍；右图小点为不可见水汽，大圈为凝结小液滴概念，非实际粒径、温度或操作。",
+    "alt": "冷表面使周围水汽形成雾滴；真实冰棒静态成品照片非白雾实拍；右图小点为不可见水汽，大圈为凝结小液滴概念，非实际粒径、温度或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "label": "OpenStax：状态变化"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-028-icecream.jpg",
+        "filename": "asset-028-icecream.jpg",
+        "creator": "Willis Lam",
+        "author": "Willis Lam",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Grape_Popsicle_(27017361690).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Grape_Popsicle_(27017361690).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Grape_Popsicle_%2827017361690%29.jpg",
+        "transformations": "原比例缩小，真实成品但不是白雾证明",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "7aaa5a9fefcee90cfd3f39716c1077dae19f54f9633540138a35eed9c45a15b5"
+      }
+    ],
+    "mobile_path": "physics2-028-390.png",
+    "mobile_sha256": "486a738253e2d6c582b2d221ae8ee7725731dce57080917af416dcc6330d9f2e",
+    "review_state": "independent-review-passed",
+    "index": 1729,
+    "license_scope": "整张合板遵循 CC BY-SA 2.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "239c782ccf6f37246c82a3b88e5049d7bbb2f1d77159bbb1a450da748bbb7776",
+      "mobile_sha256": "486a738253e2d6c582b2d221ae8ee7725731dce57080917af416dcc6330d9f2e"
+    }
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "path": "asset-024-ice.jpg",
+    "sha256": "43130972f4e60b38cb4c487e2ac5b40534a91cc4cf6587e03670dcaad25896d0"
+  },
+  {
+    "path": "asset-025-icicle.jpg",
+    "sha256": "3bf3bae33af26e9b405a7985544f106e54a8b155e34461a7f665efeae32ec4d5"
+  },
+  {
+    "path": "asset-027-breath-third.jpg",
+    "sha256": "24c44b9756e95b28aa7d338e25608d256e1a79beaa2c13335dc9fe7742f77bce"
+  },
+  {
+    "path": "asset-028-icecream.jpg",
+    "sha256": "7aaa5a9fefcee90cfd3f39716c1077dae19f54f9633540138a35eed9c45a15b5"
+  },
+  {
+    "path": "asset-130-frost.jpg",
+    "sha256": "46179bc653775f0909fa1e8117f3228c2f21389a6219de2826f35063127682fb"
+  },
+  {
+    "path": "physics2-023-390.png",
+    "sha256": "ca42bf9a8858dee19658996b14fb90df85aad436a712bc7cc60e6556dc4377a2"
+  },
+  {
+    "path": "physics2-023.png",
+    "sha256": "6e43a0298a83caf66c30d08c40d8a888851247e0b509246b3b9914402593e116"
+  },
+  {
+    "path": "physics2-024-390.png",
+    "sha256": "065f10286a7158d359c88ae54f489c0ef864848800969f353ed7d9b8a22b86f7"
+  },
+  {
+    "path": "physics2-024-paper-p035-frozen-lake-historical-390.png",
+    "sha256": "1a602b5a8f055d7444ea8e0d70b2950a787d7068b940f115f87da40224ab3d31"
+  },
+  {
+    "path": "physics2-024-paper-p035-frozen-lake-historical.png",
+    "sha256": "cacf7d772505fb0aa1bc24910f80366590221e02ee3a971ae1cb5f89a0efefbf"
+  },
+  {
+    "path": "physics2-024.png",
+    "sha256": "d77485f00f76bb95be0aa60af56d413a531c60c6897ee0c0766bb94fc651a051"
+  },
+  {
+    "path": "physics2-025-390.png",
+    "sha256": "2cd1706dfd2a1c7a5d24965ac39bdaf9e8632f3977917081f6a1c1a9d3347500"
+  },
+  {
+    "path": "physics2-025-paper-p036-icicles-historical-390.png",
+    "sha256": "bdd914ce57c40a4a62cfcbb19658397f8c283b96add82ed1ea27a267b70fa7ad"
+  },
+  {
+    "path": "physics2-025-paper-p036-icicles-historical.png",
+    "sha256": "39331ab0ebd57c74202b05bcde262ec01df06b88889ec29494b471cec1ea795f"
+  },
+  {
+    "path": "physics2-025.png",
+    "sha256": "de1498014f0d06277cd91989d110f8cfcc178f20e3ad133293d0d2a59f3638b6"
+  },
+  {
+    "path": "physics2-026-390.png",
+    "sha256": "19190e669a409417f990a29b784b652ec9366f0493e5408a9c02dd5b36c81b0d"
+  },
+  {
+    "path": "physics2-026.png",
+    "sha256": "9dcdef580cbe027c36cb6a4c51d909363af3f28a080a77a8f80167a32a61b741"
+  },
+  {
+    "path": "physics2-027-390.png",
+    "sha256": "bc7922d1a740b04a7571c61d7f8838e655b4299a245c76b1c1b5bc121e36ecf0"
+  },
+  {
+    "path": "physics2-027.png",
+    "sha256": "0a43722b5188aa9accdbb8d11cbb8b3f401cde56784e6b44b4c14ddbe5696e41"
+  },
+  {
+    "path": "physics2-028-390.png",
+    "sha256": "486a738253e2d6c582b2d221ae8ee7725731dce57080917af416dcc6330d9f2e"
+  },
+  {
+    "path": "physics2-028-paper-p041-ice-pop-historical-390.png",
+    "sha256": "c7b0db19d572628cc35729363832bebd42c93c6bf4a57ff5771c88d632260aab"
+  },
+  {
+    "path": "physics2-028-paper-p041-ice-pop-historical.png",
+    "sha256": "67898a8b47856f3b39ac5f6e1363bd0eaeee17844a730efdc05d286d2a379094"
+  },
+  {
+    "path": "physics2-028.png",
+    "sha256": "239c782ccf6f37246c82a3b88e5049d7bbb2f1d77159bbb1a450da748bbb7776"
+  },
+  {
+    "path": "physics2-029-390.png",
+    "sha256": "7e21d7ba736f4adb6a66a250a3f2847e0fab308a69ffe73df7a17761c9cefa28"
+  },
+  {
+    "path": "physics2-029-paper-p042-hand-fan-historical-390.png",
+    "sha256": "43126f3f442fe86f2422f005083a9b08ef5b6b7f8713a298de7b6ceb1917784d"
+  },
+  {
+    "path": "physics2-029-paper-p042-hand-fan-historical.png",
+    "sha256": "e346766ff765ee7c05d5d9eb7b7314f39937f228e8df2d9c85ac5e10ff3c1d2f"
+  },
+  {
+    "path": "physics2-029.png",
+    "sha256": "4ae046d537f5ca797a40e8886d5ae49d6ec500a720ad4755be7ecb5e423220ff"
+  },
+  {
+    "path": "physics2-030-390.png",
+    "sha256": "709853e650ded9b56eedf10fd7195f7e762c81c730c14824bd4ba184a1811934"
+  },
+  {
+    "path": "physics2-030-paper-p044-summer-groundwater-historical-390.png",
+    "sha256": "1522e3513e634fef9a12acdf98920019d3b10602ca759924dba51295085c319b"
+  },
+  {
+    "path": "physics2-030-paper-p044-summer-groundwater-historical.png",
+    "sha256": "706b0620f200c173f458616851d85cafb39817f22d6492f3f82e275244ac062f"
+  },
+  {
+    "path": "physics2-030-paper-p044-winter-groundwater-historical-390.png",
+    "sha256": "9471dae908257811168d0c59f9a81d2f717556c7a2bfc5c07dc062b97acdbb36"
+  },
+  {
+    "path": "physics2-030-paper-p044-winter-groundwater-historical.png",
+    "sha256": "31b44c2611a9fc74a9efae81a7c349402dc87ff7fd9a1c789c075f328d98fa58"
+  },
+  {
+    "path": "physics2-030.png",
+    "sha256": "ff16fbb18055ee398b6770e56c65c7c18935aea25976c64f0e7f72bd90f67649"
+  },
+  {
+    "path": "physics2-031-390.png",
+    "sha256": "d73bd9473dd4e8782879ce51c0325f141c21abc94dacc00655f2c053558c2de7"
+  },
+  {
+    "path": "physics2-031.png",
+    "sha256": "d18e0f06ef31fd43b1fa6b5554152f655f5a6a868f172eab9c2ea11c359b9927"
+  },
+  {
+    "path": "physics2-032-390.png",
+    "sha256": "bda06c63d001174a8f896a8b740f16a82cac671ba0d1939d4eab1e509616cc49"
+  },
+  {
+    "path": "physics2-032.png",
+    "sha256": "275a1f7e17ef0d6622c4ec96fcb202f82e7d3e5131100413fe8ea6a8b84c41d2"
+  },
+  {
+    "path": "physics2-130-390.png",
+    "sha256": "f3189a35bf94bc628970a39e11da20b25521e3c0fb6bffce5f2fde9dfccb673a"
+  },
+  {
+    "path": "physics2-130-paper-p038-window-frost-historical-390.png",
+    "sha256": "6b470ff4862d731aba22d0eaa141336dcdb4249c3bde3b06ae3a874121875cfd"
+  },
+  {
+    "path": "physics2-130-paper-p038-window-frost-historical.png",
+    "sha256": "52a5605bd6d916b60bba2cf40224296a8619d075fd54fb992fea7703d4ef4843"
+  },
+  {
+    "path": "physics2-130.png",
+    "sha256": "82450339b170d1927c739d1c77e2e94a4fbc42f591b33223dcf299a36140301f"
+  }
+]

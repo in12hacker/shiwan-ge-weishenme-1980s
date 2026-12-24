@@ -1,0 +1,164 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 23,
+    "key": "物理_2/023",
+    "title": "用冰冷却食物，食物应放在冰上还是冰下？",
+    "child": "空气如果有冷暖差异，就可能自然流动。流动也会把热量带到其他地方。",
+    "guide": "同一空间内匿名水平温差及持续不均匀热交换时可能的自然对流；图只说明温度、密度和热量重新分布，不含冰、食物或放置、冷却建议。",
+    "modern": "相近气压下较冷空气通常密度较大，可下降；较暖空气可上升。温度差和持续不均匀热交换等条件可能引发自然对流，不能仅凭旧书概括判断所有空间中的实际温度。",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "source_label": "OpenStax：传热的一般机制",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 24,
+    "key": "物理_2/024",
+    "title": "为什么冰总是结在水的表面？",
+    "child": "冰比同体积的液态水轻，所以能浮起来。湖面常向周围空气失去热量，容易较早出现冰。",
+    "guide": "真实自然池塘冰面照片只说明当时外观；右为自然水面热量散失、冰浮和淡水温度分层的概念，水面线仅表示示意位置，不是实际冰厚、温度剖面或安全判断。",
+    "modern": "淡水在约4℃密度最大。低于这一温度的水密度会减小；气温及自然散热等使水面可以较早冻结，密度较低的冰浮于液态水之上。并非所有水体都以同样方式结冰，不能从外观判断冰面安全。",
+    "source": "https://www.usgs.gov/water-science-school/science/water-density?qt-science_center_objects=0",
+    "source_label": "USGS：水的密度性质",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 25,
+    "key": "物理_2/025",
+    "title": "屋檐下的冰柱是怎样形成的？",
+    "child": "有些自然水滴会变成冰。冰渐渐积累，就可能形成长长的冰柱。",
+    "guide": "真实冰柱景物仅外观；右为冰柱表面水膜流动、冻结时释放潜热以及冰积累的自然概念，非实际生长观测、环境条件或接触采冰方法。",
+    "modern": "液态水在自然寒冷环境中可以冻结，冻结时向周围释放潜热。冰柱形状随水膜流动、局部冻结与环境变化而异，不一定对称。自然冰柱可能掉落，注意保持距离。",
+    "source": "https://www.physics.utoronto.ca/nonlinear/abstracts/CM10abstract.html",
+    "source_label": "多伦多大学：自然冰柱形态研究摘要",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "label": "OpenStax：状态变化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 26,
+    "key": "物理_2/026",
+    "title": "冰豆腐为什么会有许多小孔？",
+    "child": "豆腐里有许多水。水的状态变化会改变豆腐内部的结构，后来可能留下小孔。",
+    "guide": "三个图为同一类组织水分分布、冰晶生长及其消退后的孔隙概念，尺寸与孔隙数量非实测；并非加工或制作流程。",
+    "modern": "含水组织中形成冰晶时，水分可能向晶体生长处迁移，局部组织结构受到影响。冰晶消退后可以留下较大孔隙；具体形态和程度随原料结构等因素而异。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0260877416302278",
+    "source_label": "Journal of Food Engineering：豆腐微观结构研究",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 130,
+    "key": "物理_2/130",
+    "title": "玻璃窗上结的冰，为什么会有各种各样的花纹？",
+    "child": "窗上的冰花是许多冰晶形成的。不同位置的冰晶生长不同，就像一棵棵小树枝一样。",
+    "guide": "真窗霜展示自然枝状冰晶的形态；右为具有不同起点和分枝长短的冰晶概念，非真实显微图或定量条件。",
+    "modern": "冰晶的晶格性质使晶体可沿多方向生长；玻璃上水分可能凝华，也可能由小液滴冻结。局部湿度、温度、表面特征等影响分枝发展，因此窗霜形态不只一种。",
+    "source": "https://marine.weather.gov/glossary.php?word=frost",
+    "source_label": "NOAA：霜的晶体形态",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm",
+        "label": "NWS：露与霜"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 27,
+    "key": "物理_2/027",
+    "title": "冬天，为什么我们呼出气是白色的？",
+    "child": "我们呼出的气含有水汽。周围很冷时，一些水汽会变成小水滴，看起来像一小朵白云。",
+    "guide": "真冬日人物静态白气外观，不能测温；右为水蒸气与可见微小液滴的差别概念，无实际粒径测量。",
+    "modern": "呼出的空气含水蒸气。水汽在较冷环境中可以凝结成小液滴，微小液滴散射光而显现为白雾。在某些情形也会存在冰晶；水蒸气本身不可见。",
+    "source": "https://www.weather.gov/fgz/cloudscontrails",
+    "source_label": "NWS：空气水分凝结形成可见小滴",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 28,
+    "key": "物理_2/028",
+    "title": "夏天，为什么棒冰会冒汽？",
+    "child": "冷冷的冰棒旁边，空气里的水汽有时会变成微小的水滴，形成白雾。",
+    "guide": "真实冰棒静态成品照片非白雾实拍；右图小点为不可见水汽，大圈为凝结小液滴概念，非实际粒径、温度或操作。",
+    "modern": "空气中的水蒸气在较冷的物体附近可凝结。可见白雾来自周围空气水分的状态变化，不是冰棒主动产生大量水蒸气。",
+    "source": "https://www.weather.gov/fgz/cloudscontrails",
+    "source_label": "NWS：水汽凝结形成小液滴",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "label": "OpenStax：状态变化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 29,
+    "key": "物理_2/029",
+    "title": "搧扇子为什么会凉快？",
+    "child": "空气流动会影响皮肤散热。汗液变成水汽时也会带走一些热量，所以有时会感觉凉快。",
+    "guide": "匿名皮肤表面的定性汗滴与空气流动，箭表示蒸发方向及定性差别，不是体温或蒸发速率测量、降温方法或高温安全保证。",
+    "modern": "流动的空气可能带走表面附近的湿空气，促进汗液蒸发，并改变对流换热。实际感觉受空气温度、湿度、个体状态等影响，并非空气流动总能使人体安全降温。",
+    "source": "https://openstax.org/books/anatomy-and-physiology/pages/24-6-energy-and-heat-balance",
+    "source_label": "OpenStax：人体能量和热量平衡",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：自然热交换"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 30,
+    "key": "物理_2/030",
+    "title": "为什么井水冬暖夏凉？",
+    "child": "地下的温度不像地表那样随着天气迅速变化，因此夏冬时可能有不同的感觉。",
+    "guide": "匿名土层与相对温度季节曲线概念，非井水实测或具体深度关系，不含取水或饮用方法。",
+    "modern": "地表温度随季节变化，温度扰动沿土层传播会衰减并产生相位滞后，使较深处的温度变化往往较小、较慢。地下水还受到流动、地质与当地气候影响。",
+    "source": "https://soilphysics.okstate.edu/software/SoilTemperature/document.pdf#page=1",
+    "source_label": "Oklahoma State University：土壤温度波动与深度的研究说明",
+    "sources_additional": [
+      {
+        "url": "https://pubs.usgs.gov/wsp/2220/report.pdf#page=75",
+        "label": "USGS：地下水温与地表变化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 31,
+    "key": "物理_2/031",
+    "title": "冬天的冷水为什么会刺手？",
+    "child": "皮肤有帮助我们感知冷热的神经。当冷刺激较强时，有时不只是感觉冷，还会感觉疼。",
+    "guide": "匿名皮肤与温度感受神经末梢概念，箭表示可能的热交换和信号；非人体实测、耐冷阈值或冷水测试。",
+    "modern": "皮肤温度变化可影响感觉神经末梢，冷觉与冷痛涉及不完全相同的感受机制，较强的冷刺激可能被感觉为疼痛。感觉也受个体与环境条件影响，不能作为耐冷能力依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35679808/",
+    "source_label": "冷觉与冷痛感受机制综述",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 32,
+    "key": "物理_2/032",
+    "title": "在同样温度下，我们摸着铁和木头，为什么觉得冷热不一样？",
+    "child": "两件东西温度一样，也不一定感觉一样。它们带走热量的快慢可能不同。",
+    "guide": "相同初始温度的匿名金属、木材与较暖物体接触时，热流箭长度为定性比较，非真实热流值或人体接触试验。",
+    "modern": "物体的导热率、密度、比热容以及表面接触情况会共同决定短时热交换。较暖的皮肤与较冷材料之间，若热量传出较快，可能显得更冷。金属和木材处于相同温度时，也可以有不同温感。",
+    "source": "https://van.physics.illinois.edu/ask/listing/44029",
+    "source_label": "伊利诺伊大学普通物理问答：等温材料与热感受",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：传热机制"
+      }
+    ]
+  }
+]

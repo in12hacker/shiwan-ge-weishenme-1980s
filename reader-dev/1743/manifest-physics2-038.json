@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/038",
+    "volume": "物理_2",
+    "id": 38,
+    "index": 1739,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么超低温会改变物质的性质？",
+    "author": "冷北和",
+    "page": 53,
+    "end": 56,
+    "pdf_page": 67,
+    "pdf_end": 70,
+    "path": "physics2-038.png",
+    "sha256": "419ea26b240f9086bfa847111c3d4cc03060a2b7d7765da0f53df78b1f1858a7",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "source_label": "NASA：冥王星的自然氮冰地表",
+    "caption": "NASA/JHUAPL/SwRI自然冥王星影像；其Sputnik Planitia含氮冰由NASA科学解释（心形亮区并非整片均为氮），不能凭照片测温。右氮分子气态与固态热运动和排列概念，固态中仍有热振动，非实测氮晶格、低温技术、参数或操作。",
+    "alt": "自然低温与物质状态；NASA/JHUAPL/SwRI自然冥王星影像；其Sputnik Planitia含氮冰由NASA科学解释（心形亮区并非整片均为氮），不能凭照片测温。右氮分子气态与固态热运动和排列概念，固态中仍有热振动，非实测氮晶格、低温技术、参数或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "label": "OpenStax：普通物态变化"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-038-pluto.jpg",
+        "filename": "asset-038-pluto.jpg",
+        "creator": "NASA/JHUAPL/SwRI/Alex Parker",
+        "author": "NASA/JHUAPL/SwRI/Alex Parker",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg",
+        "transformations": "原比例缩小，NASA冥王星真色影像，非物态测量",
+        "width": 8000,
+        "height": 8000,
+        "sha256": "62ef4b19c16ad8a2c6397657ff3891cc818d161711369dd97b01ef862202b15a"
+      }
+    ],
+    "mobile_path": "physics2-038-390.png",
+    "mobile_sha256": "2b54c1113c6e0c47fb4fb1d7d918986cddce6d457781dc31a712b06dbeeacf61",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "419ea26b240f9086bfa847111c3d4cc03060a2b7d7765da0f53df78b1f1858a7",
+      "mobile_sha256": "2b54c1113c6e0c47fb4fb1d7d918986cddce6d457781dc31a712b06dbeeacf61"
+    }
+  }
+]

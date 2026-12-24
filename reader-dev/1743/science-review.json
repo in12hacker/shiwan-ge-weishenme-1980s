@@ -1,0 +1,96 @@
+{
+  "images": [
+    {
+      "key": "物理_2/033",
+      "sha256": "289eef200812f47046c89e944d4cb8533ed81b67128f703c21ee2a7b41fa3ba8",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实竹席、莎草席对应；匿名接触与空气间距不同，较暖皮肤热流箭清楚。"
+    },
+    {
+      "key": "物理_2/035",
+      "sha256": "32512c7381b87a036a712654d0afa346185f27b373b57965fd33fe5972742d26",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "实际NASA San Juan含尘雪遥感，左图不是反照率实测；同入射光下定性反射与吸收差异。"
+    },
+    {
+      "key": "物理_2/036",
+      "sha256": "88f1aa3fe38467e2284567c1927d403269529b0dd2851c91d679368bfab430a5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真正自然雪卷照片（未用错误木制候件）；湿雪颗粒黏合概念，三不同大小并不冒称实测连续轨迹。"
+    },
+    {
+      "key": "物理_2/037",
+      "sha256": "07e91cbfcee623cffa3058bc8347904d412c57d3b641a45d8543b4793ad99771",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "春季上层融水与深层残冰对照，说明未冻透底层可能阻水；非交通操作。"
+    },
+    {
+      "key": "物理_2/038",
+      "sha256": "419ea26b240f9086bfa847111c3d4cc03060a2b7d7765da0f53df78b1f1858a7",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "NASA真实冥王星及局部氮冰事实，匿名双原子分子气态/固态热运动与排列概念，不涉及技术。"
+    },
+    {
+      "key": "物理_2/039",
+      "sha256": "64e547ed8bbbd42d1c6fb65f7997ce67470d9d749489a415e0da8ba17a82ab92",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真天然石墨与金刚石照片分别对应；碳层状与局部四邻、层滑及硬度机制明确，非人工制备。"
+    },
+    {
+      "key": "物理_2/040",
+      "sha256": "0e6817c72d1b63a29daf7fc9e094611409625c66db7d976f18fb1068926cc842",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "白光进入后连续色谱，红偏折较小紫较大，定性两界面色散，不教观日。"
+    },
+    {
+      "key": "物理_2/041",
+      "sha256": "6f680af1341ad2403e7b91ebef3321fa5973bbb2436f4b74aa8b2696047a6d57",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实官方普通法国旗三等宽，等尺寸黑白反转方块独立表明视觉反差，并纠正历史泛化。"
+    },
+    {
+      "key": "物理_2/042",
+      "sha256": "606a8e57d3e6e3c9707a4b9cb262f3480498e85ec61df8b449e778bf10b0d2db",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真雾中灯光亮晕照片；一般雾滴散射及相近滴径下衍射色环，内蓝外红，不作行动建议。"
+    }
+  ],
+  "scope": "ordinary-approved-subset",
+  "full_receipt_sha256": "64467f12baafe9d822f0825a85dd3b9c5d7df9fc01cd9cbff5fa2d69f240a59d"
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/130",
+    "volume": "物理_2",
+    "id": 130,
+    "restored_article": true,
+    "original_order_count": false,
+    "title": "玻璃窗上结的冰，为什么会有各种各样的花纹？",
+    "author": "湜介",
+    "page": 37,
+    "end": 39,
+    "pdf_page": 51,
+    "pdf_end": 53,
+    "path": "physics2-130.png",
+    "sha256": "82450339b170d1927c739d1c77e2e94a4fbc42f591b33223dcf299a36140301f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://marine.weather.gov/glossary.php?word=frost",
+    "source_label": "NOAA：霜的晶体形态",
+    "caption": "真窗霜展示自然枝状冰晶的形态；右为具有不同起点和分枝长短的冰晶概念，非真实显微图或定量条件。",
+    "alt": "窗霜的晶体分枝；真窗霜展示自然枝状冰晶的形态；右为具有不同起点和分枝长短的冰晶概念，非真实显微图或定量条件。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm",
+        "label": "NWS：露与霜"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-130-frost.jpg",
+        "filename": "asset-130-frost.jpg",
+        "creator": "Ryan Hodnett",
+        "author": "Ryan Hodnett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frost_on_Window.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frost_on_Window.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Frost_on_Window.jpg",
+        "transformations": "原比例缩小，自然窗霜形态",
+        "width": 3216,
+        "height": 1809,
+        "sha256": "46179bc653775f0909fa1e8117f3228c2f21389a6219de2826f35063127682fb"
+      }
+    ],
+    "mobile_path": "physics2-130-390.png",
+    "mobile_sha256": "f3189a35bf94bc628970a39e11da20b25521e3c0fb6bffce5f2fde9dfccb673a",
+    "review_state": "independent-review-passed",
+    "previous_original_ordinal": 1727,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "82450339b170d1927c739d1c77e2e94a4fbc42f591b33223dcf299a36140301f",
+      "mobile_sha256": "f3189a35bf94bc628970a39e11da20b25521e3c0fb6bffce5f2fde9dfccb673a"
+    }
+  }
+]

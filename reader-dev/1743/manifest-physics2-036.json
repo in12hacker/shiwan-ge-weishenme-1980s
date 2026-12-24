@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/036",
+    "volume": "物理_2",
+    "id": 36,
+    "index": 1737,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "雪球为什么越滾越大？",
+    "author": "贾冰如",
+    "page": 50,
+    "end": 51,
+    "pdf_page": 64,
+    "pdf_end": 65,
+    "path": "physics2-036.png",
+    "sha256": "88f1aa3fe38467e2284567c1927d403269529b0dd2851c91d679368bfab430a5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow",
+    "source_label": "英国气象局：不同自然雪况",
+    "caption": "真实自然雪卷景物（原件1000×1500仅插入辅窗、按原比例缩小，不人工放大）；右抽象不同大小雪团与周围雪颗粒接触，不是同一雪卷实测时间序列或人的操作。",
+    "alt": "雪颗粒的聚集与自然雪卷；真实自然雪卷景物（原件1000×1500仅插入辅窗、按原比例缩小，不人工放大）；右抽象不同大小雪团与周围雪颗粒接触，不是同一雪卷实测时间序列或人的操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.metoffice.gov.uk/blog/2026/weird-weather-nine-unusual-phenomena-explained-",
+        "label": "英国气象局：自然雪卷现象"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-036-snow-alternate.jpg",
+        "filename": "asset-036-snow-alternate.jpg",
+        "creator": "Perduejn",
+        "author": "Perduejn",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Snow_Roller.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snow_Roller.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Snow_Roller.jpg",
+        "transformations": "原比例缩小，2017自然雪卷，未人工放大，非同名旧滚雪车候图",
+        "width": 1000,
+        "height": 1500,
+        "sha256": "590316251aa16c6518b81002d78cdaf71c7aa4f3df0ee37f66836d27b574946d"
+      }
+    ],
+    "mobile_path": "physics2-036-390.png",
+    "mobile_sha256": "9e6877a54de7db26ee56c93927f665e959068c580645976fef6aeb4440a7b433",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "88f1aa3fe38467e2284567c1927d403269529b0dd2851c91d679368bfab430a5",
+      "mobile_sha256": "9e6877a54de7db26ee56c93927f665e959068c580645976fef6aeb4440a7b433"
+    }
+  }
+]

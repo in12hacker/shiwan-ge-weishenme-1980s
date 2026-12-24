@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/037",
+    "volume": "物理_2",
+    "id": 37,
+    "index": 1738,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么公路爱在春天翻浆？",
+    "author": "冷兆和",
+    "page": 52,
+    "end": 53,
+    "pdf_page": 66,
+    "pdf_end": 67,
+    "path": "physics2-037.png",
+    "sha256": "07e91cbfcee623cffa3058bc8347904d412c57d3b641a45d8543b4793ad99771",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.fhwa.dot.gov/publications/research/infrastructure/geotechnical/98139/04.cfm",
+    "source_label": "FHWA：自然冻融与地表水分变化研究",
+    "caption": "匿名地表和自然土层，冬季冻水与春季上层融水、较深未解冻层的概念；非实际公路、载荷、施工或驾驶方法。",
+    "alt": "季节冻土解冻与含水变化；匿名地表和自然土层，冬季冻水与春季上层融水、较深未解冻层的概念；非实际公路、载荷、施工或驾驶方法。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-037-390.png",
+    "mobile_sha256": "26e1cbf3b7b730a77d55c755f4726adf4d4da9f918883da7dc14f8d33f242fc2",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "07e91cbfcee623cffa3058bc8347904d412c57d3b641a45d8543b4793ad99771",
+      "mobile_sha256": "26e1cbf3b7b730a77d55c755f4726adf4d4da9f918883da7dc14f8d33f242fc2"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "approved_keys": [
+    "物理_2/033",
+    "物理_2/035",
+    "物理_2/036",
+    "物理_2/037",
+    "物理_2/038",
+    "物理_2/039",
+    "物理_2/040",
+    "物理_2/041",
+    "物理_2/042"
+  ],
+  "image_count": 9,
+  "historical_count": 3,
+  "release_paths": 24,
+  "classification": "image-only for 038/039, 034 excluded"
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/042",
+    "volume": "物理_2",
+    "id": 42,
+    "index": 1743,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么雨中路灯有一圈圈光环？",
+    "author": "王燮山",
+    "page": 62,
+    "end": 63,
+    "pdf_page": 76,
+    "pdf_end": 77,
+    "path": "physics2-042.png",
+    "sha256": "606a8e57d3e6e3c9707a4b9cb262f3480498e85ec61df8b449e778bf10b0d2db",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://cloudatlas.wmo.int/en/corona.html",
+    "source_label": "WMO：光冠的形成",
+    "caption": "真实雾中灯光照片仅显示光晕外观，并非颜色或粒径实测；右中心明晕与淡色环为普通光学概念，非实际光场或夜间行动指导。",
+    "alt": "雾滴、光的散射与衍射；真实雾中灯光照片仅显示光晕外观，并非颜色或粒径实测；右中心明晕与淡色环为普通光学概念，非实际光场或夜间行动指导。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.montana.edu/jshaw/corona.html",
+        "label": "Montana State University：自然光冠物理"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-042-halo.jpg",
+        "filename": "asset-042-halo.jpg",
+        "creator": "Wiebke Salzmann",
+        "author": "Wiebke Salzmann",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Aureole_street_lamp_fog.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aureole_street_lamp_fog.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Aureole_street_lamp_fog.JPG",
+        "transformations": "原比例缩小，雾中路灯真实光晕",
+        "width": 2393,
+        "height": 1540,
+        "sha256": "90e45f46931af3521ec6969a27f043cff0dde418f10e14d8d374d1f425a7978b"
+      }
+    ],
+    "mobile_path": "physics2-042-390.png",
+    "mobile_sha256": "b49b2ebf423d38f63922f93947f4708b4ffec7e884c15e771252bf84128b7c74",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "606a8e57d3e6e3c9707a4b9cb262f3480498e85ec61df8b449e778bf10b0d2db",
+      "mobile_sha256": "b49b2ebf423d38f63922f93947f4708b4ffec7e884c15e771252bf84128b7c74"
+    }
+  }
+]

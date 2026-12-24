@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/035",
+    "volume": "物理_2",
+    "id": 35,
+    "index": 1736,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么脏雪比干净的雪先融化？",
+    "author": "徐青山",
+    "page": 49,
+    "end": 50,
+    "pdf_page": 63,
+    "pdf_end": 64,
+    "path": "physics2-035.png",
+    "sha256": "32512c7381b87a036a712654d0afa346185f27b373b57965fd33fe5972742d26",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/earth/earth-observatory/dust-accelerates-snow-melt-in-san-juan-mountains-39164/",
+    "source_label": "NASA：圣胡安山区尘埃与融雪观测",
+    "caption": "NASA真实2009年San Juan山区含尘雪的遥感影像；暗色无雪地表不等于尘染雪。右为同样入射光的定性反照率与吸收概念，非测得热流或融雪速度。",
+    "alt": "雪面反射与吸收太阳辐射；NASA真实2009年San Juan山区含尘雪的遥感影像；暗色无雪地表不等于尘染雪。右为同样入射光的定性反照率与吸收概念，非测得热流或融雪速度。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/painted-glaciers-examining-debris-on-top-of-earths-icy-white-canvases/",
+        "label": "NASA：冰川碎屑覆盖和热量影响"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-035-snow.jpg",
+        "filename": "asset-035-snow.jpg",
+        "creator": "Jesse Allen / NASA Earth Observatory",
+        "author": "Jesse Allen / NASA Earth Observatory",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dust_Accelerates_Snow_Melt_in_San_Juan_Mountains_-_May_18,_2009.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dust_Accelerates_Snow_Melt_in_San_Juan_Mountains_-_May_18,_2009.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Dust_Accelerates_Snow_Melt_in_San_Juan_Mountains_-_May_18%2C_2009.jpg",
+        "transformations": "原比例缩小，2009-05-18 Terra/MODIS真遥感",
+        "width": 3457,
+        "height": 2668,
+        "sha256": "30f2a5d7237339be8b74d7cf01b2a3a3650b10adf7b506d7ddd674af27057015"
+      }
+    ],
+    "mobile_path": "physics2-035-390.png",
+    "mobile_sha256": "cf8996855c9e1534600f3101d196565f514013f56c4e6b35805095827d0f9a7b",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "32512c7381b87a036a712654d0afa346185f27b373b57965fd33fe5972742d26",
+      "mobile_sha256": "cf8996855c9e1534600f3101d196565f514013f56c4e6b35805095827d0f9a7b"
+    }
+  }
+]

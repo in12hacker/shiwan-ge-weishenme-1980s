@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/032",
+    "volume": "物理_2",
+    "id": 32,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "在同样温度下，我们摸着铁和木头，为什么觉得冷热不一样？",
+    "author": "山边石",
+    "page": 46,
+    "end": 47,
+    "pdf_page": 60,
+    "pdf_end": 61,
+    "path": "physics2-032.png",
+    "sha256": "275a1f7e17ef0d6622c4ec96fcb202f82e7d3e5131100413fe8ea6a8b84c41d2",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://van.physics.illinois.edu/ask/listing/44029",
+    "source_label": "伊利诺伊大学普通物理问答：等温材料与热感受",
+    "caption": "相同初始温度的匿名金属、木材与较暖物体接触时，热流箭长度为定性比较，非真实热流值或人体接触试验。",
+    "alt": "材料性质影响热交换；相同初始温度的匿名金属、木材与较暖物体接触时，热流箭长度为定性比较，非真实热流值或人体接触试验。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：传热机制"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-032-390.png",
+    "mobile_sha256": "bda06c63d001174a8f896a8b740f16a82cac671ba0d1939d4eab1e509616cc49",
+    "review_state": "independent-review-passed",
+    "index": 1733,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "275a1f7e17ef0d6622c4ec96fcb202f82e7d3e5131100413fe8ea6a8b84c41d2",
+      "mobile_sha256": "bda06c63d001174a8f896a8b740f16a82cac671ba0d1939d4eab1e509616cc49"
+    }
+  }
+]

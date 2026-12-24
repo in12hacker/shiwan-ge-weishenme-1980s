@@ -1,0 +1,73 @@
+[
+  {
+    "key": "物理_2/033",
+    "volume": "物理_2",
+    "id": 33,
+    "index": 1734,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么竹席比草席凉快？",
+    "author": "孙熙民",
+    "page": 47,
+    "end": 48,
+    "pdf_page": 61,
+    "pdf_end": 62,
+    "path": "physics2-033.png",
+    "sha256": "289eef200812f47046c89e944d4cb8533ed81b67128f703c21ee2a7b41fa3ba8",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.jstage.jst.go.jp/article/jssdj/60/6/60_6_55/_article/-char/en",
+    "source_label": "J-STAGE：植物纤维席的热与感觉研究",
+    "caption": "两真实植物纤维席的静态照片，非同规格、同温度的热感测量；右橙箭表示较暖皮肤向材料传递热量的概念，匿名连续接触与空气间隙对短时热交换影响概念，无触摸试验。",
+    "alt": "材料和接触的热交换；两真实植物纤维席的静态照片，非同规格、同温度的热感测量；右橙箭表示较暖皮肤向材料传递热量的概念，匿名连续接触与空气间隙对短时热交换影响概念，无触摸试验。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-033-bamboo.jpg",
+        "filename": "asset-033-bamboo.jpg",
+        "creator": "BhuyanBhaskar",
+        "author": "BhuyanBhaskar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_bamboo_mat,_Lakhimpur,_Assam.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_bamboo_mat,_Lakhimpur,_Assam.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/A_bamboo_mat%2C_Lakhimpur%2C_Assam.jpg",
+        "transformations": "原比例缩小，实际竹席",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "e036a33f689f0d7640cc2395baf92c4386bddf796f9526aaa2d66369fa2a6ec9"
+      },
+      {
+        "path": "asset-033-straw.jpg",
+        "filename": "asset-033-straw.jpg",
+        "creator": "Aynaras",
+        "author": "Aynaras",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dry_grass_mat,_also_called_%22Korai_paai%22_and_found_widely_in_Tamil_Nadu.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dry_grass_mat,_also_called_%22Korai_paai%22_and_found_widely_in_Tamil_Nadu.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dry_grass_mat%2C_also_called_%22Korai_paai%22_and_found_widely_in_Tamil_Nadu.JPG",
+        "transformations": "原比例缩小，实际日常莎草席",
+        "width": 3267,
+        "height": 2098,
+        "sha256": "c5556598d0114085f07d7ce6369c1e7f480232df24fe1ecee482788f01f56413"
+      }
+    ],
+    "mobile_path": "physics2-033-390.png",
+    "mobile_sha256": "7d97273b05899bc418697c10238787d212d686aebf200d56aaa154cb6dac0e78",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "289eef200812f47046c89e944d4cb8533ed81b67128f703c21ee2a7b41fa3ba8",
+      "mobile_sha256": "7d97273b05899bc418697c10238787d212d686aebf200d56aaa154cb6dac0e78"
+    }
+  }
+]

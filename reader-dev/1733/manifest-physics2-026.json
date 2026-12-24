@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/026",
+    "volume": "物理_2",
+    "id": 26,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "冰豆腐为什么会有许多小孔？",
+    "author": "孙熙民",
+    "page": 37,
+    "end": 37,
+    "pdf_page": 51,
+    "pdf_end": 51,
+    "path": "physics2-026.png",
+    "sha256": "9dcdef580cbe027c36cb6a4c51d909363af3f28a080a77a8f80167a32a61b741",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.sciencedirect.com/science/article/pii/S0260877416302278",
+    "source_label": "Journal of Food Engineering：豆腐微观结构研究",
+    "caption": "三个图为同一类组织水分分布、冰晶生长及其消退后的孔隙概念，尺寸与孔隙数量非实测；并非加工或制作流程。",
+    "alt": "食物组织与水的相变；三个图为同一类组织水分分布、冰晶生长及其消退后的孔隙概念，尺寸与孔隙数量非实测；并非加工或制作流程。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-026-390.png",
+    "mobile_sha256": "19190e669a409417f990a29b784b652ec9366f0493e5408a9c02dd5b36c81b0d",
+    "review_state": "independent-review-passed",
+    "index": 1727,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9dcdef580cbe027c36cb6a4c51d909363af3f28a080a77a8f80167a32a61b741",
+      "mobile_sha256": "19190e669a409417f990a29b784b652ec9366f0493e5408a9c02dd5b36c81b0d"
+    }
+  }
+]

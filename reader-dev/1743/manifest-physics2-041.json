@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/041",
+    "volume": "物理_2",
+    "id": 41,
+    "index": 1742,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "法国国旗上的三色带，宽度为什么不一样？",
+    "author": "路明",
+    "page": 60,
+    "end": 62,
+    "pdf_page": 74,
+    "pdf_end": 76,
+    "path": "physics2-041.png",
+    "sha256": "6f680af1341ad2403e7b91ebef3321fa5973bbb2436f4b74aa8b2696047a6d57",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.info.gouv.fr/actualite/la-petite-histoire-du-drapeau-tricolore",
+    "source_label": "法国政府：三色旗历史与规定",
+    "caption": "通常法国国旗根据政府公开历史规定绘三条等宽，仅比例概念；右黑白反转两个几何大小相同的方块，是独立明暗视觉现象，不证明某个旗制比例因果。",
+    "alt": "等宽三色旗与视觉现象；通常法国国旗根据政府公开历史规定绘三条等宽，仅比例概念；右黑白反转两个几何大小相同的方块，是独立明暗视觉现象，不证明某个旗制比例因果。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3188404/",
+        "label": "明暗反差产生视觉大小差异的研究"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-041-390.png",
+    "mobile_sha256": "a918a91a855ab2b26ec917f3ae06c5169d0db3edd8a5a0e8bed89fe99f2f95bf",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6f680af1341ad2403e7b91ebef3321fa5973bbb2436f4b74aa8b2696047a6d57",
+      "mobile_sha256": "a918a91a855ab2b26ec917f3ae06c5169d0db3edd8a5a0e8bed89fe99f2f95bf"
+    }
+  }
+]

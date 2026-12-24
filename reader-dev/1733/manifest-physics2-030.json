@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/030",
+    "volume": "物理_2",
+    "id": 30,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么井水冬暖夏凉？",
+    "author": "杨谋",
+    "page": 43,
+    "end": 44,
+    "pdf_page": 57,
+    "pdf_end": 58,
+    "path": "physics2-030.png",
+    "sha256": "ff16fbb18055ee398b6770e56c65c7c18935aea25976c64f0e7f72bd90f67649",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://soilphysics.okstate.edu/software/SoilTemperature/document.pdf#page=1",
+    "source_label": "Oklahoma State University：土壤温度波动与深度的研究说明",
+    "caption": "匿名土层与相对温度季节曲线概念，非井水实测或具体深度关系，不含取水或饮用方法。",
+    "alt": "地下季节温度波动减弱和滞后；匿名土层与相对温度季节曲线概念，非井水实测或具体深度关系，不含取水或饮用方法。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://pubs.usgs.gov/wsp/2220/report.pdf#page=75",
+        "label": "USGS：地下水温与地表变化"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-030-390.png",
+    "mobile_sha256": "709853e650ded9b56eedf10fd7195f7e762c81c730c14824bd4ba184a1811934",
+    "review_state": "independent-review-passed",
+    "index": 1731,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ff16fbb18055ee398b6770e56c65c7c18935aea25976c64f0e7f72bd90f67649",
+      "mobile_sha256": "709853e650ded9b56eedf10fd7195f7e762c81c730c14824bd4ba184a1811934"
+    }
+  }
+]

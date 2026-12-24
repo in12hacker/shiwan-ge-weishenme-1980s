@@ -1,0 +1,77 @@
+[
+  {
+    "key": "物理_2/039",
+    "volume": "物理_2",
+    "id": 39,
+    "index": 1740,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么超高压能够改变物质的性质？",
+    "author": "路明",
+    "page": 56,
+    "end": 58,
+    "pdf_page": 70,
+    "pdf_end": 72,
+    "path": "physics2-039.png",
+    "sha256": "64e547ed8bbbd42d1c6fb65f7997ce67470d9d749489a415e0da8ba17a82ab92",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://naturalhistory.si.edu/education/teaching-resources/earth-science/gems-and-minerals-beauties-and-building-blocks",
+    "source_label": "Smithsonian：天然矿物与晶体结构",
+    "caption": "真实天然石墨及金刚石外观，非实际原子的观察；下部为层状碳连接与局部四邻空间连接的理想化概念，非自然压力实测、工业制备或转化路径。",
+    "alt": "自然压力与晶体结构；真实天然石墨及金刚石外观，非实际原子的观察；下部为层状碳连接与局部四邻空间连接的理想化概念，非自然压力实测、工业制备或转化路径。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://qrius.si.edu/browse/object/10019235",
+        "label": "Smithsonian：天然矿物科学实物"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-039-graphite.jpg",
+        "filename": "asset-039-graphite.jpg",
+        "creator": "James St. John",
+        "author": "James St. John",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Graphite_(Ceylon)_34.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Graphite_(Ceylon)_34.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Graphite_%28Ceylon%29_34.jpg",
+        "transformations": "原比例缩小，天然石墨真外观",
+        "width": 2646,
+        "height": 1915,
+        "sha256": "1567305fcedfa7aa636654c0cf0d38fd5f593f0a4a70ec273a1a454fb145a184"
+      },
+      {
+        "path": "asset-039-diamond.jpg",
+        "filename": "asset-039-diamond.jpg",
+        "creator": "James St. John",
+        "author": "James St. John",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Diamonds_(South_Africa)_2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Diamonds_(South_Africa)_2.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Diamonds_%28South_Africa%29_2.jpg",
+        "transformations": "原比例缩小，天然金刚石真外观",
+        "width": 2449,
+        "height": 1428,
+        "sha256": "8dbc53e73bbf5b88921471453d7974f0a27e9c99be6991f1c33e03440e6d74e0"
+      }
+    ],
+    "mobile_path": "physics2-039-390.png",
+    "mobile_sha256": "65d941ae90f2c8468aedcbadf14e012afe164314cd52d72138ad6f7de75ebe84",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "64e547ed8bbbd42d1c6fb65f7997ce67470d9d749489a415e0da8ba17a82ab92",
+      "mobile_sha256": "65d941ae90f2c8468aedcbadf14e012afe164314cd52d72138ad6f7de75ebe84"
+    }
+  }
+]

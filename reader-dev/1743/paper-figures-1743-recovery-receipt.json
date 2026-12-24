@@ -1,0 +1,89 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 35,
+    "printedPage": 50,
+    "pdfLeaf1": 64,
+    "path": "physics2-035-paper-p050-snow-reflection-historical.png",
+    "box": [
+      0.1,
+      0.112,
+      0.414,
+      0.385
+    ],
+    "pixelWidth": 668,
+    "pixelHeight": 855,
+    "sha256": "9d213843e6a47aa807d994278de462aa80087a58936fce9aabd919d41be364bb",
+    "caption": "原书雪地与光热旧示意，非实测或给雪面添加物质的建议。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [
+      "p050_0.jpg"
+    ],
+    "oldCurrentId": 36,
+    "countModern": false,
+    "mobile_path": "physics2-035-paper-p050-snow-reflection-historical-390.png",
+    "mobile_sha256": "f8e362069945f0881042dc54bc65e5efc9889dbc7a0befca354ea2057a4206a1",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 499,
+    "old_sha256": "a9dc87fdc82f9d27c0cba410bfb321fc64970733e1abe320112c5a94f291beb8"
+  },
+  {
+    "volume": "物理_2",
+    "id": 40,
+    "printedPage": 60,
+    "pdfLeaf1": 74,
+    "path": "physics2-040-paper-p060-parallel-glass-historical.png",
+    "box": [
+      0.092,
+      0.216,
+      0.319,
+      0.339
+    ],
+    "pixelWidth": 483,
+    "pixelHeight": 386,
+    "sha256": "16fc2f93e2de2276a8af18761552bfc2e04282b73b1c3f5a5f2c19067042356d",
+    "caption": "原书平行玻璃板的旧光路概念示意，非直视太阳、观察或器材操作指导；不作实际精确光路。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics2-040-paper-p060-parallel-glass-historical-390.png",
+    "mobile_sha256": "1723fde8001efeb0743aaba20917c71e7ee8bb81511d74135296f05f0370866c",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 312
+  },
+  {
+    "volume": "物理_2",
+    "id": 41,
+    "printedPage": 61,
+    "pdfLeaf1": 75,
+    "path": "physics2-041-paper-p061-flag-historical.png",
+    "box": [
+      0.484,
+      0.691,
+      0.856,
+      0.895
+    ],
+    "pixelWidth": 791,
+    "pixelHeight": 639,
+    "sha256": "c26ff1503e8d7effd19ed39af3233b011a99c6064c1949a06f041d58575d4556",
+    "caption": "原书三色旧示意，现代普通法国国旗实际三等宽；原图不作现代比例证据。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [
+      "p061_0.jpg"
+    ],
+    "oldCurrentId": 41,
+    "countModern": false,
+    "mobile_path": "physics2-041-paper-p061-flag-historical-390.png",
+    "mobile_sha256": "0946e9b39d387f65e16ddd4bce5494d84c893d33398a0c5775d0dc59132ae545",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 315,
+    "old_sha256": "5436d345c8536911b8ffe2c7aa56c3e76e15d858882a959b8985d1b34103b466"
+  }
+]

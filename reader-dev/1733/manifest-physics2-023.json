@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/023",
+    "volume": "物理_2",
+    "id": 23,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "用冰冷却食物，食物应放在冰上还是冰下？",
+    "author": "徐青山",
+    "page": 33,
+    "end": 34,
+    "pdf_page": 47,
+    "pdf_end": 48,
+    "path": "physics2-023.png",
+    "sha256": "6e43a0298a83caf66c30d08c40d8a888851247e0b509246b3b9914402593e116",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "source_label": "OpenStax：传热的一般机制",
+    "caption": "同一空间内匿名水平温差及持续不均匀热交换时可能的自然对流；图只说明温度、密度和热量重新分布，不含冰、食物或放置、冷却建议。",
+    "alt": "自然对流中的冷暖空气；同一空间内匿名水平温差及持续不均匀热交换时可能的自然对流；图只说明温度、密度和热量重新分布，不含冰、食物或放置、冷却建议。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-023-390.png",
+    "mobile_sha256": "ca42bf9a8858dee19658996b14fb90df85aad436a712bc7cc60e6556dc4377a2",
+    "review_state": "independent-review-passed",
+    "index": 1724,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6e43a0298a83caf66c30d08c40d8a888851247e0b509246b3b9914402593e116",
+      "mobile_sha256": "ca42bf9a8858dee19658996b14fb90df85aad436a712bc7cc60e6556dc4377a2"
+    }
+  }
+]

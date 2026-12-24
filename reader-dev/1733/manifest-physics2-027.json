@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_2/027",
+    "volume": "物理_2",
+    "id": 27,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "冬天，为什么我们呼出气是白色的？",
+    "author": "湜介",
+    "page": 39,
+    "end": 41,
+    "pdf_page": 53,
+    "pdf_end": 55,
+    "path": "physics2-027.png",
+    "sha256": "0a43722b5188aa9accdbb8d11cbb8b3f401cde56784e6b44b4c14ddbe5696e41",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.weather.gov/fgz/cloudscontrails",
+    "source_label": "NWS：空气水分凝结形成可见小滴",
+    "caption": "真冬日人物静态白气外观，不能测温；右为水蒸气与可见微小液滴的差别概念，无实际粒径测量。",
+    "alt": "呼出白气是水滴凝结；真冬日人物静态白气外观，不能测温；右为水蒸气与可见微小液滴的差别概念，无实际粒径测量。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-027-breath-third.jpg",
+        "filename": "asset-027-breath-third.jpg",
+        "creator": "Alain Wong",
+        "author": "Alain Wong",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowboarders_breath_on_a_cold_day_(Unsplash).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snowboarders_breath_on_a_cold_day_(Unsplash).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Snowboarders_breath_on_a_cold_day_%28Unsplash%29.jpg",
+        "transformations": "裁取原图上方人物背影和白气（归一框0.31,0.08,0.91,0.60），原比例缩小，保原件；两不合格候未入板",
+        "width": 4148,
+        "height": 3115,
+        "sha256": "24c44b9756e95b28aa7d338e25608d256e1a79beaa2c13335dc9fe7742f77bce"
+      }
+    ],
+    "mobile_path": "physics2-027-390.png",
+    "mobile_sha256": "bc7922d1a740b04a7571c61d7f8838e655b4299a245c76b1c1b5bc121e36ecf0",
+    "review_state": "independent-review-passed",
+    "index": 1728,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "0a43722b5188aa9accdbb8d11cbb8b3f401cde56784e6b44b4c14ddbe5696e41",
+      "mobile_sha256": "bc7922d1a740b04a7571c61d7f8838e655b4299a245c76b1c1b5bc121e36ecf0"
+    }
+  }
+]

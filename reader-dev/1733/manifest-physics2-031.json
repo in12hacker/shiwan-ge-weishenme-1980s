@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/031",
+    "volume": "物理_2",
+    "id": 31,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "冬天的冷水为什么会刺手？",
+    "author": "刘有常",
+    "page": 44,
+    "end": 46,
+    "pdf_page": 58,
+    "pdf_end": 60,
+    "path": "physics2-031.png",
+    "sha256": "d18e0f06ef31fd43b1fa6b5554152f655f5a6a868f172eab9c2ea11c359b9927",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35679808/",
+    "source_label": "冷觉与冷痛感受机制综述",
+    "caption": "匿名皮肤与温度感受神经末梢概念，箭表示可能的热交换和信号；非人体实测、耐冷阈值或冷水测试。",
+    "alt": "皮肤中的冷觉与冷痛信号；匿名皮肤与温度感受神经末梢概念，箭表示可能的热交换和信号；非人体实测、耐冷阈值或冷水测试。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-031-390.png",
+    "mobile_sha256": "d73bd9473dd4e8782879ce51c0325f141c21abc94dacc00655f2c053558c2de7",
+    "review_state": "independent-review-passed",
+    "index": 1732,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d18e0f06ef31fd43b1fa6b5554152f655f5a6a868f172eab9c2ea11c359b9927",
+      "mobile_sha256": "d73bd9473dd4e8782879ce51c0325f141c21abc94dacc00655f2c053558c2de7"
+    }
+  }
+]

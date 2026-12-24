@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/029",
+    "volume": "物理_2",
+    "id": 29,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "搧扇子为什么会凉快？",
+    "author": "徐青山",
+    "page": 42,
+    "end": 43,
+    "pdf_page": 56,
+    "pdf_end": 57,
+    "path": "physics2-029.png",
+    "sha256": "4ae046d537f5ca797a40e8886d5ae49d6ec500a720ad4755be7ecb5e423220ff",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/anatomy-and-physiology/pages/24-6-energy-and-heat-balance",
+    "source_label": "OpenStax：人体能量和热量平衡",
+    "caption": "匿名皮肤表面的定性汗滴与空气流动，箭表示蒸发方向及定性差别，不是体温或蒸发速率测量、降温方法或高温安全保证。",
+    "alt": "空气流动影响人体热交换；匿名皮肤表面的定性汗滴与空气流动，箭表示蒸发方向及定性差别，不是体温或蒸发速率测量、降温方法或高温安全保证。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：自然热交换"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-029-390.png",
+    "mobile_sha256": "7e21d7ba736f4adb6a66a250a3f2847e0fab308a69ffe73df7a17761c9cefa28",
+    "review_state": "independent-review-passed",
+    "index": 1730,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4ae046d537f5ca797a40e8886d5ae49d6ec500a720ad4755be7ecb5e423220ff",
+      "mobile_sha256": "7e21d7ba736f4adb6a66a250a3f2847e0fab308a69ffe73df7a17761c9cefa28"
+    }
+  }
+]

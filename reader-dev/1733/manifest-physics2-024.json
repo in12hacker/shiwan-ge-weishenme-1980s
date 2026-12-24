@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_2/024",
+    "volume": "物理_2",
+    "id": 24,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么冰总是结在水的表面？",
+    "author": "徐青山",
+    "page": 34,
+    "end": 36,
+    "pdf_page": 48,
+    "pdf_end": 50,
+    "path": "physics2-024.png",
+    "sha256": "d77485f00f76bb95be0aa60af56d413a531c60c6897ee0c0766bb94fc651a051",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.usgs.gov/water-science-school/science/water-density?qt-science_center_objects=0",
+    "source_label": "USGS：水的密度性质",
+    "caption": "真实自然池塘冰面照片只说明当时外观；右为自然水面热量散失、冰浮和淡水温度分层的概念，水面线仅表示示意位置，不是实际冰厚、温度剖面或安全判断。",
+    "alt": "淡水湖水面常较早冻结；真实自然池塘冰面照片只说明当时外观；右为自然水面热量散失、冰浮和淡水温度分层的概念，水面线仅表示示意位置，不是实际冰厚、温度剖面或安全判断。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-024-ice.jpg",
+        "filename": "asset-024-ice.jpg",
+        "creator": "W.carter (Ann-Sophie Qvarnström)",
+        "author": "W.carter (Ann-Sophie Qvarnström)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Frozen_pond_with_snow_in_Tuntorp_1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_pond_with_snow_in_Tuntorp_1.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Frozen_pond_with_snow_in_Tuntorp_1.jpg",
+        "transformations": "原比例缩小，真实冰面景物",
+        "width": 4572,
+        "height": 2894,
+        "sha256": "43130972f4e60b38cb4c487e2ac5b40534a91cc4cf6587e03670dcaad25896d0"
+      }
+    ],
+    "mobile_path": "physics2-024-390.png",
+    "mobile_sha256": "065f10286a7158d359c88ae54f489c0ef864848800969f353ed7d9b8a22b86f7",
+    "review_state": "independent-review-passed",
+    "index": 1725,
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d77485f00f76bb95be0aa60af56d413a531c60c6897ee0c0766bb94fc651a051",
+      "mobile_sha256": "065f10286a7158d359c88ae54f489c0ef864848800969f353ed7d9b8a22b86f7"
+    }
+  }
+]

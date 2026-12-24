@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/025",
+    "volume": "物理_2",
+    "id": 25,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "屋檐下的冰柱是怎样形成的？",
+    "author": "山边石",
+    "page": 36,
+    "end": 36,
+    "pdf_page": 50,
+    "pdf_end": 50,
+    "path": "physics2-025.png",
+    "sha256": "de1498014f0d06277cd91989d110f8cfcc178f20e3ad133293d0d2a59f3638b6",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.physics.utoronto.ca/nonlinear/abstracts/CM10abstract.html",
+    "source_label": "多伦多大学：自然冰柱形态研究摘要",
+    "caption": "真实冰柱景物仅外观；右为冰柱表面水膜流动、冻结时释放潜热以及冰积累的自然概念，非实际生长观测、环境条件或接触采冰方法。",
+    "alt": "自然冰柱的形态和相变；真实冰柱景物仅外观；右为冰柱表面水膜流动、冻结时释放潜热以及冰积累的自然概念，非实际生长观测、环境条件或接触采冰方法。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "label": "OpenStax：状态变化"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-025-icicle.jpg",
+        "filename": "asset-025-icicle.jpg",
+        "creator": "Paul VanDerWerf",
+        "author": "Paul VanDerWerf",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Icicles_(11689528523).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Icicles_(11689528523).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Icicles_%2811689528523%29.jpg",
+        "transformations": "原比例缩小，自然冰柱照片",
+        "width": 2400,
+        "height": 2400,
+        "sha256": "3bf3bae33af26e9b405a7985544f106e54a8b155e34461a7f665efeae32ec4d5"
+      }
+    ],
+    "mobile_path": "physics2-025-390.png",
+    "mobile_sha256": "2cd1706dfd2a1c7a5d24965ac39bdaf9e8632f3977917081f6a1c1a9d3347500",
+    "review_state": "independent-review-passed",
+    "index": 1726,
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "de1498014f0d06277cd91989d110f8cfcc178f20e3ad133293d0d2a59f3638b6",
+      "mobile_sha256": "2cd1706dfd2a1c7a5d24965ac39bdaf9e8632f3977917081f6a1c1a9d3347500"
+    }
+  }
+]

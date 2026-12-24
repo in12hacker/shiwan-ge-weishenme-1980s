@@ -1,0 +1,24 @@
+{
+  "filename": "asset-024-ice.jpg",
+  "original_bytes": 13445517,
+  "original_sha256": "43130972f4e60b38cb4c487e2ac5b40534a91cc4cf6587e03670dcaad25896d0",
+  "original_git_blob": "9e8e1aceef20c14e18fba7628acea8a5a649d06b",
+  "parts": [
+    {
+      "path": "asset-024-ice.jpg.part01",
+      "length": 4500000,
+      "sha256": "caf1f8ccd78367f66532838faeffeb1978db078a07007557bdaea79e8c56c205"
+    },
+    {
+      "path": "asset-024-ice.jpg.part02",
+      "length": 4500000,
+      "sha256": "1b13640e80a24bb745b4b725b45424080d43ddbbe51723d8481b43a88a2091da"
+    },
+    {
+      "path": "asset-024-ice.jpg.part03",
+      "length": 4445517,
+      "sha256": "fe5ff288fabed1affa3ab513d7945008656c785bdce1682746eb4006be0a508a"
+    }
+  ],
+  "note": "Original licensed photograph preserved byte-for-byte as ordered transport chunks. Concatenate the listed parts and verify original SHA256 to restore. The final science plate is unchanged."
+}

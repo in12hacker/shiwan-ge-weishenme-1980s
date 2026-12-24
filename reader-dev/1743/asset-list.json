@@ -1,0 +1,130 @@
+[
+  {
+    "path": "asset-033-bamboo.jpg",
+    "sha256": "e036a33f689f0d7640cc2395baf92c4386bddf796f9526aaa2d66369fa2a6ec9"
+  },
+  {
+    "path": "asset-033-straw.jpg",
+    "sha256": "c5556598d0114085f07d7ce6369c1e7f480232df24fe1ecee482788f01f56413"
+  },
+  {
+    "path": "asset-035-snow.jpg",
+    "sha256": "30f2a5d7237339be8b74d7cf01b2a3a3650b10adf7b506d7ddd674af27057015"
+  },
+  {
+    "path": "asset-036-snow-alternate.jpg",
+    "sha256": "590316251aa16c6518b81002d78cdaf71c7aa4f3df0ee37f66836d27b574946d"
+  },
+  {
+    "path": "asset-038-pluto.jpg",
+    "sha256": "62ef4b19c16ad8a2c6397657ff3891cc818d161711369dd97b01ef862202b15a"
+  },
+  {
+    "path": "asset-039-diamond.jpg",
+    "sha256": "8dbc53e73bbf5b88921471453d7974f0a27e9c99be6991f1c33e03440e6d74e0"
+  },
+  {
+    "path": "asset-039-graphite.jpg",
+    "sha256": "1567305fcedfa7aa636654c0cf0d38fd5f593f0a4a70ec273a1a454fb145a184"
+  },
+  {
+    "path": "asset-042-halo.jpg",
+    "sha256": "90e45f46931af3521ec6969a27f043cff0dde418f10e14d8d374d1f425a7978b"
+  },
+  {
+    "path": "physics2-033-390.png",
+    "sha256": "7d97273b05899bc418697c10238787d212d686aebf200d56aaa154cb6dac0e78"
+  },
+  {
+    "path": "physics2-033.png",
+    "sha256": "289eef200812f47046c89e944d4cb8533ed81b67128f703c21ee2a7b41fa3ba8"
+  },
+  {
+    "path": "physics2-035-390.png",
+    "sha256": "cf8996855c9e1534600f3101d196565f514013f56c4e6b35805095827d0f9a7b"
+  },
+  {
+    "path": "physics2-035-paper-p050-snow-reflection-historical-390.png",
+    "sha256": "f8e362069945f0881042dc54bc65e5efc9889dbc7a0befca354ea2057a4206a1"
+  },
+  {
+    "path": "physics2-035-paper-p050-snow-reflection-historical.png",
+    "sha256": "9d213843e6a47aa807d994278de462aa80087a58936fce9aabd919d41be364bb"
+  },
+  {
+    "path": "physics2-035.png",
+    "sha256": "32512c7381b87a036a712654d0afa346185f27b373b57965fd33fe5972742d26"
+  },
+  {
+    "path": "physics2-036-390.png",
+    "sha256": "9e6877a54de7db26ee56c93927f665e959068c580645976fef6aeb4440a7b433"
+  },
+  {
+    "path": "physics2-036.png",
+    "sha256": "88f1aa3fe38467e2284567c1927d403269529b0dd2851c91d679368bfab430a5"
+  },
+  {
+    "path": "physics2-037-390.png",
+    "sha256": "26e1cbf3b7b730a77d55c755f4726adf4d4da9f918883da7dc14f8d33f242fc2"
+  },
+  {
+    "path": "physics2-037.png",
+    "sha256": "07e91cbfcee623cffa3058bc8347904d412c57d3b641a45d8543b4793ad99771"
+  },
+  {
+    "path": "physics2-038-390.png",
+    "sha256": "2b54c1113c6e0c47fb4fb1d7d918986cddce6d457781dc31a712b06dbeeacf61"
+  },
+  {
+    "path": "physics2-038.png",
+    "sha256": "419ea26b240f9086bfa847111c3d4cc03060a2b7d7765da0f53df78b1f1858a7"
+  },
+  {
+    "path": "physics2-039-390.png",
+    "sha256": "65d941ae90f2c8468aedcbadf14e012afe164314cd52d72138ad6f7de75ebe84"
+  },
+  {
+    "path": "physics2-039.png",
+    "sha256": "64e547ed8bbbd42d1c6fb65f7997ce67470d9d749489a415e0da8ba17a82ab92"
+  },
+  {
+    "path": "physics2-040-390.png",
+    "sha256": "e87f28ae17a52c684d13c4803526caa2cd6e12f2628e7042923f0a12b53110be"
+  },
+  {
+    "path": "physics2-040-paper-p060-parallel-glass-historical-390.png",
+    "sha256": "1723fde8001efeb0743aaba20917c71e7ee8bb81511d74135296f05f0370866c"
+  },
+  {
+    "path": "physics2-040-paper-p060-parallel-glass-historical.png",
+    "sha256": "16fc2f93e2de2276a8af18761552bfc2e04282b73b1c3f5a5f2c19067042356d"
+  },
+  {
+    "path": "physics2-040.png",
+    "sha256": "0e6817c72d1b63a29daf7fc9e094611409625c66db7d976f18fb1068926cc842"
+  },
+  {
+    "path": "physics2-041-390.png",
+    "sha256": "a918a91a855ab2b26ec917f3ae06c5169d0db3edd8a5a0e8bed89fe99f2f95bf"
+  },
+  {
+    "path": "physics2-041-paper-p061-flag-historical-390.png",
+    "sha256": "0946e9b39d387f65e16ddd4bce5494d84c893d33398a0c5775d0dc59132ae545"
+  },
+  {
+    "path": "physics2-041-paper-p061-flag-historical.png",
+    "sha256": "c26ff1503e8d7effd19ed39af3233b011a99c6064c1949a06f041d58575d4556"
+  },
+  {
+    "path": "physics2-041.png",
+    "sha256": "6f680af1341ad2403e7b91ebef3321fa5973bbb2436f4b74aa8b2696047a6d57"
+  },
+  {
+    "path": "physics2-042-390.png",
+    "sha256": "b49b2ebf423d38f63922f93947f4708b4ffec7e884c15e771252bf84128b7c74"
+  },
+  {
+    "path": "physics2-042.png",
+    "sha256": "606a8e57d3e6e3c9707a4b9cb262f3480498e85ec61df8b449e778bf10b0d2db"
+  }
+]
