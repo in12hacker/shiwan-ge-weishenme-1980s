@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_1/117",
+    "volume": "物理_1",
+    "id": 117,
+    "index": 1698,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么现代物理学离不开量子论和相对论？",
+    "author": "应兴国",
+    "page": 222,
+    "end": 225,
+    "pdf_page": 236,
+    "pdf_end": 239,
+    "path": "physics1-117.png",
+    "sha256": "ff2e3217346368aa65757350a3f406fb5f5f90a76dd2aabe00031edab223cbfc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale",
+    "source_label": "NIST/JILA：2022毫米尺度相对论研究",
+    "caption": "能级变化和两不同高度原子钟的概念示意；2022年NIST/JILA原研测得毫米尺度高度变化的微小相对论效应，图不复现原实验装置、过程或读数。",
+    "alt": "量子论和相对论可以共同解释真实现象；能级变化和两不同高度原子钟的概念示意；2022年NIST/JILA原研测得毫米尺度高度变化的微小相对论效应，图不复现原实验装置、过程或读数。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/atomic-clocks/how-do-atomic-clocks-work",
+        "label": "NIST：原子钟与量子能级的普通科普"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-117-390.png",
+    "mobile_sha256": "677e029a22c6e82af4f3921f25412ffbac35788f506b9ee6c9d0672008a492a0",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ff2e3217346368aa65757350a3f406fb5f5f90a76dd2aabe00031edab223cbfc",
+      "mobile_sha256": "677e029a22c6e82af4f3921f25412ffbac35788f506b9ee6c9d0672008a492a0"
+    }
+  }
+]

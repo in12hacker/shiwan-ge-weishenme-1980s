@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_2/002",
+    "volume": "物理_2",
+    "id": 2,
+    "index": 1703,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "火车上为什么要装两层玻璃窗？",
+    "author": "吴麟初",
+    "page": 2,
+    "end": 3,
+    "pdf_page": 16,
+    "pdf_end": 17,
+    "path": "physics2-002.png",
+    "sha256": "4659f09d8cc7672f7c070062ea2fccf49f0676bbedcb4aed42e8245fc7e73389",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://bsesc.energy.gov/energy-basics/high-performance-window-systems-glass",
+    "source_label": "美国能源部：一般多层玻璃与热传递",
+    "caption": "真实挪威列车窗外雪景，照片不证明该窗具体双层结构。右为普通单层和气体间层的定性传热对比，非施工、铁路车窗规格或性能测量。",
+    "alt": "双层玻璃中间的气体可减少传热；真实挪威列车窗外雪景，照片不证明该窗具体双层结构。右为普通单层和气体间层的定性传热对比，非施工、铁路车窗规格或性能测量。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-p2-002-window.jpg",
+        "filename": "asset-p2-002-window.jpg",
+        "creator": "Ciara Ní Riain",
+        "author": "Ciara Ní Riain",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Train_window_view_Norway.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Train_window_view_Norway.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Train_window_view_Norway.jpg",
+        "transformations": "原比例缩小，真实列车车窗与外景，不能证明特定结构",
+        "width": 2893,
+        "height": 1835,
+        "sha256": "63ad241235a29a3b1740f88005a58b1c36122b98b348394eb5f2571a1ab55a13"
+      }
+    ],
+    "mobile_path": "physics2-002-390.png",
+    "mobile_sha256": "12e96af9644b49a9458c72593fc1bbaf2a7b84f59b18d18c02d3f7f7b0ae1314",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4659f09d8cc7672f7c070062ea2fccf49f0676bbedcb4aed42e8245fc7e73389",
+      "mobile_sha256": "12e96af9644b49a9458c72593fc1bbaf2a7b84f59b18d18c02d3f7f7b0ae1314"
+    }
+  }
+]

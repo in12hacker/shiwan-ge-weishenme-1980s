@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/001",
+    "volume": "物理_2",
+    "id": 1,
+    "index": 1702,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "棉袄会给你温暖吗？",
+    "author": "山边石",
+    "page": 1,
+    "end": 2,
+    "pdf_page": 15,
+    "pdf_end": 16,
+    "path": "physics2-001.png",
+    "sha256": "cbc44d2dd6cd21137c134f65bde398c617d033e56baa171d6e3dd6e9e549eb17",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "source_label": "OpenStax：普通传热与保温",
+    "caption": "真实普通绗缝外套外观，不证明实际填充材料。右为相同温差下较快、较慢传热概念，纤维与其间空气层定性示意，非保温性能测试或温度实验。",
+    "alt": "棉袄通常不是热源，而是减缓散热；真实普通绗缝外套外观，不证明实际填充材料。右为相同温差下较快、较慢传热概念，纤维与其间空气层定性示意，非保温性能测试或温度实验。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+        "label": "美国能源部：一般热流"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-p2-001-jacket.jpg",
+        "filename": "asset-p2-001-jacket.jpg",
+        "creator": "Obscurasky",
+        "author": "Obscurasky",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Quilted_jacket.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Quilted_jacket.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Quilted_jacket.jpg",
+        "transformations": "原比例缩小，真实绗缝外套外观，不能证明填充材料",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "0906a0e69dd54f5c0fd3b9dd08492ededb98a9cc6b30d68e5708d475f2199d6c"
+      }
+    ],
+    "mobile_path": "physics2-001-390.png",
+    "mobile_sha256": "e6b846e49fa93c0d3021ab50519e42deade3a23b4974baf2b9692eb4445bb52a",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "cbc44d2dd6cd21137c134f65bde398c617d033e56baa171d6e3dd6e9e549eb17",
+      "mobile_sha256": "e6b846e49fa93c0d3021ab50519e42deade3a23b4974baf2b9692eb4445bb52a"
+    }
+  }
+]

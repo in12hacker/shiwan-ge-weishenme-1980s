@@ -1,0 +1,90 @@
+{
+  "images": [
+    {
+      "key": "物理_1/113",
+      "sha256": "4afb05f6621611b1dba9b8956600ee98d701c850346b0715bb3b5ae2218efb49",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真天坛回音壁照片，弯曲壁面的概念反射连续，未作实景精确声路或操作。"
+    },
+    {
+      "key": "物理_1/114",
+      "sha256": "2f44a3a0bcb56c70256fe5a00cd07635168465b0f65d112b4501913a693383bc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实影院及双耳方向听觉线索，强度与到达时间的定性差别，不作设置指南。"
+    },
+    {
+      "key": "物理_1/115",
+      "sha256": "d676edcc98a93859d23f7906e48190e5a70d3745dd33a179bb0e1ce4e5fefd1c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "氦3原子与质子uud、中子udd价夸克关系正确，非比例或真实电子轨道。"
+    },
+    {
+      "key": "物理_1/117",
+      "sha256": "ff2e3217346368aa65757350a3f406fb5f5f90a76dd2aabe00031edab223cbfc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "NIST真实毫米尺度重力时间膨胀研究，原子能级与高处较快的时钟概念，明确夸大。"
+    },
+    {
+      "key": "物理_1/118",
+      "sha256": "b5d944900e1da43716591848e85e3375f849316cf374fa6bdc90e70518d251a5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实Hubble引力透镜近景与光路弯曲概念，不冒充实景光路测量。"
+    },
+    {
+      "key": "物理_1/120",
+      "sha256": "0b6a2dddd9c0c2bca01e7ce2aa218a93b93d0c6a236107c0e59708c1717b214d",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两个参考系各以同时端点比较同一运动物体，仅运动方向长度，不是物体被压。"
+    },
+    {
+      "key": "物理_2/001",
+      "sha256": "cbc44d2dd6cd21137c134f65bde398c617d033e56baa171d6e3dd6e9e549eb17",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实绗缝衣物外形不证明填料；热由暖至冷且隔热减少传热，定性。"
+    },
+    {
+      "key": "物理_2/002",
+      "sha256": "4659f09d8cc7672f7c070062ea2fccf49f0676bbedcb4aed42e8245fc7e73389",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真车窗外观不证明双层，独立定性同温差传热比较，无工程规格。"
+    }
+  ],
+  "scope": "ordinary-approved-subset",
+  "full_receipt_sha256": "86521b570e5bbc5cc63acae107366ac504bc8ad6552c9254142a0cb17b6b8598",
+  "excluded_ids": [
+    "物理_1/116",
+    "物理_1/119"
+  ]
+}

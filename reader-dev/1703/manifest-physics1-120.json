@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_1/120",
+    "volume": "物理_1",
+    "id": 120,
+    "index": 1701,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "跟着光线跑你会看到什么现象？",
+    "author": "应兴国",
+    "page": 230,
+    "end": 233,
+    "pdf_page": 244,
+    "pdf_end": 247,
+    "path": "physics1-120.png",
+    "sha256": "0b6a2dddd9c0c2bca01e7ce2aa218a93b93d0c6a236107c0e59708c1717b214d",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/5-4-length-contraction",
+    "source_label": "OpenStax：狭义相对论尺缩",
+    "caption": "两惯性系同时测量同一几何物体两端，沿相对运动方向的概念长度比较，横向尺寸不变；不代表照片或真实形变、速度或旅行。",
+    "alt": "不同参考系测量长度，结果可能不同；两惯性系同时测量同一几何物体两端，沿相对运动方向的概念长度比较，横向尺寸不变；不代表照片或真实形变、速度或旅行。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://www.einstein-online.info/en/spotlight/Now/",
+        "label": "Einstein Online：不同参考系的同时性"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-120-390.png",
+    "mobile_sha256": "142f7ca522a01e476a0e6c9c46599efe965df71c6f236dc05b3f370af3ae1495",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "0b6a2dddd9c0c2bca01e7ce2aa218a93b93d0c6a236107c0e59708c1717b214d",
+      "mobile_sha256": "142f7ca522a01e476a0e6c9c46599efe965df71c6f236dc05b3f370af3ae1495"
+    }
+  }
+]

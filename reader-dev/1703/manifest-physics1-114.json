@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/114",
+    "volume": "物理_1",
+    "id": 114,
+    "index": 1695,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么宽银幕电影要用立体声伴音？",
+    "author": "刘家松",
+    "page": 214,
+    "end": 216,
+    "pdf_page": 228,
+    "pdf_end": 230,
+    "path": "physics1-114.png",
+    "sha256": "2f44a3a0bcb56c70256fe5a00cd07635168465b0f65d112b4501913a693383bc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/psychology-2e/pages/5-4-hearing",
+    "source_label": "OpenStax：普通听觉中的双耳方向线索",
+    "caption": "真实电影院幕布与座席仅显示文化场景；右为抽象不同声音信息与双耳听觉线索，不代表影院设备布局、特定格式或实际听力测量。",
+    "alt": "电影立体声为什么有方向感？；真实电影院幕布与座席仅显示文化场景；右为抽象不同声音信息与双耳听觉线索，不代表影院设备布局、特定格式或实际听力测量。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+        "label": "美国国会图书馆：录音历史"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-114-theatre.jpg",
+        "filename": "asset-114-theatre.jpg",
+        "creator": "Jorge Simonet",
+        "author": "Jorge Simonet",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sala_de_cine.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sala_de_cine.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sala_de_cine.jpg",
+        "transformations": "原比例缩小，真实电影院静态景物",
+        "width": 4128,
+        "height": 2322,
+        "sha256": "c2dfbfaced3d604349a7daf878f21e1ca9a756248019280b04cea79e9c24d48f"
+      }
+    ],
+    "mobile_path": "physics1-114-390.png",
+    "mobile_sha256": "95bdb55b6b2fb110e6e139769f04b4f67c837cee6c848cf4fac54d16dd8c083b",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2f44a3a0bcb56c70256fe5a00cd07635168465b0f65d112b4501913a693383bc",
+      "mobile_sha256": "95bdb55b6b2fb110e6e139769f04b4f67c837cee6c848cf4fac54d16dd8c083b"
+    }
+  }
+]

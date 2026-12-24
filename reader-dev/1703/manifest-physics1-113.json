@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_1/113",
+    "volume": "物理_1",
+    "id": 113,
+    "index": 1694,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么回音壁会传播声音？",
+    "author": "汪朗煊",
+    "page": 212,
+    "end": 214,
+    "pdf_page": 226,
+    "pdf_end": 228,
+    "path": "physics1-113.png",
+    "sha256": "4afb05f6621611b1dba9b8956600ee98d701c850346b0715bb3b5ae2218efb49",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://english.beijing.gov.cn/travellinginbeijing/citytours/202012/t20201224_2184246.html",
+    "source_label": "北京政府：天坛与回音壁文化声学现象",
+    "caption": "真实北京天坛回音壁墙面，右为抽象弧墙连续反射俯视图，非现场声学测量、指定站位、参观操作或声波无损传播。",
+    "alt": "回音壁的弯曲墙面会影响声波传播；真实北京天坛回音壁墙面，右为抽象弧墙连续反射俯视图，非现场声学测量、指定站位、参观操作或声波无损传播。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://tiantanpark.cn/en/Scenic/detail/1384.html",
+        "label": "天坛公园：皇穹宇回音壁"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-113-wall.jpg",
+        "filename": "asset-113-wall.jpg",
+        "creator": "Daniel Case",
+        "author": "Daniel Case",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Echo_Wall_at_Imperial_Vault_of_Heaven,_Beijing.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Echo_Wall_at_Imperial_Vault_of_Heaven,_Beijing.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Echo_Wall_at_Imperial_Vault_of_Heaven,_Beijing.jpg",
+        "transformations": "原比例缩小，真实回音壁内弯墙，非声音观测",
+        "width": 4326,
+        "height": 4032,
+        "sha256": "4d5af03e29a2886ad96d930fb9226759c6eb74397394b0a3085adeae71d27813"
+      }
+    ],
+    "mobile_path": "physics1-113-390.png",
+    "mobile_sha256": "3465a37ccae1eca9f202281e424bcd95fdf0229d8a5268cb045d4f6b1ec67d28",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "4afb05f6621611b1dba9b8956600ee98d701c850346b0715bb3b5ae2218efb49",
+      "mobile_sha256": "3465a37ccae1eca9f202281e424bcd95fdf0229d8a5268cb045d4f6b1ec67d28"
+    }
+  }
+]

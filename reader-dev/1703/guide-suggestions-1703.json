@@ -1,0 +1,133 @@
+[
+  {
+    "volume": "物理_1",
+    "id": 113,
+    "key": "物理_1/113",
+    "title": "为什么回音壁会传播声音？",
+    "child": "声音碰到墙面会反射。弯曲的墙可以让声音经过多次反射，听起来像从较远的位置传来。",
+    "guide": "真实北京天坛回音壁墙面，右为抽象弧墙连续反射俯视图，非现场声学测量、指定站位、参观操作或声波无损传播。",
+    "modern": "平滑的弧形硬墙能对声音产生多次反射，特定声学环境中可沿弯曲边界传播。真实声场仍受墙面材料、背景声音和空间影响。回音壁与三音石是不同的声学景观，不能由任一声音断言传播路径。",
+    "source": "https://english.beijing.gov.cn/travellinginbeijing/citytours/202012/t20201224_2184246.html",
+    "source_label": "北京政府：天坛与回音壁文化声学现象",
+    "sources_additional": [
+      {
+        "url": "https://tiantanpark.cn/en/Scenic/detail/1384.html",
+        "label": "天坛公园：皇穹宇回音壁"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 114,
+    "key": "物理_1/114",
+    "title": "为什么宽银幕电影要用立体声伴音？",
+    "child": "我们有两只耳朵，它们接收到的信息可以略有不同。大脑可以利用这些差别感受到声音来自哪里。",
+    "guide": "真实电影院幕布与座席仅显示文化场景；右为抽象不同声音信息与双耳听觉线索，不代表影院设备布局、特定格式或实际听力测量。",
+    "modern": "人类听觉会利用两耳收到声音的时间差、强度差及其他线索判断声音方向。立体声把不同声音信息分配到不同声道，因而可以产生空间听感。电影还有多声道与对象音频等现代方式。",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-4-hearing",
+    "source_label": "OpenStax：普通听觉中的双耳方向线索",
+    "sources_additional": [
+      {
+        "url": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+        "label": "美国国会图书馆：录音历史"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 115,
+    "key": "物理_1/115",
+    "title": "为什么说基本粒子并不基本？",
+    "child": "有些极小的东西原来还由更小的东西组成。质子和中子里面有夸克等成分；目前还没发现电子和夸克有更小的内部结构。",
+    "guide": "原子核与电子、氦-3原子概念与质子uud、中子udd的价夸克概念示意，并非真实粒子照片或按尺寸绘制；胶子及量子状态远比彩点与曲线复杂。",
+    "modern": "现代标准模型把电子、夸克等视为目前没有发现内部结构的基本粒子。质子、中子不是不可再分的基本粒子，它们是夸克、胶子等共同组成的复合系统。现有理论并未解释所有自然现象，科学仍会寻找新证据。",
+    "source": "https://home.cern/science/physics/standard-model/",
+    "source_label": "CERN：标准模型",
+    "sources_additional": [
+      {
+        "url": "https://home.cern/science/physics/subatomic-particles",
+        "label": "CERN：亚原子粒子"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 117,
+    "key": "物理_1/117",
+    "title": "为什么现代物理学离不开量子论和相对论？",
+    "child": "原子钟利用原子的特点来计时。非常精密的原子钟还能显示引力与时间的微小关系。两种理论都帮助我们理解世界。",
+    "guide": "能级变化和两不同高度原子钟的概念示意；2022年NIST/JILA原研测得毫米尺度高度变化的微小相对论效应，图不复现原实验装置、过程或读数。",
+    "modern": "量子理论描述原子等系统的性质，相对论描述时空、运动和引力；它们可以共同出现在同一个普通物理研究中。JILA在2022年研究中测得毫米尺度高度差带来的极微小计时差异。量子理论与引力的更深统一仍是开放问题。",
+    "source": "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale",
+    "source_label": "NIST/JILA：2022毫米尺度相对论研究",
+    "sources_additional": [
+      {
+        "url": "https://www.nist.gov/atomic-clocks/how-do-atomic-clocks-work",
+        "label": "NIST：原子钟与量子能级的普通科普"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 118,
+    "key": "物理_1/118",
+    "title": "相对论为什么有“狭义”和“广义”之分？",
+    "child": "爱因斯坦的两种相对论帮助理解时间、空间和运动。广义相对论还解释为什么大质量天体附近的光路可以弯曲。",
+    "guide": "真实哈勃Cosmic Horseshoe天文影像；右两弯曲光路及天体关系只作几何概念，非具体天体距离、路径测算或真实观测布局。",
+    "modern": "狭义相对论描述平直时空中的运动与测量，广义相对论进一步描述物质和能量如何影响时空几何。引力透镜的真实天文影像是广义相对论的观测例证之一。狭义理论并不禁止描述加速的物体。",
+    "source": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/",
+    "source_label": "NASA/Hubble：引力透镜证据",
+    "sources_additional": [
+      {
+        "url": "https://www.einstein-online.info/en/relativity_space_time/",
+        "label": "Einstein Online：相对论与时空"
+      }
+    ]
+  },
+  {
+    "volume": "物理_1",
+    "id": 120,
+    "key": "物理_1/120",
+    "title": "跟着光线跑你会看到什么现象？",
+    "child": "不同运动状态的观察者测量同一东西时，长度结果可能不同。这是时空的性质，并非物体在自己看来变短了。",
+    "guide": "两惯性系同时测量同一几何物体两端，沿相对运动方向的概念长度比较，横向尺寸不变；不代表照片或真实形变、速度或旅行。",
+    "modern": "狭义相对论中的尺缩是给定惯性系内同时测两端位置得到的长度关系，只涉及相对运动方向，不是物体自身被压扁，也不等同视觉照片。现代物理把不变质量视为同一物体的固有质量；随运动改变的是能量和动量等。不存在随光运动的惯性参考系。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/5-4-length-contraction",
+    "source_label": "OpenStax：狭义相对论尺缩",
+    "sources_additional": [
+      {
+        "url": "https://www.einstein-online.info/en/spotlight/Now/",
+        "label": "Einstein Online：不同参考系的同时性"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 1,
+    "key": "物理_2/001",
+    "title": "棉袄会给你温暖吗？",
+    "child": "棉袄自己通常不发热，而是帮你减慢身体的热量散出去，就像把热量多留一会儿。",
+    "guide": "真实普通绗缝外套外观，不证明实际填充材料。右为相同温差下较快、较慢传热概念，纤维与其间空气层定性示意，非保温性能测试或温度实验。",
+    "modern": "热自较暖处向较冷处传递。衣服中的纤维及其间较静止空气可以减慢传热和空气交换，因而有时让人感觉更暖。保温层同样可能减缓热量进入较冷物体，不会改变热流的自然方向。原书中不宜模仿的温度计行为不展开。",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "source_label": "OpenStax：普通传热与保温",
+    "sources_additional": [
+      {
+        "url": "https://bsesc.energy.gov/energy-basics/heat-flow",
+        "label": "美国能源部：一般热流"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 2,
+    "key": "物理_2/002",
+    "title": "火车上为什么要装两层玻璃窗？",
+    "child": "两层玻璃中间有一层气体，可以让热量传得慢些，所以冬天屋里或车里有时更容易保暖。",
+    "guide": "真实挪威列车窗外雪景，照片不证明该窗具体双层结构。右为普通单层和气体间层的定性传热对比，非施工、铁路车窗规格或性能测量。",
+    "modern": "多层玻璃之间可以有较静止的气体，通常能使热传递减慢。冬天较暖室内向外散热，不是某种冷量从外面钻进来；窗框漏气是另一类传热因素。实际情况还与玻璃、气体层、边缘部件和环境有关。",
+    "source": "https://bsesc.energy.gov/energy-basics/high-performance-window-systems-glass",
+    "source_label": "美国能源部：一般多层玻璃与热传递",
+    "sources_additional": []
+  }
+]

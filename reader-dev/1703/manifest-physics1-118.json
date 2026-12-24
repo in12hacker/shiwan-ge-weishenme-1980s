@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_1/118",
+    "volume": "物理_1",
+    "id": 118,
+    "index": 1699,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "相对论为什么有“狭义”和“广义”之分？",
+    "author": "应兴国",
+    "page": 225,
+    "end": 228,
+    "pdf_page": 239,
+    "pdf_end": 242,
+    "path": "physics1-118.png",
+    "sha256": "b5d944900e1da43716591848e85e3375f849316cf374fa6bdc90e70518d251a5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/",
+    "source_label": "NASA/Hubble：引力透镜证据",
+    "caption": "真实哈勃Cosmic Horseshoe天文影像；右两弯曲光路及天体关系只作几何概念，非具体天体距离、路径测算或真实观测布局。",
+    "alt": "广义相对论让引力与时空几何相联系；真实哈勃Cosmic Horseshoe天文影像；右两弯曲光路及天体关系只作几何概念，非具体天体距离、路径测算或真实观测布局。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.einstein-online.info/en/relativity_space_time/",
+        "label": "Einstein Online：相对论与时空"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-118-lens.jpg",
+        "filename": "asset-118-lens.jpg",
+        "creator": "ESA/Hubble & NASA",
+        "author": "ESA/Hubble & NASA",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://science.nasa.gov/image-detail/einstein-ring-lrg-3-757/",
+        "source_url": "https://science.nasa.gov/image-detail/einstein-ring-lrg-3-757/",
+        "original_url": "https://science.nasa.gov/wp-content/uploads/2024/01/hubble-lrg3757-potw1151a-med.jpg",
+        "transformations": "NASA提供的1702×986同对象近景原件按原比例缩小；ESA大幅同对象另源 https://esahubble.org/images/potw1151a/，版权 https://esahubble.org/copyright/；真实Cosmic Horseshoe观测",
+        "width": 1702,
+        "height": 986,
+        "sha256": "9a690ab17a70adc6655b61eee570b127700f5fd5e66cf613db3efd47bf2a6984"
+      }
+    ],
+    "mobile_path": "physics1-118-390.png",
+    "mobile_sha256": "7321a6356147c2e421b10ec8438ce45af499b9e615447154de4c6c852fc05424",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "b5d944900e1da43716591848e85e3375f849316cf374fa6bdc90e70518d251a5",
+      "mobile_sha256": "7321a6356147c2e421b10ec8438ce45af499b9e615447154de4c6c852fc05424"
+    }
+  }
+]

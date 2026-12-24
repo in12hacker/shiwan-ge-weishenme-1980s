@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_1/115",
+    "volume": "物理_1",
+    "id": 115,
+    "index": 1696,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么说基本粒子并不基本？",
+    "author": "朱伟",
+    "page": 216,
+    "end": 219,
+    "pdf_page": 230,
+    "pdf_end": 233,
+    "path": "physics1-115.png",
+    "sha256": "d676edcc98a93859d23f7906e48190e5a70d3745dd33a179bb0e1ce4e5fefd1c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://home.cern/science/physics/standard-model/",
+    "source_label": "CERN：标准模型",
+    "caption": "原子核与电子、氦-3原子概念与质子uud、中子udd的价夸克概念示意，并非真实粒子照片或按尺寸绘制；胶子及量子状态远比彩点与曲线复杂。",
+    "alt": "质子和中子并非最基本的粒子；原子核与电子、氦-3原子概念与质子uud、中子udd的价夸克概念示意，并非真实粒子照片或按尺寸绘制；胶子及量子状态远比彩点与曲线复杂。",
+    "technique": "原创科学机制示意，非真实测量",
+    "sources_additional": [
+      {
+        "url": "https://home.cern/science/physics/subatomic-particles",
+        "label": "CERN：亚原子粒子"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics1-115-390.png",
+    "mobile_sha256": "faac344e6f317e9d1f1f91e96abe4f04769334b33b5cb71836bfdf2ad7c218de",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d676edcc98a93859d23f7906e48190e5a70d3745dd33a179bb0e1ce4e5fefd1c",
+      "mobile_sha256": "faac344e6f317e9d1f1f91e96abe4f04769334b33b5cb71836bfdf2ad7c218de"
+    }
+  }
+]
