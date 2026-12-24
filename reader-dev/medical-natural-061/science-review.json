@@ -1,0 +1,30 @@
+{
+  "batch": "medical-natural-061",
+  "scope": "Only ordinary school-age localized pigment-cell grouping, no old body/figures, diagnosis, treatment or examination; separate reader and public verification.",
+  "images": [
+    {
+      "key": "医学_1/061",
+      "path": "medicine1-061-nevus.png",
+      "sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170",
+      "mobile_sha256": "82e651225740e712dee323e185b85a105cbb92b7ba585c55850bd4f63cc0cf64",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "native_size": [
+        1487,
+        1103
+      ],
+      "mobile_size": [
+        390,
+        289
+      ],
+      "source_verified": true,
+      "science_note": "真实匿名真皮组织显微图，原白箭明确指向局部成团的痣细胞，直接展示普通色素细胞聚集这一形成机制。原生及390实际可辨，无邻文、无修绘、无诊疗或外观鉴别。CC0 1.0 Mikael Häggström 2020，真实原页、权属与科学依据独立查验，原JPG解码与PNG像素完全相同，原JPG SHA8d65b1254b9413c646bd97a9ec4d3b5da526b9adde9703de9f0946bc9dfb1054。染色并非正常皮肤颜色，组织样本不代表个人判断。"
+    }
+  ],
+  "science_main_count": 1,
+  "source_review_hash": "6578b85ad927ea6c3fc2cfc4d5560bc8949279bec2d843e5659d2596a63d6f36",
+  "reader_review": "independent preflight PASS; final exact release and public deployment not yet certified"
+}

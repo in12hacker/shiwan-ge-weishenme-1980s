@@ -1,0 +1,54 @@
+[
+  {
+    "author": null,
+    "metadata_status": "stable-ID, exact title and printed start page from existing public title metadata only; historical content and figures not read",
+    "scope": "ordinary school-age basic biological knowledge only, not diagnosis, treatment, self-examination, advice or historical text; school/teen scope subject to independent reader review; existing age pools unchanged",
+    "original_order_count": false,
+    "restored_article": false,
+    "role": "science-main",
+    "coverage_counted": true,
+    "review_state": "independent-science-review-passed-reader-pending",
+    "key": "医学_1/061",
+    "volume": "医学_1",
+    "id": 61,
+    "title": "为什么皮肤上会有痣？",
+    "page": 103,
+    "source": "https://medlineplus.gov/moles.html",
+    "source_label": "美国国家医学图书馆 MedlinePlus：色素细胞聚集的普通生理",
+    "sources_additional": [
+      {
+        "url": "https://medlineplus.gov/genetics/understanding/traits/moles/",
+        "label": "美国国家医学图书馆 MedlinePlus：色素细胞的局部生长"
+      }
+    ],
+    "caption": "真实染色皮肤组织图。原白箭指向真皮里局部成团的黑色素细胞（痣细胞小团）。这些颜色来自显微染色，不是肉眼所见的皮肤颜色；单张组织照片不能用来判断任何人的皮肤斑点。",
+    "alt": "真实染色皮肤组织图。原白箭指向真皮里局部成团的黑色素细胞（痣细胞小团）。这些颜色来自显微染色，不是肉眼所见的皮肤颜色；单张组织照片不能用来判断任何人的皮肤斑点。",
+    "technique": "真实开放许可组织光学显微照片（完整原箭与画面，不绘制皮肤表面外观）",
+    "media_attribution": [
+      {
+        "path": "nevus-mikael-original.jpg",
+        "filename": "nevus-mikael-original.jpg",
+        "creator": "Mikael Häggström",
+        "author": "Mikael Häggström",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_dermal_nevus.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_dermal_nevus.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Histopathology_of_a_dermal_nevus.jpg",
+        "width": 1487,
+        "height": 1103,
+        "sha256": "8d65b1254b9413c646bd97a9ec4d3b5da526b9adde9703de9f0946bc9dfb1054",
+        "transformations": "完整原始图与原白箭不裁、不扩、不加绘；JPEG转RGB PNG，另按比例制作390px手机预览。"
+      }
+    ],
+    "license_scope": "CC0 1.0 — 原作者匿名组织显微图，完整保留原箭；注明作者和出处。",
+    "path": "medicine1-061-nevus.png",
+    "sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170",
+    "width": 1487,
+    "height": 1103,
+    "mobile_path": "medicine1-061-nevus-390.png",
+    "mobile_sha256": "82e651225740e712dee323e185b85a105cbb92b7ba585c55850bd4f63cc0cf64",
+    "mobile_width": 390,
+    "mobile_height": 289
+  }
+]

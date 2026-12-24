@@ -1,0 +1,36 @@
+{
+  "key": "医学_1/061",
+  "figures": [
+    {
+      "path": "medicine1-061-nevus.png",
+      "sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170",
+      "width": 1487,
+      "height": 1103,
+      "role": "science-main"
+    },
+    {
+      "path": "medicine1-061-nevus-390.png",
+      "sha256": "82e651225740e712dee323e185b85a105cbb92b7ba585c55850bd4f63cc0cf64",
+      "width": 390,
+      "height": 289,
+      "role": "mobile-review"
+    }
+  ],
+  "licensed_originals": [
+    {
+      "path": "nevus-mikael-original.jpg",
+      "filename": "nevus-mikael-original.jpg",
+      "creator": "Mikael Häggström",
+      "author": "Mikael Häggström",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_dermal_nevus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_dermal_nevus.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Histopathology_of_a_dermal_nevus.jpg",
+      "width": 1487,
+      "height": 1103,
+      "sha256": "8d65b1254b9413c646bd97a9ec4d3b5da526b9adde9703de9f0946bc9dfb1054",
+      "transformations": "完整原始图与原白箭不裁、不扩、不加绘；JPEG转RGB PNG，另按比例制作390px手机预览。"
+    }
+  ]
+}

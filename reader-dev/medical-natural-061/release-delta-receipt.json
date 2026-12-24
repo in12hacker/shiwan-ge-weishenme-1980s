@@ -1,0 +1,22 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-061-nevus-56917aa32cdf.webp",
+    "previous_sha256": null,
+    "sha256": "9b096e921a25a85d9fd05eead09bb82391351133b0feba4d08364bf89dc34fbd"
+  },
+  {
+    "path": "电子版/export/医学_1/061.html",
+    "previous_sha256": "de2831f2454f012368a13efb0ea4a05e3a8a70f84d00b495f41cf9e9c748504a",
+    "sha256": "77db4517f5675b5be7e04964ba89856739fbc599786763fc6030e112993bca7f"
+  },
+  {
+    "path": "电子版/export/books/医学_1.html",
+    "previous_sha256": "d9d6b31dc5eb6b865efc9aef6017ddd701a1ad2db12c4a470c2f81e78fa48891",
+    "sha256": "489772287717b439b9aca81ed4f78edddf25fbdb82c8db41aded9f7df37f6d74"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "826de7a23bbe8292dfde6f46e76876681e789916cc015c37ea23c995eb8f8770",
+    "sha256": "3233fcdd2176d14db2c177eaa09ff0e1ba550d1f96193ff4f2075da736f6a7f1"
+  }
+]

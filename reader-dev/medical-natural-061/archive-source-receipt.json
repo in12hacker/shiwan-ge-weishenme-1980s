@@ -1,0 +1,18 @@
+{
+  "scope": "061 source-only archive, exactly one independently accepted science main; no public deployment certification.",
+  "science_main_count": 1,
+  "science_auxiliary_count": 0,
+  "native_count": 1,
+  "mobile_count": 1,
+  "licensed_mothers": 1,
+  "original_science_review_sha256": "6578b85ad927ea6c3fc2cfc4d5560bc8949279bec2d843e5659d2596a63d6f36",
+  "scoped_science_review_sha256": "ddaaaea30caaa6489a14daf4fdf27035cae7dbc9696625692696eae9fbc29951",
+  "producer_manifest_sha256": "9e9bd5ff7cf40ad759b17c1db3756b1f4960f29668c44d78e979f380af8547a8",
+  "archive_relative_manifest_sha256": "3602c87accedc51c2133fc32999ea980c5f946648b0f75ff7e2f00f1174dbd4c",
+  "producer_guide_sha256": "5a366855a7d2963536a5b23e9396f166420d290df5589c65bf2adef908f81560",
+  "asset_list_sha256": "5888f0839933f583271ae60221e04a0e357ea78d1c82619fb73406eea9310f94",
+  "four_path_delta_receipt_sha256": "e61f7c5af0b73d05a2861724c19a215302cc39eb411a3710dfc3d894eb7c9684",
+  "image_sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170",
+  "mobile_sha256": "82e651225740e712dee323e185b85a105cbb92b7ba585c55850bd4f63cc0cf64",
+  "scope_approved": "061 only; no excluded source data or candidate assets included"
+}
