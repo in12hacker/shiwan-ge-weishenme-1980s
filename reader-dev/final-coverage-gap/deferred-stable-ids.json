@@ -1,5 +1,5 @@
 {
-  "scope": "183个具体稳定ID；第184仅未核历史计量差，不创建虚假稳定ID。所有条目默认禁止自动重新处理。",
+  "scope": "候选更新：182个具体稳定ID；第183仅未核历史计量差，不创建虚假稳定ID。050删除仅在根线上5路径实际确认后生效。所有条目默认禁止自动重新处理。",
   "basis": {
     "global_registration_metadata_sha256": "08b988c5a76cb4dd8f379f9f762676dd6aaab876c515a9f9e62a75a777597b0d",
     "remaining_stage_ledger_sha256": "e3c6d39a03bb751c27f73771e1cabd74f7e42422f41e03b936cbdf85ed11d6e4",
@@ -14,10 +14,19 @@
         "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
         "science_main_count": 6
       }
+    },
+    "additional_050": {
+      "main_manifest_sha256": "38195550799819964cab3df128385d0f097d5f46538392b38cd9f4e4558f6b8a",
+      "auxiliary_manifest_sha256": "5b060101644f8760c1501e430d44c0f77d1b9f8de9763378d60177131cb2f9ae",
+      "science_review_sha256": "690f0ab8192f8893d72c081e88097f77ac8bd866dfc35373195adc75d0b656ed",
+      "exact_five_path_delta_receipt_sha256": "3189a0b5fddf14d5ed906cd4a7b0dbfaf4dc7de8461146480c5b038ccd1e6a05",
+      "source_archive_plan_sha256": "c9c83a1f7077d0a8d43aef63057c9d9ebed6dec8019f40f166cbc3993a21774a",
+      "main_image_sha256": "3ecf78c1789a0bd98d311ec28156e144cc2028c3429dc8a32fd0f10228d48ced",
+      "auxiliary_image_sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767"
     }
   },
-  "projected_gap_count": 184,
-  "exact_stable_id_count": 183,
+  "projected_gap_count": 183,
+  "exact_stable_id_count": 182,
   "count_only_discrepancy": {
     "count": 1,
     "key": null,
@@ -25,15 +34,6 @@
     "state": "unresolved-historical-count-only-not-assignable"
   },
   "rows": [
-    {
-      "key": "医学_1/050",
-      "volume": "医学_1",
-      "id": 50,
-      "classification": "early-not-registered-unknown-reason",
-      "coverage_counted": false,
-      "review_or_publish_allowed": false,
-      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
-    },
     {
       "key": "医学_1/051",
       "volume": "医学_1",
@@ -1887,5 +1887,12 @@
       "image_sha256": "8a6ca49b86ffa313d538431028f19fbf9bccb87a6fb79e2a0f35a8197efd5e3d",
       "manifest_sha256": "ddd12e333bd0f392e162e9c87d786af4104b8fd70c19b55dc5b91ca351531e1c"
     }
-  ]
+  ],
+  "additional_050_release_candidate": {
+    "master_ref_prefix_reported_by_root": "96d295d",
+    "gh_pages_ref_prefix_reported_by_root": "2195e4d",
+    "root_reported_refs_updated": true,
+    "public_http_byte_verification": "pending_root_confirmation",
+    "activation_rule": "Only replace active gap ledger once root independently confirms exact public release bytes. Before that, candidate metadata only; count 1735 is conditional."
+  }
 }
