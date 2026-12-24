@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/121",
+    "volume": "物理_2",
+    "id": 121,
+    "index": 1822,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "电子计算机为什么算得非常快？",
+    "author": "王诗刚",
+    "page": 211,
+    "end": 213,
+    "pdf_page": 225,
+    "pdf_end": 227,
+    "path": "physics2-121.png",
+    "sha256": "0cee000d21d6c7c304b7fa7de3b50c1a58d8b207f65066daddb5d3cb17fa6ab0",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/83",
+    "source_label": "Computer History Museum：电子计算的历史与重复运算",
+    "caption": "两色方块仅表示两种匿名信息状态；同时间范围的变化数不同，不等于每一次信息状态变化就是一道运算。没有实际速度测量或设备、程序和配置说明。",
+    "alt": "快速信息状态变化与大量重复规则处理；两色方块仅表示两种匿名信息状态；同时间范围的变化数不同，不等于每一次信息状态变化就是一道运算。没有实际速度测量或设备、程序和配置说明。",
+    "technique": "原创普通信息处理概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/87",
+        "label": "Computer History Museum：自动化数值处理史"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-121-390.png",
+    "mobile_sha256": "878807e2c59fb682520b1885edf4842454a33362576d1b4429da3119f4f2528c",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "0cee000d21d6c7c304b7fa7de3b50c1a58d8b207f65066daddb5d3cb17fa6ab0",
+      "mobile_sha256": "878807e2c59fb682520b1885edf4842454a33362576d1b4429da3119f4f2528c"
+    }
+  }
+]

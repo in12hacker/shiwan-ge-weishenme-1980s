@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/078",
+    "volume": "物理_2",
+    "id": 78,
+    "index": 1779,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么电波的速度跟光的速度一样？",
+    "author": "朱章",
+    "page": 129,
+    "end": 130,
+    "pdf_page": 143,
+    "pdf_end": 144,
+    "path": "physics2-078.png",
+    "sha256": "8b347b9e767ae32696a7260f8362fa03cf40322474addefad0a3a5979e15774b",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/ems/02_anatomy/",
+    "source_label": "NASA：电磁波的一般性质",
+    "caption": "同样时间内，两种一般电磁波的等长传播范围及不同概念波长，均非频率、速率或测距实测；不包含通讯器件或配置。",
+    "alt": "电磁波在真空中的共同传播速率；同样时间内，两种一般电磁波的等长传播范围及不同概念波长，均非频率、速率或测距实测；不包含通讯器件或配置。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/universe/glossary/",
+        "label": "NASA：宇宙科学术语"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-078-390.png",
+    "mobile_sha256": "d31065627165aa2e75a9b0f4ed495e50bdc0d79dafb644062dcf111099faf762",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "8b347b9e767ae32696a7260f8362fa03cf40322474addefad0a3a5979e15774b",
+      "mobile_sha256": "d31065627165aa2e75a9b0f4ed495e50bdc0d79dafb644062dcf111099faf762"
+    }
+  }
+]

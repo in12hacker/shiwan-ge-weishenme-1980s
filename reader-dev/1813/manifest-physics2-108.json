@@ -1,0 +1,67 @@
+[
+  {
+    "key": "物理_2/108",
+    "volume": "物理_2",
+    "id": 108,
+    "index": 1809,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么电视机上的图像是活动的？",
+    "author": "戴道宣、黄聚定、王增林",
+    "page": 180,
+    "end": 181,
+    "pdf_page": 194,
+    "pdf_end": 195,
+    "path": "physics2-108.png",
+    "sha256": "25508de65ac43d450b4fc93abfbd9b165c517008468dd16867293f33809a0dcd",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10196549/",
+    "source_label": "Nature Neuroscience：人类似动视觉研究",
+    "caption": "1887年Eadweard Muybridge真实奔马16格摄影序列（复用1593已核原母，按原边缘范围裁图，原像比例缩小），与右球位置依次改变的匿名画面互相独立。真实照片不是电视技术、帧率实测或配置。",
+    "alt": "连续静态画面与运动视觉；1887年Eadweard Muybridge真实奔马16格摄影序列（复用1593已核原母，按原边缘范围裁图，原像比例缩小），与右球位置依次改变的匿名画面互相独立。真实照片不是电视技术、帧率实测或配置。",
+    "technique": "真实历史连续摄影与自主自然科学概念",
+    "sources_additional": [
+      {
+        "url": "https://blogs.loc.gov/teachers/2014/08/our-favorite-posts-celebrating-edweard-muybridge/",
+        "label": "Library of Congress：真实历史连续摄影"
+      },
+      {
+        "url": "https://www.scienceandmediamuseum.org.uk/sites/default/files/2017-03/Zoetrope.pdf#page=2",
+        "label": "英国国家科学与媒体博物馆：连续静态画面的运动知觉"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-005-muybridge.jpg",
+        "filename": "asset-005-muybridge.jpg",
+        "creator": "Eadweard Muybridge / Boston Public Library",
+        "author": "Eadweard Muybridge / Boston Public Library",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_626_(Boston_Public_Library).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_626_(Boston_Public_Library).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Animal_locomotion._Plate_626_(Boston_Public_Library).jpg",
+        "transformations": "复用1593原母（1500×1188），按原边缘归一裁框0.25,0.21,0.754,0.70保留真实16格照片顺序，原比例缩小，原件保留、不修改单张照片",
+        "reuse_batch": "1593",
+        "width": 1500,
+        "height": 1188,
+        "sha256": "6f1998752eec52edfa995e3aff5b3e2c5fba812e936ab061457cbfa4edf0c3b3"
+      }
+    ],
+    "mobile_path": "physics2-108-390.png",
+    "mobile_sha256": "8238f6a2767880338380746bbddf95048abba410af3a52f2d9091e81397e9084",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "25508de65ac43d450b4fc93abfbd9b165c517008468dd16867293f33809a0dcd",
+      "mobile_sha256": "8238f6a2767880338380746bbddf95048abba410af3a52f2d9091e81397e9084"
+    }
+  }
+]

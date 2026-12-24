@@ -1,0 +1,40 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 108,
+    "key": "物理_2/108",
+    "title": "为什么电视机上的图像是活动的？",
+    "child": "许多张静态图片里，同一个物体的位置一点点变化。如果连续看这些画面，大脑可能会感觉它正在运动。",
+    "guide": "1887年Eadweard Muybridge真实奔马16格摄影序列（复用1593已核原母，按原边缘范围裁图，原像比例缩小），与右球位置依次改变的匿名画面互相独立。真实照片不是电视技术、帧率实测或配置。",
+    "modern": "在相邻静态画面呈现间隔合适且内容连续变化时，大脑可以把它们组织为连续运动知觉。这种似动知觉涉及人类视觉系统处理时间和位置变化，不只是所谓视觉暂留。原书设备不在此展开。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10196549/",
+    "source_label": "Nature Neuroscience：人类似动视觉研究",
+    "sources_additional": [
+      {
+        "url": "https://blogs.loc.gov/teachers/2014/08/our-favorite-posts-celebrating-edweard-muybridge/",
+        "label": "Library of Congress：真实历史连续摄影"
+      },
+      {
+        "url": "https://www.scienceandmediamuseum.org.uk/sites/default/files/2017-03/Zoetrope.pdf#page=2",
+        "label": "英国国家科学与媒体博物馆：连续静态画面的运动知觉"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 111,
+    "key": "物理_2/111",
+    "title": "彩色电视机的屏幕上，为什么能显示彩色图像？",
+    "child": "红、绿、蓝三种光合在一起，可以呈现许多颜色。不同颜色光的强弱组合改变时，我们的眼睛也能感受到不同颜色。",
+    "guide": "理想化红绿蓝光加色概念图，重叠表示光色混合，适当比例下三光组合可呈白色感受；不是实际色度测量、显示设备像素构造或技术参数，也不能代表全部自然颜色。",
+    "modern": "人眼有不同光谱响应的三类视锥细胞。改变红、绿、蓝三种光的相对强弱，可以产生许多不同颜色感受。这是加色混合的一般科学，不意味着用固定三种光能精确复现全部自然光谱或可见色。",
+    "source": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-2-the-retina",
+    "source_label": "OpenStax：视网膜及三色感受",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+        "label": "NASA：一般可见光RGB组合"
+      }
+    ]
+  }
+]

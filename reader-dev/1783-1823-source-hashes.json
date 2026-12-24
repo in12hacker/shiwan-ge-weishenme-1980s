@@ -1,0 +1,218 @@
+{
+  "scope": "1783–1823 approved ordinary modern image-only; no historical content or unapproved files",
+  "batches": {
+    "1783": {
+      "main": 5,
+      "mothers": 1,
+      "paths": 12,
+      "assets": 11
+    },
+    "1793": {
+      "main": 1,
+      "mothers": 2,
+      "paths": 4,
+      "assets": 4
+    },
+    "1803": {
+      "main": 5,
+      "mothers": 0,
+      "paths": 12,
+      "assets": 10
+    },
+    "1813": {
+      "main": 2,
+      "mothers": 1,
+      "paths": 6,
+      "assets": 5
+    },
+    "1823": {
+      "main": 3,
+      "mothers": 2,
+      "paths": 8,
+      "assets": 8
+    }
+  },
+  "main": [
+    {
+      "batch": 1783,
+      "key": "物理_2/074",
+      "path": "physics2-074.png",
+      "sha256": "336255e55b1c2569fd1315ac8160f0f50e4b01817a1cbf172849732ec3cc228f",
+      "mobile_path": "physics2-074-390.png",
+      "mobile_sha256": "9abaae770a8a766d4d0958a1de032993dc4f4d03dd1f6a4b9a2a29f84c2bf497"
+    },
+    {
+      "batch": 1783,
+      "key": "物理_2/078",
+      "path": "physics2-078.png",
+      "sha256": "8b347b9e767ae32696a7260f8362fa03cf40322474addefad0a3a5979e15774b",
+      "mobile_path": "physics2-078-390.png",
+      "mobile_sha256": "d31065627165aa2e75a9b0f4ed495e50bdc0d79dafb644062dcf111099faf762"
+    },
+    {
+      "batch": 1783,
+      "key": "物理_2/079",
+      "path": "physics2-079.png",
+      "sha256": "06104d71b44c5680038a76a38d27a67106e70ef60f88b5ba51e0ebe8ac74f3bc",
+      "mobile_path": "physics2-079-390.png",
+      "mobile_sha256": "8e2aa37fb2ba75c17a41e1cb135da460b3a84fddb82adcbcf08b954945963071"
+    },
+    {
+      "batch": 1783,
+      "key": "物理_2/080",
+      "path": "physics2-080.png",
+      "sha256": "2f3c2fdd3bd43e4574c72bccf8ba3a98ba1f2a2cd7dfdba45910d032188c8a59",
+      "mobile_path": "physics2-080-390.png",
+      "mobile_sha256": "97a7618524a5769fe5bf4e204acc55e29ccfabbb1adf91bd576cba20cba66f1a"
+    },
+    {
+      "batch": 1783,
+      "key": "物理_2/081",
+      "path": "physics2-081.png",
+      "sha256": "6a945a17cbe7ca81cbd4c435f255c942c20fd469d8c751a4ea216148abe1ac27",
+      "mobile_path": "physics2-081-390.png",
+      "mobile_sha256": "d214607f9e74d8301129a276fc00ce8d4189f635fcb4283d3d0a7ae34ff3e716"
+    },
+    {
+      "batch": 1793,
+      "key": "物理_2/085",
+      "path": "physics2-085.png",
+      "sha256": "cf5afc83daa715b2b4b76d29caacf81c193cff20e2678b2fe6d03496828f96c6",
+      "mobile_path": "physics2-085-390.png",
+      "mobile_sha256": "b0004831dc60e29318b790ae5b4ae4f92efd29398f4b514ef0d5cf8741baec97"
+    },
+    {
+      "batch": 1803,
+      "key": "物理_2/095",
+      "path": "physics2-095.png",
+      "sha256": "280f35c004a63f921031716055ee5badb8449c7f24385fdc50460be611098064",
+      "mobile_path": "physics2-095-390.png",
+      "mobile_sha256": "73fedb95a69d46f9f78b41a62b7b44986a1e37d6014312edb89a99c221eba0f4"
+    },
+    {
+      "batch": 1803,
+      "key": "物理_2/097",
+      "path": "physics2-097.png",
+      "sha256": "268a48e183e3614dde3d71e8ebf2e0d2c05e075f3800ba6de4835c9a94ae33f5",
+      "mobile_path": "physics2-097-390.png",
+      "mobile_sha256": "e6ab4e3cc41103229bb7cd984675bfaa5dce6d0fd6975cbc627b2e8a80179a98"
+    },
+    {
+      "batch": 1803,
+      "key": "物理_2/098",
+      "path": "physics2-098.png",
+      "sha256": "48b1ce6ff7081d6716c060c0e4ec4123710c5ce2a4bc98aa9332b4cdb7d14a20",
+      "mobile_path": "physics2-098-390.png",
+      "mobile_sha256": "c57fc5bc7da7e8b75a61df996afddc9b2a796dd73badab27462e09e8a193e1aa"
+    },
+    {
+      "batch": 1803,
+      "key": "物理_2/101",
+      "path": "physics2-101.png",
+      "sha256": "6e0d4fdadcb1e33fa1f44fd8a6c5ec7cc5516b2e7000239f3df043f33fb1a8e3",
+      "mobile_path": "physics2-101-390.png",
+      "mobile_sha256": "bcfd585b4e24f42a1d88bcf2d2abe5bd2aa8ebb3a013f9449d7d0ca1ac3433dd"
+    },
+    {
+      "batch": 1803,
+      "key": "物理_2/102",
+      "path": "physics2-102.png",
+      "sha256": "1814145fbcbcf07fab4507e708e22ae4143bd78dcf1f6030e2159e13871f6c66",
+      "mobile_path": "physics2-102-390.png",
+      "mobile_sha256": "28d8e7c6b21999af93153a82d56ea8117eea905d65002f08c771018b5794a57d"
+    },
+    {
+      "batch": 1813,
+      "key": "物理_2/108",
+      "path": "physics2-108.png",
+      "sha256": "25508de65ac43d450b4fc93abfbd9b165c517008468dd16867293f33809a0dcd",
+      "mobile_path": "physics2-108-390.png",
+      "mobile_sha256": "8238f6a2767880338380746bbddf95048abba410af3a52f2d9091e81397e9084"
+    },
+    {
+      "batch": 1813,
+      "key": "物理_2/111",
+      "path": "physics2-111.png",
+      "sha256": "a48063b836e3f93359d9a442f86cf2d9cf6b63d757be68c2918e133388348bb0",
+      "mobile_path": "physics2-111-390.png",
+      "mobile_sha256": "301f5ba8f115a347cb90f79faf665837bb904a9525d207b783d9c20c79055122"
+    },
+    {
+      "batch": 1823,
+      "key": "物理_2/115",
+      "path": "physics2-115.png",
+      "sha256": "9a79db5f858eca14029c0eb454f4a92b382b042fd362796d1a22f7de87113455",
+      "mobile_path": "physics2-115-390.png",
+      "mobile_sha256": "d5f19c12184e94fd90c1f35764616c772c5e98fe5d5eb1c894d1f137f9314dcf"
+    },
+    {
+      "batch": 1823,
+      "key": "物理_2/121",
+      "path": "physics2-121.png",
+      "sha256": "0cee000d21d6c7c304b7fa7de3b50c1a58d8b207f65066daddb5d3cb17fa6ab0",
+      "mobile_path": "physics2-121-390.png",
+      "mobile_sha256": "878807e2c59fb682520b1885edf4842454a33362576d1b4429da3119f4f2528c"
+    },
+    {
+      "batch": 1823,
+      "key": "物理_2/122",
+      "path": "physics2-122.png",
+      "sha256": "18623444d70f6da9b229faf6dfa4414ad356248fe7c2717512ca9a5b2628084a",
+      "mobile_path": "physics2-122-390.png",
+      "mobile_sha256": "5c2b31883e7ca0d5fea93142a1b89b0bcec4b5cfebfa378e254e3ffeaed05cc2"
+    }
+  ],
+  "mothers": [
+    {
+      "batch": 1783,
+      "key": "物理_2/080",
+      "path": "asset-080-waterfall.jpg",
+      "source_local": "1783/asset-080-waterfall.jpg",
+      "sha256": "9ca0577c8f4a36a4ac5a5e970cc5660eaf0e6be6ecc94015dea12711109cc464",
+      "size": 1236894
+    },
+    {
+      "batch": 1793,
+      "key": "物理_2/085",
+      "path": "asset-068-lamp.jpg",
+      "source_local": "1773/asset-068-lamp.jpg",
+      "sha256": "fa40cef2f582dc34fcd45730f1a44c5615fe7743230c827c58378fa26c75145b",
+      "size": 7405089
+    },
+    {
+      "batch": 1793,
+      "key": "物理_2/085",
+      "path": "asset-085-cfl.jpg",
+      "source_local": "1793/asset-085-cfl.jpg",
+      "sha256": "358c8968a5ce5418fa37462dd5ef68fc17c757a4c04f2bff871c7e36304ba19a",
+      "size": 570651
+    },
+    {
+      "batch": 1813,
+      "key": "物理_2/108",
+      "path": "asset-005-muybridge.jpg",
+      "source_local": "1593/asset-005-muybridge.jpg",
+      "sha256": "6f1998752eec52edfa995e3aff5b3e2c5fba812e936ab061457cbfa4edf0c3b3",
+      "size": 309901
+    },
+    {
+      "batch": 1823,
+      "key": "物理_2/115",
+      "path": "asset-115-micro.jpg",
+      "source_local": "1823/asset-115-micro.jpg",
+      "sha256": "4efcce6a0cd280362df25986616dbe80e3d308d3a82a765c3fa0213c4e5d5922",
+      "size": 2006841
+    },
+    {
+      "batch": 1823,
+      "key": "物理_2/122",
+      "path": "asset-122-neurons.jpg",
+      "source_local": "1823/asset-122-neurons.jpg",
+      "sha256": "d904e4bdb55f0a52daa0e25a8523cf01655531ff5cf86bf596c865c3a64222fc",
+      "size": 635371
+    }
+  ],
+  "split_mothers": [],
+  "source_count": 6,
+  "main_count": 16
+}

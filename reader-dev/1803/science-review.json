@@ -1,0 +1,56 @@
+{
+  "images": [
+    {
+      "key": "物理_2/095",
+      "sha256": "280f35c004a63f921031716055ee5badb8449c7f24385fdc50460be611098064",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "30个磁矩有序与无序、热运动可致有序磁性消失，仅匿名普通物性，无加热、具体材料、温度或设备。"
+    },
+    {
+      "key": "物理_2/097",
+      "sha256": "268a48e183e3614dde3d71e8ebf2e0d2c05e075f3800ba6de4835c9a94ae33f5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "普通自然大气剖面白昼太阳辐射和夜间较低电离层电离程度变化，某些电磁波吸收可随之改变；点示意相对数量、剖非高度比例，无接收/通信路线、频段、配置或预测。"
+    },
+    {
+      "key": "物理_2/098",
+      "sha256": "48b1ce6ff7081d6716c060c0e4ec4123710c5ce2a4bc98aa9332b4cdb7d14a20",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同低音、其他振动条件相近的匿名不同振动面与空气耦合，大面积可带动更多空气且不同条件有别；波线非声强/波长实测，无扬声器、工程设计、选型或参数。"
+    },
+    {
+      "key": "物理_2/101",
+      "sha256": "6e0d4fdadcb1e33fa1f44fd8a6c5ec7cc5516b2e7000239f3df043f33fb1a8e3",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同时间范围和周期的不同声波相对振幅，自然声能较多时实际输入仍受能量转换效率影响，非响度/用电或强度实测，无设备操作。"
+    },
+    {
+      "key": "物理_2/102",
+      "sha256": "1814145fbcbcf07fab4507e708e22ae4143bd78dcf1f6030e2159e13871f6c66",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "三类匿名材料可移动载流子相对数量差异解释常见导电性差异及自然条件影响；灰点背景、蓝负电子载流子而背景电荷省略；不测量、不选材、不画器件或工艺。"
+    }
+  ],
+  "scope": "only approved ordinary modern images; historical/pending omitted",
+  "full_receipt_sha256": "d8529d552606f362f287066fb2484605f9d834bd7eeb8f8a941445d4b3ce1223"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-095-280f35c004a6.webp",
+    "previous_sha256": null,
+    "sha256": "cea3be9ef4ee2c42eeab752cbf30d5a0df6085b4c16f7bac52e7f09e139b7a7d"
+  },
+  {
+    "path": "电子版/export/物理_2/095.html",
+    "previous_sha256": "7b32b0346cb499684deee9a2a2a932023969519b43f0c26ffe773df72a1fb421",
+    "sha256": "bd0a038f70f55cd1b90589ade6312e5819390d347ea56b358e717e45d0351c8d"
+  },
+  {
+    "path": "电子版/export/books/物理_2.html",
+    "previous_sha256": "e75d8379fd1453a32dcf9f2ab8ba9f54dd5d6902e9a4cdf7a0e32edd0bdf5dc7",
+    "sha256": "465d24540fdb300a5d29aeb98f15b48b824f2138e73cd4726467a051ec7f7c25"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-097-268a48e183e3.webp",
+    "previous_sha256": null,
+    "sha256": "b5c4bb50976ab7b2b1014134511367bfa47b376cef67d33e6c5be03ea6d38333"
+  },
+  {
+    "path": "电子版/export/物理_2/097.html",
+    "previous_sha256": "393f7e5f487afcc36e63b75b24b4d232862542b990bb6e79d2895abb4b998c02",
+    "sha256": "fb74412fc3c9b6a0f5c5701af78a8046dc0455e16711baa2c343a215a981b333"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-098-48b1ce6ff708.webp",
+    "previous_sha256": null,
+    "sha256": "4fe540fb4a573972b74f07bb4170eed17d75da8e2a79ead00e1dd22333fad660"
+  },
+  {
+    "path": "电子版/export/物理_2/098.html",
+    "previous_sha256": "4ec1ea9b8c8d7f7616276efeaacfc25da06dc118018060fb1dd5dba4be3c1cf0",
+    "sha256": "ac636611ac6a2f129a4347c7d7fa4a7ff48357ca72b84080391535d61786d9d0"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-101-6e0d4fdadcb1.webp",
+    "previous_sha256": null,
+    "sha256": "90ddc736c8c9a80e5b1e2dfbb7765419a4e82a00d17bc6172a146e8aa2eb042e"
+  },
+  {
+    "path": "电子版/export/物理_2/101.html",
+    "previous_sha256": "fd72ae5e9ca613e5e72e686a9d7a19210ed91e2475d843b03ea6932542aa10d7",
+    "sha256": "ee5b6da05450fb800d887015d7fbbd787a5a8c46ff5a95a9e1621c3a1c334fc5"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-102-1814145fbcbc.webp",
+    "previous_sha256": null,
+    "sha256": "78c2a85cb043306f8b948d997a55d9901770a75e48e67564df91bb4b4110ab52"
+  },
+  {
+    "path": "电子版/export/物理_2/102.html",
+    "previous_sha256": "77d1a543d332674f1ca609c46fb258f22469dc9e4a6bd258128386498ced7478",
+    "sha256": "d10c7ae6dae9c9b1ef6cb5e438ff8712334b201a8f1cb36fce05e5e2683bb9d9"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "baf934ea05d43287964891c87a11c88643f2c106c8875f40399027682fda04b9",
+    "sha256": "0d4c952bc45c6737c53a4dba77e02fdd40649ff1589b9e4f9a95e2e7161b1597"
+  }
+]

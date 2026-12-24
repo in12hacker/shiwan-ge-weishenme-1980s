@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/081",
+    "volume": "物理_2",
+    "id": 81,
+    "index": 1782,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "发电厂的电为什么老用不完？",
+    "author": "俞乐",
+    "page": 134,
+    "end": 135,
+    "pdf_page": 148,
+    "pdf_end": 149,
+    "path": "physics2-081.png",
+    "sha256": "6a945a17cbe7ca81cbd4c435f255c942c20fd469d8c751a4ea216148abe1ac27",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+    "source_label": "EIA：能量守恒",
+    "caption": "自然水流、阳光和风作为一般能量来源例子，能量输入与输出的抽象概念；箭宽不是能量数值、效率或比例，不呈现电厂设备、供电网、调度和操作。",
+    "alt": "电能的持续供给与能量守恒；自然水流、阳光和风作为一般能量来源例子，能量输入与输出的抽象概念；箭宽不是能量数值、效率或比例，不呈现电厂设备、供电网、调度和操作。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/electricity/",
+        "label": "EIA：电能是一种能量载体"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-081-390.png",
+    "mobile_sha256": "d214607f9e74d8301129a276fc00ce8d4189f635fcb4283d3d0a7ae34ff3e716",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6a945a17cbe7ca81cbd4c435f255c942c20fd469d8c751a4ea216148abe1ac27",
+      "mobile_sha256": "d214607f9e74d8301129a276fc00ce8d4189f635fcb4283d3d0a7ae34ff3e716"
+    }
+  }
+]

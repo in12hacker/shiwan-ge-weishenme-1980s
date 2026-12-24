@@ -1,0 +1,50 @@
+[
+  {
+    "path": "asset-115-micro.jpg",
+    "sha256": "4efcce6a0cd280362df25986616dbe80e3d308d3a82a765c3fa0213c4e5d5922",
+    "size": 2006841,
+    "role": "source-mother"
+  },
+  {
+    "path": "asset-122-neurons.jpg",
+    "sha256": "d904e4bdb55f0a52daa0e25a8523cf01655531ff5cf86bf596c865c3a64222fc",
+    "size": 635371,
+    "role": "source-mother"
+  },
+  {
+    "path": "physics2-115-390.png",
+    "sha256": "d5f19c12184e94fd90c1f35764616c772c5e98fe5d5eb1c894d1f137f9314dcf",
+    "size": 78200,
+    "role": "mobile-390"
+  },
+  {
+    "path": "physics2-115.png",
+    "sha256": "9a79db5f858eca14029c0eb454f4a92b382b042fd362796d1a22f7de87113455",
+    "size": 519165,
+    "role": "science-main"
+  },
+  {
+    "path": "physics2-121-390.png",
+    "sha256": "878807e2c59fb682520b1885edf4842454a33362576d1b4429da3119f4f2528c",
+    "size": 46027,
+    "role": "mobile-390"
+  },
+  {
+    "path": "physics2-121.png",
+    "sha256": "0cee000d21d6c7c304b7fa7de3b50c1a58d8b207f65066daddb5d3cb17fa6ab0",
+    "size": 141419,
+    "role": "science-main"
+  },
+  {
+    "path": "physics2-122-390.png",
+    "sha256": "5c2b31883e7ca0d5fea93142a1b89b0bcec4b5cfebfa378e254e3ffeaed05cc2",
+    "size": 63111,
+    "role": "mobile-390"
+  },
+  {
+    "path": "physics2-122.png",
+    "sha256": "18623444d70f6da9b229faf6dfa4414ad356248fe7c2717512ca9a5b2628084a",
+    "size": 258336,
+    "role": "science-main"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/097",
+    "volume": "物理_2",
+    "id": 97,
+    "index": 1798,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么晚上收到的短波电台比白天多？",
+    "author": "陈嘉榴",
+    "page": 161,
+    "end": 161,
+    "pdf_page": 175,
+    "pdf_end": 175,
+    "path": "physics2-097.png",
+    "sha256": "268a48e183e3614dde3d71e8ebf2e0d2c05e075f3800ba6de4835c9a94ae33f5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://science.nasa.gov/earth/10-things-to-know-about-the-ionosphere/",
+    "source_label": "NASA：自然电离层",
+    "caption": "匿名自然地球大气昼夜剖面，非实际高度比例。正负点代表离子与电子的相对数量概念且成对，非实测；只描述自然吸收变化，不画任何传播路径、频率、通讯器件、接收预测或方法。",
+    "alt": "自然电离层的昼夜变化；匿名自然地球大气昼夜剖面，非实际高度比例。正负点代表离子与电子的相对数量概念且成对，非实测；只描述自然吸收变化，不画任何传播路径、频率、通讯器件、接收预测或方法。",
+    "technique": "原创普通自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/sun/the-atmosphere-after-dark/",
+        "label": "NASA：夜间高层大气自然变化"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-097-390.png",
+    "mobile_sha256": "e6ab4e3cc41103229bb7cd984675bfaa5dce6d0fd6975cbc627b2e8a80179a98",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "268a48e183e3614dde3d71e8ebf2e0d2c05e075f3800ba6de4835c9a94ae33f5",
+      "mobile_sha256": "e6ab4e3cc41103229bb7cd984675bfaa5dce6d0fd6975cbc627b2e8a80179a98"
+    }
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/095",
+    "volume": "物理_2",
+    "id": 95,
+    "index": 1796,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "烧红的磁铁为什么吸不住铁钉？",
+    "author": "朱章",
+    "page": 157,
+    "end": 159,
+    "pdf_page": 171,
+    "pdf_end": 173,
+    "path": "physics2-095.png",
+    "sha256": "280f35c004a63f921031716055ee5badb8449c7f24385fdc50460be611098064",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/college-physics-2e/pages/22-section-summary",
+    "source_label": "OpenStax：磁性与温度的一般物理",
+    "caption": "同一类匿名磁性物质的30个微观磁矩方向概念，有序与无序的对比，箭非实际测量或磁场图，无加热、具体材料、温度阈值或操作。",
+    "alt": "自然温度与磁有序性；同一类匿名磁性物质的30个微观磁矩方向概念，有序与无序的对比，箭非实际测量或磁场图，无加热、具体材料、温度阈值或操作。",
+    "technique": "原创普通自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force",
+        "label": "OpenStax：普通磁学"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-095-390.png",
+    "mobile_sha256": "73fedb95a69d46f9f78b41a62b7b44986a1e37d6014312edb89a99c221eba0f4",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "280f35c004a63f921031716055ee5badb8449c7f24385fdc50460be611098064",
+      "mobile_sha256": "73fedb95a69d46f9f78b41a62b7b44986a1e37d6014312edb89a99c221eba0f4"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "key": "物理_2/085",
+    "volume": "物理_2",
+    "id": 85,
+    "index": 1786,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么荧光灯比白炽灯省电？",
+    "author": "俞乐",
+    "page": 140,
+    "end": 141,
+    "pdf_page": 154,
+    "pdf_end": 155,
+    "path": "physics2-085.png",
+    "sha256": "cf5afc83daa715b2b4b76d29caacf81c193cff20e2678b2fe6d03496828f96c6",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.eia.gov/consumption/commercial/reports/2012/lighting/",
+    "source_label": "美国EIA：日常照明的不同能源利用方式",
+    "caption": "真实两种日常成品灯发光外观，非同一光度或效率实测；下比较在相同照明光输出时，白炽发光与荧光发光的电能输入、其他能量输出定性差异，箭非实测比例，不涉及灯具结构、材料、额定参数、电路或操作。",
+    "alt": "不同发光方式的能量转换；真实两种日常成品灯发光外观，非同一光度或效率实测；下比较在相同照明光输出时，白炽发光与荧光发光的电能输入、其他能量输出定性差异，箭非实测比例，不涉及灯具结构、材料、额定参数、电路或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+        "label": "EIA：能量守恒"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-068-lamp.jpg",
+        "filename": "asset-068-lamp.jpg",
+        "creator": "J. M. Pearson",
+        "author": "J. M. Pearson",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Illuminated_Incandescent_Bulb.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Illuminated_Incandescent_Bulb.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Illuminated_Incandescent_Bulb.jpg",
+        "transformations": "复用1773原母，原比例缩小，真实白炽灯发光外观非光度测量",
+        "width": 3216,
+        "height": 4040,
+        "sha256": "fa40cef2f582dc34fcd45730f1a44c5615fe7743230c827c58378fa26c75145b",
+        "reuse_batch": "1773"
+      },
+      {
+        "path": "asset-085-cfl.jpg",
+        "filename": "asset-085-cfl.jpg",
+        "creator": "Guanaco",
+        "author": "Guanaco",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dusty_spiral_CFL.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dusty_spiral_CFL.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dusty_spiral_CFL.jpg",
+        "transformations": "原比例缩小，Commons当前正式原件为作者既有裁件1310×2058；真实日常荧光灯发光外观非光度测量",
+        "width": 1310,
+        "height": 2058,
+        "sha256": "358c8968a5ce5418fa37462dd5ef68fc17c757a4c04f2bff871c7e36304ba19a"
+      }
+    ],
+    "mobile_path": "physics2-085-390.png",
+    "mobile_sha256": "b0004831dc60e29318b790ae5b4ae4f92efd29398f4b514ef0d5cf8741baec97",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "cf5afc83daa715b2b4b76d29caacf81c193cff20e2678b2fe6d03496828f96c6",
+      "mobile_sha256": "b0004831dc60e29318b790ae5b4ae4f92efd29398f4b514ef0d5cf8741baec97"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "images": [
+    {
+      "key": "物理_2/108",
+      "sha256": "25508de65ac43d450b4fc93abfbd9b165c517008468dd16867293f33809a0dcd",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "1887年Muybridge/Boston Public Library公版奔马连续16格真实摄影，保真实顺序并原比例缩小，右匿名球连续静止位置与大脑似动知觉的普通解释；非电视设备/技术、实际帧率或播放配置，独立原生390清楚。"
+    },
+    {
+      "key": "物理_2/111",
+      "sha256": "a48063b836e3f93359d9a442f86cf2d9cf6b63d757be68c2918e133388348bb0",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "红绿蓝三色光理想加色交集黄、品红、青与适当比例白光，颜色感知并非所有自然光谱/自然颜色精确复制，图为普通视觉概念，无像素器件、装置、参数或操作，原生390净空。"
+    }
+  ],
+  "scope": "only approved ordinary modern images; historical/pending omitted",
+  "full_receipt_sha256": "abb360badd18c82f8fd299134a40fa8fbec8856e92740e8f100e46774af24d5a"
+}

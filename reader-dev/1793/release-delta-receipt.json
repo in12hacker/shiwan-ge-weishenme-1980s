@@ -1,0 +1,22 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-085-cf5afc83daa7.webp",
+    "previous_sha256": null,
+    "sha256": "fba551db1961cc48746925b05787fe840b540de965be1419ac2215b920f10a9c"
+  },
+  {
+    "path": "电子版/export/物理_2/085.html",
+    "previous_sha256": "50430ec6f0975abb6ed517616513a3db34aa21fc9f4bc10dde2cd4297a5c86c3",
+    "sha256": "617aee7d05d4cd9b1946510541c72412c2bb323d9d73eb41f77eff54e9752276"
+  },
+  {
+    "path": "电子版/export/books/物理_2.html",
+    "previous_sha256": "cfc4750ca5fce439d600e98a17c92d369ae7f52d9a7b1b7afb6776e778640cd5",
+    "sha256": "e75d8379fd1453a32dcf9f2ab8ba9f54dd5d6902e9a4cdf7a0e32edd0bdf5dc7"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "d2384689261387272e334134e99a74f1581ae02950ce9ffa18679869109a7f59",
+    "sha256": "baf934ea05d43287964891c87a11c88643f2c106c8875f40399027682fda04b9"
+  }
+]

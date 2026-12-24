@@ -1,0 +1,67 @@
+[
+  {
+    "key": "物理_2/122",
+    "volume": "物理_2",
+    "id": 122,
+    "index": 1823,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么有时可把电子计算机称为电脑？",
+    "author": "涂克仁",
+    "page": 213,
+    "end": 214,
+    "pdf_page": 227,
+    "pdf_end": 228,
+    "path": "physics2-122.png",
+    "sha256": "18623444d70f6da9b229faf6dfa4414ad356248fe7c2717512ca9a5b2628084a",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron",
+    "source_label": "NINDS：神经细胞以电信号及化学信号传递信息",
+    "caption": "左为真实小鼠前额皮层神经细胞荧光影像，颜色系成像荧光，非人脑活动或天然色。右及下部是抽象的信息处理流程比喻，不表示人脑与计算机内部机制、思维或意识相同。",
+    "alt": "生物神经信息传递与人工信息处理的比喻；左为真实小鼠前额皮层神经细胞荧光影像，颜色系成像荧光，非人脑活动或天然色。右及下部是抽象的信息处理流程比喻，不表示人脑与计算机内部机制、思维或意识相同。",
+    "technique": "真实科研显微图像与自主自然科学概念",
+    "sources_additional": [
+      {
+        "url": "https://www.brainfacts.org/Core-Concepts/How-Your-Brain-Processes-Information",
+        "label": "Society for Neuroscience：脑如何处理信息"
+      },
+      {
+        "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/83",
+        "label": "Computer History Museum：人工信息处理的历史"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-122-neurons.jpg",
+        "filename": "asset-122-neurons.jpg",
+        "creator": "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto",
+        "author": "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Interstellar_neurons.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Interstellar_neurons.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Interstellar_neurons.jpg",
+        "transformations": "真实小鼠前额皮层神经细胞荧光显微图像；原比例缩小适配版面，荧光色保持，原件保留",
+        "width": 4032,
+        "height": 3024,
+        "sha256": "d904e4bdb55f0a52daa0e25a8523cf01655531ff5cf86bf596c865c3a64222fc"
+      }
+    ],
+    "mobile_path": "physics2-122-390.png",
+    "mobile_sha256": "5c2b31883e7ca0d5fea93142a1b89b0bcec4b5cfebfa378e254e3ffeaed05cc2",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实母件署名和许可见 media_attribution。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "18623444d70f6da9b229faf6dfa4414ad356248fe7c2717512ca9a5b2628084a",
+      "mobile_sha256": "5c2b31883e7ca0d5fea93142a1b89b0bcec4b5cfebfa378e254e3ffeaed05cc2"
+    }
+  }
+]

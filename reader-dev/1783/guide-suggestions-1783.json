@@ -1,0 +1,77 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 74,
+    "key": "物理_2/074",
+    "title": "为什么摩擦可以生电？",
+    "child": "有些物体在接触时会重新分配电荷。有的多一些电子，有的少一些电子，但合起来的电荷没有凭空增加。",
+    "guide": "两种匿名材料的正负电荷分布与总电荷守恒概念；符号数量只为了直观对照，并非实测，不给摩擦演示、材料配对或产生火花方法。",
+    "modern": "有些材料在接触和分离时发生电子转移，摩擦可能使这种接触反复发生。材料可能分别呈现净正电荷和净负电荷，整个系统的电荷守恒，不是凭空造出电荷。",
+    "source": "https://openstax.org/books/physics/pages/18-section-summary",
+    "source_label": "OpenStax：静电与电荷守恒摘要",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 78,
+    "key": "物理_2/078",
+    "title": "为什么电波的速度跟光的速度一样？",
+    "child": "无线电波和可见光其实都是电磁波。在真空中，它们传播得一样快，只是波长可能不同。",
+    "guide": "同样时间内，两种一般电磁波的等长传播范围及不同概念波长，均非频率、速率或测距实测；不包含通讯器件或配置。",
+    "modern": "无线电波和可见光都是电磁波。它们在真空中的传播速率相同，而频率和波长可以不同。通过物质时，相互作用可能使传播情况发生变化。",
+    "source": "https://science.nasa.gov/ems/02_anatomy/",
+    "source_label": "NASA：电磁波的一般性质",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/universe/glossary/",
+        "label": "NASA：宇宙科学术语"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 79,
+    "key": "物理_2/079",
+    "title": "温差为什么能发电？",
+    "child": "有些物质不同位置的温度不同，里面的电荷运动和分布也可能改变，进而出现电势差。",
+    "guide": "同种匿名材料中十八个负号代表可移动电子载流子，数量守恒、分布变化仅示意某一种可能情形，背景电荷未绘，方向取决于材料。非实测、无实际电路、装置、端子、材料选择和技术参数。",
+    "modern": "在某些物质中，温差会影响可移动电荷载流子的运动与分布，因而可能产生电势差，这属于热电效应。电势差方向及实际响应取决于材料等因素；图只解释自然物性，不提供发电技术。",
+    "source": "https://www.nist.gov/news-events/news/2021/05/first-ever-reference-material-measuring-conversion-heat-electrical-energy",
+    "source_label": "NIST：热与电能转换的一般物性",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 80,
+    "key": "物理_2/080",
+    "title": "水力为什么能发电？",
+    "child": "从高处流下来的水具有能量。这些能量可以经过转换，成为其他形式的能量，包括电能。",
+    "guide": "真实自然瀑布仅说明落水景观，不是自然瀑布直接发电或实际流量/能量测量；右普通重力势能、动能可转换及电能作为另一能量形式的概念，无水电设备、布局、参数或运行。",
+    "modern": "高处的水可以具有重力势能，水运动时也具有动能。能量经过适当转换可以成为电能或其他形式；自然水流本身并不会凭空产生电能。这里只解释能量转换的一般科学。",
+    "source": "https://www.energy.gov/cmei/water/hydropower-basics",
+    "source_label": "DOE：水流能量转换成电能的普通事实",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+        "label": "EIA：能量守恒"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 81,
+    "key": "物理_2/081",
+    "title": "发电厂的电为什么老用不完？",
+    "child": "电不是取之不尽的。要一直有电能供给，就需要其他能量持续转化成电能。",
+    "guide": "自然水流、阳光和风作为一般能量来源例子，能量输入与输出的抽象概念；箭宽不是能量数值、效率或比例，不呈现电厂设备、供电网、调度和操作。",
+    "modern": "电能并非无限或凭空产生。其他形式的能量经过转换，才可能持续供给电能；能量来源、转换与消费各有实际限制，且一些能量会转化为热等其他形式。",
+    "source": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+    "source_label": "EIA：能量守恒",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/electricity/",
+        "label": "EIA：电能是一种能量载体"
+      }
+    ]
+  }
+]

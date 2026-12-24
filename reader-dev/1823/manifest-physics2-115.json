@@ -1,0 +1,57 @@
+[
+  {
+    "key": "物理_2/115",
+    "volume": "物理_2",
+    "id": 115,
+    "index": 1816,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "电子显微镜为什么能把物体放大几十万倍？",
+    "author": "杨世琦",
+    "page": 193,
+    "end": 197,
+    "pdf_page": 207,
+    "pdf_end": 211,
+    "path": "physics2-115.png",
+    "sha256": "9a79db5f858eca14029c0eb454f4a92b382b042fd362796d1a22f7de87113455",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK9941/",
+    "source_label": "NCBI Bookshelf：微观可分辨结构与短波长",
+    "caption": "真实紫背万年青花粉扫描电子显微影像，裁去母件底部参数边栏，原件保留。不是同物光学对照或实际分辨率测量；右是定性的波长与两点分辨能力示意，非仪器构造、技术或制备指导。",
+    "alt": "通常较短波长有助于区分微小细节；真实紫背万年青花粉扫描电子显微影像，裁去母件底部参数边栏，原件保留。不是同物光学对照或实际分辨率测量；右是定性的波长与两点分辨能力示意，非仪器构造、技术或制备指导。",
+    "technique": "真实科研显微图像与自主自然科学概念",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-115-micro.jpg",
+        "filename": "asset-115-micro.jpg",
+        "creator": "Andel",
+        "author": "Andel",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:SEM_Tradescantia_spathacea_pollen_0004.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SEM_Tradescantia_spathacea_pollen_0004.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/SEM_Tradescantia_spathacea_pollen_0004.jpg",
+        "transformations": "裁真实原件顶部93%，去除底部参数边栏；主体比例缩小，不放大、不重绘原照片，完整母件保留",
+        "width": 2048,
+        "height": 2176,
+        "sha256": "4efcce6a0cd280362df25986616dbe80e3d308d3a82a765c3fa0213c4e5d5922"
+      }
+    ],
+    "mobile_path": "physics2-115-390.png",
+    "mobile_sha256": "d5f19c12184e94fd90c1f35764616c772c5e98fe5d5eb1c894d1f137f9314dcf",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9a79db5f858eca14029c0eb454f4a92b382b042fd362796d1a22f7de87113455",
+      "mobile_sha256": "d5f19c12184e94fd90c1f35764616c772c5e98fe5d5eb1c894d1f137f9314dcf"
+    }
+  }
+]

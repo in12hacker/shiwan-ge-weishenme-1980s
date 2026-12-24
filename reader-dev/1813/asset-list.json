@@ -1,0 +1,32 @@
+[
+  {
+    "path": "asset-005-muybridge.jpg",
+    "sha256": "6f1998752eec52edfa995e3aff5b3e2c5fba812e936ab061457cbfa4edf0c3b3",
+    "size": 309901,
+    "role": "source-mother"
+  },
+  {
+    "path": "physics2-108-390.png",
+    "sha256": "8238f6a2767880338380746bbddf95048abba410af3a52f2d9091e81397e9084",
+    "size": 82082,
+    "role": "mobile-390"
+  },
+  {
+    "path": "physics2-108.png",
+    "sha256": "25508de65ac43d450b4fc93abfbd9b165c517008468dd16867293f33809a0dcd",
+    "size": 643518,
+    "role": "science-main"
+  },
+  {
+    "path": "physics2-111-390.png",
+    "sha256": "301f5ba8f115a347cb90f79faf665837bb904a9525d207b783d9c20c79055122",
+    "size": 44773,
+    "role": "mobile-390"
+  },
+  {
+    "path": "physics2-111.png",
+    "sha256": "a48063b836e3f93359d9a442f86cf2d9cf6b63d757be68c2918e133388348bb0",
+    "size": 121660,
+    "role": "science-main"
+  }
+]

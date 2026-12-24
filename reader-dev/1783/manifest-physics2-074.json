@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/074",
+    "volume": "物理_2",
+    "id": 74,
+    "index": 1775,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么摩擦可以生电？",
+    "author": "俞乐",
+    "page": 123,
+    "end": 124,
+    "pdf_page": 137,
+    "pdf_end": 138,
+    "path": "physics2-074.png",
+    "sha256": "336255e55b1c2569fd1315ac8160f0f50e4b01817a1cbf172849732ec3cc228f",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/physics/pages/18-section-summary",
+    "source_label": "OpenStax：静电与电荷守恒摘要",
+    "caption": "两种匿名材料的正负电荷分布与总电荷守恒概念；符号数量只为了直观对照，并非实测，不给摩擦演示、材料配对或产生火花方法。",
+    "alt": "接触时电子转移与电荷守恒；两种匿名材料的正负电荷分布与总电荷守恒概念；符号数量只为了直观对照，并非实测，不给摩擦演示、材料配对或产生火花方法。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-074-390.png",
+    "mobile_sha256": "9abaae770a8a766d4d0958a1de032993dc4f4d03dd1f6a4b9a2a29f84c2bf497",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "336255e55b1c2569fd1315ac8160f0f50e4b01817a1cbf172849732ec3cc228f",
+      "mobile_sha256": "9abaae770a8a766d4d0958a1de032993dc4f4d03dd1f6a4b9a2a29f84c2bf497"
+    }
+  }
+]

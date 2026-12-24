@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/080",
+    "volume": "物理_2",
+    "id": 80,
+    "index": 1781,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "水力为什么能发电？",
+    "author": "俞乐",
+    "page": 132,
+    "end": 134,
+    "pdf_page": 146,
+    "pdf_end": 148,
+    "path": "physics2-080.png",
+    "sha256": "2f3c2fdd3bd43e4574c72bccf8ba3a98ba1f2a2cd7dfdba45910d032188c8a59",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.energy.gov/cmei/water/hydropower-basics",
+    "source_label": "DOE：水流能量转换成电能的普通事实",
+    "caption": "真实自然瀑布仅说明落水景观，不是自然瀑布直接发电或实际流量/能量测量；右普通重力势能、动能可转换及电能作为另一能量形式的概念，无水电设备、布局、参数或运行。",
+    "alt": "水的自然运动与能量转换；真实自然瀑布仅说明落水景观，不是自然瀑布直接发电或实际流量/能量测量；右普通重力势能、动能可转换及电能作为另一能量形式的概念，无水电设备、布局、参数或运行。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+        "label": "EIA：能量守恒"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-080-waterfall.jpg",
+        "filename": "asset-080-waterfall.jpg",
+        "creator": "Micah Bochart",
+        "author": "Micah Bochart",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Upper_Yosemite_Falls.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Upper_Yosemite_Falls.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Upper_Yosemite_Falls.JPG",
+        "transformations": "原比例缩小，真实自然上约塞米蒂瀑布，非电能或流量观测",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "9ca0577c8f4a36a4ac5a5e970cc5660eaf0e6be6ecc94015dea12711109cc464"
+      }
+    ],
+    "mobile_path": "physics2-080-390.png",
+    "mobile_sha256": "97a7618524a5769fe5bf4e204acc55e29ccfabbb1adf91bd576cba20cba66f1a",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2f3c2fdd3bd43e4574c72bccf8ba3a98ba1f2a2cd7dfdba45910d032188c8a59",
+      "mobile_sha256": "97a7618524a5769fe5bf4e204acc55e29ccfabbb1adf91bd576cba20cba66f1a"
+    }
+  }
+]

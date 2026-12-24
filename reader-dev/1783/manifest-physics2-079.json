@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/079",
+    "volume": "物理_2",
+    "id": 79,
+    "index": 1780,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "温差为什么能发电？",
+    "author": "刘家松",
+    "page": 130,
+    "end": 132,
+    "pdf_page": 144,
+    "pdf_end": 146,
+    "path": "physics2-079.png",
+    "sha256": "06104d71b44c5680038a76a38d27a67106e70ef60f88b5ba51e0ebe8ac74f3bc",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nist.gov/news-events/news/2021/05/first-ever-reference-material-measuring-conversion-heat-electrical-energy",
+    "source_label": "NIST：热与电能转换的一般物性",
+    "caption": "同种匿名材料中十八个负号代表可移动电子载流子，数量守恒、分布变化仅示意某一种可能情形，背景电荷未绘，方向取决于材料。非实测、无实际电路、装置、端子、材料选择和技术参数。",
+    "alt": "某些材料中的热电效应；同种匿名材料中十八个负号代表可移动电子载流子，数量守恒、分布变化仅示意某一种可能情形，背景电荷未绘，方向取决于材料。非实测、无实际电路、装置、端子、材料选择和技术参数。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-079-390.png",
+    "mobile_sha256": "8e2aa37fb2ba75c17a41e1cb135da460b3a84fddb82adcbcf08b954945963071",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "06104d71b44c5680038a76a38d27a67106e70ef60f88b5ba51e0ebe8ac74f3bc",
+      "mobile_sha256": "8e2aa37fb2ba75c17a41e1cb135da460b3a84fddb82adcbcf08b954945963071"
+    }
+  }
+]

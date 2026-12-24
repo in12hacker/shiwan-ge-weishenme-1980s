@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/098",
+    "volume": "物理_2",
+    "id": 98,
+    "index": 1799,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么收音机里扬声器越大，低音越好？",
+    "author": "曹富津",
+    "page": 162,
+    "end": 164,
+    "pdf_page": 176,
+    "pdf_end": 178,
+    "path": "physics2-098.png",
+    "sha256": "48b1ce6ff7081d6716c060c0e4ec4123710c5ce2a4bc98aa9332b4cdb7d14a20",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://msp.ucsd.edu/syllabi/170.13f/course-notes/node7.html",
+    "source_label": "UCSD：一般声音辐射与音乐声学",
+    "caption": "同一概念低音的两匿名不同尺度振动表面与周围空气相互作用；其他振动条件相近，波线不表示声强、实际波长或实测。不画扬声器、设备连接、配置、尺寸或技术调整。",
+    "alt": "自然振动表面与低音声波；同一概念低音的两匿名不同尺度振动表面与周围空气相互作用；其他振动条件相近，波线不表示声强、实际波长或实测。不画扬声器、设备连接、配置、尺寸或技术调整。",
+    "technique": "原创普通自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://www.math.ucdavis.edu/~saito/data/auditory/gough_musical-acoustics.pdf#page=6",
+        "label": "UC Davis：自然音乐声学"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-098-390.png",
+    "mobile_sha256": "c57fc5bc7da7e8b75a61df996afddc9b2a796dd73badab27462e09e8a193e1aa",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "48b1ce6ff7081d6716c060c0e4ec4123710c5ce2a4bc98aa9332b4cdb7d14a20",
+      "mobile_sha256": "c57fc5bc7da7e8b75a61df996afddc9b2a796dd73badab27462e09e8a193e1aa"
+    }
+  }
+]

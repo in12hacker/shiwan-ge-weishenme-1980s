@@ -1,0 +1,36 @@
+{
+  "images": [
+    {
+      "key": "物理_2/115",
+      "sha256": "9a79db5f858eca14029c0eb454f4a92b382b042fd362796d1a22f7de87113455",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实紫背万年青花粉SEM母件主体裁、设备参数区未展示；右以同宽内不同波长示意两点可分辨程度，明确非实测；中文标识与手机净空通过。"
+    },
+    {
+      "key": "物理_2/121",
+      "sha256": "0cee000d21d6c7c304b7fa7de3b50c1a58d8b207f65066daddb5d3cb17fa6ab0",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一时间范围两种匿名信息状态的快慢对照，色块图例、自动重复规则处理说明与非实测和非单次运算限定均准确；无器件和技术。"
+    },
+    {
+      "key": "物理_2/122",
+      "sha256": "18623444d70f6da9b229faf6dfa4414ad356248fe7c2717512ca9a5b2628084a",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实小鼠前额皮层神经细胞荧光母件保色缩小且非人脑或活动证据，左说明生物电与化学信号，右为人工信息处理，功能比喻不等同人思维；原生及390清楚。"
+    }
+  ],
+  "scope": "only approved ordinary modern images; historical/pending omitted",
+  "full_receipt_sha256": "0c2b5e33e09cb142077ec125dcddae36e6977ddf3da73c6346148b1bf1f1e043"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 115,
+    "key": "物理_2/115",
+    "title": "电子显微镜为什么能把物体放大几十万倍？",
+    "child": "显微图上真正能分开的微小细节，比单纯把图片放大更重要。有些显微成像利用波长很短的电子波，能分开更细的结构。",
+    "guide": "真实紫背万年青花粉扫描电子显微影像，裁去母件底部参数边栏，原件保留。不是同物光学对照或实际分辨率测量；右是定性的波长与两点分辨能力示意，非仪器构造、技术或制备指导。",
+    "modern": "显微成像的价值不只是让图像看起来更大，而是分辨更细的结构。电子具有波动性质；在适合的成像条件下，较短的波长有助于分辨普通可见光成像较难辨别的细节。实际分辨能力也取决于成像条件，并非可以任意放大。",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK9941/",
+    "source_label": "NCBI Bookshelf：微观可分辨结构与短波长",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 121,
+    "key": "物理_2/121",
+    "title": "电子计算机为什么算得非常快？",
+    "child": "电子计算机的信息状态可以很快变化。它可以在短时间里自动重复处理许多运算，而不用像人一样逐个手算。",
+    "guide": "两色方块仅表示两种匿名信息状态；同时间范围的变化数不同，不等于每一次信息状态变化就是一道运算。没有实际速度测量或设备、程序和配置说明。",
+    "modern": "电子信息状态可以快速变化，因此许多重复的数值规则处理能够在很短时间内发生，这是计算机快速处理信息的一般原因。实际速度随任务和系统而异。图中数量和时间仅为概念，不表示真实速度。",
+    "source": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/83",
+    "source_label": "Computer History Museum：电子计算的历史与重复运算",
+    "sources_additional": [
+      {
+        "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/87",
+        "label": "Computer History Museum：自动化数值处理史"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 122,
+    "key": "物理_2/122",
+    "title": "为什么有时可把电子计算机称为电脑？",
+    "child": "“电脑”这个名字只是比喻：人脑和计算机都能处理信息，可它们不是同一种东西。人脑依靠生物神经系统；计算机是人工建立的信息处理系统。",
+    "guide": "左为真实小鼠前额皮层神经细胞荧光影像，颜色系成像荧光，非人脑活动或天然色。右及下部是抽象的信息处理流程比喻，不表示人脑与计算机内部机制、思维或意识相同。",
+    "modern": "人脑依靠复杂生物神经系统，其中神经细胞以生物电与化学信号传递信息；计算机是人为建立的信息处理系统。两者都可以接收、处理信息，给出结果，因而有电脑这一形象的比称，但并非相同的工作机制或思维。",
+    "source": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron",
+    "source_label": "NINDS：神经细胞以电信号及化学信号传递信息",
+    "sources_additional": [
+      {
+        "url": "https://www.brainfacts.org/Core-Concepts/How-Your-Brain-Processes-Information",
+        "label": "Society for Neuroscience：脑如何处理信息"
+      },
+      {
+        "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/83",
+        "label": "Computer History Museum：人工信息处理的历史"
+      }
+    ]
+  }
+]

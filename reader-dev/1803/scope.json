@@ -1,0 +1,14 @@
+{
+  "approved_keys": [
+    "物理_2/095",
+    "物理_2/097",
+    "物理_2/098",
+    "物理_2/101",
+    "物理_2/102"
+  ],
+  "image_count": 5,
+  "historical_count": 0,
+  "release_paths": 12,
+  "classification": "ordinary modern image-only, no historical or pending pages",
+  "science_receipt_sha256": "d8529d552606f362f287066fb2484605f9d834bd7eeb8f8a941445d4b3ce1223"
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/101",
+    "volume": "物理_2",
+    "id": 101,
+    "index": 1802,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "收音机开得响一些耗电多吗？",
+    "author": "刘家松",
+    "page": 167,
+    "end": 168,
+    "pdf_page": 181,
+    "pdf_end": 182,
+    "path": "physics2-101.png",
+    "sha256": "6e0d4fdadcb1e33fa1f44fd8a6c5ec7cc5516b2e7000239f3df043f33fb1a8e3",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/physics/pages/14-section-summary",
+    "source_label": "OpenStax：声波、强度与能量摘要",
+    "caption": "两道同时间范围、同周期而相对振幅不同的自然声波概念；同一声源及环境等条件相近时，声能输出可能不同。非响度、设备用电或声强实测，无设备、参数、操作或功耗估算。",
+    "alt": "声音能量与电能输入的区别；两道同时间范围、同周期而相对振幅不同的自然声波概念；同一声源及环境等条件相近时，声能输出可能不同。非响度、设备用电或声强实测，无设备、参数、操作或功耗估算。",
+    "technique": "原创普通自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+        "label": "EIA：能量守恒"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-101-390.png",
+    "mobile_sha256": "bcfd585b4e24f42a1d88bcf2d2abe5bd2aa8ebb3a013f9449d7d0ca1ac3433dd",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6e0d4fdadcb1e33fa1f44fd8a6c5ec7cc5516b2e7000239f3df043f33fb1a8e3",
+      "mobile_sha256": "bcfd585b4e24f42a1d88bcf2d2abe5bd2aa8ebb3a013f9449d7d0ca1ac3433dd"
+    }
+  }
+]

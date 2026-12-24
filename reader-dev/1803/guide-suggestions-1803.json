@@ -1,0 +1,87 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 95,
+    "key": "物理_2/095",
+    "title": "烧红的磁铁为什么吸不住铁钉？",
+    "child": "有些磁性物质里面的小磁矩原本较有序，温度变化时运动会改变，原来的磁性也可能减弱或消失。",
+    "guide": "同一类匿名磁性物质的30个微观磁矩方向概念，有序与无序的对比，箭非实际测量或磁场图，无加热、具体材料、温度阈值或操作。",
+    "modern": "某些磁性物质的磁有序受微观热运动的影响。在足够高温时，原先有序的磁状态可以消失，宏观磁性显著改变。不同物质的状态变化不同，图只说明匿名自然物性而非加热实验。",
+    "source": "https://openstax.org/books/college-physics-2e/pages/22-section-summary",
+    "source_label": "OpenStax：磁性与温度的一般物理",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force",
+        "label": "OpenStax：普通磁学"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 97,
+    "key": "物理_2/097",
+    "title": "为什么晚上收到的短波电台比白天多？",
+    "child": "地球上方的空气会受到太阳光影响。白天和夜晚，部分高层空气状态不同，有些电磁波受到的吸收也会不同。",
+    "guide": "匿名自然地球大气昼夜剖面，非实际高度比例。正负点代表离子与电子的相对数量概念且成对，非实测；只描述自然吸收变化，不画任何传播路径、频率、通讯器件、接收预测或方法。",
+    "modern": "太阳辐射使部分大气电离，电离层的自然状态随昼夜等因素变化。较低电离层白天的带电粒子通常较多，可使某些电磁波吸收较强，夜间部分吸收常减弱。这不是固定的传播或接收规律，只用于理解自然大气变化。",
+    "source": "https://science.nasa.gov/earth/10-things-to-know-about-the-ionosphere/",
+    "source_label": "NASA：自然电离层",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/sun/the-atmosphere-after-dark/",
+        "label": "NASA：夜间高层大气自然变化"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 98,
+    "key": "物理_2/098",
+    "title": "为什么收音机里扬声器越大，低音越好？",
+    "child": "较低的声音对应较长的声波。当其他情况相近时，大一些的振动表面可能带动更多周围空气，但声音表现不只取决于大小。",
+    "guide": "同一概念低音的两匿名不同尺度振动表面与周围空气相互作用；其他振动条件相近，波线不表示声强、实际波长或实测。不画扬声器、设备连接、配置、尺寸或技术调整。",
+    "modern": "低频声音在同一介质中的波长通常较长。在其他振动条件相近的情况下，较大的振动表面可能与更多周围空气发生相互作用。实际声音表现还受振动形态、周围环境等多种因素影响，不能把尺寸单独视为低音质量保证。",
+    "source": "https://msp.ucsd.edu/syllabi/170.13f/course-notes/node7.html",
+    "source_label": "UCSD：一般声音辐射与音乐声学",
+    "sources_additional": [
+      {
+        "url": "https://www.math.ucdavis.edu/~saito/data/auditory/gough_musical-acoustics.pdf#page=6",
+        "label": "UC Davis：自然音乐声学"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 101,
+    "key": "物理_2/101",
+    "title": "收音机开得响一些耗电多吗？",
+    "child": "声音会携带能量。同样情况下，比较强的声音通常需要更多声能。不过实际用电量还与能量转换方式有关。",
+    "guide": "两道同时间范围、同周期而相对振幅不同的自然声波概念；同一声源及环境等条件相近时，声能输出可能不同。非响度、设备用电或声强实测，无设备、参数、操作或功耗估算。",
+    "modern": "声波携带能量，在相同声源和传播条件下，较大压力振幅通常对应较大的声强。若同一发声系统在相近条件下输出更多声能，通常需要额外能量输入，但实际耗电还取决于能量转换效率及其他系统消耗，不能直接由主观响度确定。",
+    "source": "https://openstax.org/books/physics/pages/14-section-summary",
+    "source_label": "OpenStax：声波、强度与能量摘要",
+    "sources_additional": [
+      {
+        "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+        "label": "EIA：能量守恒"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 102,
+    "key": "物理_2/102",
+    "title": "什么是半导体？",
+    "child": "物质让电荷移动的难易不完全一样。半导体的导电能力常介于导体与绝缘体之间，也可能随自然环境变化。",
+    "guide": "三类匿名材料中可移动载流子的相对数量概念，灰点为材料背景，蓝负号为电子载流子，其他背景电荷省略；点数非实际浓度、净电荷或导电率测量，不含器件、材料选型、工艺、连接或参数。",
+    "modern": "绝缘体、半导体和导体是常用材料电学概念。半导体的导电能力通常在绝缘体与导体之间，但具体导电能力与载流子数量、运动以及温度和光照等条件有关，不能简单按图中固定点数或材料名称判断。",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids",
+    "source_label": "OpenStax：固体电学性质",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/physics/pages/18-1-electrical-charges-conservation-of-charge",
+        "label": "OpenStax：电荷的一般性质"
+      }
+    ]
+  }
+]

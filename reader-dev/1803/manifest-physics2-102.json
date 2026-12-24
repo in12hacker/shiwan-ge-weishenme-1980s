@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/102",
+    "volume": "物理_2",
+    "id": 102,
+    "index": 1803,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "什么是半导体？",
+    "author": "陆栋",
+    "page": 168,
+    "end": 170,
+    "pdf_page": 182,
+    "pdf_end": 184,
+    "path": "physics2-102.png",
+    "sha256": "1814145fbcbcf07fab4507e708e22ae4143bd78dcf1f6030e2159e13871f6c66",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids",
+    "source_label": "OpenStax：固体电学性质",
+    "caption": "三类匿名材料中可移动载流子的相对数量概念，灰点为材料背景，蓝负号为电子载流子，其他背景电荷省略；点数非实际浓度、净电荷或导电率测量，不含器件、材料选型、工艺、连接或参数。",
+    "alt": "匿名材料的导电性质差异；三类匿名材料中可移动载流子的相对数量概念，灰点为材料背景，蓝负号为电子载流子，其他背景电荷省略；点数非实际浓度、净电荷或导电率测量，不含器件、材料选型、工艺、连接或参数。",
+    "technique": "原创普通自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/physics/pages/18-1-electrical-charges-conservation-of-charge",
+        "label": "OpenStax：电荷的一般性质"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-102-390.png",
+    "mobile_sha256": "28d8e7c6b21999af93153a82d56ea8117eea905d65002f08c771018b5794a57d",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "1814145fbcbcf07fab4507e708e22ae4143bd78dcf1f6030e2159e13871f6c66",
+      "mobile_sha256": "28d8e7c6b21999af93153a82d56ea8117eea905d65002f08c771018b5794a57d"
+    }
+  }
+]

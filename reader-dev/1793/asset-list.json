@@ -1,0 +1,26 @@
+[
+  {
+    "path": "asset-068-lamp.jpg",
+    "sha256": "fa40cef2f582dc34fcd45730f1a44c5615fe7743230c827c58378fa26c75145b",
+    "size": 7405089,
+    "role": "source-mother"
+  },
+  {
+    "path": "asset-085-cfl.jpg",
+    "sha256": "358c8968a5ce5418fa37462dd5ef68fc17c757a4c04f2bff871c7e36304ba19a",
+    "size": 570651,
+    "role": "source-mother"
+  },
+  {
+    "path": "physics2-085-390.png",
+    "sha256": "b0004831dc60e29318b790ae5b4ae4f92efd29398f4b514ef0d5cf8741baec97",
+    "size": 57643,
+    "role": "mobile-390"
+  },
+  {
+    "path": "physics2-085.png",
+    "sha256": "cf5afc83daa715b2b4b76d29caacf81c193cff20e2678b2fe6d03496828f96c6",
+    "size": 220809,
+    "role": "science-main"
+  }
+]

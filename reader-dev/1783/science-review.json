@@ -1,0 +1,56 @@
+{
+  "images": [
+    {
+      "key": "物理_2/074",
+      "sha256": "336255e55b1c2569fd1315ac8160f0f50e4b01817a1cbf172849732ec3cc228f",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两种匿名材料摩擦接触可能转移电子，前各正负4/4，后甲4/2乙4/6，总电荷守恒；状态定性无操作、材料配对、火花示范。原生390清楚。"
+    },
+    {
+      "key": "物理_2/078",
+      "sha256": "8b347b9e767ae32696a7260f8362fa03cf40322474addefad0a3a5979e15774b",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "可见光与其他电磁波同属电磁波、真空同时间同距离而波长不同的定性示意，非实测或通讯/测距设备；原生390净空。"
+    },
+    {
+      "key": "物理_2/079",
+      "sha256": "06104d71b44c5680038a76a38d27a67106e70ef60f88b5ba51e0ebe8ac74f3bc",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一匿名材料相对温差与电子载流子热运动、重新分布可出现电势差，一种可能且方向随物质。18粒等数，背景电荷省略，图不含设备、端子、电路、操作、结构、参数、材料选择。箭和两标与载流子净空，直接普通科学解释。"
+    },
+    {
+      "key": "物理_2/080",
+      "sha256": "2f3c2fdd3bd43e4574c72bccf8ba3a98ba1f2a2cd7dfdba45910d032188c8a59",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真自然上约塞米蒂瀑布公版及缩小不变形的实景，普通高处水重力势能、流动动能可转换为其他形式包括电能，明确非瀑布直接发电、流量实测、设备布局与操作。原生390清楚。"
+    },
+    {
+      "key": "物理_2/081",
+      "sha256": "6a945a17cbe7ca81cbd4c435f255c942c20fd469d8c751a4ea216148abe1ac27",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "水流、阳光、风作为一般能量来源，持续输入和转换为电能/其他能量的守恒定性概念、非电厂设备、电网或调度；箭宽非实际能量数值。原生390清楚。"
+    }
+  ],
+  "scope": "only approved ordinary modern images; historical/pending omitted",
+  "full_receipt_sha256": "7e797d1028c496bcab860df0977fc9eed2d2b914ae1227d11732e38029235c80"
+}

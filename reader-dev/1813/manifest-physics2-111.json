@@ -1,0 +1,46 @@
+[
+  {
+    "key": "物理_2/111",
+    "volume": "物理_2",
+    "id": 111,
+    "index": 1812,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "彩色电视机的屏幕上，为什么能显示彩色图像？",
+    "author": "戴道宣、黄聚定、王增林",
+    "page": 184,
+    "end": 186,
+    "pdf_page": 198,
+    "pdf_end": 200,
+    "path": "physics2-111.png",
+    "sha256": "a48063b836e3f93359d9a442f86cf2d9cf6b63d757be68c2918e133388348bb0",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-2-the-retina",
+    "source_label": "OpenStax：视网膜及三色感受",
+    "caption": "理想化红绿蓝光加色概念图，重叠表示光色混合，适当比例下三光组合可呈白色感受；不是实际色度测量、显示设备像素构造或技术参数，也不能代表全部自然颜色。",
+    "alt": "普通红绿蓝光加色；理想化红绿蓝光加色概念图，重叠表示光色混合，适当比例下三光组合可呈白色感受；不是实际色度测量、显示设备像素构造或技术参数，也不能代表全部自然颜色。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+        "label": "NASA：一般可见光RGB组合"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "physics2-111-390.png",
+    "mobile_sha256": "301f5ba8f115a347cb90f79faf665837bb904a9525d207b783d9c20c79055122",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "a48063b836e3f93359d9a442f86cf2d9cf6b63d757be68c2918e133388348bb0",
+      "mobile_sha256": "301f5ba8f115a347cb90f79faf665837bb904a9525d207b783d9c20c79055122"
+    }
+  }
+]

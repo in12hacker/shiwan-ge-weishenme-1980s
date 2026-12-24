@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "key": "物理_2/085",
+      "sha256": "cf5afc83daa715b2b4b76d29caacf81c193cff20e2678b2fe6d03496828f96c6",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两张真实日常发光白炽/荧光成品照片分开，非同一光度或效率实测；同一光输出的定性能源转换比较，热/其他能量与输入差，光箭等宽、其他箭定性。原生与390标签无实质遮挡，真母两件（复用1773一件），无材料、设备结构、实际额定参数、电路或操作。"
+    }
+  ],
+  "scope": "only approved ordinary modern images; historical/pending omitted",
+  "full_receipt_sha256": "4a2b3917d6e9abfc33ad42edd8d911c6721cd08fdb293abf1391b641c2475231"
+}
