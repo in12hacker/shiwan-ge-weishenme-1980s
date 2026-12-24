@@ -288,7 +288,7 @@
     if (!pyOn) out += rareHtml(a);
     return out;
   }
-  var readKey = '', readText = '', readLabel = '听原文';
+  var readKey = '', readText = '', readLabel = '听阅读版';
   var readBound = false;
   function render() {
     var v = state.v, data = volCache[v];
@@ -305,8 +305,9 @@
     var readChanged = readKey !== nextReadKey;
     readKey = nextReadKey;
     var safeNote = a && (a.notes || []).find(function(n){ return n.kind === 'safety' && n.speakOnly; });
-    readText = safeNote ? (safeNote.text || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
-    readLabel = safeNote ? '听安全提示' : '听原文';
+    var safeRead = !!(safeNote || (a && (a.publicArchiveOnly || a.publicSafeView)));
+    readText = safeRead ? ((safeNote && safeNote.text) || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
+    readLabel = safeRead ? '听安全提示' : '听阅读版';
     var originalSpeech = $('reader-speech').querySelector('button');
     if (readChanged || originalSpeech.textContent !== '停止朗读') originalSpeech.textContent = readLabel;
     $('vol-name').textContent = cat.name;
@@ -339,7 +340,7 @@
     $('btn-next').disabled = $('btn-next2').disabled = (readingPosition >= data.toc.length-1 && i >= nb - 1);
     $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
     var content = $('content');
-    if (safeNote) content.setAttribute('data-safe-narration', readText);
+    if (safeRead) content.setAttribute('data-safe-narration', readText);
     else content.removeAttribute('data-safe-narration');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
