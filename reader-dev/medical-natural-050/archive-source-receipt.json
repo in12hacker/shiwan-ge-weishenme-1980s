@@ -1,0 +1,33 @@
+{
+  "scope": "050 exact source-only archive; independent SCI review and approved five-path reader candidate, not a public deployment certificate.",
+  "science_main_count": 1,
+  "science_auxiliary_count": 1,
+  "native_count": 2,
+  "mobile_count": 2,
+  "licensed_mothers": 2,
+  "original_science_review_sha256": "690f0ab8192f8893d72c081e88097f77ac8bd866dfc35373195adc75d0b656ed",
+  "scoped_science_review_sha256": "d20ca9883627a20fdc959005006a893fbb32e3d8bddfb3f2b9f3f4d28c5c25a3",
+  "producer_guide_sha256": "a2c4ec21468470d22d7f90e6bcf0bb17c6fec2fbe1f18fd90811f66a97a676c9",
+  "asset_list_sha256": "26aee0fe6666fcc7e091722d774cffeffc044f5f83e5910121473658be9f6e75",
+  "five_path_delta_receipt_sha256": "3189a0b5fddf14d5ed906cd4a7b0dbfaf4dc7de8461146480c5b038ccd1e6a05",
+  "manifest_links": [
+    {
+      "key": "医学_1/050",
+      "role": "science-main",
+      "manifest": "manifest-medicine1-050.json",
+      "producer_manifest_sha256": "38195550799819964cab3df128385d0f097d5f46538392b38cd9f4e4558f6b8a",
+      "archive_relative_manifest_sha256": "cda71e27b3f031eaa6316107c9e364975e716adb03fba61f58b33d061ee9a291",
+      "image_sha256": "3ecf78c1789a0bd98d311ec28156e144cc2028c3429dc8a32fd0f10228d48ced",
+      "mobile_sha256": "653a8cd712e4ddf132bb17d03c7ee2a09bbb7ba7a834f8e31887e471a5f5341c"
+    },
+    {
+      "key": "医学_1/050",
+      "role": "science-auxiliary",
+      "manifest": "manifest-medicine1-050-auxiliary.json",
+      "producer_manifest_sha256": "5b060101644f8760c1501e430d44c0f77d1b9f8de9763378d60177131cb2f9ae",
+      "archive_relative_manifest_sha256": "d13321a29ffcd175531e0fa1615ec32be34f4ebb770a3aeff35c5c97e720157a",
+      "image_sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767",
+      "mobile_sha256": "255aea6a2e3cde57a56d46cd48f55996c8570edb1da059fa424b49a49671449f"
+    }
+  ]
+}

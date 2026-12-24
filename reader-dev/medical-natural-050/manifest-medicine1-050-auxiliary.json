@@ -1,0 +1,67 @@
+[
+  {
+    "key": "医学_1/050",
+    "volume": "医学_1",
+    "id": 50,
+    "title": "为什么手指比其他部位敏感？",
+    "author": null,
+    "page": 87,
+    "metadata_status": "stable-ID/title matched existing numbered title; original printed start page matched catalog title only; no archive prose/figures or author read",
+    "scope": "ordinary natural tactile physiology only; original article unchanged; no evaluation, diagnosis or behavioral steps",
+    "original_order_count": false,
+    "restored_article": false,
+    "source": "https://commons.wikimedia.org/wiki/File:WVSOM_Meissner%27s_corpuslce.JPG",
+    "source_label": "Wbensmith 2007，真实触觉小体光镜照片（Jaybear 2012箭头）",
+    "sources_additional": [
+      {
+        "url": "https://doi.org/10.1113/jphysiol.1979.sp012619",
+        "label": "Johansson与Vallbo：手皮肤触觉神经密度原研究（1979）"
+      },
+      {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+        "label": "OpenStax：皮肤的正常感觉功能"
+      }
+    ],
+    "review_state": "independent-review-passed",
+    "path": "medicine1-050-meissner.png",
+    "sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767",
+    "width": 1600,
+    "height": 1200,
+    "role": "science-auxiliary",
+    "coverage_counted": false,
+    "caption": "真实皮肤组织光镜照片，黑箭所指为真皮乳头中的梅斯纳触觉小体，是感知轻触的结构之一。原图标注100倍；不能由一张局部照片判定指尖密度，不认为样本必来自指尖。",
+    "alt": "真实皮肤组织光镜照片，黑箭所指为真皮乳头中的梅斯纳触觉小体，是感知轻触的结构之一。原图标注100倍；不能由一张局部照片判定指尖密度，不认为样本必来自指尖。",
+    "technique": "CC BY真实光学显微照片（单个感受小体结构证据）",
+    "media_attribution": [
+      {
+        "path": "wbensmith-meissner-original.jpg",
+        "filename": "wbensmith-meissner-original.jpg",
+        "creator": "Wbensmith (2007); original arrowhead added by Jaybear (2012)",
+        "author": "Wbensmith; Jaybear arrowhead revision",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:WVSOM_Meissner%27s_corpuslce.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:WVSOM_Meissner%27s_corpuslce.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/WVSOM_Meissner%27s_corpuslce.JPG",
+        "width": 2816,
+        "height": 2112,
+        "transformations": "原母图及黑箭保留，整幅等比缩小至1600×1200，手机390px另缩；不声称指尖特定取样或实际显示密度。",
+        "sha256": "670e7b832e8410f4b48cf8a85274c2aa04fabb21ea229a7980837f515b637948"
+      }
+    ],
+    "mobile_path": "medicine1-050-meissner-390.png",
+    "mobile_sha256": "255aea6a2e3cde57a56d46cd48f55996c8570edb1da059fa424b49a49671449f",
+    "mobile_width": 390,
+    "mobile_height": 292,
+    "license_scope": "CC BY 3.0 — 独立真实显微照片；署名原作者与原箭头修改。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "supporting-structure-only",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767",
+      "mobile_sha256": "255aea6a2e3cde57a56d46cd48f55996c8570edb1da059fa424b49a49671449f"
+    }
+  }
+]

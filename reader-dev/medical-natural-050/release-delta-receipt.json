@@ -1,0 +1,27 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-050-density-paper-3ecf78c1789a.webp",
+    "previous_sha256": null,
+    "sha256": "9c0e3c6131dfdd5c74046f7c0a8c56266a5d063a88ff7fd51a3b149715eef0d2"
+  },
+  {
+    "path": "电子版/export/医学_1/050.html",
+    "previous_sha256": "25b3393c407eb13c07f775636f25292253a16c90ea06706f1ddf69730b46d739",
+    "sha256": "a2c9d9ef9d16f75de54612c8bd20278b42abb44a60f8dc1468668b24771d7eaf"
+  },
+  {
+    "path": "电子版/export/books/医学_1.html",
+    "previous_sha256": "0d7905d891bab1cbd3bf62204468df3916b9357c0c32bda012fb55b7aa8d35e1",
+    "sha256": "d9d6b31dc5eb6b865efc9aef6017ddd701a1ad2db12c4a470c2f81e78fa48891"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "395e169619d0b48a663d3a1b4f1c73ac25e43ba1f391a2350a06832c97663db1",
+    "sha256": "826de7a23bbe8292dfde6f46e76876681e789916cc015c37ea23c995eb8f8770"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-050-meissner-1c68025cc3b6.webp",
+    "previous_sha256": null,
+    "sha256": "e9c2175979bcbd6abcc07672ee5f4770fe566cf92a4c3333b5f800be1f23c96a"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "scope": "独立原研究图与原光镜照片，真实原生及390审核，只含医学_1/050；不代表站点上线。",
+  "images": [
+    {
+      "key": "医学_1/050",
+      "sha256": "3ecf78c1789a0bd98d311ec28156e144cc2028c3429dc8a32fd0f10228d48ced",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "实际原矢量图1A五手和完整原色条，手机390中央ALL亮黄指尖与较暗橙掌清楚，说明密度差异。真实研究而非解剖比例，来源与CC BY4.0确证。"
+    },
+    {
+      "key": "医学_1/050",
+      "sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767",
+      "verdict": "PASS",
+      "role": "science-auxiliary",
+      "coverage_counted": false,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "原光镜真实真皮乳头Meissner小体及原黑箭，390可辨；仅结构证据，不计独立覆盖。"
+    }
+  ],
+  "full_producer_receipt_sha256": "690f0ab8192f8893d72c081e88097f77ac8bd866dfc35373195adc75d0b656ed"
+}

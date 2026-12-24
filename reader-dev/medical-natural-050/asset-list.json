@@ -1,0 +1,73 @@
+[
+  {
+    "path": "corniani-saal-2020-original.pdf",
+    "filename": "corniani-saal-2020-original.pdf",
+    "creator": "Giulia Corniani and Hannes P. Saal",
+    "author": "Giulia Corniani and Hannes P. Saal",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://eprints.whiterose.ac.uk/id/eprint/166148/",
+    "source_url": "https://eprints.whiterose.ac.uk/id/eprint/166148/",
+    "original_url": "https://eprints.whiterose.ac.uk/id/eprint/166148/8/jn.00313.2020.pdf",
+    "format": "PDF vector figure (not a raster drawing)",
+    "paper_page": 1231,
+    "pdf_zero_based_page": 3,
+    "original_figure": "1A plus its complete shared color scale",
+    "vector_clip_points": [
+      82,
+      70,
+      338,
+      342
+    ],
+    "vector_clip_width_points": 256,
+    "vector_clip_height_points": 272,
+    "render_scale": 5,
+    "transformations": "原论文矢量图1A及完整色阶直接裁出并渲染；周围足部图1B与正文未纳入；未改颜色、线条、标注或数据；不把矢量渲染说成原生栅格实拍。原PDF保留。",
+    "sha256": "a6c2c0c72ba1de0201155ee95352651a1603df81cd564a01f3b4053f1a5c91e6",
+    "role": "licensed-source-mother"
+  },
+  {
+    "path": "medicine1-050-density-paper-390.png",
+    "sha256": "653a8cd712e4ddf132bb17d03c7ee2a09bbb7ba7a834f8e31887e471a5f5341c",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 414
+  },
+  {
+    "path": "medicine1-050-density-paper.png",
+    "sha256": "3ecf78c1789a0bd98d311ec28156e144cc2028c3429dc8a32fd0f10228d48ced",
+    "role": "science-main",
+    "width": 1280,
+    "height": 1360
+  },
+  {
+    "path": "medicine1-050-meissner-390.png",
+    "sha256": "255aea6a2e3cde57a56d46cd48f55996c8570edb1da059fa424b49a49671449f",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 292
+  },
+  {
+    "path": "medicine1-050-meissner.png",
+    "sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767",
+    "role": "science-auxiliary",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "path": "wbensmith-meissner-original.jpg",
+    "filename": "wbensmith-meissner-original.jpg",
+    "creator": "Wbensmith (2007); original arrowhead added by Jaybear (2012)",
+    "author": "Wbensmith; Jaybear arrowhead revision",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:WVSOM_Meissner%27s_corpuslce.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WVSOM_Meissner%27s_corpuslce.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/WVSOM_Meissner%27s_corpuslce.JPG",
+    "width": 2816,
+    "height": 2112,
+    "transformations": "原母图及黑箭保留，整幅等比缩小至1600×1200，手机390px另缩；不声称指尖特定取样或实际显示密度。",
+    "sha256": "670e7b832e8410f4b48cf8a85274c2aa04fabb21ea229a7980837f515b637948",
+    "role": "licensed-source-mother"
+  }
+]
