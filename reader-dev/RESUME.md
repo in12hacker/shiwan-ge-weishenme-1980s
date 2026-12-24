@@ -22,3 +22,7 @@ Keep approved source and public reading projection separate. Source images/390 m
 
 1703 ordinary-only preflight and root actual freeze 34 paths: 8 main images, 11 historic figures, 5 licensed mothers, upper IDs 113/114/115/117/118/120 and lower IDs 001/002. 116/119 are excluded, not reviewed/published. Do not use the 1693 unapproved batch. Archive the subset under reader-dev/1703 and its scoped helpers under boundaries/1703-safe; only claim the eight if independently accepted and then live. 1713 only four ordinary images separately preflight approved; no whole-batch approval. Pending ordinary reader template review distinguishes modern reading from original text in labels, and verifies static short-answer reading button.
 09:03 independent final PASS for the exact 1703 ordinary subset: 34 paths, 32 reading displays, 100 attributed-link displays, 11 paper figures, 5 licensed source assets and 14 original PDFs. No claim for excluded pages. Await actual Git refs and site byte verification.
+
+## 09:15 CST
+1703 ordinary subset live verified (34/34 exact): master 0d082ff42b2457587052e512231c4eeabbda41d8, Pages 99d01daa89e31f38528294efd23558d0caf1c17d, workflow 51479607395 success. 1651/1918 (86.08%) approved main. Durable subset sources ed14cd7bb468f4695f147fc01c626cbb3fb8d86c.
+Reader UI TTS: separate 4-JS-only candidate, controlled DOM tests ran against actual ordinary pages, no original text/age/PDF/asset changes; browser executable unavailable so no device audio claim. Ready for source archive and public release after matching parent.

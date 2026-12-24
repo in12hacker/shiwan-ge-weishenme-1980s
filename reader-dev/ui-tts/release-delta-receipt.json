@@ -1,0 +1,22 @@
+[
+  {
+    "path": "电子版/assets/read-aloud.js",
+    "previous_sha256": "36e42d8ffaec8686aaf46dc6924d23947a6e8e8c199e162c6b27461190a2abf0",
+    "sha256": "86e336833d58c0ddb8efaab3099585429803df859e43bbbcdf5d807124d5c896"
+  },
+  {
+    "path": "电子版/assets/app.js",
+    "previous_sha256": "d15d5b526c65e7dee1f43fe26a740c4ce53aed11c379125a5479a5a4548d265c",
+    "sha256": "50526f9a81cde32ea7337956666bc60007cd9acb32b2a16fc0679b7eda40e261"
+  },
+  {
+    "path": "电子版/assets/site.js",
+    "previous_sha256": "255986f80b0cd955158ff0f2894c2533e4fbcace9f19048032d04ae8eeb64bdc",
+    "sha256": "0d20263e13faee7907d5804b7b356ff494b6fb84ec42ae76542908ade6b20ae1"
+  },
+  {
+    "path": "电子版/assets/assist.js",
+    "previous_sha256": "ffccc879434baa64c8a4941c3f1b9a93e67f8ba8f71d10121a7e62a4897a23d7",
+    "sha256": "2cc46c434c745a8402ff2f9d55ba86ec4731aa21e558ee7686f92235421f91bb"
+  }
+]
