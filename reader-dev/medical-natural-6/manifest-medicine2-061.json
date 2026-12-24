@@ -1,0 +1,65 @@
+[
+  {
+    "key": "医学_2/061",
+    "volume": "医学_2",
+    "id": 61,
+    "title": "为什么有些青少年头发会早白？",
+    "author": null,
+    "page": 98,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine2-061.png",
+    "sha256": "986b0fb18091eaa815a774c221c16bf7a0c77c9033e9ecc527bf51bf23b89444",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://medlineplus.gov/genetics/understanding/traits/haircolor/",
+    "source_label": "MedlinePlus Genetics：正常发色及白发的遗传差异",
+    "caption": "左为真实自然金色和银白发丝并存照片，仅一般发丝外观，非青少年照片或同一毛囊变化实测；右为毛球区黑色素细胞给新毛干提供色素及其差异的概念，不能用图判断任何个体早白原因，不是医学判断、干预或恢复方法。",
+    "alt": "新长毛发的天然色素变化；左为真实自然金色和银白发丝并存照片，仅一般发丝外观，非青少年照片或同一毛囊变化实测；右为毛球区黑色素细胞给新毛干提供色素及其差异的概念，不能用图判断任何个体早白原因，不是医学判断、干预或恢复方法。",
+    "technique": "真实研究或自然照片与原创普通生理概念",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15618488/",
+        "label": "毛囊色素细胞维持与发色变化研究"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18573711/",
+        "label": "自然白发与毛球区色素研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-061-grayhair.jpg",
+        "filename": "asset-061-grayhair.jpg",
+        "creator": "Kritzolina",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Blond_hair_going_gray_01.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blond_hair_going_gray_01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Blond_hair_going_gray_01.jpg",
+        "transformations": "真实自然金色及银白发丝照片，原比例缩小，非青少年个体或连续颜色变化测量，原件保留",
+        "width": 5472,
+        "height": 3648,
+        "sha256": "0d3b6dbba8aeb76433b61c8f69ad91bac74273ad416360563db487437d69d121"
+      }
+    ],
+    "mobile_path": "medicine2-061-390.png",
+    "mobile_sha256": "378e835d2dcfac157cf3701872ab364b557e60aaa3020cf07d5de525e75aec49",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实母图署名见媒体引用。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "986b0fb18091eaa815a774c221c16bf7a0c77c9033e9ecc527bf51bf23b89444",
+      "mobile_sha256": "378e835d2dcfac157cf3701872ab364b557e60aaa3020cf07d5de525e75aec49"
+    }
+  }
+]

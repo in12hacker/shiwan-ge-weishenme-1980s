@@ -1,0 +1,61 @@
+[
+  {
+    "key": "医学_1/059",
+    "volume": "医学_1",
+    "id": 59,
+    "title": "为什么头发常会脱落？",
+    "author": null,
+    "page": 100,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-059.png",
+    "sha256": "ddc5be6eb01322a4460244de1b5c42aae159e58921966a1456d88b8c5b8a58e4",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15516052/",
+    "source_label": "毛囊生长周期的一般生理研究综述",
+    "caption": "左真实人毛囊组织纵向显微图（原作者水印保留），非同根毛发连续观察，不由照片判周期阶段；右为正常毛囊生长、退行和休止及自然更新概念，不作医学判断或处置。",
+    "alt": "正常毛囊生长周期与自然脱落；左真实人毛囊组织纵向显微图（原作者水印保留），非同根毛发连续观察，不由照片判周期阶段；右为正常毛囊生长、退行和休止及自然更新概念，不作医学判断或处置。",
+    "technique": "真实研究或自然照片与原创普通生理概念",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25823297/",
+        "label": "人头发毛囊周期及更新研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-059-follicle.jpg",
+        "filename": "asset-059-follicle.jpg",
+        "creator": "John Alan Elson",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Humanhairfollicle40x2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Humanhairfollicle40x2.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Humanhairfollicle40x2.jpg",
+        "transformations": "2009真实人毛囊纵向组织显微图，原作者水印完整保留，等比缩小，非周期连续观察，原件保留",
+        "width": 1024,
+        "height": 768,
+        "sha256": "9e77d9aec3e12dd6afa2892c99fc5daa1a615a1744aadbda6006c58d840d1ed1"
+      }
+    ],
+    "mobile_path": "medicine1-059-390.png",
+    "mobile_sha256": "93d37a987cafdd257d2f4308f32f640c8890efde67bb78a05ff2504ef4967618",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实母图署名见媒体引用。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "ddc5be6eb01322a4460244de1b5c42aae159e58921966a1456d88b8c5b8a58e4",
+      "mobile_sha256": "93d37a987cafdd257d2f4308f32f640c8890efde67bb78a05ff2504ef4967618"
+    }
+  }
+]

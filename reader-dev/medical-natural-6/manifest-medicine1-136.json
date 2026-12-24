@@ -1,0 +1,60 @@
+[
+  {
+    "key": "医学_1/136",
+    "volume": "医学_1",
+    "id": 136,
+    "title": "为什么有些人脸上会长雀斑？",
+    "author": null,
+    "page": 116,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": true,
+    "path": "medicine1-136.png",
+    "sha256": "c4ef1def6a6d2514d8bb4dc2ea2c336ecbceb3071bc026c10395a31bdd425e19",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://medlineplus.gov/genetics/gene/mc1r/",
+    "source_label": "MedlinePlus Genetics：正常皮肤色素及遗传差异",
+    "caption": "左为真实匿名脸颊雀斑自然外观（597×400原生小母未放大）；右为一般表皮色素分布概念，同数示意色素细胞与局部角质细胞内较多黑色素，非诊断、斑点鉴别、美容、日晒测试或干预指导。",
+    "alt": "局部表皮黑色素分布差异；左为真实匿名脸颊雀斑自然外观（597×400原生小母未放大）；右为一般表皮色素分布概念，同数示意色素细胞与局部角质细胞内较多黑色素，非诊断、斑点鉴别、美容、日晒测试或干预指导。",
+    "technique": "真实研究或自然照片与原创普通生理概念",
+    "sources_additional": [
+      {
+        "url": "https://dermnetnz.org/topics/brown-spots-and-freckles",
+        "label": "DermNet：雀斑局部色素形成机制的一般生理部分"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-136-freckles.jpg",
+        "filename": "asset-136-freckles.jpg",
+        "creator": "Rei",
+        "author": "Rei",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:FrecklesCloseup.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FrecklesCloseup.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/FrecklesCloseup.jpg",
+        "transformations": "真实脸颊自然雀斑外观，597×400 小母原比例显示、不放大、不作医学识别，原件保留",
+        "width": 597,
+        "height": 400,
+        "sha256": "2a941ba874fc1a1bb17affd739e049d93049c53ebd91250fb670f4c0fb491280"
+      }
+    ],
+    "mobile_path": "medicine1-136-390.png",
+    "mobile_sha256": "fb95dabcc5bfaa69787d6806a0b23b4c8ff0416287887b718077c2e83feed5aa",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c4ef1def6a6d2514d8bb4dc2ea2c336ecbceb3071bc026c10395a31bdd425e19",
+      "mobile_sha256": "fb95dabcc5bfaa69787d6806a0b23b4c8ff0416287887b718077c2e83feed5aa"
+    }
+  }
+]

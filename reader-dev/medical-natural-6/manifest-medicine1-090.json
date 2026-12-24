@@ -1,0 +1,44 @@
+[
+  {
+    "key": "医学_1/090",
+    "volume": "医学_1",
+    "id": 90,
+    "title": "鼻尖和耳朵为什么最怕冷？",
+    "author": null,
+    "page": 145,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-090.png",
+    "sha256": "b7bbb4eef72cdb4ff7731d45fcdb834f143479fd85156e39153444a694928936",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+    "source_label": "OpenStax：温度稳态与皮肤血流调节",
+    "caption": "普通头部外露耳廓、鼻尖的散热概念，以及皮肤血流携热与自然调节的定性对比；并非实测皮温、冷感排名或特定环境安全保证，不作任何行为或干预指导。",
+    "alt": "外露皮肤和热量交换；普通头部外露耳廓、鼻尖的散热概念，以及皮肤血流携热与自然调节的定性对比；并非实测皮温、冷感排名或特定环境安全保证，不作任何行为或干预指导。",
+    "technique": "原创正常生理/物理概念插图，非实测",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36796884/",
+        "label": "人脸皮肤温度区域差异研究摘要"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "medicine1-090-390.png",
+    "mobile_sha256": "f2708e2fb306a18038d1b981880114031406e6129214df32b38d6f18b6ef592a",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "b7bbb4eef72cdb4ff7731d45fcdb834f143479fd85156e39153444a694928936",
+      "mobile_sha256": "f2708e2fb306a18038d1b981880114031406e6129214df32b38d6f18b6ef592a"
+    }
+  }
+]

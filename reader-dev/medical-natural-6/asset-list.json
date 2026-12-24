@@ -1,0 +1,147 @@
+[
+  {
+    "path": "../1723/asset-014-congee.jpg",
+    "sha256": "f68b38fd4f2e95493142d0ec2f437cbb74681b97c56fdae62cc13b0afd29b523",
+    "role": "licensed-source-mother",
+    "storage": "existing-verified-git-blob",
+    "git_blob": "2d07ab6d8524e53d58b21b6d7b5cacf981ad4dfa",
+    "creator": "Roland Tanglao",
+    "author": "Roland Tanglao",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RiceCongee.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/RiceCongee.jpg",
+    "transformations": "复用1723已核真原母，真实食物外观，等比缩小，无实测或实际个人愉悦数据，原件保留",
+    "width": 3504,
+    "height": 2336
+  },
+  {
+    "path": "asset-059-follicle.jpg",
+    "sha256": "9e77d9aec3e12dd6afa2892c99fc5daa1a615a1744aadbda6006c58d840d1ed1",
+    "role": "licensed-source-mother",
+    "creator": "John Alan Elson",
+    "author": "John Alan Elson",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Humanhairfollicle40x2.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Humanhairfollicle40x2.jpg",
+    "transformations": "2009真实人毛囊纵向组织显微图，原作者水印完整保留，等比缩小，非周期连续观察，原件保留",
+    "width": 1024,
+    "height": 768
+  },
+  {
+    "path": "asset-061-grayhair.jpg",
+    "sha256": "0d3b6dbba8aeb76433b61c8f69ad91bac74273ad416360563db487437d69d121",
+    "role": "licensed-source-mother",
+    "storage": "ordered-byte-chunks",
+    "chunk_manifest": "asset-061-grayhair.jpg.chunks.json",
+    "original_bytes": 8746496,
+    "creator": "Kritzolina",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blond_hair_going_gray_01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Blond_hair_going_gray_01.jpg",
+    "transformations": "真实自然金色及银白发丝照片，原比例缩小，非青少年个体或连续颜色变化测量，原件保留",
+    "width": 5472,
+    "height": 3648
+  },
+  {
+    "path": "asset-136-freckles.jpg",
+    "sha256": "2a941ba874fc1a1bb17affd739e049d93049c53ebd91250fb670f4c0fb491280",
+    "role": "licensed-source-mother",
+    "creator": "Rei",
+    "author": "Rei",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FrecklesCloseup.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/FrecklesCloseup.jpg",
+    "transformations": "真实脸颊自然雀斑外观，597×400 小母原比例显示、不放大、不作医学识别，原件保留",
+    "width": 597,
+    "height": 400
+  },
+  {
+    "path": "medicine1-059-390.png",
+    "sha256": "93d37a987cafdd257d2f4308f32f640c8890efde67bb78a05ff2504ef4967618",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-059.png",
+    "sha256": "ddc5be6eb01322a4460244de1b5c42aae159e58921966a1456d88b8c5b8a58e4",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-090-390.png",
+    "sha256": "f2708e2fb306a18038d1b981880114031406e6129214df32b38d6f18b6ef592a",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-090.png",
+    "sha256": "b7bbb4eef72cdb4ff7731d45fcdb834f143479fd85156e39153444a694928936",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-094-390.png",
+    "sha256": "9590a0507899709465c7b5a4bcb5e070f6a38c9eba83d67123c9330dac3a5d19",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-094.png",
+    "sha256": "a6f1b3eb1439d27124d5665139c25b69ba66301471e4fe02bcf1bcda088ba74e",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-108-390.png",
+    "sha256": "ff5441ade1318135c3eedfda89723a406d99ccc41fe093f3ea2217055ab49fbd",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-108.png",
+    "sha256": "d1891755a8973bdcda041fd0739424909f5d6d44e8c4e232ebce6debd0ef3d37",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-136-390.png",
+    "sha256": "fb95dabcc5bfaa69787d6806a0b23b4c8ff0416287887b718077c2e83feed5aa",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-136.png",
+    "sha256": "c4ef1def6a6d2514d8bb4dc2ea2c336ecbceb3071bc026c10395a31bdd425e19",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine2-061-390.png",
+    "sha256": "378e835d2dcfac157cf3701872ab364b557e60aaa3020cf07d5de525e75aec49",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine2-061.png",
+    "sha256": "986b0fb18091eaa815a774c221c16bf7a0c77c9033e9ecc527bf51bf23b89444",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  }
+]

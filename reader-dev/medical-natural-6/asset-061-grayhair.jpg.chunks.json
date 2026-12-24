@@ -1,0 +1,19 @@
+{
+  "filename": "asset-061-grayhair.jpg",
+  "original_bytes": 8746496,
+  "original_sha256": "0d3b6dbba8aeb76433b61c8f69ad91bac74273ad416360563db487437d69d121",
+  "original_git_blob": "e201577341fca758ee8289d1ed5c6168b2527bd0",
+  "parts": [
+    {
+      "path": "asset-061-grayhair.jpg.part01",
+      "length": 4500000,
+      "sha256": "3ddc90d9fa679e04df8450b566b4ce237efbf49fe95b1f292321cecdcf12c67f"
+    },
+    {
+      "path": "asset-061-grayhair.jpg.part02",
+      "length": 4246496,
+      "sha256": "a1bc9a593df19c25480ecc7e353da7c35b157a1f9e61356a3c1d679361a30192"
+    }
+  ],
+  "note": "Original licensed photograph preserved byte-for-byte as ordered transport chunks. Concatenate parts and verify original SHA256."
+}

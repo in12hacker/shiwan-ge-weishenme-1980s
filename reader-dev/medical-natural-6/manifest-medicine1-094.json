@@ -1,0 +1,44 @@
+[
+  {
+    "key": "医学_1/094",
+    "volume": "医学_1",
+    "id": 94,
+    "title": "讲话久了声音为什么会嘶哑？",
+    "author": null,
+    "page": 153,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-094.png",
+    "sha256": "a6f1b3eb1439d27124d5665139c25b69ba66301471e4fe02bcf1bcda088ba74e",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nidcd.nih.gov/news/multimedia/how-does-human-body-produce-voice-and-speech-text-version",
+    "source_label": "NIDCD：人体正常发声的自然原理",
+    "caption": "喉内相对的两片声带与声门较开、较合的普通解剖概念，箭示声带相对运动；右为同时间范围内两种抽象振动波形，不是真实声学记录、喉部检查或发声训练。",
+    "alt": "声带振动与持续发声后的自然变化；喉内相对的两片声带与声门较开、较合的普通解剖概念，箭示声带相对运动；右为同时间范围内两种抽象振动波形，不是真实声学记录、喉部检查或发声训练。",
+    "technique": "原创正常生理/物理概念插图，非实测",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21940145/",
+        "label": "健康成人持续普通说话与声音变化的研究摘要"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "medicine1-094-390.png",
+    "mobile_sha256": "9590a0507899709465c7b5a4bcb5e070f6a38c9eba83d67123c9330dac3a5d19",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "a6f1b3eb1439d27124d5665139c25b69ba66301471e4fe02bcf1bcda088ba74e",
+      "mobile_sha256": "9590a0507899709465c7b5a4bcb5e070f6a38c9eba83d67123c9330dac3a5d19"
+    }
+  }
+]

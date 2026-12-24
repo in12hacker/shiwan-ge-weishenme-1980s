@@ -1,0 +1,77 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-059-ddc5be6eb013.webp",
+    "previous_sha256": null,
+    "sha256": "b304bfe8a35523818082964aec6e216cae2a244281992e5713d286620aebbb39"
+  },
+  {
+    "path": "电子版/export/医学_1/059.html",
+    "previous_sha256": "2146e523b8bd50b542f54cb76f3b2ebce0b87e9cdf7dce9ccbcf28a5960a12f6",
+    "sha256": "28fdb0c0d597b0d88c0d970b67564fbba128ec378d8d582492fba10db03ffa25"
+  },
+  {
+    "path": "电子版/export/books/医学_1.html",
+    "previous_sha256": "7ecd367f3cfb38c4b6638bd1345041a934e1818044badb4223c0f2a9f647899b",
+    "sha256": "0d7905d891bab1cbd3bf62204468df3916b9357c0c32bda012fb55b7aa8d35e1"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-090-b7bbb4eef72c.webp",
+    "previous_sha256": null,
+    "sha256": "d1e8cbd0f67f9b79644a0f0d5deccbd6ec86ec8f2feb0d9215228ce006e0389a"
+  },
+  {
+    "path": "电子版/export/医学_1/090.html",
+    "previous_sha256": "09bfcf67b82f600d0a1e3e03157ec7525eb885ddbf4014c4f14afccfd9e64f8b",
+    "sha256": "efd78abe1b022ba83280672b73f00079e5dcd977a51909b9407fdb89a1ba8f7c"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-094-a6f1b3eb1439.webp",
+    "previous_sha256": null,
+    "sha256": "6e61e0b7361f6e5ff707087b1e5125b02c48caa08fc3eb96da82ab745a68cde9"
+  },
+  {
+    "path": "电子版/export/医学_1/094.html",
+    "previous_sha256": "d397188863e63cc88038458cc87ac960eac20bbd83346f6ce313e866545ae9ca",
+    "sha256": "d795b1d95543792af369a8d6111761e1374502129e9ed5e968e43d6429ce3b23"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-108-d1891755a897.webp",
+    "previous_sha256": null,
+    "sha256": "18eb72f665c3ab2c5058a34d1dbd8f0782c4f75c2b55c5c5d31c81d5eb442617"
+  },
+  {
+    "path": "电子版/export/医学_1/108.html",
+    "previous_sha256": "5444033b376a6e74bb08e974299a463b008c73170141a905c3f48a9695e14eb0",
+    "sha256": "dde3f6ea451008a1d160e772922962c723d7ab60205653e0b5510094db0eb40a"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-136-c4ef1def6a6d.webp",
+    "previous_sha256": null,
+    "sha256": "d3a1176aef692f939e5820acadc49cedab40b71fbe4ab8757047f963c2345b2a"
+  },
+  {
+    "path": "电子版/export/医学_1/136.html",
+    "previous_sha256": "0269643e6b414bfe9b3ddbf38785e5b60471b43b22c9576288f603db4af66206",
+    "sha256": "b92aefe1d8d8a85306196eaad6ca2d8f78f06f9f52698c6e4805415f5f76e573"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine2-061-986b0fb18091.webp",
+    "previous_sha256": null,
+    "sha256": "521a3551b19be056e9ff7a67d69fe59cf694d1904f90b8c28748b0952dfc69ed"
+  },
+  {
+    "path": "电子版/export/医学_2/061.html",
+    "previous_sha256": "3c6b43fc8c2d0d37b6960c152b7ea61e5a2c6b44d703cf6b71e435fde467bfdb",
+    "sha256": "456ec7ae07c60dabb7994c41342ff56fe311838a53d6b0ede527e552c27fb3e5"
+  },
+  {
+    "path": "电子版/export/books/医学_2.html",
+    "previous_sha256": "6043f8c15562d1c1cdd3a13d07f69281ae6777275955d420407753cfc5759cbd",
+    "sha256": "bb8c2167561a7316cf3a05251dce0d325391f5e3fc81f027d7f8347f0b1090a7"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "c993bca4f0989ee55568978e8ca16b52b8ebf8c8a5352d9cfa2752df82f0b0ee",
+    "sha256": "395e169619d0b48a663d3a1b4f1c73ac25e43ba1f391a2350a06832c97663db1"
+  }
+]

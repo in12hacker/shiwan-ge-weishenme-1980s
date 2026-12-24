@@ -1,0 +1,79 @@
+{
+  "stage": "medical-natural-6",
+  "science_main_count": 6,
+  "new_original_article_count": 0,
+  "new_public_stable_id_count": 0,
+  "science_main_original_order_increment": 0,
+  "safety_aux": 0,
+  "unique_true_photos": 4,
+  "new_true_photos": 3,
+  "reused_true_photos": 1,
+  "historical_paper_count": 0,
+  "old_body_or_figures_read": false,
+  "guide_sha256": "f6213c2e2f4d64a5867f8c038042e8ed6c2dea2bdec8f388941c634f72e4c9d4",
+  "scope_sha256": "39d5d68d5d94164b634ab7a7812768936e44e85a59b8adb99ef82dca4406cbdb",
+  "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+  "entries": [
+    {
+      "key": "医学_1/059",
+      "volume": "医学_1",
+      "id": 59,
+      "role": "science-main",
+      "manifest": "manifest-medicine1-059.json",
+      "manifest_sha256": "51804bc0a08d496c091490bde6ad215b8a4925e0f5b2423d8a25b664fa2d4125",
+      "image_sha256": "ddc5be6eb01322a4460244de1b5c42aae159e58921966a1456d88b8c5b8a58e4",
+      "mobile_sha256": "93d37a987cafdd257d2f4308f32f640c8890efde67bb78a05ff2504ef4967618"
+    },
+    {
+      "key": "医学_1/090",
+      "volume": "医学_1",
+      "id": 90,
+      "role": "science-main",
+      "manifest": "manifest-medicine1-090.json",
+      "manifest_sha256": "17951c3f1ce0f7695f9c682b2ffbca0a0dc104717dd9662b64771fe536642440",
+      "image_sha256": "b7bbb4eef72cdb4ff7731d45fcdb834f143479fd85156e39153444a694928936",
+      "mobile_sha256": "f2708e2fb306a18038d1b981880114031406e6129214df32b38d6f18b6ef592a"
+    },
+    {
+      "key": "医学_1/094",
+      "volume": "医学_1",
+      "id": 94,
+      "role": "science-main",
+      "manifest": "manifest-medicine1-094.json",
+      "manifest_sha256": "fcbc86573387522591bedad787f61992e906689257a9f50b02f05fc95e71c675",
+      "image_sha256": "a6f1b3eb1439d27124d5665139c25b69ba66301471e4fe02bcf1bcda088ba74e",
+      "mobile_sha256": "9590a0507899709465c7b5a4bcb5e070f6a38c9eba83d67123c9330dac3a5d19"
+    },
+    {
+      "key": "医学_1/108",
+      "volume": "医学_1",
+      "id": 108,
+      "role": "science-main",
+      "manifest": "manifest-medicine1-108.json",
+      "manifest_sha256": "ec4d7a17c4346bad2b3ef644b5da759f559a906364a57aa35633959b18b6ca37",
+      "image_sha256": "d1891755a8973bdcda041fd0739424909f5d6d44e8c4e232ebce6debd0ef3d37",
+      "mobile_sha256": "ff5441ade1318135c3eedfda89723a406d99ccc41fe093f3ea2217055ab49fbd"
+    },
+    {
+      "key": "医学_1/136",
+      "volume": "医学_1",
+      "id": 136,
+      "role": "science-main",
+      "manifest": "manifest-medicine1-136.json",
+      "manifest_sha256": "7375ef40177f0e59eb7f4a1edb3e20f791447f7d015e9ff34a8ea18af8cd2b6c",
+      "image_sha256": "c4ef1def6a6d2514d8bb4dc2ea2c336ecbceb3071bc026c10395a31bdd425e19",
+      "mobile_sha256": "fb95dabcc5bfaa69787d6806a0b23b4c8ff0416287887b718077c2e83feed5aa"
+    },
+    {
+      "key": "医学_2/061",
+      "volume": "医学_2",
+      "id": 61,
+      "role": "science-main",
+      "manifest": "manifest-medicine2-061.json",
+      "manifest_sha256": "1d535aa6292c888f19e01c924f9390033cfe921a0f3bb329aabcd0a97fcb886c",
+      "image_sha256": "986b0fb18091eaa815a774c221c16bf7a0c77c9033e9ecc527bf51bf23b89444",
+      "mobile_sha256": "378e835d2dcfac157cf3701872ab364b557e60aaa3020cf07d5de525e75aec49"
+    }
+  ],
+  "publication_state": "independently-science-reviewed-stage-only; no reader approval, integration, Git update, or website release"
+}

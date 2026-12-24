@@ -1,0 +1,72 @@
+{
+  "images": [
+    {
+      "key": "医学_1/059",
+      "sha256": "ddc5be6eb01322a4460244de1b5c42aae159e58921966a1456d88b8c5b8a58e4",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实人毛囊组织纵切照片原作者水印保，非周期观测；概念毛囊生长、退行缩短、休止及自然脱落、不同步更新。"
+    },
+    {
+      "key": "医学_1/090",
+      "sha256": "b7bbb4eef72cdb4ff7731d45fcdb834f143479fd85156e39153444a694928936",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "耳鼻突出外露散热及局部血流携热调节的普通概念，末图箭与标签净空，非实测或排名。"
+    },
+    {
+      "key": "医学_1/094",
+      "sha256": "a6f1b3eb1439d27124d5665139c25b69ba66301471e4fe02bcf1bcda088ba74e",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "两片声带相对开合、中央深色声门空隙和相对运动方向正确；声波形态抽象示意持续说话后变化可能，不作测量或操作。"
+    },
+    {
+      "key": "医学_1/108",
+      "sha256": "d1891755a8973bdcda041fd0739424909f5d6d44e8c4e232ebce6debd0ef3d37",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "同一种真实食物外观（复用既核源），感觉与饱腹信息共同影响脑感受，条形定性表现愉悦而非味觉强弱，非饮食指导。"
+    },
+    {
+      "key": "医学_1/136",
+      "sha256": "c4ef1def6a6d2514d8bb4dc2ea2c336ecbceb3071bc026c10395a31bdd425e19",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实雀斑小母597×400原生未放大、非诊断；同数色素细胞概念及局部角质细胞内色素颗粒，遗传与自然日光关系。"
+    },
+    {
+      "key": "医学_2/061",
+      "sha256": "986b0fb18091eaa815a774c221c16bf7a0c77c9033e9ecc527bf51bf23b89444",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实金色/银白发丝并存照片非青少年或同一毛囊跟踪；毛球向新毛干提供色素差异概念，不判断个体早白原因或干预。"
+    }
+  ],
+  "science_main_count": 6,
+  "unique_true_mother_count": 4,
+  "new_true_mother_count": 3,
+  "reused_true_mother_count": 1,
+  "new_article_count": 0,
+  "historical_body_or_figures_read": false,
+  "new_historical_crops": 0,
+  "scope_note": "仅根批准的六个普通自然生理标题及科学新图独审，不读历史正文或旧图，不提供诊疗、干预、操作及用声/饮食或日晒建议。"
+}

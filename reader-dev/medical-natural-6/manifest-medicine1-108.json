@@ -1,0 +1,61 @@
+[
+  {
+    "key": "医学_1/108",
+    "volume": "医学_1",
+    "id": 108,
+    "title": "肚子饱的时候，为什么吃好东西也觉没有味道？",
+    "author": null,
+    "page": 174,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-108.png",
+    "sha256": "d1891755a8973bdcda041fd0739424909f5d6d44e8c4e232ebce6debd0ef3d37",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22487544/",
+    "source_label": "人类食物愉悦与脑内信号整合的研究综述",
+    "caption": "左真实同一食物外观，仅作普通概念举例，不代表个人评价；右为感觉信息和饱腹状态共同影响愉悦感的示意比较，条形无测量值，不表示味觉强度，不作饮食建议。",
+    "alt": "饱腹状态与食物愉悦感；左真实同一食物外观，仅作普通概念举例，不代表个人评价；右为感觉信息和饱腹状态共同影响愉悦感的示意比较，条形无测量值，不表示味觉强度，不作饮食建议。",
+    "technique": "真实研究或自然照片与原创普通生理概念",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9089767/",
+        "label": "人类食物感觉特异性饱足：愉悦感与感觉强度区分"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "../1723/asset-014-congee.jpg",
+        "filename": "asset-014-congee.jpg",
+        "creator": "Roland Tanglao",
+        "author": "Roland Tanglao",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:RiceCongee.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RiceCongee.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/RiceCongee.jpg",
+        "transformations": "复用1723已核真原母，真实食物外观，等比缩小，无实测或实际个人愉悦数据，原件保留",
+        "width": 3504,
+        "height": 2336,
+        "sha256": "f68b38fd4f2e95493142d0ec2f437cbb74681b97c56fdae62cc13b0afd29b523",
+        "reuse_batch": "1723"
+      }
+    ],
+    "mobile_path": "medicine1-108-390.png",
+    "mobile_sha256": "ff5441ade1318135c3eedfda89723a406d99ccc41fe093f3ea2217055ab49fbd",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d1891755a8973bdcda041fd0739424909f5d6d44e8c4e232ebce6debd0ef3d37",
+      "mobile_sha256": "ff5441ade1318135c3eedfda89723a406d99ccc41fe093f3ea2217055ab49fbd"
+    }
+  }
+]
