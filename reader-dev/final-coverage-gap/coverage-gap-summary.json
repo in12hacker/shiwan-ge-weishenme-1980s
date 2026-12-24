@@ -1,0 +1,193 @@
+{
+  "scope": "仅已存在1918稳定ID台账和新增15独立SCI终签；无旧正文/图读取、无新的图片生成、无Git/站点动作。",
+  "basis": {
+    "global_registration_metadata_sha256": "08b988c5a76cb4dd8f379f9f762676dd6aaab876c515a9f9e62a75a777597b0d",
+    "remaining_stage_ledger_sha256": "e3c6d39a03bb751c27f73771e1cabd74f7e42422f41e03b936cbdf85ed11d6e4",
+    "new_science_inputs": {
+      "medical-natural-9": {
+        "audit_sha256": "f75353fdf053fbb7a2dee9709f19a51ad9160d4b0d99ab9dfb84720b9f4ffa11",
+        "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+        "science_main_count": 9
+      },
+      "medical-natural-6": {
+        "audit_sha256": "fb587a9cd6aca23eb8b4d51dc482655ee562bce6ea15969b2a5c27c5cbb7507a",
+        "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+        "science_main_count": 6
+      }
+    }
+  },
+  "counts": {
+    "public_stable_id_denominator": 1918,
+    "early_stable_ids": 1638,
+    "late_stable_ids": 280,
+    "projected_count_if_root_confirmed_all_selected_live": 1734,
+    "projected_gap_if_root_confirmed": 184,
+    "concrete_noncounted_stable_ids": 183,
+    "historical_count_only_discrepancy": 1,
+    "projected_percentage": 90.4067
+  },
+  "not_live_certificate": "仅据源清单及已知批准候选分类。实际1734上线数字须根另用部署和HTTP字节验真，不能用注册表、独立SCI或候选delta代替。",
+  "reconciliation": {
+    "early": {
+      "historically_reported_main_count_accepted_for_arithmetic_only": 1524,
+      "approvedFigures_keys": 1531,
+      "previous_safety_registry_keys": 7,
+      "safety_intersection_with_approved": 6,
+      "candidate_registry_excluding_safety_overlap": 1525,
+      "early_safety_ids": 7,
+      "early_unregistered_before": 106,
+      "new_15_science_signed_candidate_ids": 15,
+      "early_unregistered_after_new_science_stage": 91,
+      "count_only_difference_no_identified_stable_id": 1
+    },
+    "late": {
+      "main_independently_signed": 210,
+      "prior_release_delta_candidates": 179,
+      "followon_stage_candidates": 16,
+      "scope_excluded_even_with_science_signature": 15,
+      "projected_main_if_selected_live": 195,
+      "metadata_pending": 55,
+      "safety_aux_zero": 15
+    }
+  },
+  "historical_count_discrepancy_detail": "早段初始 approvedFigures 有1531键，旧安全注册有7键但仅6在approvedFigures交集（医学_2/043不在approvedFigures）。全集集合差是1525个候选；历史统计口径为1524。差1可由全减7与只减交集6的口径差解释，但没有早期逐题SCI回执以确认实际覆盖或定位遗漏候选。绝不再扣一个具体ID，也不重复把医学_2/043算成额外未覆盖题。",
+  "gap_group_counts": {
+    "early-not-registered-unknown-reason": 91,
+    "early-archived-safety-auxiliary-zero": 7,
+    "late-metadata-pending": 55,
+    "late-safety-auxiliary-zero": 15,
+    "late-science-signed-no-reader-public-approval": 15
+  },
+  "scope_excluded_stage_counts": {
+    "1693": 8,
+    "1703": 1,
+    "1713": 5,
+    "1723": 1
+  },
+  "new_15_science_signed": {
+    "医学_1/048": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "e9cca13bdd4d336b9fc163c253eef0fd3d79fd06ad66fa506f0e69bb10a92899",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/067": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "6d08d92d4f12729ef41df955e310e4a41356cedef6b52a9e65887ce38681909c",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/073": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "9b7868812bcf1ecc8d785755d8cdf73cbe08759ab23cecddfe02a4735273aa56",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/076": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "9fc39c0dc6ba8d4d1768c84431753f0920ae4bfa1c8485069342250da872815c",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/083": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "18fa9342f43323873b307df098e7d15432f6cb996e2ee58e61a01bd466971356",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/085": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "7decb81f20ed50dc8a0b3603c45609012ed214645c2ed58d9a3d817546bff8f0",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/088": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "05497d388e57089d1a52f111d8b1c646049c6594eda14483ec6090ac21feb9c5",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/092": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "12e3111bcd4b6da7c2095e1ba0d095560e6f20c22157dc40fb5e313dc09ffa96",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/135": {
+      "stage": "medical-natural-9",
+      "reviewed_science_main": true,
+      "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+      "image_sha256": "0e0aa6c04b2511eccafa0ca37cc2bc3de45064cc366f78dce774496343857fba",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/059": {
+      "stage": "medical-natural-6",
+      "reviewed_science_main": true,
+      "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+      "image_sha256": "ddc5be6eb01322a4460244de1b5c42aae159e58921966a1456d88b8c5b8a58e4",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/090": {
+      "stage": "medical-natural-6",
+      "reviewed_science_main": true,
+      "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+      "image_sha256": "b7bbb4eef72cdb4ff7731d45fcdb834f143479fd85156e39153444a694928936",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/094": {
+      "stage": "medical-natural-6",
+      "reviewed_science_main": true,
+      "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+      "image_sha256": "a6f1b3eb1439d27124d5665139c25b69ba66301471e4fe02bcf1bcda088ba74e",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/108": {
+      "stage": "medical-natural-6",
+      "reviewed_science_main": true,
+      "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+      "image_sha256": "d1891755a8973bdcda041fd0739424909f5d6d44e8c4e232ebce6debd0ef3d37",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_1/136": {
+      "stage": "medical-natural-6",
+      "reviewed_science_main": true,
+      "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+      "image_sha256": "c4ef1def6a6d2514d8bb4dc2ea2c336ecbceb3071bc026c10395a31bdd425e19",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    },
+    "医学_2/061": {
+      "stage": "medical-natural-6",
+      "reviewed_science_main": true,
+      "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+      "image_sha256": "986b0fb18091eaa815a774c221c16bf7a0c77c9033e9ecc527bf51bf23b89444",
+      "publication_status": "stage SCI only in this input; root verifies actual reader/public release separately"
+    }
+  },
+  "followon_16_late_candidates_ids": [
+    "物理_2/074",
+    "物理_2/078",
+    "物理_2/079",
+    "物理_2/080",
+    "物理_2/081",
+    "物理_2/085",
+    "物理_2/095",
+    "物理_2/097",
+    "物理_2/098",
+    "物理_2/101",
+    "物理_2/102",
+    "物理_2/108",
+    "物理_2/111",
+    "物理_2/115",
+    "物理_2/121",
+    "物理_2/122"
+  ],
+  "recommended_future_queue": "以deferred-stable-ids.json中稳定ID为唯一清点入口，默认不允许读取、生成或发布。只在根明确给出非敏感普通自然机制范围且确认无既往明确拒绝后，另开独立stage；依真实可信来源、许可、原生/390、科学/解释/出版/手机四门独审及reader批准再考虑公开。无可靠安全解释或任何先前拒绝则继续待审。"
+}

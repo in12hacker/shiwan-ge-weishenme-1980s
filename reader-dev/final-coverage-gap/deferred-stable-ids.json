@@ -1,0 +1,1891 @@
+{
+  "scope": "183个具体稳定ID；第184仅未核历史计量差，不创建虚假稳定ID。所有条目默认禁止自动重新处理。",
+  "basis": {
+    "global_registration_metadata_sha256": "08b988c5a76cb4dd8f379f9f762676dd6aaab876c515a9f9e62a75a777597b0d",
+    "remaining_stage_ledger_sha256": "e3c6d39a03bb751c27f73771e1cabd74f7e42422f41e03b936cbdf85ed11d6e4",
+    "new_science_inputs": {
+      "medical-natural-9": {
+        "audit_sha256": "f75353fdf053fbb7a2dee9709f19a51ad9160d4b0d99ab9dfb84720b9f4ffa11",
+        "science_review_sha256": "e755881235e2cee8197fbc532dbeb80d69ea1c447a126021e6a59c631f145aa1",
+        "science_main_count": 9
+      },
+      "medical-natural-6": {
+        "audit_sha256": "fb587a9cd6aca23eb8b4d51dc482655ee562bce6ea15969b2a5c27c5cbb7507a",
+        "science_review_sha256": "848189065818360be594e0fd801dc569f673c65d8392fb4ecf3eaa17287bf57a",
+        "science_main_count": 6
+      }
+    }
+  },
+  "projected_gap_count": 184,
+  "exact_stable_id_count": 183,
+  "count_only_discrepancy": {
+    "count": 1,
+    "key": null,
+    "coverage_counted": false,
+    "state": "unresolved-historical-count-only-not-assignable"
+  },
+  "rows": [
+    {
+      "key": "医学_1/050",
+      "volume": "医学_1",
+      "id": 50,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/051",
+      "volume": "医学_1",
+      "id": 51,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/052",
+      "volume": "医学_1",
+      "id": 52,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/053",
+      "volume": "医学_1",
+      "id": 53,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/054",
+      "volume": "医学_1",
+      "id": 54,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/057",
+      "volume": "医学_1",
+      "id": 57,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/061",
+      "volume": "医学_1",
+      "id": 61,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/066",
+      "volume": "医学_1",
+      "id": 66,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/069",
+      "volume": "医学_1",
+      "id": 69,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/077",
+      "volume": "医学_1",
+      "id": 77,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/082",
+      "volume": "医学_1",
+      "id": 82,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/087",
+      "volume": "医学_1",
+      "id": 87,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/091",
+      "volume": "医学_1",
+      "id": 91,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/095",
+      "volume": "医学_1",
+      "id": 95,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/105",
+      "volume": "医学_1",
+      "id": 105,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/106",
+      "volume": "医学_1",
+      "id": 106,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/109",
+      "volume": "医学_1",
+      "id": 109,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/111",
+      "volume": "医学_1",
+      "id": 111,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/113",
+      "volume": "医学_1",
+      "id": 113,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/114",
+      "volume": "医学_1",
+      "id": 114,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/117",
+      "volume": "医学_1",
+      "id": 117,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_1/121",
+      "volume": "医学_1",
+      "id": 121,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/013",
+      "volume": "医学_2",
+      "id": 13,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/015",
+      "volume": "医学_2",
+      "id": 15,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/016",
+      "volume": "医学_2",
+      "id": 16,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/025",
+      "volume": "医学_2",
+      "id": 25,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/029",
+      "volume": "医学_2",
+      "id": 29,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/030",
+      "volume": "医学_2",
+      "id": 30,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/031",
+      "volume": "医学_2",
+      "id": 31,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/033",
+      "volume": "医学_2",
+      "id": 33,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/034",
+      "volume": "医学_2",
+      "id": 34,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/037",
+      "volume": "医学_2",
+      "id": 37,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/038",
+      "volume": "医学_2",
+      "id": 38,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/040",
+      "volume": "医学_2",
+      "id": 40,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/041",
+      "volume": "医学_2",
+      "id": 41,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/044",
+      "volume": "医学_2",
+      "id": 44,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/046",
+      "volume": "医学_2",
+      "id": 46,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/047",
+      "volume": "医学_2",
+      "id": 47,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/048",
+      "volume": "医学_2",
+      "id": 48,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/049",
+      "volume": "医学_2",
+      "id": 49,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/051",
+      "volume": "医学_2",
+      "id": 51,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/054",
+      "volume": "医学_2",
+      "id": 54,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/057",
+      "volume": "医学_2",
+      "id": 57,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/058",
+      "volume": "医学_2",
+      "id": 58,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/059",
+      "volume": "医学_2",
+      "id": 59,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/060",
+      "volume": "医学_2",
+      "id": 60,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/062",
+      "volume": "医学_2",
+      "id": 62,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/064",
+      "volume": "医学_2",
+      "id": 64,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/066",
+      "volume": "医学_2",
+      "id": 66,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/067",
+      "volume": "医学_2",
+      "id": 67,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/068",
+      "volume": "医学_2",
+      "id": 68,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/069",
+      "volume": "医学_2",
+      "id": 69,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/070",
+      "volume": "医学_2",
+      "id": 70,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/072",
+      "volume": "医学_2",
+      "id": 72,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/073",
+      "volume": "医学_2",
+      "id": 73,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/074",
+      "volume": "医学_2",
+      "id": 74,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/077",
+      "volume": "医学_2",
+      "id": 77,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/079",
+      "volume": "医学_2",
+      "id": 79,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/081",
+      "volume": "医学_2",
+      "id": 81,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/082",
+      "volume": "医学_2",
+      "id": 82,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/083",
+      "volume": "医学_2",
+      "id": 83,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/085",
+      "volume": "医学_2",
+      "id": 85,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/087",
+      "volume": "医学_2",
+      "id": 87,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/088",
+      "volume": "医学_2",
+      "id": 88,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/089",
+      "volume": "医学_2",
+      "id": 89,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/091",
+      "volume": "医学_2",
+      "id": 91,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/092",
+      "volume": "医学_2",
+      "id": 92,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/094",
+      "volume": "医学_2",
+      "id": 94,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/096",
+      "volume": "医学_2",
+      "id": 96,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/097",
+      "volume": "医学_2",
+      "id": 97,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/098",
+      "volume": "医学_2",
+      "id": 98,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/101",
+      "volume": "医学_2",
+      "id": 101,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/102",
+      "volume": "医学_2",
+      "id": 102,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/103",
+      "volume": "医学_2",
+      "id": 103,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/104",
+      "volume": "医学_2",
+      "id": 104,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/105",
+      "volume": "医学_2",
+      "id": 105,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/108",
+      "volume": "医学_2",
+      "id": 108,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/109",
+      "volume": "医学_2",
+      "id": 109,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/110",
+      "volume": "医学_2",
+      "id": 110,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/111",
+      "volume": "医学_2",
+      "id": 111,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/112",
+      "volume": "医学_2",
+      "id": 112,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/114",
+      "volume": "医学_2",
+      "id": 114,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/115",
+      "volume": "医学_2",
+      "id": 115,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/118",
+      "volume": "医学_2",
+      "id": 118,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/119",
+      "volume": "医学_2",
+      "id": 119,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/120",
+      "volume": "医学_2",
+      "id": 120,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/122",
+      "volume": "医学_2",
+      "id": 122,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/124",
+      "volume": "医学_2",
+      "id": 124,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/126",
+      "volume": "医学_2",
+      "id": 126,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/127",
+      "volume": "医学_2",
+      "id": 127,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "医学_2/128",
+      "volume": "医学_2",
+      "id": 128,
+      "classification": "early-not-registered-unknown-reason",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
+    },
+    {
+      "key": "化学_1/042",
+      "volume": "化学_1",
+      "id": 42,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "化学_1/080",
+      "volume": "化学_1",
+      "id": 80,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "化学_2/117",
+      "volume": "化学_2",
+      "id": 117,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "医学_1/112",
+      "volume": "医学_1",
+      "id": 112,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "医学_2/012",
+      "volume": "医学_2",
+      "id": 12,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "医学_2/014",
+      "volume": "医学_2",
+      "id": 14,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "医学_2/043",
+      "volume": "医学_2",
+      "id": 43,
+      "classification": "early-archived-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助登记，零科学主图；不重启历史或技术内容。"
+    },
+    {
+      "key": "物理_2/018",
+      "volume": "物理_2",
+      "id": 18,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1723",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/019",
+      "volume": "物理_2",
+      "id": 19,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1723",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/021",
+      "volume": "物理_2",
+      "id": 21,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1723",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/034",
+      "volume": "物理_2",
+      "id": 34,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1743",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/057",
+      "volume": "物理_2",
+      "id": 57,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1763",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/058",
+      "volume": "物理_2",
+      "id": 58,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1763",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/065",
+      "volume": "物理_2",
+      "id": 65,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1773",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/067",
+      "volume": "物理_2",
+      "id": 67,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1773",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/069",
+      "volume": "物理_2",
+      "id": 69,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1773",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/070",
+      "volume": "物理_2",
+      "id": 70,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1773",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/071",
+      "volume": "物理_2",
+      "id": 71,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1773",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/072",
+      "volume": "物理_2",
+      "id": 72,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1773",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/073",
+      "volume": "物理_2",
+      "id": 73,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/075",
+      "volume": "物理_2",
+      "id": 75,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/076",
+      "volume": "物理_2",
+      "id": 76,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/077",
+      "volume": "物理_2",
+      "id": 77,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/082",
+      "volume": "物理_2",
+      "id": 82,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/083",
+      "volume": "物理_2",
+      "id": 83,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/084",
+      "volume": "物理_2",
+      "id": 84,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/086",
+      "volume": "物理_2",
+      "id": 86,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/087",
+      "volume": "物理_2",
+      "id": 87,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/088",
+      "volume": "物理_2",
+      "id": 88,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/089",
+      "volume": "物理_2",
+      "id": 89,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/090",
+      "volume": "物理_2",
+      "id": 90,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/091",
+      "volume": "物理_2",
+      "id": 91,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/092",
+      "volume": "物理_2",
+      "id": 92,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1793",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/093",
+      "volume": "物理_2",
+      "id": 93,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1803",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/094",
+      "volume": "物理_2",
+      "id": 94,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1803",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/096",
+      "volume": "物理_2",
+      "id": 96,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1803",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/099",
+      "volume": "物理_2",
+      "id": 99,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1803",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/100",
+      "volume": "物理_2",
+      "id": 100,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1803",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/103",
+      "volume": "物理_2",
+      "id": 103,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/104",
+      "volume": "物理_2",
+      "id": 104,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/105",
+      "volume": "物理_2",
+      "id": 105,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/106",
+      "volume": "物理_2",
+      "id": 106,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/107",
+      "volume": "物理_2",
+      "id": 107,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/109",
+      "volume": "物理_2",
+      "id": 109,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/110",
+      "volume": "物理_2",
+      "id": 110,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/112",
+      "volume": "物理_2",
+      "id": 112,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1813",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/113",
+      "volume": "物理_2",
+      "id": 113,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/114",
+      "volume": "物理_2",
+      "id": 114,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/116",
+      "volume": "物理_2",
+      "id": 116,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/117",
+      "volume": "物理_2",
+      "id": 117,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/118",
+      "volume": "物理_2",
+      "id": 118,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/119",
+      "volume": "物理_2",
+      "id": 119,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/120",
+      "volume": "物理_2",
+      "id": 120,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1823",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/123",
+      "volume": "物理_2",
+      "id": 123,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/124",
+      "volume": "物理_2",
+      "id": 124,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/125",
+      "volume": "物理_2",
+      "id": 125,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/126",
+      "volume": "物理_2",
+      "id": 126,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/127",
+      "volume": "物理_2",
+      "id": 127,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/128",
+      "volume": "物理_2",
+      "id": 128,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/131",
+      "volume": "物理_2",
+      "id": 131,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": true
+    },
+    {
+      "key": "物理_2/132",
+      "volume": "物理_2",
+      "id": 132,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1783",
+      "restored_article": true
+    },
+    {
+      "key": "物理_2/133",
+      "volume": "物理_2",
+      "id": 133,
+      "classification": "late-metadata-pending",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "明确待审；无新图或导读，旧纸保档。不读原文或重试已拒范围。",
+      "stage": "1829",
+      "restored_article": true
+    },
+    {
+      "key": "气象_1/132",
+      "volume": "气象_1",
+      "id": 132,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1583",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/045",
+      "volume": "物理_1",
+      "id": 45,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1633",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/054",
+      "volume": "物理_1",
+      "id": 54,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1643",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/068",
+      "volume": "物理_1",
+      "id": 68,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1653",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/074",
+      "volume": "物理_1",
+      "id": 74,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1663",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/077",
+      "volume": "物理_1",
+      "id": 77,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1663",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/082",
+      "volume": "物理_1",
+      "id": 82,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1663",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/083",
+      "volume": "物理_1",
+      "id": 83,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1673",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/084",
+      "volume": "物理_1",
+      "id": 84,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1673",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/086",
+      "volume": "物理_1",
+      "id": 86,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1673",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/106",
+      "volume": "物理_1",
+      "id": 106,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1693",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/110",
+      "volume": "物理_1",
+      "id": 110,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1693",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/116",
+      "volume": "物理_1",
+      "id": 116,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1703",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/007",
+      "volume": "物理_2",
+      "id": 7,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1713",
+      "restored_article": false
+    },
+    {
+      "key": "物理_2/011",
+      "volume": "物理_2",
+      "id": 11,
+      "classification": "late-safety-auxiliary-zero",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "早期安全辅助，独立分类但零主图覆盖。",
+      "stage": "1713",
+      "restored_article": false
+    },
+    {
+      "key": "物理_1/103",
+      "volume": "物理_1",
+      "id": 103,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "2705b40ff91235b07ae3e38d74ac3dddea852ddf5e0662e7ec894673b1966d46",
+      "manifest_sha256": "580617a3246e5927aafc6d9aceb7648cd899ef5ae5ce71554eded5234876f50b"
+    },
+    {
+      "key": "物理_1/104",
+      "volume": "物理_1",
+      "id": 104,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "c9ca365f35ad11eac42f2303c89ffa6d57764e8bfd62e510bfe7ad84721e445d",
+      "manifest_sha256": "e3c2f42e067920743f8c405a2b6c0455bcaf02aa0db050bfffcd9102c2b59f13"
+    },
+    {
+      "key": "物理_1/105",
+      "volume": "物理_1",
+      "id": 105,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "e1f6b8a17188dba1cf57d01230aa23310cba1e300788e33cf040c6d2a074ca78",
+      "manifest_sha256": "0912ed7377a79811b2e020604b512f1cfab33dd1e4fe80b8d25d86a4f893c677"
+    },
+    {
+      "key": "物理_1/107",
+      "volume": "物理_1",
+      "id": 107,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "e3e8a02aa8842e2cd20d7254d419624e371f629ac3b335f290a9d843bcc8a563",
+      "manifest_sha256": "385f6386cee59832e09efb915e0089d41ed8154f408f3553a326ae48b72f6f2b"
+    },
+    {
+      "key": "物理_1/108",
+      "volume": "物理_1",
+      "id": 108,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "68f632daa37d0dfd068d0818b2e45d2730c89438c92e7b942a97203108c2af11",
+      "manifest_sha256": "c716aa333a1d3e857d717a49fc9f00cd4fdf72e794fa4c4df5fdf93c400fe424"
+    },
+    {
+      "key": "物理_1/109",
+      "volume": "物理_1",
+      "id": 109,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "c932c9a8000d8be03e43e10ab806ff0fa81c3bb4f4e8047a060a7d716eb6efcf",
+      "manifest_sha256": "201837ad06d9f56d7cebe5b83a55a47ecafa90dc5358e6ce7c390c8874030661"
+    },
+    {
+      "key": "物理_1/111",
+      "volume": "物理_1",
+      "id": 111,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "169ba446308776ce9134bad79c4096b88b24678acbc4a84b8815595c4d8b0efc",
+      "manifest_sha256": "39986f67791798688d0bbb695c7d120d1b74e2687c321a67b73fb517befc0205"
+    },
+    {
+      "key": "物理_1/112",
+      "volume": "物理_1",
+      "id": 112,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1693",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "e403b09f1aa02eb3fd5d03d3a257f42e7233cc2b84ebf05825da39de6ea49bb1",
+      "manifest_sha256": "335758b54e94afe4d09e9263c268b79b0255b6bce88e86f02bbd5d8f57a261e8"
+    },
+    {
+      "key": "物理_1/119",
+      "volume": "物理_1",
+      "id": 119,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1703",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "ce038df7b1b8d1b3d859f5489f9939b9c84ef6a19eca2b65b5e2d7a5b9c94bf8",
+      "manifest_sha256": "24d1aa9e477d0cb602b745d066618b1c86160e5dfc2cf5023b0fab4b732431d4"
+    },
+    {
+      "key": "物理_2/004",
+      "volume": "物理_2",
+      "id": 4,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1713",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "abcbf49f133e6757af81bbd9761dd7c2e7751fa3fd942d2a74c641a488aca537",
+      "manifest_sha256": "7ac256e30fc19b9dbbd9211488625797c0806586ca3c53777c46fb4819322d96"
+    },
+    {
+      "key": "物理_2/005",
+      "volume": "物理_2",
+      "id": 5,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1713",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "a9efa3eedad96e8bd275c76911323998f1ddad7b14b7299cfb1d60a00a86eb11",
+      "manifest_sha256": "49a2bb64dd2ad7f395f3415d350cb3810bb47d5e01b38459e809a73afc8cc992"
+    },
+    {
+      "key": "物理_2/006",
+      "volume": "物理_2",
+      "id": 6,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1713",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "b1e06258a7e8482752bc72f5490e551eba9062fb9e5e1249e730a2e38cd5edfd",
+      "manifest_sha256": "6fd11122da83564c60b7334016ad4c1e84710c068a9e71986f57926e476a46b6"
+    },
+    {
+      "key": "物理_2/010",
+      "volume": "物理_2",
+      "id": 10,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1713",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "ddd31c2891a8a6e1898044310b3e7d653c7da0714c4bca5feb51b438792c169a",
+      "manifest_sha256": "e6748caa7755833d0b22fe66306770f5f3e576c6a59c5a5e6cb63477a1b64d34"
+    },
+    {
+      "key": "物理_2/015",
+      "volume": "物理_2",
+      "id": 15,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1723",
+      "restored_article": false,
+      "science_reviewed": true,
+      "image_sha256": "bd8985f535775042743ee67aaf036e64cc0742df5fb4642192f87acac897ad60",
+      "manifest_sha256": "44eb88adfa8c0386c7c312febcfd74b38f06c60b864483798b5ba1ca507a3215"
+    },
+    {
+      "key": "物理_2/129",
+      "volume": "物理_2",
+      "id": 129,
+      "classification": "late-science-signed-no-reader-public-approval",
+      "coverage_counted": false,
+      "review_or_publish_allowed": false,
+      "reason": "曾有独立SCI图，但未纳入许可的阅读/发布范围；不得因SCI通过就重试或发布。",
+      "stage": "1713",
+      "restored_article": true,
+      "science_reviewed": true,
+      "image_sha256": "8a6ca49b86ffa313d538431028f19fbf9bccb87a6fb79e2a0f35a8197efd5e3d",
+      "manifest_sha256": "ddd12e333bd0f392e162e9c87d786af4104b8fd70c19b55dc5b91ca351531e1c"
+    }
+  ]
+}
