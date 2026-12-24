@@ -23,20 +23,27 @@
       "source_archive_plan_sha256": "c9c83a1f7077d0a8d43aef63057c9d9ebed6dec8019f40f166cbc3993a21774a",
       "main_image_sha256": "3ecf78c1789a0bd98d311ec28156e144cc2028c3429dc8a32fd0f10228d48ced",
       "auxiliary_image_sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767"
+    },
+    "additional_061": {
+      "main_manifest_sha256": "9e9bd5ff7cf40ad759b17c1db3756b1f4960f29668c44d78e979f380af8547a8",
+      "science_review_sha256": "6578b85ad927ea6c3fc2cfc4d5560bc8949279bec2d843e5659d2596a63d6f36",
+      "exact_four_path_delta_receipt_sha256": "e61f7c5af0b73d05a2861724c19a215302cc39eb411a3710dfc3d894eb7c9684",
+      "source_archive_plan_sha256": "d63a7443cda197261225d381cd0abbcc927982d65c90c7581b5b394a4c55c058",
+      "main_image_sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170"
     }
   },
   "counts": {
     "public_stable_id_denominator": 1918,
     "early_stable_ids": 1638,
     "late_stable_ids": 280,
-    "projected_count_if_root_confirmed_all_selected_live": 1735,
-    "projected_gap_if_root_confirmed": 183,
-    "concrete_noncounted_stable_ids": 182,
+    "projected_count_if_root_confirmed_all_selected_live": 1736,
+    "projected_gap_if_root_confirmed": 182,
+    "concrete_noncounted_stable_ids": 181,
     "historical_count_only_discrepancy": 1,
-    "projected_percentage": 90.4588,
-    "verified_live_main_count": 1735,
-    "verified_live_gap": 183,
-    "verified_percentage": 90.4588
+    "projected_percentage": 90.5109,
+    "verified_live_main_count": 1736,
+    "verified_live_gap": 182,
+    "verified_percentage": 90.5109
   },
   "reconciliation": {
     "early": {
@@ -48,10 +55,12 @@
       "early_safety_ids": 7,
       "early_unregistered_before": 106,
       "new_15_science_signed_candidate_ids": 15,
-      "early_unregistered_after_new_science_stage": 90,
+      "early_unregistered_after_new_science_stage": 89,
       "count_only_difference_no_identified_stable_id": 1,
       "new_050_science_signed_candidate_ids": 1,
-      "total_new_16_science_signed_candidate_ids": 16
+      "total_new_16_science_signed_candidate_ids": 16,
+      "new_061_science_signed_candidate_ids": 1,
+      "total_new_17_science_signed_candidate_ids": 17
     },
     "late": {
       "main_independently_signed": 210,
@@ -65,7 +74,7 @@
   },
   "historical_count_discrepancy_detail": "早段初始 approvedFigures 有1531键，旧安全注册有7键但仅6在approvedFigures交集（医学_2/043不在approvedFigures）。全集集合差是1525个候选；历史统计口径为1524。差1可由全减7与只减交集6的口径差解释，但没有早期逐题SCI回执以确认实际覆盖或定位遗漏候选。绝不再扣一个具体ID，也不重复把医学_2/043算成额外未覆盖题。",
   "gap_group_counts": {
-    "early-not-registered-unknown-reason": 90,
+    "early-not-registered-unknown-reason": 89,
     "early-archived-safety-auxiliary-zero": 7,
     "late-metadata-pending": 55,
     "late-safety-auxiliary-zero": 15,
@@ -212,7 +221,7 @@
     "auxiliary_image_sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767",
     "coverage_increment_live": 1
   },
-  "live_certificate": "2026-12-24 Beijing: GitHub Pages workflow 51532300502 succeeded; all 5 published HTTP paths returned 200 and byte SHA256 exactly matched the independently signed 050 release.",
+  "live_certificate": "2026-12-24 Beijing: GitHub Pages workflow 51554134086 succeeded; all 4 published HTTP paths returned 200 and exact SHA256 matched the independently signed 061 release.",
   "additional_050_release": {
     "master_ref": "96d295debb008203c94aa909e98be2aa5e955e72",
     "gh_pages_ref": "2195e4d583fa626938954407b96a35d3069f1dbd",
@@ -221,5 +230,22 @@
     "workflow_conclusion": "success",
     "public_http_byte_verification": "5/5 matched, HTTP 200",
     "scope": "医学_1/050 one science-main, one auxiliary zero; no other article or original manuscript changed."
+  },
+  "additional_061_science_signed": {
+    "key": "医学_1/061",
+    "science_main_count": 1,
+    "science_auxiliary_count": 0,
+    "coverage_increment_if_live": 1,
+    "coverage_increment_live": 1,
+    "main_image_sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170"
+  },
+  "additional_061_release": {
+    "master_ref": "25d53d33805cddb46e50a21c63b8684b861880f8",
+    "gh_pages_ref": "d24523cfbe6564fda4e1e395ab049123684ffa16",
+    "source_archive_ref": "b66c643db71d77a0fa31e3fa2eb65faf9f449635",
+    "pages_workflow_id": 51554134086,
+    "workflow_conclusion": "success",
+    "public_http_byte_verification": "4/4 matched, HTTP 200",
+    "scope": "医学_1/061 one main science illustration, ordinary pigment cell mechanism only; no other article or original manuscript modified."
   }
 }

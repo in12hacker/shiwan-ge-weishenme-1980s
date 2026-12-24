@@ -1,5 +1,5 @@
 {
-  "scope": "候选更新：182个具体稳定ID；第183仅未核历史计量差，不创建虚假稳定ID。050删除仅在根线上5路径实际确认后生效。所有条目默认禁止自动重新处理。",
+  "scope": "条件候选：181个具体稳定ID；第182仅未核历史计量差，不创建假ID。061移除仅在根真实4路径上线逐字节验收后生效；之前活跃账仍182个具体ID、183差。任何条目不得自动重试。",
   "basis": {
     "global_registration_metadata_sha256": "08b988c5a76cb4dd8f379f9f762676dd6aaab876c515a9f9e62a75a777597b0d",
     "remaining_stage_ledger_sha256": "e3c6d39a03bb751c27f73771e1cabd74f7e42422f41e03b936cbdf85ed11d6e4",
@@ -23,10 +23,17 @@
       "source_archive_plan_sha256": "c9c83a1f7077d0a8d43aef63057c9d9ebed6dec8019f40f166cbc3993a21774a",
       "main_image_sha256": "3ecf78c1789a0bd98d311ec28156e144cc2028c3429dc8a32fd0f10228d48ced",
       "auxiliary_image_sha256": "1c68025cc3b616696891d315e8ea03576a814c8d0792bfc5e59922be9ba54767"
+    },
+    "additional_061": {
+      "main_manifest_sha256": "9e9bd5ff7cf40ad759b17c1db3756b1f4960f29668c44d78e979f380af8547a8",
+      "science_review_sha256": "6578b85ad927ea6c3fc2cfc4d5560bc8949279bec2d843e5659d2596a63d6f36",
+      "exact_four_path_delta_receipt_sha256": "e61f7c5af0b73d05a2861724c19a215302cc39eb411a3710dfc3d894eb7c9684",
+      "source_archive_plan_sha256": "d63a7443cda197261225d381cd0abbcc927982d65c90c7581b5b394a4c55c058",
+      "main_image_sha256": "56917aa32cdfbbe384bc7bd7fe7570704adef3d58ac40020995ca7bd6ca2f170"
     }
   },
-  "projected_gap_count": 183,
-  "exact_stable_id_count": 182,
+  "projected_gap_count": 182,
+  "exact_stable_id_count": 181,
   "count_only_discrepancy": {
     "count": 1,
     "key": null,
@@ -74,15 +81,6 @@
       "key": "医学_1/057",
       "volume": "医学_1",
       "id": 57,
-      "classification": "early-not-registered-unknown-reason",
-      "coverage_counted": false,
-      "review_or_publish_allowed": false,
-      "reason": "未注册、旧风险/拒绝状态和科学范围未核。只保稳定ID；无明确新普通科学授权不处理。"
-    },
-    {
-      "key": "医学_1/061",
-      "volume": "医学_1",
-      "id": 61,
       "classification": "early-not-registered-unknown-reason",
       "coverage_counted": false,
       "review_or_publish_allowed": false,
@@ -1894,5 +1892,9 @@
     "root_reported_refs_updated": true,
     "public_http_byte_verification": "pending_root_confirmation",
     "activation_rule": "Only replace active gap ledger once root independently confirms exact public release bytes. Before that, candidate metadata only; count 1735 is conditional."
+  },
+  "additional_061_release_candidate": {
+    "state": "awaiting final independent reader and 4-path actual public byte verification by root",
+    "activation_rule": "Only upon root exact HTTP/Pages verification of 061 may verified live count advance to 1736 and candidate 181-ID gap replace active ledger."
   }
 }
