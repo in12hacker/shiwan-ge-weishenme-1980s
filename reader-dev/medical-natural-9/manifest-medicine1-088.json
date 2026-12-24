@@ -1,0 +1,60 @@
+[
+  {
+    "key": "医学_1/088",
+    "volume": "医学_1",
+    "id": 88,
+    "title": "鼻子为什么能闻出各种气味？",
+    "author": null,
+    "page": 142,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-088.png",
+    "sha256": "05497d388e57089d1a52f111d8b1c646049c6594eda14483ec6090ac21feb9c5",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "source_label": "OpenStax：嗅觉与感觉生理",
+    "caption": "左为自然鼻腔及嗅觉感受结构的概念；右真实小鼠嗅觉神经元荧光图（原作者缩写标注保留），非人鼻、天然色或嗅觉活动的记录。590×600 原生小母只作辅助，未放大。",
+    "alt": "嗅觉细胞感受空气里的气味分子；左为自然鼻腔及嗅觉感受结构的概念；右真实小鼠嗅觉神经元荧光图（原作者缩写标注保留），非人鼻、天然色或嗅觉活动的记录。590×600 原生小母只作辅助，未放大。",
+    "technique": "真实科研/自然照片与原创正常生理概念",
+    "sources_additional": [
+      {
+        "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+        "label": "NIDCD：嗅觉神经元与气味编码的一般生理"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-088-olfactory.jpg",
+        "filename": "asset-088-olfactory.jpg",
+        "creator": "Rebecca Elsaesser and Jacques Paysan / OldakQuill (Commons derivative)",
+        "author": "Rebecca Elsaesser and Jacques Paysan / OldakQuill (Commons derivative)",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg",
+        "transformations": "真实小鼠嗅觉神经元荧光显微灰阶，原标记保留，590×600小母不扩大，只作辅助；整图等比缩小，原件保留",
+        "width": 590,
+        "height": 600,
+        "sha256": "e62d94b0ccdf8db13fd7620994950a748b33c182b22701ff922caf0fff3aff48"
+      }
+    ],
+    "mobile_path": "medicine1-088-390.png",
+    "mobile_sha256": "01efa2111dd1e4d514624e4748f160792f931a1fc68ff709b7700edf57dd5ade",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "05497d388e57089d1a52f111d8b1c646049c6594eda14483ec6090ac21feb9c5",
+      "mobile_sha256": "01efa2111dd1e4d514624e4748f160792f931a1fc68ff709b7700edf57dd5ade"
+    }
+  }
+]

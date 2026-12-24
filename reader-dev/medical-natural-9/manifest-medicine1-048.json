@@ -1,0 +1,39 @@
+[
+  {
+    "key": "医学_1/048",
+    "volume": "医学_1",
+    "id": 48,
+    "title": "为什么每个人的指纹不一样？",
+    "author": null,
+    "page": 83,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-048.png",
+    "sha256": "e9cca13bdd4d336b9fc163c253eef0fd3d79fd06ad66fa506f0e69bb10a92899",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36764291/",
+    "source_label": "Cell 2023：指纹纹理发育形成与变异研究",
+    "caption": "胎儿皮肤表皮隆起、匿名局部纹理形成示意，非真实个人指纹，不涉及身份识别、采集或任何鉴定技术。",
+    "alt": "指纹纹理由个体发育差异逐步形成；胎儿皮肤表皮隆起、匿名局部纹理形成示意，非真实个人指纹，不涉及身份识别、采集或任何鉴定技术。",
+    "technique": "原创正常生理概念插图，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "medicine1-048-390.png",
+    "mobile_sha256": "c87ee96e71e575ea4676c713b8b8685915694d4d7d56db3219b58dbac0c938a6",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "e9cca13bdd4d336b9fc163c253eef0fd3d79fd06ad66fa506f0e69bb10a92899",
+      "mobile_sha256": "c87ee96e71e575ea4676c713b8b8685915694d4d7d56db3219b58dbac0c938a6"
+    }
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "key": "医学_1/135",
+    "volume": "医学_1",
+    "id": 135,
+    "title": "皮肤受了冷为什么会起鸡皮疙瘩？",
+    "author": null,
+    "page": 111,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": true,
+    "path": "medicine1-135.png",
+    "sha256": "0e0aa6c04b2511eccafa0ca37cc2bc3de45064cc366f78dce774496343857fba",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29261946/",
+    "source_label": "NCBI：毛囊与立毛肌正常解剖摘要",
+    "caption": "左真实自然手臂立毛照片，右毛囊、立毛肌的较放松与收缩状态概念，色块是简化皮肤分层，立毛肌位于真皮。立毛肌收缩牵动毛囊及邻近皮肤，使毛发竖起并有可见小隆起；冷或情绪有时引发，并非诱发方法。",
+    "alt": "自主神经立毛反应；左真实自然手臂立毛照片，右毛囊、立毛肌的较放松与收缩状态概念，色块是简化皮肤分层，立毛肌位于真皮。立毛肌收缩牵动毛囊及邻近皮肤，使毛发竖起并有可见小隆起；冷或情绪有时引发，并非诱发方法。",
+    "technique": "真实科研/自然照片与原创正常生理概念",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-135-goosebumps.jpg",
+        "filename": "asset-135-goosebumps.jpg",
+        "creator": "Ildar Sagdejev (Specious)",
+        "author": "Ildar Sagdejev (Specious)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/2003-09-17_Goose_bumps.jpg",
+        "transformations": "2003真实手臂皮肤自然立毛照片，整图等比缩小、原件保留，不以照片判断诱发原因",
+        "width": 1908,
+        "height": 1743,
+        "sha256": "a1885ff91f7a55194a1f2157ddfd4107e7c7a48f3925b575c81ae436612d0b04"
+      }
+    ],
+    "mobile_path": "medicine1-135-390.png",
+    "mobile_sha256": "f5257b729114af0bb6bff66be4d1ba4a70334b6f9a54694b2eab8e32ada1861a",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，原照片署名和具体许可见媒体引用。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "0e0aa6c04b2511eccafa0ca37cc2bc3de45064cc366f78dce774496343857fba",
+      "mobile_sha256": "f5257b729114af0bb6bff66be4d1ba4a70334b6f9a54694b2eab8e32ada1861a"
+    }
+  }
+]

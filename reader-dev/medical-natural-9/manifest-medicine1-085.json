@@ -1,0 +1,60 @@
+[
+  {
+    "key": "医学_1/085",
+    "volume": "医学_1",
+    "id": 85,
+    "title": "耳朵为什么能听见各种声音？",
+    "author": null,
+    "page": 138,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-085.png",
+    "sha256": "7decb81f20ed50dc8a0b3603c45609012ed214645c2ed58d9a3d817546bff8f0",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+    "source_label": "美国国立聋与其他沟通障碍研究所：听觉自然机制",
+    "caption": "左为普通听觉通路简图，右为真实小鼠耳蜗荧光显微图（Huh 等，2015）。荧光绿色非天然色、非人耳或实际听觉活动记录，不作诊疗。",
+    "alt": "空气振动转换为听觉神经信号；左为普通听觉通路简图，右为真实小鼠耳蜗荧光显微图（Huh 等，2015）。荧光绿色非天然色、非人耳或实际听觉活动记录，不作诊疗。",
+    "technique": "真实科研/自然照片与原创正常生理概念",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25915623/",
+        "label": "eLife 2015：右图所属小鼠耳蜗原研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-085-cochlea.jpg",
+        "filename": "asset-085-cochlea.jpg",
+        "creator": "Huh et al., 2015 / eLife",
+        "author": "Huh et al., 2015 / eLife",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cochlea_showing_hair_cells_(18598699365).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cochlea_showing_hair_cells_(18598699365).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cochlea_showing_hair_cells_%2818598699365%29.jpg",
+        "transformations": "真实小鼠耳蜗荧光研究母图，原说明 Huh 等 CC BY4（Commons Flickr另列CC BY2）；保持全图和荧光色，等比缩小适配版面，原件保留",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "66f690b9f378c92203b878488d05aed3d6d836cbcad7833a58319c1b6da9c8f3"
+      }
+    ],
+    "mobile_path": "medicine1-085-390.png",
+    "mobile_sha256": "ed785c2c1faf4df995025afc8b390c2173780e08417b85b2e00a02576a301701",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "7decb81f20ed50dc8a0b3603c45609012ed214645c2ed58d9a3d817546bff8f0",
+      "mobile_sha256": "ed785c2c1faf4df995025afc8b390c2173780e08417b85b2e00a02576a301701"
+    }
+  }
+]

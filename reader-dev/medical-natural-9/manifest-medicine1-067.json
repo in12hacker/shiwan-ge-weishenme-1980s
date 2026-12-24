@@ -1,0 +1,44 @@
+[
+  {
+    "key": "医学_1/067",
+    "volume": "医学_1",
+    "id": 67,
+    "title": "被别人呵痒时，为什么会痒得发笑？",
+    "author": null,
+    "page": 114,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-067.png",
+    "sha256": "6d08d92d4f12729ef41df955e310e4a41356cedef6b52a9e65887ce38681909c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36126671/",
+    "source_label": "Royal Society 2022：痒感及不自主笑的研究",
+    "caption": "普通皮肤感受神经和大脑感觉、情绪、动作调节概念；非特定区域神经图，不提供触发方法，笑并不一定表示愉快。",
+    "alt": "触觉传递与不自主笑；普通皮肤感受神经和大脑感觉、情绪、动作调节概念；非特定区域神经图，不提供触发方法，笑并不一定表示愉快。",
+    "technique": "原创正常生理概念插图，非实测",
+    "sources_additional": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22508768/",
+        "label": "Cerebral Cortex：痒感与笑的神经科学研究摘要"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "medicine1-067-390.png",
+    "mobile_sha256": "a4f206043350a5f8a159b26b161fb0167fa7eff19ef1a9caf965d70a39c99884",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "6d08d92d4f12729ef41df955e310e4a41356cedef6b52a9e65887ce38681909c",
+      "mobile_sha256": "a4f206043350a5f8a159b26b161fb0167fa7eff19ef1a9caf965d70a39c99884"
+    }
+  }
+]

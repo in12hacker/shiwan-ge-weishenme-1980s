@@ -1,0 +1,44 @@
+[
+  {
+    "key": "医学_1/076",
+    "volume": "医学_1",
+    "id": 76,
+    "title": "为什么两只眼球总是一起动？",
+    "author": null,
+    "page": 126,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-076.png",
+    "sha256": "9fc39c0dc6ba8d4d1768c84431753f0920ae4bfa1c8485069342250da872815c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "source_label": "OpenStax：普通感觉生理和眼球运动",
+    "caption": "抽象正常眼球朝向与脑运动协调概念。画同向转眼和近物会聚两种情形，非脑神经实际连接、检查、训练或任何眼部医学指导。",
+    "alt": "双眼运动的神经协调；抽象正常眼球朝向与脑运动协调概念。画同向转眼和近物会聚两种情形，非脑神经实际连接、检查、训练或任何眼部医学指导。",
+    "technique": "原创正常生理概念插图，非实测",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "label": "OpenStax：眼外肌一般解剖"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "medicine1-076-390.png",
+    "mobile_sha256": "9374d0f22eb00a49db4048d62518fb3c866b29df1646caa4a9d3de4164101575",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9fc39c0dc6ba8d4d1768c84431753f0920ae4bfa1c8485069342250da872815c",
+      "mobile_sha256": "9374d0f22eb00a49db4048d62518fb3c866b29df1646caa4a9d3de4164101575"
+    }
+  }
+]

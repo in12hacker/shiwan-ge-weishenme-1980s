@@ -1,0 +1,39 @@
+[
+  {
+    "key": "医学_1/083",
+    "volume": "医学_1",
+    "id": 83,
+    "title": "为什么上下眼皮的内眼角都有一个小孔？",
+    "author": null,
+    "page": 136,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-083.png",
+    "sha256": "18fa9342f43323873b307df098e7d15432f6cb996e2ee58e61a01bd466971356",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work",
+    "source_label": "美国国家眼科研究所：正常泪液工作原理",
+    "caption": "匿名正常眼的泪腺、眼表、鼻侧上下睑缘泪点及泪囊和鼻腔排流示意。泪点是排流入口，非分泌泪液的腺体；不含诊断、器具或任何操作。",
+    "alt": "泪点是自然泪液排流的入口；匿名正常眼的泪腺、眼表、鼻侧上下睑缘泪点及泪囊和鼻腔排流示意。泪点是排流入口，非分泌泪液的腺体；不含诊断、器具或任何操作。",
+    "technique": "原创正常生理概念插图，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "medicine1-083-390.png",
+    "mobile_sha256": "600d5517c064959b9d2aba2387ce29d1342c64db658a8d1c331bae346b2fe4a2",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "18fa9342f43323873b307df098e7d15432f6cb996e2ee58e61a01bd466971356",
+      "mobile_sha256": "600d5517c064959b9d2aba2387ce29d1342c64db658a8d1c331bae346b2fe4a2"
+    }
+  }
+]

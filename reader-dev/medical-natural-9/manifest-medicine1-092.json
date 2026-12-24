@@ -1,0 +1,60 @@
+[
+  {
+    "key": "医学_1/092",
+    "volume": "医学_1",
+    "id": 92,
+    "title": "舌头为什么能辨味道？",
+    "author": null,
+    "page": 148,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-092.png",
+    "sha256": "12e3111bcd4b6da7c2095e1ba0d095560e6f20c22157dc40fb5e313dc09ffa96",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "source_label": "OpenStax：味觉细胞与感觉神经",
+    "caption": "左真实小鼠舌部味蕾组织显微染色（非人舌或活动）；右味蕾剖面仅为普通生理示意。甜、酸、咸、苦、鲜为至少五种基本味觉，不存在固定舌区图。",
+    "alt": "味蕾内味觉细胞感受味道；左真实小鼠舌部味蕾组织显微染色（非人舌或活动）；右味蕾剖面仅为普通生理示意。甜、酸、咸、苦、鲜为至少五种基本味觉，不存在固定舌区图。",
+    "technique": "真实科研/自然照片与原创正常生理概念",
+    "sources_additional": [
+      {
+        "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+        "label": "NIDCD：五种基本味觉及味觉细胞的一般生理"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-092-tastebuds.jpg",
+        "filename": "asset-092-tastebuds.jpg",
+        "creator": "Ana Marcos",
+        "author": "Ana Marcos",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Taste_Buds.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taste_Buds.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Taste_Buds.jpg",
+        "transformations": "2017真实小鼠舌部味蕾组织显微染色照片，整图等比缩小保留原色与结构，原件保留",
+        "width": 2048,
+        "height": 1979,
+        "sha256": "d43957dbd13eb6bee1aebe3b2a9ddc35a0a964226863f5973b850b958b089717"
+      }
+    ],
+    "mobile_path": "medicine1-092-390.png",
+    "mobile_sha256": "b9f16b0b75c00bc15905074e54c53ddfbcb115d6af5a837ef34741b6f57cc089",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "12e3111bcd4b6da7c2095e1ba0d095560e6f20c22157dc40fb5e313dc09ffa96",
+      "mobile_sha256": "b9f16b0b75c00bc15905074e54c53ddfbcb115d6af5a837ef34741b6f57cc089"
+    }
+  }
+]

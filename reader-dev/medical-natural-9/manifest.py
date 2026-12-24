@@ -1,0 +1,35 @@
+from pathlib import Path
+from PIL import Image
+import hashlib,json
+P=Path(__file__).parent;sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+R={
+48:('为什么每个人的指纹不一样？',83,'指纹纹理由个体发育差异逐步形成','胎儿皮肤表皮隆起、匿名局部纹理形成示意，非真实个人指纹，不涉及身份识别、采集或任何鉴定技术。','https://pubmed.ncbi.nlm.nih.gov/36764291/','Cell 2023：指纹纹理发育形成与变异研究',[],'指纹是皮肤表面的细小隆起。在胎儿发育中，局部生长信号及皮肤形态共同影响纹理，微小发育差异使它们呈现多样形态。图只解释自然纹理的形成，不是任何真实人的指纹。','胎儿还在发育时，指尖皮肤就会慢慢长出细小隆起。每个人发育中的小小差别，会让皮肤纹路不一样。'),
+67:('被别人呵痒时，为什么会痒得发笑？',114,'触觉传递与不自主笑','普通皮肤感受神经和大脑感觉、情绪、动作调节概念；非特定区域神经图，不提供触发方法，笑并不一定表示愉快。','https://pubmed.ncbi.nlm.nih.gov/36126671/','Royal Society 2022：痒感及不自主笑的研究',[('https://pubmed.ncbi.nlm.nih.gov/22508768/','Cerebral Cortex：痒感与笑的神经科学研究摘要')],'触觉信息经感觉神经传给大脑。大脑多个与感知、情绪、动作有关的网络可参与笑的反应。这种反应受到个体和情境影响，有时是不由自主的，不能把笑当成愉快或同意的证明。','皮肤感受到触觉变化时，神经会把信息送给大脑。大脑有时会让人不由自主地笑；笑并不一定代表开心。'),
+73:('为什么会笑出眼泪来？',123,'情绪性泪液与自然排流','大笑时有时伴随泪液增多，图中分泌与排流对比为定性概念，非实际排流量或个体反应测量。','https://pubmed.ncbi.nlm.nih.gov/34759058/','Brain and Nerve 2021：泪液分泌的神经生理综述',[('https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work','美国国家眼科研究所：泪液自然分布与排流')],'泪液的分泌受自主神经调节，情绪唤醒有时也会产生情绪性泪液。大笑可能伴随这种分泌反应；泪液超过自然排流能力时可以从眼睑边缘溢出。这不是所有人都会出现的反应，具体个体神经机制并非完全相同。','开心大笑时，有的人眼睛会多产生一些泪液。如果泪液来不及自然排走，就可能流到眼睛外面。不是每个人笑时都会流泪。'),
+76:('为什么两只眼球总是一起动？',126,'双眼运动的神经协调','抽象正常眼球朝向与脑运动协调概念。画同向转眼和近物会聚两种情形，非脑神经实际连接、检查、训练或任何眼部医学指导。','https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception','OpenStax：普通感觉生理和眼球运动',[('https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back','OpenStax：眼外肌一般解剖')],'眼球的运动由眼外肌完成，神经系统会协调两眼。看向同一侧时，两眼通常共同转向；看近处时，两眼可以向鼻侧会聚。协调并不意味着两个眼球总以完全相同的方向运动。','大脑会协调连接眼球的小肌肉，让两只眼睛一起看向目标。看向很近的目标时，两只眼球还可以向中间转动。'),
+83:('为什么上下眼皮的内眼角都有一个小孔？',136,'泪点是自然泪液排流的入口','匿名正常眼的泪腺、眼表、鼻侧上下睑缘泪点及泪囊和鼻腔排流示意。泪点是排流入口，非分泌泪液的腺体；不含诊断、器具或任何操作。','https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work','美国国家眼科研究所：正常泪液工作原理',[],'泪腺产生的泪液铺展于眼表，有助于保持眼表湿润。部分泪液经鼻侧内眼角附近、上下眼睑边缘的泪点进入排流通路，并自然流向鼻腔。图为正常生理通路概念，非按比例解剖。','眼睛表面的泪液并不总从眼外流走。内眼角靠鼻子一侧，上下眼睑的小孔是泪液自然排走的入口。泪液可以从这里进入鼻侧的通路。'),
+85:('耳朵为什么能听见各种声音？',138,'空气振动转换为听觉神经信号','左为普通听觉通路简图，右为真实小鼠耳蜗荧光显微图（Huh 等，2015）。荧光绿色非天然色、非人耳或实际听觉活动记录，不作诊疗。','https://www.nidcd.nih.gov/health/how-do-we-hear','美国国立聋与其他沟通障碍研究所：听觉自然机制',[('https://pubmed.ncbi.nlm.nih.gov/25915623/','eLife 2015：右图所属小鼠耳蜗原研究')],'声音在空气中以振动传播，进入外耳道后带动鼓膜和三块听小骨，使耳蜗内的液体产生相应运动。耳蜗的感觉毛细胞把运动变化转换成神经信号，再由听觉神经传给大脑，产生听觉感受。','声音先让鼓膜振动。耳朵里的小骨头把振动传到耳蜗，里面的感觉细胞把变化转成神经信号送给大脑，于是我们听见声音。'),
+88:('鼻子为什么能闻出各种气味？',142,'嗅觉细胞感受空气里的气味分子','左为自然鼻腔及嗅觉感受结构的概念；右真实小鼠嗅觉神经元荧光图（原作者缩写标注保留），非人鼻、天然色或嗅觉活动的记录。590×600 原生小母只作辅助，未放大。','https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception','OpenStax：嗅觉与感觉生理',[('https://www.nidcd.nih.gov/health/smell-disorders','NIDCD：嗅觉神经元与气味编码的一般生理')],'气味分子与鼻腔上部的嗅觉感受神经元相互作用。不同分子可能形成不同的感受组合，相关神经信号传至嗅球等脑结构，由大脑识别气味。图仅呈现自然生理，不包含接触或闻嗅测试。','空气里的一些气味分子会遇到鼻腔上部的嗅觉细胞。这些细胞把不同的信息传给大脑，于是我们能辨别不同的气味。'),
+92:('舌头为什么能辨味道？',148,'味蕾内味觉细胞感受味道','左真实小鼠舌部味蕾组织显微染色（非人舌或活动）；右味蕾剖面仅为普通生理示意。甜、酸、咸、苦、鲜为至少五种基本味觉，不存在固定舌区图。','https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception','OpenStax：味觉细胞与感觉神经',[('https://www.nidcd.nih.gov/health/taste-disorders','NIDCD：五种基本味觉及味觉细胞的一般生理')],'味蕾内有感受食物中物质的味觉细胞，相关神经信号传向大脑。味蕾并不只分布于某个固定的舌区；甜、酸、咸、苦、鲜是至少五种基本味觉。食物整体风味还和嗅觉及其它感觉有关。','舌头上的味蕾里有味觉细胞。食物里不同的物质使这些细胞产生信息，神经把它们传给大脑，于是我们尝出甜、酸、咸、苦、鲜等味道。'),
+135:('皮肤受了冷为什么会起鸡皮疙瘩？',111,'自主神经立毛反应','左真实自然手臂立毛照片，右毛囊、立毛肌的较放松与收缩状态概念，色块是简化皮肤分层，立毛肌位于真皮。立毛肌收缩牵动毛囊及邻近皮肤，使毛发竖起并有可见小隆起；冷或情绪有时引发，并非诱发方法。','https://pubmed.ncbi.nlm.nih.gov/29261946/','NCBI：毛囊与立毛肌正常解剖摘要',[],'立毛是由自主神经调节的自然反应。受冷或某些情绪状态时，连接毛囊的立毛肌可能收缩，牵动毛囊和附近皮肤，让毛发较直立，皮面出现细小隆起。图为正常生理，不提供诱发这种反应的方法。','有时觉得冷时，皮肤里连接毛囊的小肌肉会自动收缩。毛发变得更直立，旁边的皮肤也微微鼓起，这就是鸡皮疙瘩。')
+}
+M={
+85:('asset-085-cochlea.jpg','Huh et al., 2015 / eLife','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/','https://commons.wikimedia.org/wiki/File:Cochlea_showing_hair_cells_(18598699365).jpg','https://upload.wikimedia.org/wikipedia/commons/5/52/Cochlea_showing_hair_cells_%2818598699365%29.jpg','真实小鼠耳蜗荧光研究母图，原说明 Huh 等 CC BY4（Commons Flickr另列CC BY2）；保持全图和荧光色，等比缩小适配版面，原件保留'),
+88:('asset-088-olfactory.jpg','Rebecca Elsaesser and Jacques Paysan / OldakQuill (Commons derivative)','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','https://commons.wikimedia.org/wiki/File:Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg','https://upload.wikimedia.org/wikipedia/commons/1/12/Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg','真实小鼠嗅觉神经元荧光显微灰阶，原标记保留，590×600小母不扩大，只作辅助；整图等比缩小，原件保留'),
+92:('asset-092-tastebuds.jpg','Ana Marcos','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/','https://commons.wikimedia.org/wiki/File:Taste_Buds.jpg','https://upload.wikimedia.org/wikipedia/commons/4/40/Taste_Buds.jpg','2017真实小鼠舌部味蕾组织显微染色照片，整图等比缩小保留原色与结构，原件保留'),
+135:('asset-135-goosebumps.jpg','Ildar Sagdejev (Specious)','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg','https://upload.wikimedia.org/wikipedia/commons/f/f1/2003-09-17_Goose_bumps.jpg','2003真实手臂皮肤自然立毛照片，整图等比缩小、原件保留，不以照片判断诱发原因')
+}
+guide=[]
+for n,(title,page,t,c,u,l,e,modern,child) in R.items():
+ p=P/f'medicine1-{n:03}.png';m=P/f'medicine1-{n:03}-390.png';media=[]
+ if n in M:
+  fn,author,lic,licu,src,raw,tran=M[n];x=P/fn
+  with Image.open(x) as im:sz=im.size;im.verify()
+  media.append(dict(path=x.name,filename=x.name,creator=author,author=author,license=lic,license_url=licu,source=src,source_url=src,original_url=raw,transformations=tran,width=sz[0],height=sz[1],sha256=sha(x)))
+ r=dict(key=f'医学_1/{n:03}',volume='医学_1',id=n,title=title,author=None,page=page,metadata_status='stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised',scope='new ordinary physiological supplementary image only; no new original article',original_order_count=False,restored_article=(n==135),path=p.name,sha256=sha(p),width=1600,height=1120,role='science-main',coverage_counted=True,source=u,source_label=l,caption=c,alt=t+'；'+c,technique='真实科研/自然照片与原创正常生理概念' if media else '原创正常生理概念插图，非实测',sources_additional=[dict(url=q,label=j) for q,j in e],media_attribution=media,mobile_path=m.name,mobile_sha256=sha(m),review_state='independent-review-pending')
+ if n==135:r['license_scope']='整张合板遵循 CC BY-SA 3.0，原照片署名和具体许可见媒体引用。'
+ (P/f'manifest-medicine1-{n:03}.json').write_text(json.dumps([r],ensure_ascii=False,indent=2)+'\n')
+ guide.append(dict(volume='医学_1',id=n,key=r['key'],title=title,child=child,guide=c,modern=modern,source=u,source_label=l,sources_additional=r['sources_additional']))
+(P/'guide-suggestions-medical-natural-9.json').write_text(json.dumps(guide,ensure_ascii=False,indent=2)+'\n')
+scope={'approved_stable_ids':[f'医学_1/{n:03}' for n in R],'no_new_article_count':True,'deferred_other_six':['医学_1/059','医学_1/090','医学_1/094','医学_1/108','医学_1/136','医学_2/061'],'scope_note':'仅当前九个根明确批准的普通生理标题，无旧正文、历史图、诊断/治疗/操作或新稳定题。其他六项暂不动，不制图或导读。'}
+(P/'scope.json').write_text(json.dumps(scope,ensure_ascii=False,indent=2)+'\n')

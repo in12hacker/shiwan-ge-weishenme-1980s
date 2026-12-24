@@ -1,0 +1,44 @@
+[
+  {
+    "key": "医学_1/073",
+    "volume": "医学_1",
+    "id": 73,
+    "title": "为什么会笑出眼泪来？",
+    "author": null,
+    "page": 123,
+    "metadata_status": "stable-ID/title/page matched existing search and reading age metadata; archive text and author not opened or revised",
+    "scope": "new ordinary physiological supplementary image only; no new original article",
+    "original_order_count": false,
+    "restored_article": false,
+    "path": "medicine1-073.png",
+    "sha256": "9b7868812bcf1ecc8d785755d8cdf73cbe08759ab23cecddfe02a4735273aa56",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34759058/",
+    "source_label": "Brain and Nerve 2021：泪液分泌的神经生理综述",
+    "caption": "大笑时有时伴随泪液增多，图中分泌与排流对比为定性概念，非实际排流量或个体反应测量。",
+    "alt": "情绪性泪液与自然排流；大笑时有时伴随泪液增多，图中分泌与排流对比为定性概念，非实际排流量或个体反应测量。",
+    "technique": "原创正常生理概念插图，非实测",
+    "sources_additional": [
+      {
+        "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work",
+        "label": "美国国家眼科研究所：泪液自然分布与排流"
+      }
+    ],
+    "media_attribution": [],
+    "mobile_path": "medicine1-073-390.png",
+    "mobile_sha256": "29e6cc5fa2bc8de6df8cebb891c94dd6eaf491e6494c4aa8abe3a8fba482c4c4",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9b7868812bcf1ecc8d785755d8cdf73cbe08759ab23cecddfe02a4735273aa56",
+      "mobile_sha256": "29e6cc5fa2bc8de6df8cebb891c94dd6eaf491e6494c4aa8abe3a8fba482c4c4"
+    }
+  }
+]

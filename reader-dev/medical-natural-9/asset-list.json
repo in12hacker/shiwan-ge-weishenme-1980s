@@ -1,0 +1,184 @@
+[
+  {
+    "path": "asset-085-cochlea.jpg",
+    "sha256": "66f690b9f378c92203b878488d05aed3d6d836cbcad7833a58319c1b6da9c8f3",
+    "role": "licensed-source-mother",
+    "creator": "Huh et al., 2015 / eLife",
+    "author": "Huh et al., 2015 / eLife",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cochlea_showing_hair_cells_(18598699365).jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cochlea_showing_hair_cells_%2818598699365%29.jpg",
+    "transformations": "真实小鼠耳蜗荧光研究母图，原说明 Huh 等 CC BY4（Commons Flickr另列CC BY2）；保持全图和荧光色，等比缩小适配版面，原件保留",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "path": "asset-088-olfactory.jpg",
+    "sha256": "e62d94b0ccdf8db13fd7620994950a748b33c182b22701ff922caf0fff3aff48",
+    "role": "licensed-source-mother",
+    "creator": "Rebecca Elsaesser and Jacques Paysan / OldakQuill (Commons derivative)",
+    "author": "Rebecca Elsaesser and Jacques Paysan / OldakQuill (Commons derivative)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Green_fluorescent_protein_expressed_in_ciliated_olfactory_sensory_neurons.jpg",
+    "transformations": "真实小鼠嗅觉神经元荧光显微灰阶，原标记保留，590×600小母不扩大，只作辅助；整图等比缩小，原件保留",
+    "width": 590,
+    "height": 600
+  },
+  {
+    "path": "asset-092-tastebuds.jpg",
+    "sha256": "d43957dbd13eb6bee1aebe3b2a9ddc35a0a964226863f5973b850b958b089717",
+    "role": "licensed-source-mother",
+    "creator": "Ana Marcos",
+    "author": "Ana Marcos",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taste_Buds.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Taste_Buds.jpg",
+    "transformations": "2017真实小鼠舌部味蕾组织显微染色照片，整图等比缩小保留原色与结构，原件保留",
+    "width": 2048,
+    "height": 1979
+  },
+  {
+    "path": "asset-135-goosebumps.jpg",
+    "sha256": "a1885ff91f7a55194a1f2157ddfd4107e7c7a48f3925b575c81ae436612d0b04",
+    "role": "licensed-source-mother",
+    "creator": "Ildar Sagdejev (Specious)",
+    "author": "Ildar Sagdejev (Specious)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/2003-09-17_Goose_bumps.jpg",
+    "transformations": "2003真实手臂皮肤自然立毛照片，整图等比缩小、原件保留，不以照片判断诱发原因",
+    "width": 1908,
+    "height": 1743
+  },
+  {
+    "path": "medicine1-048-390.png",
+    "sha256": "c87ee96e71e575ea4676c713b8b8685915694d4d7d56db3219b58dbac0c938a6",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-048.png",
+    "sha256": "e9cca13bdd4d336b9fc163c253eef0fd3d79fd06ad66fa506f0e69bb10a92899",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-067-390.png",
+    "sha256": "a4f206043350a5f8a159b26b161fb0167fa7eff19ef1a9caf965d70a39c99884",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-067.png",
+    "sha256": "6d08d92d4f12729ef41df955e310e4a41356cedef6b52a9e65887ce38681909c",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-073-390.png",
+    "sha256": "29e6cc5fa2bc8de6df8cebb891c94dd6eaf491e6494c4aa8abe3a8fba482c4c4",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-073.png",
+    "sha256": "9b7868812bcf1ecc8d785755d8cdf73cbe08759ab23cecddfe02a4735273aa56",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-076-390.png",
+    "sha256": "9374d0f22eb00a49db4048d62518fb3c866b29df1646caa4a9d3de4164101575",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-076.png",
+    "sha256": "9fc39c0dc6ba8d4d1768c84431753f0920ae4bfa1c8485069342250da872815c",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-083-390.png",
+    "sha256": "600d5517c064959b9d2aba2387ce29d1342c64db658a8d1c331bae346b2fe4a2",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-083.png",
+    "sha256": "18fa9342f43323873b307df098e7d15432f6cb996e2ee58e61a01bd466971356",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-085-390.png",
+    "sha256": "ed785c2c1faf4df995025afc8b390c2173780e08417b85b2e00a02576a301701",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-085.png",
+    "sha256": "7decb81f20ed50dc8a0b3603c45609012ed214645c2ed58d9a3d817546bff8f0",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-088-390.png",
+    "sha256": "01efa2111dd1e4d514624e4748f160792f931a1fc68ff709b7700edf57dd5ade",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-088.png",
+    "sha256": "05497d388e57089d1a52f111d8b1c646049c6594eda14483ec6090ac21feb9c5",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-092-390.png",
+    "sha256": "b9f16b0b75c00bc15905074e54c53ddfbcb115d6af5a837ef34741b6f57cc089",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-092.png",
+    "sha256": "12e3111bcd4b6da7c2095e1ba0d095560e6f20c22157dc40fb5e313dc09ffa96",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  },
+  {
+    "path": "medicine1-135-390.png",
+    "sha256": "f5257b729114af0bb6bff66be4d1ba4a70334b6f9a54694b2eab8e32ada1861a",
+    "role": "mobile-390-reviewed",
+    "width": 390,
+    "height": 273
+  },
+  {
+    "path": "medicine1-135.png",
+    "sha256": "0e0aa6c04b2511eccafa0ca37cc2bc3de45064cc366f78dce774496343857fba",
+    "role": "native-science-main",
+    "width": 1600,
+    "height": 1120
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-048-e9cca13bdd4d.webp",
+    "previous_sha256": null,
+    "sha256": "2aaf0f77f54954f8103d15063fabcfbccf34a03b4509cf3f5f23895fd43d37d1"
+  },
+  {
+    "path": "电子版/export/医学_1/048.html",
+    "previous_sha256": "5ed6d9c00bdebcf49f7001a57848640da20da45726bfe9c8885cc4e377a51932",
+    "sha256": "5f060ba4b7007580a724877bf148fe78470f222616daa5902b67b694818dc4d7"
+  },
+  {
+    "path": "电子版/export/books/医学_1.html",
+    "previous_sha256": "c2b63fc3811d29663e870aa8a6e15401a38ff3b9c73044dca4ba370693a919b6",
+    "sha256": "7ecd367f3cfb38c4b6638bd1345041a934e1818044badb4223c0f2a9f647899b"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-067-6d08d92d4f12.webp",
+    "previous_sha256": null,
+    "sha256": "6381e8732d05090ac4826afc709a6889d292cd2fa9398b408e21833c1ad64ac6"
+  },
+  {
+    "path": "电子版/export/医学_1/067.html",
+    "previous_sha256": "77576516d3601abc02d933ca82e7e446ca90315d8914365cc8e97dc96c6fe624",
+    "sha256": "6305c562f78dd146b849133d5d5e9bd41481665af020b2ff9a5cb7c0566fb583"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-073-9b7868812bcf.webp",
+    "previous_sha256": null,
+    "sha256": "f85a073ade7ab133a1ef67e0fdcc96a7c1f4d4ff95bee6b91e8866344ffc4389"
+  },
+  {
+    "path": "电子版/export/医学_1/073.html",
+    "previous_sha256": "fdcb533f8ee3e4101406b40dd735a280b61059fb7abac687177ac2a586a0e856",
+    "sha256": "5817654a381e4c214fc8e84ba33b56b32a5b813167ec2fb4ba3156e9e1c81a78"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-076-9fc39c0dc6ba.webp",
+    "previous_sha256": null,
+    "sha256": "54e7602bad6fc981b5f803fc64f8d7965069d606b1033aff509d08d34546d3ec"
+  },
+  {
+    "path": "电子版/export/医学_1/076.html",
+    "previous_sha256": "b2555a5d51924ca5ea612f1b65aad86872946b9e34c458c8ca05b8db412f87f0",
+    "sha256": "6fdde842bf3d0fe37695caf84c29bbeb04ea33e31629477d29d06baa3218c761"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-083-18fa9342f433.webp",
+    "previous_sha256": null,
+    "sha256": "19a6e90ffdd7ec502d332b1d77fcee2524ea38df5a5b75034a56001b2039f450"
+  },
+  {
+    "path": "电子版/export/医学_1/083.html",
+    "previous_sha256": "3b77772f0544905b65bd22ff37372d30924efaa1440d352a2198abf84a81d2c1",
+    "sha256": "2f0fbc7197c48ba62310f45bc29b80ad346c600f903489b232a48a6a5d1295dd"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-085-7decb81f20ed.webp",
+    "previous_sha256": null,
+    "sha256": "21ef0a2cf12372283b2220d81e57c57433dde89379ef8e23817a68bd9a5bd405"
+  },
+  {
+    "path": "电子版/export/医学_1/085.html",
+    "previous_sha256": "b1e56af591b9913933f841559a9d722f495791b518207072a0cf4fbe80f0303c",
+    "sha256": "4d4fbdce6c569bf1de090d9885f66f39e2809bdc242d864a3169a4e49a8f033a"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-088-05497d388e57.webp",
+    "previous_sha256": null,
+    "sha256": "10de7dd04d53c49aabfefec7977bcb4c5eff164b5dd88ede38444f862a5df8a4"
+  },
+  {
+    "path": "电子版/export/医学_1/088.html",
+    "previous_sha256": "24d5777ca1f95b2a8dec95771c53088a79de8dbe024e17c69dad429761221300",
+    "sha256": "edc4cc41c7e2283e4252b1bdf2ad368db69f149aba76ce47c3c2849560ad2fe8"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-092-12e3111bcd4b.webp",
+    "previous_sha256": null,
+    "sha256": "18988b6152de2739d89c939661ca4984c0b47c9a65f8a5fd0e6b76acaf62fc3f"
+  },
+  {
+    "path": "电子版/export/医学_1/092.html",
+    "previous_sha256": "107e746b6b6387dbd681264b3a18ab7f69c3cacdd6801a575c682a19c49d135b",
+    "sha256": "0b25d30cb5ee8d27cdde1a1ce6e8d2af1c281609f0c42d3ad5f33a80897d051c"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-medicine1-135-0e0aa6c04b25.webp",
+    "previous_sha256": null,
+    "sha256": "7b02131922fed5afa3b246c917b5060643c3638416af1b5cae6332ae94b2e6be"
+  },
+  {
+    "path": "电子版/export/医学_1/135.html",
+    "previous_sha256": "0756e2ebb2d5690f43e423c58dbcaf4a985db70a69a19e601e6a30f5af137b2b",
+    "sha256": "a17ca8b283bfddbbb785cac5c4f215d8831969af43fe106c8a59dfce0c022821"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "788db8944d14791702f852776b393960a0d9ed0210942c8c33184b20ee149b92",
+    "sha256": "c993bca4f0989ee55568978e8ca16b52b8ebf8c8a5352d9cfa2752df82f0b0ee"
+  }
+]

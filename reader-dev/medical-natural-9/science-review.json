@@ -1,0 +1,108 @@
+{
+  "images": [
+    {
+      "key": "医学_1/048",
+      "sha256": "e9cca13bdd4d336b9fc163c253eef0fd3d79fd06ad66fa506f0e69bb10a92899",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "胎儿表皮局部隆起与发育信号/环境差异的匿名概念；箭实际指隆起，右为非真实个人纹路，清楚、不含鉴定。"
+    },
+    {
+      "key": "医学_1/067",
+      "sha256": "6d08d92d4f12729ef41df955e310e4a41356cedef6b52a9e65887ce38681909c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "一般皮肤触觉神经与大脑感觉、情绪、运动网络的概念，非特定触法或部位；不自主笑不等于开心/同意。"
+    },
+    {
+      "key": "医学_1/073",
+      "sha256": "9b7868812bcf1ecc8d785755d8cdf73cbe08759ab23cecddfe02a4735273aa56",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "眼睑泪液连续溢出、右比较分泌和自然排流能力，情绪性泪液有时增加而非必然，无操作。"
+    },
+    {
+      "key": "医学_1/076",
+      "sha256": "9fc39c0dc6ba8d4d1768c84431753f0920ae4bfa1c8485069342250da872815c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "脑神经调节眼外肌导致两眼同向运动或近物会聚，方向准确、标签无重叠；非检查/训练。"
+    },
+    {
+      "key": "医学_1/083",
+      "sha256": "18fa9342f43323873b307df098e7d15432f6cb996e2ee58e61a01bd466971356",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "外上泪腺、眼表、内眦上下两泪点、泪囊与鼻腔自然排流关系清楚，非医疗操作。"
+    },
+    {
+      "key": "医学_1/085",
+      "sha256": "7decb81f20ed50dc8a0b3603c45609012ed214645c2ed58d9a3d817546bff8f0",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "鼓膜至三听小骨及耳蜗窗连接连续，毛细胞振动转换神经信号的普通机制；真实鼠耳蜗荧光为形态辅助、非人耳或活动。"
+    },
+    {
+      "key": "医学_1/088",
+      "sha256": "05497d388e57089d1a52f111d8b1c646049c6594eda14483ec6090ac21feb9c5",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "鼻孔开向空气、分子在鼻腔中向上部嗅觉神经元和嗅球信号；小鼠嗅神经原生590×600真实辅证未放大、原标保留。"
+    },
+    {
+      "key": "医学_1/092",
+      "sha256": "12e3111bcd4b6da7c2095e1ba0d095560e6f20c22157dc40fb5e313dc09ffa96",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实小鼠舌组织染色非人或活动；味蕾细胞、味孔与感觉信号示意，五基本味觉且非固定舌区。"
+    },
+    {
+      "key": "医学_1/135",
+      "sha256": "0e0aa6c04b2511eccafa0ca37cc2bc3de45064cc366f78dce774496343857fba",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "自然手臂立毛真照；同一毛囊放松及收缩时立毛肌连接及毛干竖起、皮肤小隆起对比准确，标签净空，无诱发方法。"
+    }
+  ],
+  "science_main_count": 9,
+  "unique_true_mother_count": 4,
+  "deferred_metadata_only": [
+    "医学_1/059",
+    "医学_1/090",
+    "医学_1/094",
+    "医学_1/108",
+    "医学_1/136",
+    "医学_2/061"
+  ],
+  "new_article_count": 0,
+  "historical_body_or_figures_read": false,
+  "new_historical_crops": 0,
+  "scope_note": "仅根批准的普通自然生理标题作科学新图独审，未读旧正文或历史图，无医学诊疗或技术操作；其他候选不扩。"
+}
