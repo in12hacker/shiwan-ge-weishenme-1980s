@@ -1,0 +1,94 @@
+[
+  {
+    "path": "asset-013-congee.jpg",
+    "sha256": "7d00e17644cfa4e726ca7efa9b4e94b0b2e723576a15bc529ddbae9b877aa1d2"
+  },
+  {
+    "path": "asset-014-congee.jpg",
+    "sha256": "f68b38fd4f2e95493142d0ec2f437cbb74681b97c56fdae62cc13b0afd29b523"
+  },
+  {
+    "path": "asset-017-beef.jpg",
+    "sha256": "d0a6ec783129ccdcf2dee5d6d84896d9f36a1957dbbac43de3edc02876e99576"
+  },
+  {
+    "path": "asset-020-cloud.jpg",
+    "sha256": "293a0ed0f7100139f75b716166313b033c127d07c3807b1891ca56f64b4da354"
+  },
+  {
+    "path": "asset-022-radiator.jpg",
+    "sha256": "000ed18cc379fae38a63a3b449422ea41ebf1eb6da8cc01a48b0eeb889c27c22"
+  },
+  {
+    "path": "physics2-013-390.png",
+    "sha256": "d426e5b7223272dd246c631db5bd70f5f0391cb8223350d4bd6f8a8750f73690"
+  },
+  {
+    "path": "physics2-013.png",
+    "sha256": "9492fb215113359e8b7d9a923f403d9fc16cf9ebc3919f8ec4a40935c5046d7e"
+  },
+  {
+    "path": "physics2-014-390.png",
+    "sha256": "4ad2a0e19d5f476165deb084bfaa2fa3ef5cf87fa084ea53d0e415ee99810a1f"
+  },
+  {
+    "path": "physics2-014.png",
+    "sha256": "81e882b1b54459752f1cbfa1517b1af93d2fafe79f42f51cb7b937645ae953f1"
+  },
+  {
+    "path": "physics2-016-390.png",
+    "sha256": "993094c793fd9b6d8dc116ba554d3e9f35ed305fd6860c5106dca792f5aa41de"
+  },
+  {
+    "path": "physics2-016.png",
+    "sha256": "aad8ae593755a8d054c62aebe3bcb78fbd18443f82303b347533372015951c1c"
+  },
+  {
+    "path": "physics2-017-390.png",
+    "sha256": "b424d242a7cf9787de8cded3c5b42dcbac885a6f037b6a514700b4030c9ac038"
+  },
+  {
+    "path": "physics2-017.png",
+    "sha256": "645868dd845ce77d336c27ad75bcd47975d5fd14431746c833fa87e312b6f25a"
+  },
+  {
+    "path": "physics2-020-390.png",
+    "sha256": "49c73b825673c7ae17b0c4002a7e517a5aee1178ce709322e328e4bc9020a934"
+  },
+  {
+    "path": "physics2-020.png",
+    "sha256": "361a602c45e29b6504b8142328cf6ea45abf34e3c4b39ee0b68689396d204f42"
+  },
+  {
+    "path": "physics2-022-390.png",
+    "sha256": "7b695ed1443bd65b4110ac8e04a99c9f8044b2649167cf6cb143a36e33d276e0"
+  },
+  {
+    "path": "physics2-022-paper-p032-cold-air-historical-390.png",
+    "sha256": "3ce830dcb3cb1092a0126bb5a2c87c760228cca034ec138a933838e3b87d2832"
+  },
+  {
+    "path": "physics2-022-paper-p032-cold-air-historical.png",
+    "sha256": "4c3f3383c66908a948cb4b81e2492c803685714c7f1b73f9a8fa53822d801442"
+  },
+  {
+    "path": "physics2-022-paper-p032-room-circulation-historical-390.png",
+    "sha256": "6b4a61703b9b69442db9bcfb30dee18f72f5b52ae95169834a58fb02486ebd70"
+  },
+  {
+    "path": "physics2-022-paper-p032-room-circulation-historical.png",
+    "sha256": "ef3d0a9706e07acb1f050ed56490606b3b8d278a3d4fc324abab9b9c7539b4d3"
+  },
+  {
+    "path": "physics2-022-paper-p032-window-warm-air-historical-390.png",
+    "sha256": "cc11765636c6da0985ce160027f2a98d61fc58ae56e1a768b53777f0de46c1c3"
+  },
+  {
+    "path": "physics2-022-paper-p032-window-warm-air-historical.png",
+    "sha256": "16be1c0b5a7be630abf849ce22fcdb7b2b702611f93c358eea66c67b58e77d75"
+  },
+  {
+    "path": "physics2-022.png",
+    "sha256": "d1dccfb35b3d80569e1c0dadcde33871d521a5786cc168f567111f5a863a5a95"
+  }
+]

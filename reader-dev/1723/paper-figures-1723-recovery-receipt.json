@@ -1,0 +1,89 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 22,
+    "printedPage": 32,
+    "pdfLeaf1": 46,
+    "path": "physics2-022-paper-p032-cold-air-historical.png",
+    "box": [
+      0.014,
+      0.139,
+      0.323,
+      0.347
+    ],
+    "pixelWidth": 657,
+    "pixelHeight": 652,
+    "sha256": "4c3f3383c66908a948cb4b81e2492c803685714c7f1b73f9a8fa53822d801442",
+    "caption": "原书历史拟人冷空气示意；并不意味着窗都漏风，非实际流场或安装指导。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [],
+    "oldCurrentId": null,
+    "countModern": false,
+    "mobile_path": "physics2-022-paper-p032-cold-air-historical-390.png",
+    "mobile_sha256": "3ce830dcb3cb1092a0126bb5a2c87c760228cca034ec138a933838e3b87d2832",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 387
+  },
+  {
+    "volume": "物理_2",
+    "id": 22,
+    "printedPage": 32,
+    "pdfLeaf1": 46,
+    "path": "physics2-022-paper-p032-window-warm-air-historical.png",
+    "box": [
+      0.338,
+      0.14,
+      0.801,
+      0.327
+    ],
+    "pixelWidth": 984,
+    "pixelHeight": 586,
+    "sha256": "16be1c0b5a7be630abf849ce22fcdb7b2b702611f93c358eea66c67b58e77d75",
+    "caption": "原书历史住宅内空气流动示意，非实际流场或暖气安装指导，旧冷风不代表普遍漏风。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [
+      "p032_0.jpg"
+    ],
+    "oldCurrentId": 22,
+    "countModern": false,
+    "mobile_path": "physics2-022-paper-p032-window-warm-air-historical-390.png",
+    "mobile_sha256": "cc11765636c6da0985ce160027f2a98d61fc58ae56e1a768b53777f0de46c1c3",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 232,
+    "old_sha256": "0862f178232d4a64056fad759a80d8f91b2b4b6215ad41e7d44427d442cb1271"
+  },
+  {
+    "volume": "物理_2",
+    "id": 22,
+    "printedPage": 32,
+    "pdfLeaf1": 46,
+    "path": "physics2-022-paper-p032-room-circulation-historical.png",
+    "box": [
+      0.086,
+      0.721,
+      0.459,
+      0.87
+    ],
+    "pixelWidth": 793,
+    "pixelHeight": 467,
+    "sha256": "ef3d0a9706e07acb1f050ed56490606b3b8d278a3d4fc324abab9b9c7539b4d3",
+    "caption": "原书历史住宅内空气流动示意，非实际流场或暖气安装指导，旧冷风不代表普遍漏风。",
+    "role": "historical-paper",
+    "source": "《十万个为什么》物理_2.pdf",
+    "source_sha256": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4",
+    "oldReplace": [
+      "p032_1.jpg"
+    ],
+    "oldCurrentId": 22,
+    "countModern": false,
+    "mobile_path": "physics2-022-paper-p032-room-circulation-historical-390.png",
+    "mobile_sha256": "6b4a61703b9b69442db9bcfb30dee18f72f5b52ae95169834a58fb02486ebd70",
+    "mobilePixelWidth": 390,
+    "mobilePixelHeight": 230,
+    "old_sha256": "016015cf60498412b04c6387077238d0e820ad6b72c85c5f1edd07e54d29104d"
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/013",
+    "volume": "物理_2",
+    "id": 13,
+    "index": 1714,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么粥烧开了会溢出来？",
+    "author": "程伟民",
+    "page": 19,
+    "end": 20,
+    "pdf_page": 33,
+    "pdf_end": 34,
+    "path": "physics2-013.png",
+    "sha256": "9492fb215113359e8b7d9a923f403d9fc16cf9ebc3919f8ec4a40935c5046d7e",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S0308814607007388",
+    "source_label": "Food Chemistry：淀粉与液体性质研究",
+    "caption": "真实成品白粥只说明外观；右为一些较易流动和较黏稠液体的泡沫持续性对比，泡泡数量与大小非真实观测，不是加热或操作。",
+    "alt": "淀粉与泡沫；真实成品白粥只说明外观；右为一些较易流动和较黏稠液体的泡沫持续性对比，泡泡数量与大小非真实观测，不是加热或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://hero.epa.gov/reference/3024634/",
+        "label": "EPA HERO：特定淀粉体系泡沫稳定性研究"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-013-congee.jpg",
+        "filename": "asset-013-congee.jpg",
+        "creator": "NeoBatfreak",
+        "author": "NeoBatfreak",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Congee.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:White_Congee.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/White_Congee.jpg",
+        "transformations": "原比例缩小，真实成品白粥",
+        "width": 2560,
+        "height": 1440,
+        "sha256": "7d00e17644cfa4e726ca7efa9b4e94b0b2e723576a15bc529ddbae9b877aa1d2"
+      }
+    ],
+    "mobile_path": "physics2-013-390.png",
+    "mobile_sha256": "d426e5b7223272dd246c631db5bd70f5f0391cb8223350d4bd6f8a8750f73690",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "9492fb215113359e8b7d9a923f403d9fc16cf9ebc3919f8ec4a40935c5046d7e",
+      "mobile_sha256": "d426e5b7223272dd246c631db5bd70f5f0391cb8223350d4bd6f8a8750f73690"
+    }
+  }
+]

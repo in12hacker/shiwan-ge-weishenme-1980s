@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/009",
+    "volume": "物理_2",
+    "id": 9,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么钢轨的接缝处要留一点空隙？",
+    "author": "杨谋",
+    "page": 12,
+    "end": 15,
+    "pdf_page": 26,
+    "pdf_end": 29,
+    "path": "physics2-009.png",
+    "sha256": "2fe8323d7f29a0a98f9891477b48864a96377428a24b443022234b2876b73378",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+    "source_label": "OpenStax：固体热膨胀",
+    "caption": "真实铁路博物馆历史构件，非现代铁路实况规格。右为匿名同一固体普通热胀冷缩的夸张长度示意，不展示铺设、接头设计、轨道测量或维护。",
+    "alt": "固体受温度影响，长度可能变化；真实铁路博物馆历史构件，非现代铁路实况规格。右为匿名同一固体普通热胀冷缩的夸张长度示意，不展示铺设、接头设计、轨道测量或维护。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.networkrail.co.uk/campaigns/hot-weather-and-the-railway/",
+        "label": "Network Rail：铁路与自然高温的一般信息"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-009-rail.jpg",
+        "filename": "asset-009-rail.jpg",
+        "creator": "Arnoldius",
+        "author": "Arnoldius",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:DB_Museum_double-headed_rail_2.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DB_Museum_double-headed_rail_2.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DB_Museum_double-headed_rail_2.jpg",
+        "transformations": "原比例缩小，德国铁路博物馆静态历史构件，不作现行技术规格",
+        "width": 3264,
+        "height": 2448,
+        "sha256": "6a83892bf1bc21b751438e4e3178b0636a56dd95c4d23b603b46f63cfca07107"
+      }
+    ],
+    "mobile_path": "physics2-009-390.png",
+    "mobile_sha256": "122fa43b46c7dece0d997083a4f76f5e0aa11e1b9d5ce753a4efe1aa64f5754d",
+    "review_state": "independent-review-passed",
+    "index": 1710,
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "2fe8323d7f29a0a98f9891477b48864a96377428a24b443022234b2876b73378",
+      "mobile_sha256": "122fa43b46c7dece0d997083a4f76f5e0aa11e1b9d5ce753a4efe1aa64f5754d"
+    }
+  }
+]

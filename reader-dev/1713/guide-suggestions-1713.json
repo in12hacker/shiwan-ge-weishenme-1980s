@@ -1,0 +1,65 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 3,
+    "key": "物理_2/003",
+    "title": "为什么热水瓶能保温？",
+    "child": "保温瓶能让热量传得慢些，因此热水可以暖得久一些，但它不会永远保持原温度。",
+    "guide": "真实日常保温瓶静态外观并非内部结构证明；右为普通传导、对流及辐射换热受阻的概念，不是实际结构、制作、拆解或保温测试。",
+    "modern": "真空显著减小通过气体的传导和对流，低辐射表面可减弱辐射换热；连接处仍会有热传递，所以热水瓶并不能完全阻断热量交换。真空和材质作用属于普通科学。",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "source_label": "OpenStax：传热的三种方式",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 8,
+    "key": "物理_2/008",
+    "title": "鸡蛋煮熟后，为什么放在冷水中浸一浸，蛋壳就容易剥掉？",
+    "child": "蛋壳和蛋白之间还有薄膜。它们黏得紧不紧，会影响剥开蛋壳的难易。",
+    "guide": "真实切半熟蛋外观，不证明剥离难易或食用安全；右为蛋壳、两层壳膜合画与蛋白的静态层次，非显微照片、烹饪或冷却操作。",
+    "modern": "鸡蛋壳内有壳膜，去壳难易与膜和蛋白的黏附、新鲜程度、蛋白性质及冷却等因素有关。不能只用壳和蛋白热胀冷缩解释所有情况，也不意味着外观可以判断食品安全。",
+    "source": "https://www.aces.edu/blog/topics/farming/tips-for-enhancing-egg-quality-safety-from-washing-to-cooking/",
+    "source_label": "Alabama Cooperative Extension：蛋的品质与壳膜黏附",
+    "sources_additional": [
+      {
+        "url": "https://brunswick.ces.ncsu.edu/news/peeling-a-hard-cooked-egg/",
+        "label": "N.C. Cooperative Extension：剥壳因素"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 9,
+    "key": "物理_2/009",
+    "title": "为什么钢轨的接缝处要留一点空隙？",
+    "child": "很多固体暖起来会略微变长，冷下来会略微变短。铁路也需要由专业人员考虑这种变化。",
+    "guide": "真实铁路博物馆历史构件，非现代铁路实况规格。右为匿名同一固体普通热胀冷缩的夸张长度示意，不展示铺设、接头设计、轨道测量或维护。",
+    "modern": "固体的长度通常会随温度有所改变。老式有接头轨道与现代连续焊接线路都要考虑温度变化，轨缝不是所有线路的唯一特征。只了解热胀冷缩，自行观察或接近轨道有危险。",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+    "source_label": "OpenStax：固体热膨胀",
+    "sources_additional": [
+      {
+        "url": "https://www.networkrail.co.uk/campaigns/hot-weather-and-the-railway/",
+        "label": "Network Rail：铁路与自然高温的一般信息"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 12,
+    "key": "物理_2/012",
+    "title": "为什么饺子煮熟以后会浮起来？",
+    "child": "物体在水中浮起来或沉下去，和自身重量、水的浮力有关。食物浮起来不等于已经熟了。",
+    "guide": "真实成品水饺照片不证明水中过程或熟度。右为匿名物体在静水中的下沉与漂浮受力，蓝浮力、橙重力，大小定性示意而非实际水饺检测、烹饪动作或食用判断。",
+    "modern": "物体在液体中受到浮力与自身重力作用。食物在水中是否上浮可能与平均密度、体积变化及水流等有关。浮起不证明内部已经充分受热，也不宜根据浮起直接判断是否可以食用。",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：一般浮力与沉浮",
+    "sources_additional": [
+      {
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+        "label": "FoodSafety.gov：一般食品安全原则"
+      }
+    ]
+  }
+]

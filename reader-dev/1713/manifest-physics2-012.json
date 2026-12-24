@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/012",
+    "volume": "物理_2",
+    "id": 12,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么饺子煮熟以后会浮起来？",
+    "author": "路明",
+    "page": 18,
+    "end": 19,
+    "pdf_page": 32,
+    "pdf_end": 33,
+    "path": "physics2-012.png",
+    "sha256": "525898eff04ec8c31ac0c8dea5692f7c354a7bd3f6c2f9adfccb6b50470e7a91",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "source_label": "OpenStax：一般浮力与沉浮",
+    "caption": "真实成品水饺照片不证明水中过程或熟度。右为匿名物体在静水中的下沉与漂浮受力，蓝浮力、橙重力，大小定性示意而非实际水饺检测、烹饪动作或食用判断。",
+    "alt": "水中物体的平均密度与沉浮有关；真实成品水饺照片不证明水中过程或熟度。右为匿名物体在静水中的下沉与漂浮受力，蓝浮力、橙重力，大小定性示意而非实际水饺检测、烹饪动作或食用判断。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [
+      {
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+        "label": "FoodSafety.gov：一般食品安全原则"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-012-dumpling.jpg",
+        "filename": "asset-012-dumpling.jpg",
+        "creator": "Almandine",
+        "author": "Almandine",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Shuijiao.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shuijiao.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Shuijiao.jpg",
+        "transformations": "原比例缩小，哈尔滨工大食堂成品水饺，不证明水中过程或熟度",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "7114b21dff13984b3342959f8756624bc265cb69d071704c91cc9174b47e2d6c"
+      }
+    ],
+    "mobile_path": "physics2-012-390.png",
+    "mobile_sha256": "524a755a520cb1c860607b56284eb3773511b826d0fe9d46e9bfb2d05a756e6e",
+    "review_state": "independent-review-passed",
+    "index": 1713,
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "525898eff04ec8c31ac0c8dea5692f7c354a7bd3f6c2f9adfccb6b50470e7a91",
+      "mobile_sha256": "524a755a520cb1c860607b56284eb3773511b826d0fe9d46e9bfb2d05a756e6e"
+    }
+  }
+]

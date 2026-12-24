@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_2/003",
+    "volume": "物理_2",
+    "id": 3,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么热水瓶能保温？",
+    "author": "湜介",
+    "page": 3,
+    "end": 4,
+    "pdf_page": 17,
+    "pdf_end": 18,
+    "path": "physics2-003.png",
+    "sha256": "c637501cd578fcb348a02c6992b1c3d9535d270a184af3572201bde4d6dd53ee",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "source_label": "OpenStax：传热的三种方式",
+    "caption": "真实日常保温瓶静态外观并非内部结构证明；右为普通传导、对流及辐射换热受阻的概念，不是实际结构、制作、拆解或保温测试。",
+    "alt": "热水瓶可以减缓三种方式的传热；真实日常保温瓶静态外观并非内部结构证明；右为普通传导、对流及辐射换热受阻的概念，不是实际结构、制作、拆解或保温测试。",
+    "technique": "真实授权照片与自主科学机制板",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-003-thermos.jpg",
+        "filename": "asset-003-thermos.jpg",
+        "creator": "Denae Bedard (Dhscommtech)",
+        "author": "Denae Bedard (Dhscommtech)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Thermos.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thermos.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Thermos.JPG",
+        "transformations": "原比例缩小，真实日常保温瓶静态外观",
+        "width": 1704,
+        "height": 2048,
+        "sha256": "fe7cab9a845ea5933077d8f91cd010ecd5dd23f1ede5330bbad9216474f642bc"
+      }
+    ],
+    "mobile_path": "physics2-003-390.png",
+    "mobile_sha256": "e99e4451438dee5ac65d6fa24ea710ee44d7c8de0feb97d23ba2f972a118904d",
+    "review_state": "independent-review-passed",
+    "index": 1704,
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "c637501cd578fcb348a02c6992b1c3d9535d270a184af3572201bde4d6dd53ee",
+      "mobile_sha256": "e99e4451438dee5ac65d6fa24ea710ee44d7c8de0feb97d23ba2f972a118904d"
+    }
+  }
+]

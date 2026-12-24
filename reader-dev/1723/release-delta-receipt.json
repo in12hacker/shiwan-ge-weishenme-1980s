@@ -1,0 +1,92 @@
+[
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-013-9492fb215113.webp",
+    "previous_sha256": null,
+    "sha256": "edd5da1b86ef001993de589f0e367f2fa3b8c21cf76bc680b2c1cf65a4192d6e"
+  },
+  {
+    "path": "电子版/export/物理_2/013.html",
+    "previous_sha256": "975c70954581aa933d9f634673586786c4cc81b263daa58716a7e72ecce2c2c6",
+    "sha256": "f624ffdfdf334d4bab6aae52293ef524f2f9b6440de7543770cb8b0e533acc1d"
+  },
+  {
+    "path": "电子版/export/books/物理_2.html",
+    "previous_sha256": "cb0ab377bde26f963f15369d007d961429502e3dbeedc869b853b92e3e9d7fa1",
+    "sha256": "d10e3e6490fc4340a6550223ab13aa9a1bfeeff7c453abf3532a29c32c457d31"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-014-81e882b1b544.webp",
+    "previous_sha256": null,
+    "sha256": "02f752cd486b5589e6224bdc9068a9ddc964abcb3e42697a2ceab7dd9e0643be"
+  },
+  {
+    "path": "电子版/export/物理_2/014.html",
+    "previous_sha256": "7263fa2d22004bab968677909531dcf01e0ca7d0b691f7e123b570ed32c4b20a",
+    "sha256": "eecf5469e6fc47c999475c53e8ec06cca859fd8ccd32febe5eee8a0dbc2301e7"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-016-aad8ae593755.webp",
+    "previous_sha256": null,
+    "sha256": "fd01a11e49db7398c19d21bdca795dfe0f492bb08d70d1525f4751066d121b90"
+  },
+  {
+    "path": "电子版/export/物理_2/016.html",
+    "previous_sha256": "02d080fe660fa10ba11f230f2dfa6c2b1063732eedfbe4ba8ccc70450e7ad42c",
+    "sha256": "3cf1ad283881679ae50f51352e460c2e47c75e5caf9f016a6f981040917e596c"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-017-645868dd845c.webp",
+    "previous_sha256": null,
+    "sha256": "7faa34b6bc5f3083d88d10dabf23dc2481e3c8beac01249fb16a839ab29e6b68"
+  },
+  {
+    "path": "电子版/export/物理_2/017.html",
+    "previous_sha256": "ef8df4cc6be60f23cae91988d725f02d77cbc5dd8e1917f31b2a9980a680e368",
+    "sha256": "f4e5c4e56e5def6890ca1430bf8bc28cb1deb3f314bd3fd39b1db99259276a1e"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-020-361a602c45e2.webp",
+    "previous_sha256": null,
+    "sha256": "559854fcb963c26949ed2e8e2e1bcecdcb93e46482f9e95a828ffa104dc42c4a"
+  },
+  {
+    "path": "电子版/export/物理_2/020.html",
+    "previous_sha256": "8bbbcf6833640f0e8a9527a6407fa1ad08fe2beb7427e73df964d368bd70c2ba",
+    "sha256": "849c5cd5d93c16e7185f6714e58e8bbab9517199ba43d81025aa22eb8cbfe89a"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-022-d1dccfb35b3d.webp",
+    "previous_sha256": null,
+    "sha256": "8d99c31149aa4ec0da0d49aab05ace12f30db72eed70d5845ef97eb3b93cf00c"
+  },
+  {
+    "path": "电子版/export/物理_2/022.html",
+    "previous_sha256": "f96f938e0e6994dc6b7b2dac5a76e1052a757cc79ad5a0cc9c1209fffdb13712",
+    "sha256": "7909cbbb8f7f645afa9a546f860ac8fafae15e0597b321d5d7643e42b556038f"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "569d8ba1b763a4331cc408883d65e3b7c79a97a15778089832a60e6a0676e6b2",
+    "sha256": "cd7260263f614d83b2b47fa97763938d197247a72bdb5e69092d30149550f7f3"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-022-paper-p032-cold-air-historical.png",
+    "previous_sha256": null,
+    "sha256": "4c3f3383c66908a948cb4b81e2492c803685714c7f1b73f9a8fa53822d801442"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-022-paper-p032-window-warm-air-historical.png",
+    "previous_sha256": null,
+    "sha256": "16be1c0b5a7be630abf849ce22fcdb7b2b702611f93c358eea66c67b58e77d75"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-022-paper-p032-room-circulation-historical.png",
+    "previous_sha256": null,
+    "sha256": "ef3d0a9706e07acb1f050ed56490606b3b8d278a3d4fc324abab9b9c7539b4d3"
+  },
+  {
+    "path": "电子版/data/illus.js",
+    "previous_sha256": "66b5276bc966568cf4fdf6a2e4bb8314ec5b6b75fdda298fdd9b18611436da80",
+    "sha256": "a6877796e08126fd62f84c3499e6e51c6ce9b550c3d61f62801d6ea1707da6ca"
+  }
+]

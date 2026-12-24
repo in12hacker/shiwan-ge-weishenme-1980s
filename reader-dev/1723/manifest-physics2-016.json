@@ -1,0 +1,41 @@
+[
+  {
+    "key": "物理_2/016",
+    "volume": "物理_2",
+    "id": 16,
+    "index": 1717,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么水烧到沸点，温度就不会再升高了？",
+    "author": "王燮山",
+    "page": 22,
+    "end": 24,
+    "pdf_page": 36,
+    "pdf_end": 38,
+    "path": "physics2-016.png",
+    "sha256": "aad8ae593755a8d054c62aebe3bcb78fbd18443f82303b347533372015951c1c",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+    "source_label": "OpenStax：物质的状态变化",
+    "caption": "纯水两种状态的分子间距，以及恒定外界压强下液气共存的非定量曲线；不代表实验数据、具体温度或加热操作。",
+    "alt": "温度与相变；纯水两种状态的分子间距，以及恒定外界压强下液气共存的非定量曲线；不代表实验数据、具体温度或加热操作。",
+    "technique": "原创自然科学概念板，非实测",
+    "sources_additional": [],
+    "media_attribution": [],
+    "mobile_path": "physics2-016-390.png",
+    "mobile_sha256": "993094c793fd9b6d8dc116ba554d3e9f35ed305fd6860c5106dca792f5aa41de",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "aad8ae593755a8d054c62aebe3bcb78fbd18443f82303b347533372015951c1c",
+      "mobile_sha256": "993094c793fd9b6d8dc116ba554d3e9f35ed305fd6860c5106dca792f5aa41de"
+    }
+  }
+]

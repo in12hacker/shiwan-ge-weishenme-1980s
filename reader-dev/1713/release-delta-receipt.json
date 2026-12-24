@@ -1,0 +1,82 @@
+[
+  {
+    "path": "电子版/data/vols/物理_2.js",
+    "previous_sha256": "bae2e44768a27413539d577ef4ada9e9c9efce8e5597c0f85ff853439c7d91b1",
+    "sha256": "6c0692d6b1d833946c5b5f4c51ed9e7597d4fda671a258f07197c17c246f58aa"
+  },
+  {
+    "path": "电子版/export/books/物理_2.html",
+    "previous_sha256": "571ff43f5920acdafefe3eee2bb631cd7b2206a5d08d0586fe3a36834ee90166",
+    "sha256": "cb0ab377bde26f963f15369d007d961429502e3dbeedc869b853b92e3e9d7fa1"
+  },
+  {
+    "path": "电子版/export/物理_2/003.html",
+    "previous_sha256": "42119273c0d213d949ad9a01173cbed5ed8beb9940c1f7bcd625c14aadc08929",
+    "sha256": "c07424f3299b794468e96cc11fce1f029edfaf52d951f2dd35034cb8b4fdd052"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-003-c637501cd578.webp",
+    "previous_sha256": null,
+    "sha256": "6e97999569c7d2934d2faec1e6c3aa6ac7c688066d6ea656954316f0117a9d33"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-008-4c8e42e7e7e4.webp",
+    "previous_sha256": null,
+    "sha256": "f1570941c70a23dc03258722e78fb8499534794b73eb52e40d607c2beec616c6"
+  },
+  {
+    "path": "电子版/export/物理_2/008.html",
+    "previous_sha256": "3f12cca43e85e0daa46eca7a1f26bc3b753ac3a896f94328630848e4afd4a16e",
+    "sha256": "f93d6071c7e9598cca10c891bfa871a6009fe7b955e3257b98754b605184dc5f"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-009-2fe8323d7f29.webp",
+    "previous_sha256": null,
+    "sha256": "3876f6e2cb9cb3f95b42c3c959bd925ff347c0333bde92cae06635aef13f0c22"
+  },
+  {
+    "path": "电子版/export/物理_2/009.html",
+    "previous_sha256": "5541841d914fbc285ab49a464671f1ce902d7cd2f6d9a014a6c2d4b6d3c44811",
+    "sha256": "9d81d66fb686c345f80cc24ec8bfb99003bac89f7997c70b59df326811e52d42"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-physics2-012-525898eff04e.webp",
+    "previous_sha256": null,
+    "sha256": "09973e14bd98cf21578c6db9f17a70146603a9781560dde1a24be6b1e7cc5b41"
+  },
+  {
+    "path": "电子版/export/物理_2/012.html",
+    "previous_sha256": "dfae66c7c6d457458cfb2808ada61a61e253799714f7cbf42564b6211faa8667",
+    "sha256": "754aaeb44c4f145c6650cc9a198735bdd3f1c9be73468c1a4045d78051952e88"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "5a4382fe657df28c972817c1cc4d6dea8478cb18b6361fc8417488eaa9de3a67",
+    "sha256": "569d8ba1b763a4331cc408883d65e3b7c79a97a15778089832a60e6a0676e6b2"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-003-paper-p004-heat-loss-historical.png",
+    "previous_sha256": null,
+    "sha256": "7f6288caff1e9a4cb5f1e5a52314ba7e31ea8c43fbbaa2ddd9f3bf3fe50c77c7"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-003-paper-p004-vacuum-flask-historical.png",
+    "previous_sha256": null,
+    "sha256": "14fb2af9bb4d440edb5f7f2d4c98825dc8aedc8bcc3ccfba402265a268599926"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-008-paper-p010-egg-thermal-historical.png",
+    "previous_sha256": null,
+    "sha256": "d49e0f5c6ceaaba79d12360da6f9dfe2065bbb57da5420a12e2a3f41e4166780"
+  },
+  {
+    "path": "电子版/assets/illus/物理_2/physics2-012-paper-p019-dumpling-density-historical.png",
+    "previous_sha256": null,
+    "sha256": "becfe4aacfcd078a1aa8f26ee4e3850b0971bc5352b579ee4b76872f9da3e762"
+  },
+  {
+    "path": "电子版/data/illus.js",
+    "previous_sha256": "b1fe90d2b5f6f8c65c17fcd9a33ece4d6df532f4f5c39e9bc7a41df7b123d862",
+    "sha256": "66b5276bc966568cf4fdf6a2e4bb8314ec5b6b75fdda298fdd9b18611436da80"
+  }
+]

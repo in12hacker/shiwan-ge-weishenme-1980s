@@ -1,0 +1,63 @@
+[
+  {
+    "key": "物理_2/022",
+    "volume": "物理_2",
+    "id": 22,
+    "index": 1723,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么暖气片总是装在窗子附近？",
+    "author": "林连宝",
+    "page": 31,
+    "end": 33,
+    "pdf_page": 45,
+    "pdf_end": 47,
+    "path": "physics2-022.png",
+    "sha256": "d1dccfb35b3d80569e1c0dadcde33871d521a5786cc168f567111f5a863a5a95",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S036013230100110X",
+    "source_label": "Larsson 与 Moshfegh：冷窗附近自然对流研究",
+    "caption": "真实室内旧窗下暖气只是静态景物；右为冷窗附近冷空气可能下降、暖空气可能上升，二者相互影响的概念，非实测或安装指导。",
+    "alt": "冷窗附近自然对流；真实室内旧窗下暖气只是静态景物；右为冷窗附近冷空气可能下降、暖空气可能上升，二者相互影响的概念，非实测或安装指导。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：一般传热"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-022-radiator.jpg",
+        "filename": "asset-022-radiator.jpg",
+        "creator": "Handwerker",
+        "author": "Handwerker",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bauzeitlicher_Heizk%C3%B6rper_unter_neuerer_Fensterbank.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bauzeitlicher_Heizk%C3%B6rper_unter_neuerer_Fensterbank.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bauzeitlicher_Heizk%C3%B6rper_unter_neuerer_Fensterbank.JPG",
+        "transformations": "原比例缩小，真实室内静景，无热工数据",
+        "width": 2001,
+        "height": 1944,
+        "sha256": "000ed18cc379fae38a63a3b449422ea41ebf1eb6da8cc01a48b0eeb889c27c22"
+      }
+    ],
+    "mobile_path": "physics2-022-390.png",
+    "mobile_sha256": "7b695ed1443bd65b4110ac8e04a99c9f8044b2649167cf6cb143a36e33d276e0",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 3.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "d1dccfb35b3d80569e1c0dadcde33871d521a5786cc168f567111f5a863a5a95",
+      "mobile_sha256": "7b695ed1443bd65b4110ac8e04a99c9f8044b2649167cf6cb143a36e33d276e0"
+    }
+  }
+]

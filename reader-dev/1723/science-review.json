@@ -1,0 +1,66 @@
+{
+  "images": [
+    {
+      "key": "物理_2/013",
+      "sha256": "9492fb215113359e8b7d9a923f403d9fc16cf9ebc3919f8ec4a40935c5046d7e",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实白粥成品，不是泡沫实测；黏度影响泡膜排液的定性关系，不烹饪操作。"
+    },
+    {
+      "key": "物理_2/014",
+      "sha256": "81e882b1b54459752f1cbfa1517b1af93d2fafe79f42f51cb7b937645ae953f1",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实成品粥非温度证明，局部气泡和连续温差梯度，不是整液均温或热源操作。"
+    },
+    {
+      "key": "物理_2/016",
+      "sha256": "aad8ae593755a8d054c62aebe3bcb78fbd18443f82303b347533372015951c1c",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "纯水固定压强液气相变平台定性，普通分子密度，不是器具与测试。"
+    },
+    {
+      "key": "物理_2/017",
+      "sha256": "645868dd845ce77d336c27ad75bcd47975d5fd14431746c833fa87e312b6f25a",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实牛肉成品外观非质地测量，肌纤维蛋白与胶原结构可能发生不同的热响应，不给烹调条件。"
+    },
+    {
+      "key": "物理_2/020",
+      "sha256": "361a602c45e29b6504b8142328cf6ea45abf34e3c4b39ee0b68689396d204f42",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实积云非气流测量，匿名暖空气团相对周围低密度的上浮趋势，不涉及火源与器具。"
+    },
+    {
+      "key": "物理_2/022",
+      "sha256": "d1dccfb35b3d80569e1c0dadcde33871d521a5786cc168f567111f5a863a5a95",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实窗下暖气静景非热工测量，较冷窗面附近空气可能下降，较暖空气可能上升，无安装布置建议。"
+    }
+  ],
+  "scope": "ordinary-approved-subset",
+  "full_receipt_sha256": "5b0660afe15714f34342ea19f781755907cc2d2094cf20ff1d988dfdd9970ec1"
+}

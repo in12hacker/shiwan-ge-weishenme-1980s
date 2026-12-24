@@ -1,0 +1,58 @@
+[
+  {
+    "key": "物理_2/017",
+    "volume": "物理_2",
+    "id": 17,
+    "index": 1718,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "为什么急火不容易煮烂肉？",
+    "author": "路明",
+    "page": 24,
+    "end": 26,
+    "pdf_page": 38,
+    "pdf_end": 40,
+    "path": "physics2-017.png",
+    "sha256": "645868dd845ce77d336c27ad75bcd47975d5fd14431746c833fa87e312b6f25a",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/10408398.2023.2211671",
+    "source_label": "Roy 与 Bruce：肉类结缔组织与肌肉性质综述",
+    "caption": "真实成品牛肉菜肴只显示外观；右为匿名肌纤维蛋白与胶原的变化概念，温度与热作用时间均影响其响应。不是微观实拍、加工条件、步骤或食用建议。",
+    "alt": "肉类质地和蛋白质变化；真实成品牛肉菜肴只显示外观；右为匿名肌纤维蛋白与胶原的变化概念，温度与热作用时间均影响其响应。不是微观实拍、加工条件、步骤或食用建议。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [],
+    "media_attribution": [
+      {
+        "path": "asset-017-beef.jpg",
+        "filename": "asset-017-beef.jpg",
+        "creator": "Valenzuela400",
+        "author": "Valenzuela400",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Braised_beef1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Braised_beef1.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Braised_beef1.jpg",
+        "transformations": "原比例缩小，真实成品牛肉菜肴",
+        "width": 3369,
+        "height": 2797,
+        "sha256": "d0a6ec783129ccdcf2dee5d6d84896d9f36a1957dbbac43de3edc02876e99576"
+      }
+    ],
+    "mobile_path": "physics2-017-390.png",
+    "mobile_sha256": "b424d242a7cf9787de8cded3c5b42dcbac885a6f037b6a514700b4030c9ac038",
+    "review_state": "independent-review-passed",
+    "license_scope": "整张合板遵循 CC BY-SA 4.0，真实来源明确署名及原许可链接。",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "645868dd845ce77d336c27ad75bcd47975d5fd14431746c833fa87e312b6f25a",
+      "mobile_sha256": "b424d242a7cf9787de8cded3c5b42dcbac885a6f037b6a514700b4030c9ac038"
+    }
+  }
+]

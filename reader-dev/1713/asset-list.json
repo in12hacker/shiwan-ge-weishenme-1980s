@@ -1,0 +1,82 @@
+[
+  {
+    "path": "asset-003-thermos.jpg",
+    "sha256": "fe7cab9a845ea5933077d8f91cd010ecd5dd23f1ede5330bbad9216474f642bc"
+  },
+  {
+    "path": "asset-008-egg.jpg",
+    "sha256": "bd3d8ff3a22059ab915d854490356eae6b3e86103480d83f00790db84fd63892"
+  },
+  {
+    "path": "asset-009-rail.jpg",
+    "sha256": "6a83892bf1bc21b751438e4e3178b0636a56dd95c4d23b603b46f63cfca07107"
+  },
+  {
+    "path": "asset-012-dumpling.jpg",
+    "sha256": "7114b21dff13984b3342959f8756624bc265cb69d071704c91cc9174b47e2d6c"
+  },
+  {
+    "path": "physics2-003-390.png",
+    "sha256": "e99e4451438dee5ac65d6fa24ea710ee44d7c8de0feb97d23ba2f972a118904d"
+  },
+  {
+    "path": "physics2-003-paper-p004-heat-loss-historical-390.png",
+    "sha256": "fd02c5627cf7670e37fb3aec718996d01b3d4b8e4129cf460a82e92a23c46fa4"
+  },
+  {
+    "path": "physics2-003-paper-p004-heat-loss-historical.png",
+    "sha256": "7f6288caff1e9a4cb5f1e5a52314ba7e31ea8c43fbbaa2ddd9f3bf3fe50c77c7"
+  },
+  {
+    "path": "physics2-003-paper-p004-vacuum-flask-historical-390.png",
+    "sha256": "fb5df72fe9da974582a327a271271630ec53eea3ce487fe06c78ad0539269767"
+  },
+  {
+    "path": "physics2-003-paper-p004-vacuum-flask-historical.png",
+    "sha256": "14fb2af9bb4d440edb5f7f2d4c98825dc8aedc8bcc3ccfba402265a268599926"
+  },
+  {
+    "path": "physics2-003.png",
+    "sha256": "c637501cd578fcb348a02c6992b1c3d9535d270a184af3572201bde4d6dd53ee"
+  },
+  {
+    "path": "physics2-008-390.png",
+    "sha256": "5ba440f733e8e80cc806e1d51149ae113d74f7f1781bf4161ae154c81b521ad3"
+  },
+  {
+    "path": "physics2-008-paper-p010-egg-thermal-historical-390.png",
+    "sha256": "533c40241cc2af62abe35b1c92c3eab517b58765c6093b2237abf48470362954"
+  },
+  {
+    "path": "physics2-008-paper-p010-egg-thermal-historical.png",
+    "sha256": "d49e0f5c6ceaaba79d12360da6f9dfe2065bbb57da5420a12e2a3f41e4166780"
+  },
+  {
+    "path": "physics2-008.png",
+    "sha256": "4c8e42e7e7e4dea6a353fec5c578486cf8e0381e93a95a5a2a20da1cc02bee21"
+  },
+  {
+    "path": "physics2-009-390.png",
+    "sha256": "122fa43b46c7dece0d997083a4f76f5e0aa11e1b9d5ce753a4efe1aa64f5754d"
+  },
+  {
+    "path": "physics2-009.png",
+    "sha256": "2fe8323d7f29a0a98f9891477b48864a96377428a24b443022234b2876b73378"
+  },
+  {
+    "path": "physics2-012-390.png",
+    "sha256": "524a755a520cb1c860607b56284eb3773511b826d0fe9d46e9bfb2d05a756e6e"
+  },
+  {
+    "path": "physics2-012-paper-p019-dumpling-density-historical-390.png",
+    "sha256": "e335080ebbfa3f7bc8bc0f9113332b90711f850767192a70974dd5dd4af120c9"
+  },
+  {
+    "path": "physics2-012-paper-p019-dumpling-density-historical.png",
+    "sha256": "becfe4aacfcd078a1aa8f26ee4e3850b0971bc5352b579ee4b76872f9da3e762"
+  },
+  {
+    "path": "physics2-012.png",
+    "sha256": "525898eff04ec8c31ac0c8dea5692f7c354a7bd3f6c2f9adfccb6b50470e7a91"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "approved_keys": [
+    "物理_2/003",
+    "物理_2/008",
+    "物理_2/009",
+    "物理_2/012"
+  ],
+  "image_count": 4,
+  "historical_count": 4,
+  "release_paths": 16,
+  "classification": "image-only for 008/012"
+}

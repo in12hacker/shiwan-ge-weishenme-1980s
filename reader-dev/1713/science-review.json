@@ -1,0 +1,46 @@
+{
+  "images": [
+    {
+      "key": "物理_2/003",
+      "sha256": "c637501cd578fcb348a02c6992b1c3d9535d270a184af3572201bde4d6dd53ee",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真保温瓶外观，不证明内部，三种热传递的一般减弱概念及连接处仍传热，非制作或实测。"
+    },
+    {
+      "key": "物理_2/008",
+      "sha256": "4c8e42e7e7e4dea6a353fec5c578486cf8e0381e93a95a5a2a20da1cc02bee21",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真实切半蛋与蛋壳、两层壳膜合画和蛋白层次，膜黏附多条件，不保证剥离或食用安全。"
+    },
+    {
+      "key": "物理_2/009",
+      "sha256": "2fe8323d7f29a0a98f9891477b48864a96377428a24b443022234b2876b73378",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真馆藏历史接头与匿名一般热胀比较，非现代规格、施工、测量或维护。"
+    },
+    {
+      "key": "物理_2/012",
+      "sha256": "525898eff04ec8c31ac0c8dea5692f7c354a7bd3f6c2f9adfccb6b50470e7a91",
+      "verdict": "PASS",
+      "role": "science-main",
+      "coverage_counted": true,
+      "native_reviewed": true,
+      "mobile_390_reviewed": true,
+      "science_note": "真成品水饺与普通静水受力、下沉和漂浮比较，非食品熟度判断或实际烹饪。"
+    }
+  ],
+  "scope": "ordinary-approved-subset",
+  "full_receipt_sha256": "b2dfdd6e0059f283b6c832a40e3e546f59374f83dc5405df4715f010464967d3"
+}

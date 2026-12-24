@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/020",
+    "volume": "物理_2",
+    "id": 20,
+    "index": 1721,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "火焰为什么总是向上？",
+    "author": "俞乐",
+    "page": 28,
+    "end": 30,
+    "pdf_page": 42,
+    "pdf_end": 44,
+    "path": "physics2-020.png",
+    "sha256": "361a602c45e29b6504b8142328cf6ea45abf34e3c4b39ee0b68689396d204f42",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.noaa.gov/jetstream/upperair/parcel-theory",
+    "source_label": "NOAA：自然大气气团与浮力",
+    "caption": "真实积云仅自然云景，不测量气流；右为通常重力场中，较暖低密度空气团与周围气体的浮力对流概念，不画实际热源、器具或操作。",
+    "alt": "自然气体浮力；真实积云仅自然云景，不测量气流；右为通常重力场中，较暖低密度空气团与周围气体的浮力对流概念，不画实际热源、器具或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://psl.noaa.gov/outreach/education/science/convection/",
+        "label": "NOAA：自然对流"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-020-cloud.jpg",
+        "filename": "asset-020-cloud.jpg",
+        "creator": "Hoodedwarbler12",
+        "author": "Hoodedwarbler12",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cumulus_Cloud.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_Cloud.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Cumulus_Cloud.jpg",
+        "transformations": "原比例缩小，真实自然积云景观",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "293a0ed0f7100139f75b716166313b033c127d07c3807b1891ca56f64b4da354"
+      }
+    ],
+    "mobile_path": "physics2-020-390.png",
+    "mobile_sha256": "49c73b825673c7ae17b0c4002a7e517a5aee1178ce709322e328e4bc9020a934",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "361a602c45e29b6504b8142328cf6ea45abf34e3c4b39ee0b68689396d204f42",
+      "mobile_sha256": "49c73b825673c7ae17b0c4002a7e517a5aee1178ce709322e328e4bc9020a934"
+    }
+  }
+]

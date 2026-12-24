@@ -1,0 +1,94 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 13,
+    "key": "物理_2/013",
+    "title": "为什么粥烧开了会溢出来？",
+    "child": "粥里的淀粉会影响液体流动，有些泡泡因此可以停留得更久。",
+    "guide": "真实成品白粥只说明外观；右为一些较易流动和较黏稠液体的泡沫持续性对比，泡泡数量与大小非真实观测，不是加热或操作。",
+    "modern": "含淀粉液体的流动性、界面性质与泡沫持续性有关。某些体系中淀粉吸水膨胀使黏度升高，泡沫较难消退；不是所有液体都这样。",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S0308814607007388",
+    "source_label": "Food Chemistry：淀粉与液体性质研究",
+    "sources_additional": [
+      {
+        "url": "https://hero.epa.gov/reference/3024634/",
+        "label": "EPA HERO：特定淀粉体系泡沫稳定性研究"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 14,
+    "key": "物理_2/014",
+    "title": "煮冷稀饭时，为什么已经看见沸腾了，而稀饭还是不热？",
+    "child": "一处液体比较热，不代表其他地方也一样热。粥较黏稠时，热量可能混合得比较慢。",
+    "guide": "真实成品粥只显示食物外观；右为匿名黏稠液体的局部温度色带及局部气泡上升概念，非烹饪、测量或操作。",
+    "modern": "较黏稠的液体中混合可能较慢，各处温度并不必然相等。一个区域出现气泡，不能代表整个液体温度相同，也不能据此外观判断食物温度或熟度。",
+    "source": "https://www.jstage.jst.go.jp/article/fstr/16/1/16_1_23/_article",
+    "source_label": "Food Science and Technology Research：粥的流变性质",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：一般传热"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 16,
+    "key": "物理_2/016",
+    "title": "为什么水烧到沸点，温度就不会再升高了？",
+    "child": "液态水变成水蒸气也需要能量。这时能量不一定继续提高水的温度。",
+    "guide": "纯水两种状态的分子间距，以及恒定外界压强下液气共存的非定量曲线；不代表实验数据、具体温度或加热操作。",
+    "modern": "在固定外界压强下，纯水与其蒸气共存时的相变温度接近恒定。吸收能量会用于物质状态变化，不一定使温度继续升高。实际混合物和压强变化情形不同。",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+    "source_label": "OpenStax：物质的状态变化",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 17,
+    "key": "物理_2/017",
+    "title": "为什么急火不容易煮烂肉？",
+    "child": "肉里有不同结构的蛋白质，它们变化的方式并不完全相同，因而也会影响口感。",
+    "guide": "真实成品牛肉菜肴只显示外观；右为匿名肌纤维蛋白与胶原的变化概念，温度与热作用时间均影响其响应。不是微观实拍、加工条件、步骤或食用建议。",
+    "modern": "食物中的肌纤维与结缔组织包含不同蛋白质，受到热作用时可能出现不同结构变化。口感还受组织部位、蛋白组成和多种条件影响，不可简化为单一因素。",
+    "source": "https://www.tandfonline.com/doi/abs/10.1080/10408398.2023.2211671",
+    "source_label": "Roy 与 Bruce：肉类结缔组织与肌肉性质综述",
+    "sources_additional": []
+  },
+  {
+    "volume": "物理_2",
+    "id": 20,
+    "key": "物理_2/020",
+    "title": "火焰为什么总是向上？",
+    "child": "较暖的空气有时比周围空气轻一些，因此会向上移动。天空中的空气也会自然流动。",
+    "guide": "真实积云仅自然云景，不测量气流；右为通常重力场中，较暖低密度空气团与周围气体的浮力对流概念，不画实际热源、器具或操作。",
+    "modern": "在通常重力环境下，若空气团比周围气体密度低，便可能受到向上的净浮力作用。实际气流还受周围环境和流动影响，并非任何情况都上升。",
+    "source": "https://www.noaa.gov/jetstream/upperair/parcel-theory",
+    "source_label": "NOAA：自然大气气团与浮力",
+    "sources_additional": [
+      {
+        "url": "https://psl.noaa.gov/outreach/education/science/convection/",
+        "label": "NOAA：自然对流"
+      }
+    ]
+  },
+  {
+    "volume": "物理_2",
+    "id": 22,
+    "key": "物理_2/022",
+    "title": "为什么暖气片总是装在窗子附近？",
+    "child": "冷窗旁边的空气可能往下走，较暖的空气可能往上走。它们会互相影响。",
+    "guide": "真实室内旧窗下暖气只是静态景物；右为冷窗附近冷空气可能下降、暖空气可能上升，二者相互影响的概念，非实测或安装指导。",
+    "modern": "就算窗户并未漏风，较冷窗面也可能让邻近空气冷却下沉，附近暖空气则可能上升并影响其流动。实际气流取决于室内条件，不能把历史常见布置说成所有住宅的必然规则。",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S036013230100110X",
+    "source_label": "Larsson 与 Moshfegh：冷窗附近自然对流研究",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：一般传热"
+      }
+    ]
+  }
+]

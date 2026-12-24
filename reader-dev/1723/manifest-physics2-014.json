@@ -1,0 +1,62 @@
+[
+  {
+    "key": "物理_2/014",
+    "volume": "物理_2",
+    "id": 14,
+    "index": 1715,
+    "restored_article": false,
+    "original_order_count": true,
+    "title": "煮冷稀饭时，为什么已经看见沸腾了，而稀饭还是不热？",
+    "author": "湜介",
+    "page": 20,
+    "end": 21,
+    "pdf_page": 34,
+    "pdf_end": 35,
+    "path": "physics2-014.png",
+    "sha256": "81e882b1b54459752f1cbfa1517b1af93d2fafe79f42f51cb7b937645ae953f1",
+    "width": 1600,
+    "height": 1120,
+    "role": "science-main",
+    "coverage_counted": true,
+    "source": "https://www.jstage.jst.go.jp/article/fstr/16/1/16_1_23/_article",
+    "source_label": "Food Science and Technology Research：粥的流变性质",
+    "caption": "真实成品粥只显示食物外观；右为匿名黏稠液体的局部温度色带及局部气泡上升概念，非烹饪、测量或操作。",
+    "alt": "局部温度与整体温度；真实成品粥只显示食物外观；右为匿名黏稠液体的局部温度色带及局部气泡上升概念，非烹饪、测量或操作。",
+    "technique": "真实许可照片与自主自然科学示意",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "label": "OpenStax：一般传热"
+      }
+    ],
+    "media_attribution": [
+      {
+        "path": "asset-014-congee.jpg",
+        "filename": "asset-014-congee.jpg",
+        "creator": "Roland Tanglao",
+        "author": "Roland Tanglao",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:RiceCongee.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RiceCongee.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/RiceCongee.jpg",
+        "transformations": "原比例缩小，真实成品粥",
+        "width": 3504,
+        "height": 2336,
+        "sha256": "f68b38fd4f2e95493142d0ec2f437cbb74681b97c56fdae62cc13b0afd29b523"
+      }
+    ],
+    "mobile_path": "physics2-014-390.png",
+    "mobile_sha256": "4ad2a0e19d5f476165deb084bfaa2fa3ef5cf87fa084ea53d0e415ee99810a1f",
+    "review_state": "independent-review-passed",
+    "review": {
+      "reviewer": "illustration_science",
+      "scientific_accuracy": "pass",
+      "explanatory_power": "pass",
+      "publication_quality": "pass",
+      "mobile_390": "pass",
+      "native_sha256": "81e882b1b54459752f1cbfa1517b1af93d2fafe79f42f51cb7b937645ae953f1",
+      "mobile_sha256": "4ad2a0e19d5f476165deb084bfaa2fa3ef5cf87fa084ea53d0e415ee99810a1f"
+    }
+  }
+]
