@@ -64,6 +64,7 @@ function clear(root){
 }
 function mount(root,volume,n){
   if(!root||!engine||!Number.isInteger(n)||!volume)return;
+  if(root.querySelector('[data-short-answer-tts]'))return;
   const token={};tokens.set(root,token);
   keys().then(set=>{
     if(tokens.get(root)!==token||!set.has(volume+':'+n)||root.hidden||!root.querySelector('p')?.textContent.trim())return;

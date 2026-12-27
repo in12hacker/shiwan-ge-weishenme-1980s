@@ -288,7 +288,7 @@
     if (!pyOn) out += rareHtml(a);
     return out;
   }
-  var readKey = '', readText = '', readLabel = '听原文';
+  var readKey = '', readText = '', readLabel = '听阅读版';
   var readBound = false;
   function render() {
     var v = state.v, data = volCache[v];
@@ -305,8 +305,9 @@
     var readChanged = readKey !== nextReadKey;
     readKey = nextReadKey;
     var safeNote = a && (a.notes || []).find(function(n){ return n.kind === 'safety' && n.speakOnly; });
-    readText = safeNote ? (safeNote.text || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
-    readLabel = safeNote ? '听安全提示' : '听原文';
+    var safeRead = !!(safeNote || (a && (a.publicArchiveOnly || a.publicSafeView)));
+    readText = safeRead ? ((safeNote && safeNote.text) || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
+    readLabel = safeRead ? '听安全提示' : '听阅读版';
     var originalSpeech = $('reader-speech').querySelector('button');
     if (readChanged || originalSpeech.textContent !== '停止朗读') originalSpeech.textContent = readLabel;
     $('vol-name').textContent = cat.name;
@@ -339,7 +340,7 @@
     $('btn-next').disabled = $('btn-next2').disabled = (readingPosition >= data.toc.length-1 && i >= nb - 1);
     $('notes').innerHTML = state.notes ? notesHtml(data, a) : '';
     var content = $('content');
-    if (safeNote) content.setAttribute('data-safe-narration', readText);
+    if (safeRead) content.setAttribute('data-safe-narration', readText);
     else content.removeAttribute('data-safe-narration');
     content.className = 'content' + (state.size === 2 ? ' size2' : '') + (state.kids ? ' kids' : '') + ((state.py || state.kids) ? ' pinyin' : '');
     content.innerHTML = contentHtml(a);
@@ -503,11 +504,23 @@
     var d = volCache[state.v], a = currentArticle(d);
     if (!a) { toast('当前页没有可打印的篇目'); return; }
     var v = state.v, num = a.n;
-    if (a.publicSafeView || a.publicArchiveOnly || !window.SWHY_KIDS_ANSWER) return compose([]);
+    var archiveAsset1673 = a.publicArchiveOnly && v==='《十万个为什么》物理_1' && {"83":"review-physics1-083-safety-aux-72077effc91b.webp","84":"review-physics1-084-safety-aux-06c18bf59594.webp","86":"review-physics1-086-safety-aux-f4232732a143.webp"}[String(num)];
+    if (archiveAsset1673 && !a.publicSafeView && window.SWHY_KIDS_ANSWER) return window.SWHY_KIDS_ANSWER.load(v,num).then(function(data) {
+      var cur=currentArticle(volCache[state.v]); if (state.v!==v || !cur || cur.n!==num) return;
+      return compose(((data && data.images)||[]).filter(x=>x.safeAux1673===true && new URL(x.src,location.href).pathname.endsWith('/'+archiveAsset1673)));
+    });
+    var archive045 = !!a.publicArchiveOnly && v==='《十万个为什么》物理_1' && num===45;
+    if (archive045 && !a.publicSafeView && window.SWHY_KIDS_ANSWER) return window.SWHY_KIDS_ANSWER.load(v,num).then(function(data) {
+      var cur=currentArticle(volCache[state.v]); if (state.v!==v || !cur || cur.n!==num) return;
+      return compose(((data && data.images)||[]).filter(x=>x.safeAux045===true && new URL(x.src,location.href).pathname.endsWith('/review-physics1-045-safety-aux-c731a6b11d31.webp')));
+    });
+    var archive132 = !!a.publicArchiveOnly && v==='《十万个为什么》气象_1' && num===132;
+    if (a.publicSafeView || (a.publicArchiveOnly && !archive132) || !window.SWHY_KIDS_ANSWER) return compose([]);
     return window.SWHY_KIDS_ANSWER.load(v,num).then(function (data) {
       var cur = currentArticle(volCache[state.v]);
       if (state.v!==v || !cur || cur.n!==num) return;
-      if (!data) { toast('本篇尚未读入，请稍后再试打印'); return; }
+      if (!data) { if (archive132) return compose([]); toast('本篇尚未读入，请稍后再试打印'); return; }
+      if (archive132) return compose((data.images || []).filter(x=>x.safeAux132===true && new URL(x.src,location.href).pathname.endsWith('/review-weather1-132-safety-aux-f960b2fe61b7.webp')));
       return compose(data.images || [], data);
     });
     function compose(approvedPictures, cards) { /* print-approved-science; print-paragraph-anchored */

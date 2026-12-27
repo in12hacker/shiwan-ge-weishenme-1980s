@@ -26,33 +26,76 @@
   function makeCard(row) {
     const [title,volume,n,book,icon]=row;
     const card=tag('article','','draw'), heading=tag('h3',icon+' '+title);
-    const stage=mode, answer=tag('p',stage==='school'?'先想想：你会去哪里找线索？':'','draw-answer');
-    let spoken='';
+    const stage=mode, prompt='先想想：你会去哪里找线索？';
+    const answer=tag('p',stage==='school'?prompt:'','draw-answer');
+    const topic=stage==='teen'?'进阶提示':'短答';
+    let spoken='', loaded='', loadState='loading', retryUsed=false, revealed=false, button=null, hint=null;
     const reveal=tag('button','看短答'); reveal.type='button';
     reveal.hidden=stage!=='school';
-    let revealed=false,loaded='';
-    reveal.addEventListener('click',()=>{revealed=!revealed;reveal.textContent=revealed?'收起短答':'看短答';answer.textContent=revealed?(loaded||'点「读原文」找答案。'):'先想想：你会去哪里找线索？';});
-    if (window.SWHY_KIDS_ANSWER) window.SWHY_KIDS_ANSWER.load(volume,n).then(data=>{
-      if (!card.isConnected) return;
-      loaded=data.answer||'';
-      if(stage==='teen') {
-        answer.textContent=data.lens||'读完原文，找一条支持解释的证据。';
-        spoken=title+'\n'+answer.textContent;
-      } else {
-        spoken=loaded?title+'\n'+loaded:'';
-        if (stage==='young'||revealed) answer.textContent=loaded||'点「读原文」继续看。';
+    const hasLoader=()=>typeof window.SWHY_KIDS_ANSWER?.load==='function';
+    const canRetry=()=>loadState==='failed'&&!retryUsed&&hasLoader();
+    function message(){
+      if(loadState==='loading') return topic+'正在加载，请稍后再点。';
+      if(loadState==='no-approved') return '本篇暂无可朗读的已审核'+topic+'，请点「读原文」。';
+      if(loadState==='failed') {
+        if(!hasLoader()) return topic+'组件未加载，请刷新页面或点「读原文」。';
+        return topic+'加载失败，'+(canRetry()?'可重试一次或点「读原文」。':'请点「读原文」。');
       }
+      return '';
+    }
+    function label(){
+      if(canRetry()) return '重试'+topic;
+      if(loadState==='no-approved') return '暂无'+topic;
+      if(loadState==='failed') return topic+'加载失败';
+      return stage==='school'?'听短答':'听朗读';
+    }
+    function show(){
+      answer.textContent=stage==='school'&&!revealed?prompt:(loadState==='ready'?loaded:message());
+      if(button)button.textContent=label();
+      if(hint)hint.textContent=message();
+    }
+    reveal.addEventListener('click',()=>{
+      revealed=!revealed;reveal.textContent=revealed?'收起短答':'看短答';
+      answer.textContent=revealed?(loadState==='ready'?loaded:message()):prompt;
     });
+    function loadCard(){
+      loadState='loading';loaded='';spoken='';show();
+      Promise.resolve().then(()=>{
+        if(!card.isConnected)return null;
+        if(!hasLoader())throw Error('answer loader unavailable');
+        return window.SWHY_KIDS_ANSWER.load(volume,n);
+      }).then(data=>{
+        if(!card.isConnected)return;
+        if(!data||typeof data!=='object')throw Error('answer request failed');
+        const text=stage==='teen'?data.lens:data.answer;
+        loaded=typeof text==='string'?text.trim():'';
+        loadState=loaded?'ready':'no-approved';
+        spoken=loaded?title+'\n'+loaded:'';
+        show();
+        if(loaded&&retryUsed&&hint)hint.textContent='加载成功，再点一次朗读。';
+      }).catch(()=>{
+        if(!card.isConnected)return;
+        loadState='failed';loaded='';spoken='';show();
+      });
+    }
     const actions=tag('div','','draw-actions'), link=tag('a','读原文');
     link.href='电子版/index.html#v='+encodeURIComponent(volume)+'&n='+n;
     link.setAttribute('aria-label','读原文：'+title); actions.append(link);
     if(stage==='school')actions.append(reveal);
     if(window.SWHY_READ){
-      const speech=tag('span'), button=tag('button',stage==='school'?'听短答':'听朗读'), hint=tag('span');
-      button.type='button'; hint.setAttribute('role','status'); speech.append(button,hint);
-      actions.append(speech); window.SWHY_READ.install(speech,()=>spoken);
+      const speech=tag('span'); button=tag('button',label());hint=tag('span');
+      button.type='button'; hint.setAttribute('role','status');hint.setAttribute('aria-live','polite');speech.append(button,hint);
+      // The existing reader handles only ready, already approved text. Do not tell it empty text is loading after failure.
+      button.addEventListener('click',event=>{
+        if(loadState==='ready')return;
+        event.stopImmediatePropagation();
+        if(canRetry()){retryUsed=true;loadCard();}
+        else hint.textContent=message();
+      });
+      actions.append(speech);window.SWHY_READ.install(speech,()=>spoken,label);
     }
-    card.append(heading,answer,tag('span','原书 · '+book+' · 电子编号 '+String(n).padStart(3,'0'),'draw-source'),actions); return card;
+    card.append(heading,answer,tag('span','原书 · '+book+' · 电子编号 '+String(n).padStart(3,'0'),'draw-source'),actions);
+    loadCard();return card;
   }
   const bagKey=()=> 'swhy-reading-bag-v1-'+mode;
   function useMode(stage,announce) {

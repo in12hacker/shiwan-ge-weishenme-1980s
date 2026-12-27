@@ -18,6 +18,18 @@
   var isIndex = !isBook && !isArticle && tocs.length > 0;
   if (!isBook && !isArticle && !isIndex) return;
 
+  // Full-book exports share the same local TTS controller and print-hidden controls.
+  if (isBook) {
+    if (!document.querySelector('link[href*="/read-aloud.css"]')) {
+      var speechStyle=document.createElement('link');speechStyle.rel='stylesheet';
+      speechStyle.href=new URL('assets/read-aloud.css',base).href;document.head.appendChild(speechStyle);
+    }
+    if (!document.querySelector('script[src*="/read-aloud.js"]')) {
+      var speechScript=document.createElement('script');speechScript.src=new URL('assets/read-aloud.js',base).href;
+      document.head.appendChild(speechScript);
+    }
+  }
+
   document.documentElement.classList.add('site-on');
   var $ = function (tag, cls, text) {
     var e = document.createElement(tag);
