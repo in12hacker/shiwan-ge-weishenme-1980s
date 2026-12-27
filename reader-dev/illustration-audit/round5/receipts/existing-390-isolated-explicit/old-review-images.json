@@ -1,0 +1,254 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med2-117-generated-0785.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "06861963018b7be5179f954319a22c9eb4acdff3ddcf75cd2eafb9ca5e1e5f95",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-med2-117-generated-0785-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e89840adc206c65a8ce052db7640f0f985ab81529805a3901711183ea3fa9163"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-005-directions-annotated-0793.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c2b185f34a8369081bfe401f18b527a8d02f312420b18bab9bb872ef36e50484",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-005-directions-annotated-0793-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3442b861aa911f57b9a83b8cde8f147cd0153c0217fc4238e67ab4060afd88f8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-008-contour-concept-0796.webp",
+    "native_size": [
+      1600,
+      1150
+    ],
+    "sha256": "8664e0c48b2e78f7ed4d445d762ed8f053612df0c2fe1b46296241a77274a42a",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-008-contour-concept-0796-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "f9a85361c05e72f5a9ee52a8ea028b759c29a0c7f1c92ff6d9ad313ec473b0b5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-008-usgs-lidar-0796.webp",
+    "native_size": [
+      1342,
+      753
+    ],
+    "sha256": "5e9bedf2a6e360a0bfeb30f38566f97c2478f3124e13493bedecf39c8f89d365",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-008-usgs-lidar-0796-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "89d212cb9f91131dc7dd798a674a447f2d0aefde2f3914a0ed72485e7e993e21"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-009-generated-0797.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "b12e8103647945b2adfbd077cde9ee432bea5285a222f4385d039f3df021e17c",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-009-generated-0797-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5d8f3e84ecf14d413b6863acfc3d2d220615aa8ff482a7ee088b7844a7332872"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-014-magnetic-declination-0802.webp",
+    "native_size": [
+      1600,
+      1100
+    ],
+    "sha256": "03ec7de39db46973fa2dace56cf6494da9def08c3936ba07753515d1be997397",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-014-magnetic-declination-0802-390.png",
+    "mobile_size": [
+      390,
+      268
+    ],
+    "mobile_sha256": "9e4fb7c4cf64c172184297425967b3252097bbd2680ad2d29389f5e168b72986"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-049-generated-0837.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "e5c9d8dceaaa9ca971decbfa9fefe306a7049d9d2fe065174c79ea76f9f39538",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-049-generated-0837-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3bce360a6d09ad0dbe889304805be56ae1a3b702589e341e6f18f1583582706f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-066-noaa-vailulu-0854.webp",
+    "native_size": [
+      1570,
+      637
+    ],
+    "sha256": "6a1ddd9a193d9d849c981cb03b3afbd9fb88b7be574ea1f384b1338b4ce2bbff",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-066-noaa-vailulu-0854-390.png",
+    "mobile_size": [
+      390,
+      158
+    ],
+    "mobile_sha256": "cb1fec2d7d3ed06756f8ebc551c72adfbab174aa7fd5e12286fde0b1ff4bd79b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-080-noaa-nodules-0868.webp",
+    "native_size": [
+      1919,
+      1077
+    ],
+    "sha256": "4ab332310d847e6481ca61e2c588c7edb81187d5dc448db4671f6700fae8ca2f",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-080-noaa-nodules-0868-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "25ea6ade151f01b2f02e03047868b3c26e7dbaef99e3698890d998ea54f7a9f9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-081-generated-0869.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "e3b77c7d570c58e5a89af3c51292a93a4edc04b949d16e3132b89713b9b8a1df",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-081-generated-0869-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "12c25d04972b54eeea50baad02cc95460996ff67e5cb188fb272760c96cb1b7a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-083-generated-v2-0871.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "989e21d723885a61e21966314d2d6935f9d51e95042e98fc2fb5ae876c5509ed",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-083-generated-v2-0871-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "89a055e0a96978005fff9a020ce578de7ef86f0fc135d042f6dd5d0d4c1f2402"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-085-generated-0873.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "282b0bc4c04a327d5db080e431165714064aa36401e2d6f597a6e1af5819fa25",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-085-generated-0873-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "d2ba22f7b786ad77945a685847c0eff8a966244790f541b6a5bd10adf0dff2cc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-085-old-faithful-0873.webp",
+    "native_size": [
+      4096,
+      2731
+    ],
+    "sha256": "25577642f50049aa7ee058418ab24fa0d628521ff7473187f1ecd406291c29fb",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-085-old-faithful-0873-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "136c4e3580d6a2a88ebac44d47cdcd5506fd7745aee6f5420a22bd50ee594dbe"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-105-generated-0893.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "85cd38263f15ffe60095c59e804e8f34605f4c0d255445b0b009f1923bc445b0",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-105-generated-0893-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "260b5e3bfbac4c8303472f1fdd36e7ce36a790f732818eebfaa3bbae55aee5e1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-112-usgs-midatlantic-0900.webp",
+    "native_size": [
+      1464,
+      1050
+    ],
+    "sha256": "d6b0798149fc20abe216dd862f6e27624df73d5d507b4a4e14106ac877462640",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-112-usgs-midatlantic-0900-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "ae56e5e5fa9e5972dabd1616addc9696d7ae5ab1438489d6fa291d234ee8c471"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-119-zagros-0907.webp",
+    "native_size": [
+      4096,
+      2731
+    ],
+    "sha256": "ce49245c595abf405eee510ff42f6fe44bb1d3f4a7c1cef49e8832c921d9686e",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-earth1-119-zagros-0907-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "749214a66bf3f61e4be779e0e196a2b4ee07219c48b8816c7da353436354c1fd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-019-m87-radio-0926.webp",
+    "native_size": [
+      3300,
+      2550
+    ],
+    "sha256": "c1ec20112356091ee9141b9321193bb9f0e871052ba503cd4fd0d0d10be9451b",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-astr1-019-m87-radio-0926-390.png",
+    "mobile_size": [
+      390,
+      301
+    ],
+    "mobile_sha256": "6100dc35c365651f29e14af5a54a95406e75d1f854f2e84b713bd4eea2c64ac3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-020-alma-hltauri-0927.webp",
+    "native_size": [
+      1800,
+      1800
+    ],
+    "sha256": "c15a84eb000998d012c19c16ed738062f391a59c7779870db10d63d8a3d40d59",
+    "mobile": ".review-stage/round5/existing-390-isolated-explicit/review-astr1-020-alma-hltauri-0927-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "c279739298b302529c614f4dc733d77fc1162d8ba6a67b7278855cc3c95eddcc"
+  }
+]

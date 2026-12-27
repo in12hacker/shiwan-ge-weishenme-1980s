@@ -1,0 +1,240 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-111-michigan-bif-0899.webp",
+    "native_size": [
+      1692,
+      1164
+    ],
+    "sha256": "6bd1c6548d00e92cd1c82d2877ad01b702b2173ba02efb1acdb83e388322c437",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-earth1-111-michigan-bif-0899-390.png",
+    "mobile_size": [
+      390,
+      268
+    ],
+    "mobile_sha256": "b82d90c5c633fb000de4fceddb4a98b07d0ece43e6bad4078dbc20225672316f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-114-coal-seam-0902.webp",
+    "native_size": [
+      4032,
+      3024
+    ],
+    "sha256": "322c3816348d0d35106d386c510a51ede2eaa68d38ea50a2d9c69870f6024282",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-earth1-114-coal-seam-0902-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "41f63bccd018698fb3200ab56e61a9ccb8da656c3cdc53dbccf368a043571a82"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-115-generated-0903.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "928bb585dfa71419fd7660c15622a8c24e790c2c90cae050d46452885bcc73d3",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-earth1-115-generated-0903-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4891da580fc301bfe33a2d5308496e287ece7e5f4699231a36261ab724dd8832"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-001-webb-spectrum-0908.webp",
+    "native_size": [
+      3840,
+      2356
+    ],
+    "sha256": "f0f91c14d87d188b8bb80a30797250e601aafe259f9554b696da1dd4dde7ed42",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-001-webb-spectrum-0908-390.png",
+    "mobile_size": [
+      390,
+      239
+    ],
+    "mobile_sha256": "b3b51e5ccf395185080c33643b533403378408ea662562395e42fe81887fc202"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-002-eso-airglow-0909.webp",
+    "native_size": [
+      3277,
+      4096
+    ],
+    "sha256": "4173aa335119d0679823ba594a5a7cf52cb0070dd013c7707ca80aef3591631e",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-002-eso-airglow-0909-390.png",
+    "mobile_size": [
+      390,
+      487
+    ],
+    "mobile_sha256": "8d856557fa85c71a5d125001701e7b9ef98d7bcecba3e24ef38338dc95e100d6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-004-planck-data-0911.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "31a5a8c267a0291ff6216ab367db25a931e1d4a933593dd6215d572552854a68",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-004-planck-data-0911-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4e6f41cf8a1874404826cce326bfb25327d9f7c8366705a429904323ae71c350"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-005-distance-data-0912.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c56aacbbae6664d60e6f70a47033d2d9a0025ec65e0ba31d65de84cfdd2a19fb",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-005-distance-data-0912-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3abc6f1b74331151ecee501f87387347e4dbeaf89575d56f10ee0ecfb2973954"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-006-gaia-0913.webp",
+    "native_size": [
+      4096,
+      2580
+    ],
+    "sha256": "ea7662a827071c07ba136b847e8bb1ce407cb4cccb08f265f0c77b159374fd52",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-006-gaia-0913-390.png",
+    "mobile_size": [
+      390,
+      246
+    ],
+    "mobile_sha256": "fa8f1475589c997629637dd19d01ddce949d52f5a6ba1a6f1f5671ac312116ed"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-007-cassiopeia-0914.webp",
+    "native_size": [
+      1920,
+      1813
+    ],
+    "sha256": "284eac79075c04ed92e0c0e1037792ed97bca77ba11d1fc10ecaf41d730f8262",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-007-cassiopeia-0914-390.png",
+    "mobile_size": [
+      390,
+      368
+    ],
+    "mobile_sha256": "da45a076e818608da73afb872548055c9070125922c5d269edad908e7c13ee9b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/astro1-007-ursa-minor-original.webp",
+    "native_size": [
+      210,
+      195
+    ],
+    "sha256": "21310d2b05bb95c32ac9c0368c5a1549c11d508b41303ff288cff3b01a79d9a3",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/astro1-007-ursa-minor-original-390.png",
+    "mobile_size": [
+      210,
+      195
+    ],
+    "mobile_sha256": "26e94a37ed8841ee26eb3fbdf84535859c68527bf377e8ccb6127777017da859"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/astro1-007-cassiopeia-original.webp",
+    "native_size": [
+      248,
+      247
+    ],
+    "sha256": "dbe6cbe709a1abbacad1b260e4be6cf77ecfda9c7200cbaa82062dc1e430796e",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/astro1-007-cassiopeia-original-390.png",
+    "mobile_size": [
+      248,
+      247
+    ],
+    "mobile_sha256": "0a08a1545006c8e5e52e5b973f2d43dc004d567d8475e8067453cbb70e0aae26"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-008-eso-startrail-0915.webp",
+    "native_size": [
+      4096,
+      2734
+    ],
+    "sha256": "5ae907aecd85af4f53b98293c134388fcf4385c4b970a1860e8a9486dea27175",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-008-eso-startrail-0915-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "c1f7c4ed14d121cf08543458f202d9f8729ee64b88884915314065cff13c92c1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-009-lightyear-data-0916.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "f64641cd8f1d1e5d57589cc0e9ae6f4f61a68cede24ae8ef308ffc4694e9e0c9",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-009-lightyear-data-0916-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "d0f914bd653a097f047b0b3414f715696d723282da3457c48e98e25be2ce56b9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-010-generated-v2-0917.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "76cae529992c9f3d00448c24775f054b53d12f4bbeaf33c1f1a25fbfd3a543e6",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-010-generated-v2-0917-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "46ca06d4d906249e6f3ff69a4d8c7171b69dcee4a9467c0a29fb3ffc0dcad737"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/astro1-010-twinkle-original.webp",
+    "native_size": [
+      441,
+      727
+    ],
+    "sha256": "14a5d2ef4db3ffefe34266c50e2b4ad6f3aa69ea41ec450ec7339462ec41c9d0",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/astro1-010-twinkle-original-390.png",
+    "mobile_size": [
+      390,
+      643
+    ],
+    "mobile_sha256": "3590b4c6ddd3be916f6782deb9da6252702a773cddfc9bbdf4482af9727d7351"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-011-blue-marble-0918.webp",
+    "native_size": [
+      1024,
+      1024
+    ],
+    "sha256": "9c72a995b4279deecd14a58baddf75dab883ff79f3657ed76be0ba8e9a1702fb",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-011-blue-marble-0918-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "a21b8ca106398582eb5524a8f688eb1c0e2beb6272bdaf72124c2a7dce3d3c81"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-011-bennu-0918.webp",
+    "native_size": [
+      1024,
+      968
+    ],
+    "sha256": "56b9963720dcddb59e2db0335f081589047e6a9ce31735111a33e76e907d0b5b",
+    "mobile": ".review-stage/round5/existing-390-earth1-111-119-astr1-001-011/review-astr1-011-bennu-0918-390.png",
+    "mobile_size": [
+      390,
+      369
+    ],
+    "mobile_sha256": "e28844b1ce8213c0b914502982f186c964cfda57e372648f62bdcd324c6477a0"
+  }
+]

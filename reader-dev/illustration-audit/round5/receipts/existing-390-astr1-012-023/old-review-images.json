@@ -1,0 +1,142 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-013-milkyway-0920.webp",
+    "native_size": [
+      4096,
+      2048
+    ],
+    "sha256": "9575d8d1d8491af522b70d9c3ae9456174144237e371a5bf02f36edb5d5b7ae5",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-013-milkyway-0920-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "75ed0ec2833f329f9bf30007c24496b7081bef1a3faa51c422aac2f296369e92"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-014-generated-0921.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "88a7531747732d9807c1e3587da55e41aa0732968072bcd40399599f75f102dc",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-014-generated-0921-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "9ebfe6f5679831b4d6a35571381468b59da119b020afbe3bc960ff89615b387b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-015-orientation-data-0922.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "f436b24ab33d562a84085019d9f13ec5034f44d9e0e2f7e36b9519db11fee682",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-015-orientation-data-0922-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7f8b6106a377e917ac6ef30540e6c20a1ed4d7cebc58875eedf59e7846f207dc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-016-celestial-sphere-0923.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ea1eae24eacb6a4e4d196334d263f21e6dfcaa81ad43bbbf088e93514af36fb5",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-016-celestial-sphere-0923-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e11a6f1413245ac7d232a89edad07041d737c9f43c41125b20d27441baba28df"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-017-meteor-crater-0924.webp",
+    "native_size": [
+      2880,
+      1920
+    ],
+    "sha256": "4c756de0365b5d8cc99a6d5d6b9dadeff0666ee21e41cee2e838b4cdd69873c3",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-017-meteor-crater-0924-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "79566ba03dca52b02a17193cf721434c2e8cfc5bbf79d5699f2ef093195619cd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-018-inverse-square-0925.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "94c4ba9c1ca73fb7a7c09382157dbf656f60fa381392ae6edcac1b2b4642b88a",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-018-inverse-square-0925-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5388725db4c5d815cd132d076bb3a76d180f70c697ba26392a3cd457d3aa1ff0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-021-trappist1b-eclipse-0928.webp",
+    "native_size": [
+      3840,
+      2825
+    ],
+    "sha256": "d1a37fe163be746acf7d87cb7a22b22b2b6e7fc6de19e87adc63d90a56227958",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-021-trappist1b-eclipse-0928-390.png",
+    "mobile_size": [
+      390,
+      287
+    ],
+    "mobile_sha256": "80f73f5d44f8cdecfcc2671dca738d4d1b97b1fd66e7b731750978a3febd51d6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-022-noaa-lenticular-0929.webp",
+    "native_size": [
+      4032,
+      3024
+    ],
+    "sha256": "1cd6774cedcdd9b51f8e1da0bfa66d67c04830999c50cbaeb6885a510d6905e4",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-022-noaa-lenticular-0929-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "a7a7c46e3f3681e189150f1936f67ee9fd7403812a3157dde72df4e76416ab83"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-023-earth-radius-0930.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "d31072f85e019003aabdcf208fbef4a3778cd0bffd43fad8f05d6b3558c28e26",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/review-astr1-023-earth-radius-0930-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "2c3c213b752b3a6688d869cdc8343d51fd454ec63275a32e0d47508ca2594945"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/astro1-023-earth-original.webp",
+    "native_size": [
+      489,
+      543
+    ],
+    "sha256": "a09341de27d898a68aaa9a596b2d128f3a3ceab35729dc3e7ee9cb5d5abe1c37",
+    "mobile": ".review-stage/round5/existing-390-astr1-012-023/astro1-023-earth-original-390.png",
+    "mobile_size": [
+      390,
+      433
+    ],
+    "mobile_sha256": "2b3c60a67f652476cfe14a106dbf67a984794d5139c5d04f7dcf1cec13c087a4"
+  }
+]

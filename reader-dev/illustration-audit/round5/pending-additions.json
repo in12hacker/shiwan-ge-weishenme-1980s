@@ -1,0 +1,262 @@
+[
+  {
+    "key": "地学_1/007",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "地球圆周几何关系"
+  },
+  {
+    "key": "地学_1/011",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实地球层结构"
+  },
+  {
+    "key": "地学_1/018",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "多种环状地貌成因对照"
+  },
+  {
+    "key": "地学_1/020",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "褶皱形成"
+  },
+  {
+    "key": "地学_1/021",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "软硬层侵蚀差异"
+  },
+  {
+    "key": "地学_1/022",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "断层抬升与节理"
+  },
+  {
+    "key": "地学_1/025",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实高山气象数据"
+  },
+  {
+    "key": "地学_1/026",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "板块碰撞与地壳增厚抬升"
+  },
+  {
+    "key": "地学_1/031",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "火山定年科学限定"
+  },
+  {
+    "key": "地学_1/032",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "断层弹性释放、位移"
+  },
+  {
+    "key": "地学_1/038",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "土层缓慢向坡下移动"
+  },
+  {
+    "key": "地学_1/043",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "地壳抬升及河流下切"
+  },
+  {
+    "key": "地学_1/045",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "实际多期岸线"
+  },
+  {
+    "key": "地学_1/046",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "径流汇集与河道漫溢自然过程"
+  },
+  {
+    "key": "地学_1/051",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "低平河漫滩和冲积洼地形成"
+  },
+  {
+    "key": "地学_1/052",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "高山湖多种自然成因"
+  },
+  {
+    "key": "地学_1/059",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然洋流的风与密度驱动"
+  },
+  {
+    "key": "地学_1/060",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "海水离子沉积与盐循环"
+  },
+  {
+    "key": "地学_1/062",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "大陆架自然成因及例外"
+  },
+  {
+    "key": "地学_1/065",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "海水与海底岩层年代区别"
+  },
+  {
+    "key": "地学_1/067",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "湾岬自然侵蚀沉积"
+  },
+  {
+    "key": "地学_1/069",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "地势高程的真实证据"
+  },
+  {
+    "key": "地学_1/070",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "火山岛与环礁形成"
+  },
+  {
+    "key": "地学_1/071",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "旧图是地形变化不是单纯潮水涨落，需追加解释"
+  },
+  {
+    "key": "地学_1/072",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "板块演化年代及隆升"
+  },
+  {
+    "key": "地学_1/076",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "日月引潮与潮幅"
+  },
+  {
+    "key": "地学_1/077",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "钱塘江自然地形如何放大潮波"
+  },
+  {
+    "key": "地学_1/087",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "地下自然热源"
+  },
+  {
+    "key": "地学_1/089",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "水沿裂隙溶蚀"
+  },
+  {
+    "key": "地学_1/090",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然岩溶形成"
+  },
+  {
+    "key": "地学_1/091",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "洞顶局部坍塌及溶蚀"
+  },
+  {
+    "key": "地学_1/092",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "季节与通风热惯性"
+  },
+  {
+    "key": "地学_1/094",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "高处积雪平衡"
+  },
+  {
+    "key": "地学_1/095",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实两极对照"
+  },
+  {
+    "key": "地学_1/096",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "积雪压实及冰川演化"
+  },
+  {
+    "key": "地学_1/097",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "轨道及自然反馈"
+  },
+  {
+    "key": "地学_1/098",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "生成擦痕仅一般概念，不能证庐山当地争议"
+  },
+  {
+    "key": "地学_1/099",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然冻融分选"
+  },
+  {
+    "key": "地学_1/100",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "沙漠多种成因非单一雨影"
+  },
+  {
+    "key": "地学_1/102",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "绿洲地表及地下水来源"
+  },
+  {
+    "key": "地学_1/103",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "风蚀岩性及多因素"
+  },
+  {
+    "key": "地学_1/110",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "矿物颜色与杂质、色心"
+  },
+  {
+    "key": "地学_1/111",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "古海沉积与自然氧化还原"
+  },
+  {
+    "key": "地学_1/114",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然煤化及地质年代"
+  },
+  {
+    "key": "地学_1/120",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "黄土流域侵蚀源头"
+  },
+  {
+    "key": "天文_1/002",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "大气与天体观察对照"
+  },
+  {
+    "key": "天文_1/008",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自转公转不同时间尺度"
+  },
+  {
+    "key": "天文_1/011",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自引力及材料强度决定圆度"
+  },
+  {
+    "key": "天文_1/013",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "季节与观银河中心或外侧"
+  },
+  {
+    "key": "天文_1/015",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "不同观察视点关系"
+  },
+  {
+    "key": "天文_1/017",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然天体碰撞合并的真实证据"
+  },
+  {
+    "key": "天文_1/023",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自转导致赤道隆起"
+  }
+]

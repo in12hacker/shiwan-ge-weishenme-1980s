@@ -1,0 +1,114 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-019-manicouagan-0807.webp",
+    "native_size": [
+      4096,
+      2726
+    ],
+    "sha256": "6e19b576d9c309c354c3d02d650c392a10ca87d7ac9a90e9b15de5da6e8222df",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-019-manicouagan-0807-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "d14d366f005ecc073e35b79507a2f6305204c056f8d380e90b16d8241c443a34"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-019-mazama-0807.webp",
+    "native_size": [
+      4096,
+      2726
+    ],
+    "sha256": "718eb2575335843b5e42f4cc2405c984e8f0938a6c0d081acc99ff0bcb485f6f",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-019-mazama-0807-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ed104e4618169bf4fbe4793848d217f7938e92501ad220b5a014c37bd0c26987"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-057-generated-0845.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "600c873862549f44814047a5e5f5dadcd3b37823f35e322f54ec167d100a366d",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-057-generated-0845-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fa72b0dd8f27611038bdd05c04a1835a831d230e89ce2a1018e85081ec618c95"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-078-generated-0866.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "51964f97decd80870649e7b7548c1c4dc427012b826a9eb4c3447285bb81907d",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-078-generated-0866-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ae510cdfaa1fc1f751468e0f267664b30507bd42470c49edf385f678ad556e17"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-109-feldspars-granite-0897.webp",
+    "native_size": [
+      2256,
+      1752
+    ],
+    "sha256": "39404fd27053689da7e966a6c715d0e6f1622ab3baefbb6ee31fc93d340d0407",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-109-feldspars-granite-0897-390.png",
+    "mobile_size": [
+      390,
+      303
+    ],
+    "mobile_sha256": "fc92d9ef2957412d53c32392e9c522b1481725a12397592cf0bf3adaa0eef4ab"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-110-amethyst-0898.webp",
+    "native_size": [
+      4007,
+      2958
+    ],
+    "sha256": "f2649329139511c7785f932eed717a3c06a7dedb12ef7c16ac6efa5f5a2a00bd",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-110-amethyst-0898-390.png",
+    "mobile_size": [
+      390,
+      288
+    ],
+    "mobile_sha256": "ad57cddaf7c1b786207aff6de664087bad17f115887397274d33a4e7cf731222"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-110-clear-quartz-0898.webp",
+    "native_size": [
+      3258,
+      2273
+    ],
+    "sha256": "551c4547d09d907adbe838912c000fa9e34a27ae63238c2aef21dec583f320b8",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-earth1-110-clear-quartz-0898-390.png",
+    "mobile_size": [
+      390,
+      272
+    ],
+    "mobile_sha256": "75058606529e4fcf0376144524b8a5c20efc0b6b61c34fe927338b10d9faabfa"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-012-generated-0919.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "bfcd410abbe050d9c269316316b4e0f6eff9004b3995e6063691adc6cfd1f680",
+    "mobile": ".review-stage/round5/existing-390-ordinary-zero-pool-verified/review-astr1-012-generated-0919-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7ed66b4702cc525ec4713322355d71687151c915c852a82b75747ec772853e37"
+  }
+]

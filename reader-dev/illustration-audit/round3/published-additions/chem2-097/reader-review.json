@@ -1,0 +1,13 @@
+{
+  "publication": "actual Pages independently verified 7 HTTP200 and exact SHA",
+  "verified_by": "reader_safe_batch",
+  "master": "fbe1f7b3fe31a85f96154aeddfbe40c1c1cc0386",
+  "pages": "7651a7327aa8a1ee5e531a4acb74709de6c5a26a",
+  "workflow": "52056090902",
+  "workflow_status": "completed success",
+  "delta_sha256": "e71a12824410d4b18c22d49f7821b841da689a4f10c2f43d1566c138168a49e8",
+  "reproduction_all_seven_sha_exact": true,
+  "new_figures": 1,
+  "new_covered_articles": 0,
+  "existing_assets_deleted": 0
+}

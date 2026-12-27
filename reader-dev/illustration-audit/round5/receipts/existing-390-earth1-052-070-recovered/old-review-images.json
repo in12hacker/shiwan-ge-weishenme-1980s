@@ -1,0 +1,380 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-125-dongting-data-recovered.webp",
+    "native_size": [
+      1600,
+      1100
+    ],
+    "sha256": "6661bdb7f90f9bb10d9d876fbf95a5a8ca3afef9e8d4ad6d4a9dde4d731d9f2a",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-125-dongting-data-recovered-390.png",
+    "mobile_size": [
+      390,
+      268
+    ],
+    "mobile_sha256": "b7b242e849f187e591f7c98ecbdd77b45fd40260c0eecea8fd0c4097abe3f061"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-125-nasa-dongting-recovered.webp",
+    "native_size": [
+      2496,
+      4096
+    ],
+    "sha256": "02f85e451aff8ede55af81cf4933971018758b80ec7e1efd9db0ff4c5d49066d",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-125-nasa-dongting-recovered-390.png",
+    "mobile_size": [
+      390,
+      640
+    ],
+    "mobile_sha256": "2ce8d6b402e29e361d0cb3de11104267d1a2a33d8152d304add8ea628cd1603b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-052-nasa-tibet-lakes-0840.webp",
+    "native_size": [
+      1280,
+      1247
+    ],
+    "sha256": "a83bfe1d2136101023773f8c16c1065f078c996b5b4def89cdf084c4c64fd1ae",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-052-nasa-tibet-lakes-0840-390.png",
+    "mobile_size": [
+      390,
+      380
+    ],
+    "mobile_sha256": "52e8ff8bfb82123bef82748771ede57af08af5c3ea76c1b2d049b82c15839c68"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-052-usgs-crater-lake-0840.webp",
+    "native_size": [
+      1429,
+      781
+    ],
+    "sha256": "f03eacf72f982763054d53f04b7a02690c1aa8804dce79c5376060565e0a3596",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-052-usgs-crater-lake-0840-390.png",
+    "mobile_size": [
+      390,
+      213
+    ],
+    "mobile_sha256": "651f9102860985634c53b03aa07d784445fcfed94deffd06bac1142088389483"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-053-generated-0841.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "d08825fc09ccfb9df6069a7148f02e8bb6394d2f403c4f095dd9bf0abf7f7ae1",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-053-generated-0841-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "b0c65e0935f59174364f649510f7992c3b7d0376d96a833f391c3a528f7bf3f2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-053-nasa-balkhash-0841.webp",
+    "native_size": [
+      788,
+      1252
+    ],
+    "sha256": "9c14f8a83a7f877eab34c4afc656fa64a65196b75d66010c24dc2c33165fde21",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-053-nasa-balkhash-0841-390.png",
+    "mobile_size": [
+      390,
+      620
+    ],
+    "mobile_sha256": "a7ed6cfd9bc71e245fc2b262d952a3f98a4f42edad15b139f3bc285f6fe98640"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-054-generated-0842.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a82099ce60204c413ff846459edf0efae266db23147e25f44b23c8f1131073a4",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-054-generated-0842-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "18288d619fa84d30a8a774930696e95d4c18c5725ecd65577254e3dd894ff832"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-054-nasa-rift-0842.webp",
+    "native_size": [
+      2706,
+      2134
+    ],
+    "sha256": "2577c5cfcdb0931ea2540e168057f626f286921940ac0c358be9edfca4b00302",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-054-nasa-rift-0842-390.png",
+    "mobile_size": [
+      390,
+      308
+    ],
+    "mobile_sha256": "6da83c3c7834eccd836b4ab31f5104c816669c401a286cda7af6af9dd0d42cb8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-055-generated-0843.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "adf56c6c2fd9141c21ccaae680df310bd5043ce3d6b3d77edfb8904e7a786c52",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-055-generated-0843-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4c5b4236dd38b7b8fb101708da065e06cb2e9a02991be2a394b3ba22155adb6d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-055-nasa-saimaa-0843.webp",
+    "native_size": [
+      1152,
+      1280
+    ],
+    "sha256": "7165a6712b1bf505b36eba2be8e0ff2e67b5622dd7e74f40e8741bdd9440c6eb",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-055-nasa-saimaa-0843-390.png",
+    "mobile_size": [
+      390,
+      433
+    ],
+    "mobile_sha256": "5c43e90117ab709ac6d83793f8b9851613112f16133b16d122be67ef5a4d44b3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-056-urmia-comparison-0844.webp",
+    "native_size": [
+      2010,
+      1470
+    ],
+    "sha256": "d026d64d89ad33d88383dc32b1bcc60c5feba37a5c6b3e029b8aa2c4fd902a6d",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-056-urmia-comparison-0844-390.png",
+    "mobile_size": [
+      390,
+      285
+    ],
+    "mobile_sha256": "5753b41ab5cc26ce691a3216e254c2e8993cc1bc2f625e3456661731d595fd4b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-058-generated-0846.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c2f76d48ec8e173ee176a06d4af5735b5da3fd8434a6ed8bb5592582e1b4c700",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-058-generated-0846-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "9119b5767b6ffbbf5352a566c1769c9fe6b76c83d1345907db8c263f2ec8d482"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-059-nasa-ecco-0847.webp",
+    "native_size": [
+      1920,
+      1080
+    ],
+    "sha256": "a91172e3afac1252edc5ee11f83a39707910d49959fb06a24fe151b39db5b590",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-059-nasa-ecco-0847-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "2c2c4d0fafc1c115a863e0fb9d5801f1ac1eb427c0c066b509b1a85058e3aa69"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-060-generated-0848.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "9b8becd6707f17195f4dce91d6ae5f8383d96de913f4b273e6f500bf793e3df8",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-060-generated-0848-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1cb47320b25073e156c7b3678a0a200aab86eef4196f69a3c3357669b26d5e63"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-060-noaa-vents-0848.webp",
+    "native_size": [
+      1017,
+      766
+    ],
+    "sha256": "c810d5343344b28ec60fa38fffb9baee4bf1ed33a9a7c7677f79ec62d46357d4",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-060-noaa-vents-0848-390.png",
+    "mobile_size": [
+      390,
+      294
+    ],
+    "mobile_sha256": "0983c3f57704389c98b757f96b2d21515c71f4a9e0f6b572d486087c08505762"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-062-generated-0850.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0dffe48d5fd14bbb224a1e0d22510cbac50b573d2545fc0df08921eea56e2b8c",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-062-generated-0850-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3c267fe2721e066167b5fc5ae6495a5dcf09623da8cc11c0db910429af7407e2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-062-noaa-canyon-0850.webp",
+    "native_size": [
+      1431,
+      803
+    ],
+    "sha256": "d689d9c8d3be04d69180362ee823c16c2585229f92af3d5c74a85456877c9341",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-062-noaa-canyon-0850-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "4528066b74b8312b06fd4cb1d9cee383b3f805b9ea3eec60dc9bf284007230a6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-063-generated-0851.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "4aa0ebb72b54f8d848ac287212b99c080f70494e8dbadbc899819e7fce2fce46",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-063-generated-0851-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "40102d5781629029c18236614be3d5c494af31ee8f9bea7e3c6e572ddb142eae"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-063-noaa-mapping-0851.webp",
+    "native_size": [
+      3000,
+      1337
+    ],
+    "sha256": "2376d3fe0699104830e95607792a3b11b2c5360b17ec38e52865a550b7fe3e5b",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-063-noaa-mapping-0851-390.png",
+    "mobile_size": [
+      390,
+      174
+    ],
+    "mobile_sha256": "9a2c0592687bc79572817447d6ce3d27cc8320b757f3eb6a10ffb5ae0132117e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-064-crameri-age-0852.webp",
+    "native_size": [
+      4096,
+      2011
+    ],
+    "sha256": "e07956eda3ba9189feff6aea7af336703c7704e594c89dcd8099eef4687cf911",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-064-crameri-age-0852-390.png",
+    "mobile_size": [
+      390,
+      191
+    ],
+    "mobile_sha256": "bfdfe914d6a2856a39a200350a64099fa63c541dc740f7558422cc0b40b13ed0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0852.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "6f510387159068bb43152dde7b6e0ae9c3cbfe0b7779822bf6cc176562284d29",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/cover-color-0852-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "c69452edace50fe9d3c15517f12860382c88741248bff738e559d96c883231b9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-065-generated-0853.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0067418d238044e0b7b4e0e9306bbdfe4c8071e1b5c06fcc8dfbd223950b4b2b",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-065-generated-0853-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e126a80157f6001ab1a3e830ac3c4aaca6754a5ad914856dc81147fe46cb782e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-067-generated-0855.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "63804f039da41caf3697cbcb91b32c9eafb49a40d2c9be62c54b95fca833e5bf",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-067-generated-0855-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "40297b80d00f0db99d2221b506c39e3c6e9b9638e00bb017a3038658d7242028"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-068-queenbess-comparison-0856.webp",
+    "native_size": [
+      1360,
+      1900
+    ],
+    "sha256": "b39993b85968dfe56ebb5e33b9ee32c6c9a67b281c1de46be42edea7eff0d4a3",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-068-queenbess-comparison-0856-390.png",
+    "mobile_size": [
+      390,
+      545
+    ],
+    "mobile_sha256": "0dd770be46a8f60502f1298612fe2e33d6a3eb9f7efd977c499c2876411cab09"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-069-nasa-ijsselmeer-0857.webp",
+    "native_size": [
+      1280,
+      1280
+    ],
+    "sha256": "771aabb70dd19196bc5cc9acc79c37ddc52bbd659e55aa62bd2bb775325c8eeb",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-069-nasa-ijsselmeer-0857-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f3ecb793b5f486a47525e7b692500ae19d0319921af5da8c9fa8719ee9dd184a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-070-nasa-hawaii-0858.webp",
+    "native_size": [
+      1280,
+      1279
+    ],
+    "sha256": "fbea054950084ac63fc62dde4c71ff2ebb0b0368562edc5e29284dbedcc20078",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-070-nasa-hawaii-0858-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "8f77b2e299d6a9e3ad5c4d20433ba5f131402daac0a3963b8b2298d1cbedaca8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-070-nasa-atoll-0858.webp",
+    "native_size": [
+      1000,
+      1000
+    ],
+    "sha256": "196824adac911fec888767c1b24e9ba89e56556f3dbdf3e7fb021d819f775e5c",
+    "mobile": ".review-stage/round5/existing-390-earth1-052-070-recovered/review-earth1-070-nasa-atoll-0858-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "3b1d6d5cdb2c03bc044d07e0fa95cdaf5af8482c3d4d701b8a83612828b6c742"
+  }
+]

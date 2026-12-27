@@ -1,0 +1,27 @@
+{
+  "key": "化学_2/097",
+  "reviewer": "illustration_science independent actual native RGB, 390, CMYK, PDF reference report",
+  "native_sha256": "8de8e082e16b18b5553d0ea169b5b25379f02b7c7ba81a091e608728fe4862e1",
+  "mobile_sha256": "d49721dbf08cd8c10f5ebba99fbeb48d70c4f017f5486b653025a669f600b0a4",
+  "native_size": [
+    2133,
+    2118
+  ],
+  "mobile_size": [
+    390,
+    387
+  ],
+  "source_mother_sha256": "13c712adb918cbae50c97413e8ce202c4f6c943de94d8bd574b25f00b98a4fc1",
+  "source_pdf_sha256": "43755743ba6048fa923946cb6780462ef959a45bc5b2132804ef7cfec45d60e2",
+  "pdf_reference_sha256": "16c0de0ea0ae7134483fa42b8b980319d325b74f700cfc5b70ccbdaf19601993",
+  "science_accuracy": "PASS",
+  "explanatory_power": "PASS",
+  "publication_quality": "PASS",
+  "mobile_readability": "PASS with complete Chinese legend and click original",
+  "license": "Frontiers CC BY4 confirmed original 2017 authors and cited paper",
+  "note": "原图四阶段、果色、不同趋势完整；RGB与PDF原显示视觉一致，不称曲线精确数值、通用时序或涩度实测。",
+  "coverage_increment": 0,
+  "existing_images_preserved": true,
+  "reader_pending": true,
+  "published": false
+}

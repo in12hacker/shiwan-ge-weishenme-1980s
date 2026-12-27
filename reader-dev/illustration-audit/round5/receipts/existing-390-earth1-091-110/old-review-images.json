@@ -1,0 +1,310 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-091-qinglong-bridge-0879.webp",
+    "native_size": [
+      3072,
+      4096
+    ],
+    "sha256": "ee6be355a43447e50e0e80dd7668cc835f011a2657d390f3b75827f4668e4337",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-091-qinglong-bridge-0879-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "744c906f70f568a9b137df885512265fa8921354e625ce0ab8e58b52a6991479"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-092-generated-0880.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "92a24baeccd01719a7a4a17f4f093f2d8c0acaab931f89212f2391c68ca39f87",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-092-generated-0880-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4ec56b93c218723738ff05cfdd01cbf2f6f1556d4a2f00d99bf862abd209accc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-093-mammoth-dripstones-0881.webp",
+    "native_size": [
+      3000,
+      3000
+    ],
+    "sha256": "06dfae2ae5a761ccd8de95ecd18cd71259310c1339e3209ad2c8a3e75e6e67da",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-093-mammoth-dripstones-0881-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b5e6dd706caa6e423f90f251b3b82b4b4fb3a3ffc03df52d371ac7116e4889c6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0881.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "96759c167d8e31093f82d1eccd85f4617be24f9efd0999551a85d371fa651df8",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/cover-color-0881-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "3a839316bd27711cf2a00a7ab06a85bf0de39408b339f1cd7cc6bbe8310b2a04"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-094-himalaya-comparison-0882.webp",
+    "native_size": [
+      1360,
+      1900
+    ],
+    "sha256": "ce542727a44facd123f7b5e930b3f1d44bd11ca4d6a3af4e39f93e68cb89d1d6",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-094-himalaya-comparison-0882-390.png",
+    "mobile_size": [
+      390,
+      545
+    ],
+    "mobile_sha256": "99e4d219cf86bbfc47a7941409bfa7c83cba255db226c96d046614598a867eb0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-095-generated-0883.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "49ecd9f0ecae3f81ef949898ce65077d0d2ea2c24d1f49483e094a72343209e6",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-095-generated-0883-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "383115b30d9defa3c8ba46f9149f3c8b21f2877733cb814f9bc9913c2a57356c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/earth1-095-polar-ice.webp",
+    "native_size": [
+      1536,
+      768
+    ],
+    "sha256": "d82356e8a32c6f509609914fc0e137f725caed6841741d3c96e096b7dd588fa5",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/earth1-095-polar-ice-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "ea1083e54b953a296612f79bfb2b15ca015d126c808fb30874b023738df7e717"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-096-petermann-comparison-0884.webp",
+    "native_size": [
+      1360,
+      2750
+    ],
+    "sha256": "c0b5b67d5e495528b356d33de563c2dcec71e6081b6d9a6dac63f25fc9d6e4fe",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-096-petermann-comparison-0884-390.png",
+    "mobile_size": [
+      390,
+      789
+    ],
+    "mobile_sha256": "dafd2d0be3f56d7feede18d489994a9aa7d208c5e5ef70d5ef612a575d4aec4f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-097-vostok-temperature-0885.webp",
+    "native_size": [
+      1600,
+      1100
+    ],
+    "sha256": "a9da3af46b3b63f7383a1837ea13d52e94eec4a7756aa6fb7142d2b3a6d31a36",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-097-vostok-temperature-0885-390.png",
+    "mobile_size": [
+      390,
+      268
+    ],
+    "mobile_sha256": "111f24834ecd148768aeb520e579b3ab9dfa9d9da393d6f85a42f78428e7daf3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-098-generated-v2-0886.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "42f9fc979f7c47c810b4fbf459e916f58806e3f9675c19a09083efe98c5764f4",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-098-generated-v2-0886-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "40eb1a80bbd09f524af8b9d328ab665a12e4cb5bb726b6ec373ed7184b2e2b8e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-098-mount-lu-0886.webp",
+    "native_size": [
+      2592,
+      1944
+    ],
+    "sha256": "d8ccac99bdae4f591ab9521478df862f928a8e33fafa9a1aa31bb6d0555d7254",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-098-mount-lu-0886-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "eef8702b56b094352e07f2ad04a3c415f19f214a19a32007007c405ba7aaab21"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-099-svalbard-stone-rings-0887.webp",
+    "native_size": [
+      2560,
+      1920
+    ],
+    "sha256": "773f9be79d23a59ed6296334442e5ef9d4d0498ee7388928a7574914b9781e0f",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-099-svalbard-stone-rings-0887-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "49c6c2c568e074f79272f7946ce67bf53ef559a0b4943393012c962c388a846a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-100-generated-0888.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a08b88068b0096f3204e7c8ca40d99ac49a82f94dabf206211d6f29bddc517f7",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-100-generated-0888-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "da8743ea3a6f0a5547e648d350150f84688159a7583cda5ecd5165072bbb05aa"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-101-generated-v2-0889.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "3d2ffa11789142ca2d0b6d462fed9dd4f5be6abaa9b1aff394d962b6a2a66c18",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-101-generated-v2-0889-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "91ecc110ded06e0784ce4a478a964eaffb69a463fa0c52476406ef1c25a7a8e4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-101-usgs-kelso-0889.webp",
+    "native_size": [
+      800,
+      600
+    ],
+    "sha256": "ed6a73165233b5c9360fe02972634d2c1ff2f5dec4a4397e2eff725508b10544",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-101-usgs-kelso-0889-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "cffe0c49b804bdccf562a29d696165d9bb5fa46958d8a83103c487653dea0970"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/earth1-101-singing-dune-original.webp",
+    "native_size": [
+      530,
+      201
+    ],
+    "sha256": "dd9da85a584dd9510d5e80432cf50d4fad5da2792cd0b36287e56648816843a6",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/earth1-101-singing-dune-original-390.png",
+    "mobile_size": [
+      390,
+      148
+    ],
+    "mobile_sha256": "39546c2551942394e100046c830258350bccba931693ce6bcb4e38dbc13eb29c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-102-nasa-yanqi-0890.webp",
+    "native_size": [
+      1280,
+      1164
+    ],
+    "sha256": "e7198aa73d201750a52c686b0e86f67cc81cd891c35eda9ffd2da6338aa2d88e",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-102-nasa-yanqi-0890-390.png",
+    "mobile_size": [
+      390,
+      355
+    ],
+    "mobile_sha256": "dd371fd82b6db830469378f35dc14752b8bf8f777e52632c05a90085a45e3e45"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-103-generated-0891.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "1c5a852e3616bf2d26f3aed48633eee95611926303923bf81cb0f229307ed20f",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-103-generated-0891-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "76dba159a1ea2999b717d13fb1ad1cf5b3e60d53c695179d42099daaf530134f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-103-windy-gap-0891.webp",
+    "native_size": [
+      2477,
+      1752
+    ],
+    "sha256": "7bd21b940d87fb7090fb4bdff73de289d8310e86ad9ab86de623c558eb2cf784",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-103-windy-gap-0891-390.png",
+    "mobile_size": [
+      390,
+      276
+    ],
+    "mobile_sha256": "78f6c437106bbdc434e28b6c40576b312082cd11500d8b6f6b915a8820deac0f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-106-generated-0894.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "79887e115217d0784b78d2798fcc328f2f33398866f844beee78410f7942928f",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-106-generated-0894-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1801b12362692f6432039c6ad5b5deecb4944abdbd493b115a88ad10617dd8cf"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-107-generated-v2-0895.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "523448b8a23d0950b1b44323b2cc69d52f8adb619ae69855d08a057fdbf0d1ba",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-107-generated-v2-0895-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "aaa9878898f16b59a7375ab3c3f06afd1734737fa95f027ad2c8d7c56b17871e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-earth1-108-generated-0896.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "6c1fa1a6c36b89e9ee4757cee8c78fa03dc825f75a53fa0f100884ede0a33211",
+    "mobile": ".review-stage/round5/existing-390-earth1-091-110/review-earth1-108-generated-0896-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "beaa880817e35e4e2e379a621e85f8d76fbae93f12dde6f2041c6c170556f1a9"
+  }
+]

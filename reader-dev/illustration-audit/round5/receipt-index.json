@@ -1,0 +1,62 @@
+[
+  {
+    "group": "existing-390-astr1-012-023",
+    "path": "existing-390-astr1-012-023/old-review-images.json",
+    "asset_records": 10,
+    "sha256": "85c251a4f527fd96e4e13917a2fffdbdef0900cda7525c875e674a297fe31fe0"
+  },
+  {
+    "group": "existing-390-earth1-001-016",
+    "path": "existing-390-earth1-001-016/old-review-images.json",
+    "asset_records": 14,
+    "sha256": "20110a5e53f2690213d2f35c07fca9a769c310ebce230a8920047911c2fe802d"
+  },
+  {
+    "group": "existing-390-earth1-017-036",
+    "path": "existing-390-earth1-017-036/old-review-images.json",
+    "asset_records": 26,
+    "sha256": "9ab648939fa7eca68b5187cd8235276d6b0a988d43ffc8f00f7b7f3c6cfaecee"
+  },
+  {
+    "group": "existing-390-earth1-037-051-recovered",
+    "path": "existing-390-earth1-037-051-recovered/old-review-images.json",
+    "asset_records": 29,
+    "sha256": "eb96198f28ba754080b1d20acc576ffab3cc72eec7369d4523c6dd90beffdcc2"
+  },
+  {
+    "group": "existing-390-earth1-052-070-recovered",
+    "path": "existing-390-earth1-052-070-recovered/old-review-images.json",
+    "asset_records": 27,
+    "sha256": "8ce60ba9299f856a5cf45eb9f45494f3d412ec11a7054bdfbe38223d56aefca6"
+  },
+  {
+    "group": "existing-390-earth1-071-090",
+    "path": "existing-390-earth1-071-090/old-review-images.json",
+    "asset_records": 13,
+    "sha256": "1dbf946109d10b62ebf154be5cf8ab7d3ea98a9d900f829032593c79f6f3ed35"
+  },
+  {
+    "group": "existing-390-earth1-091-110",
+    "path": "existing-390-earth1-091-110/old-review-images.json",
+    "asset_records": 22,
+    "sha256": "04e56ee0009ff29b42c6a38affd166769d4b149fccab7c9985a67505120ea362"
+  },
+  {
+    "group": "existing-390-earth1-111-119-astr1-001-011",
+    "path": "existing-390-earth1-111-119-astr1-001-011/old-review-images.json",
+    "asset_records": 17,
+    "sha256": "bc9e5619d4f7ba66b24b6adfd3fe02a2d451b4f7c70c4c35365321539ccc10e1"
+  },
+  {
+    "group": "existing-390-isolated-explicit",
+    "path": "existing-390-isolated-explicit/old-review-images.json",
+    "asset_records": 18,
+    "sha256": "c2511e5a8e5a323032ae33e9be77d9e7b22a857d262e5943358b2f268b0ca6f8"
+  },
+  {
+    "group": "existing-390-ordinary-zero-pool-verified",
+    "path": "existing-390-ordinary-zero-pool-verified/old-review-images.json",
+    "asset_records": 8,
+    "sha256": "64f39d8a5d359f4ad8db1d0e8f35df3470036502f66da7d4a1a5e99a2f6d9b3c"
+  }
+]

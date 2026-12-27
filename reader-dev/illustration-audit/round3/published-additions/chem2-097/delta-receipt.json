@@ -1,0 +1,58 @@
+[
+  {
+    "path": "电子版/export/化学_2/097.html",
+    "sha256": "1a3c4cb04502aa5b53e864609509e94e086338546fccd4bf2e486c18f1c6ec98",
+    "git_blob": "f7a30d2d58d46a56920072767b244d91808548cb",
+    "size": 30372,
+    "previous_sha256": "3ba4a666211756578a8ae1de67a23ee540dd504d2589595bf85ad315b9bc1a64",
+    "previous_git_blob": "1ad1020100b4e925acbc23f0e2542c805954fa93"
+  },
+  {
+    "path": "电子版/export/books/化学_2.html",
+    "sha256": "4ce1aad81fd7c147b51dcac437383c2b77f2f143a3ca5093f6d99a4282e3f1b9",
+    "git_blob": "4201c72edb9ed2d1178cd2d14129f17c906c4580",
+    "size": 3231026,
+    "previous_sha256": "093663e7ea348f300f9dcc1f283817d1f36ff2334363bf88d6cfb3c271aa51f0",
+    "previous_git_blob": "ca897ceac73904d8aee00ba98b053ac3f7983aa3"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "sha256": "6b40d64b3173cb274d5209d70b1f75668d05d419a73ce895cb8d00fcaaac4e84",
+    "git_blob": "10fb6c8c1a18275ab57377be7e94053e4d1bba96",
+    "size": 144380,
+    "previous_sha256": "e144885887d1d4d14872e56a4d69cdb9a16a55d57081b9a9d6e26044d6d91146",
+    "previous_git_blob": "430d31e40efb5148b02377a257f274316f4aff9c"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-chem2-097-shiraz-ripening-8de8e082e16b.png",
+    "sha256": "8de8e082e16b18b5553d0ea169b5b25379f02b7c7ba81a091e608728fe4862e1",
+    "git_blob": "2e983202404708f8ac3c24f98a3e97874b49ae3e",
+    "size": 1419429,
+    "previous_sha256": null,
+    "previous_git_blob": null
+  },
+  {
+    "path": "index.html",
+    "sha256": "3e0dc74c47cd28177883ac86461eeb878c8ed8a548a1aebf9eaea4ea7f59d751",
+    "git_blob": "cbf6f289722d7f3f3374744d85851e3c9ee16e37",
+    "size": 10879,
+    "previous_sha256": "f2e0d00d5cf3d4c07ce6ead2207d5948d32565bfa33badb756c0c7aefe549fb0",
+    "previous_git_blob": "99e3ea0e92bb33cf853b80230c05b854d2d345ea"
+  },
+  {
+    "path": "电子版/index.html",
+    "sha256": "42bddd99bd21810df073a62dbd3e75364a8ecbbd3dce72b60d7add71127a6513",
+    "git_blob": "ec5a6babab23e64d2680cdba91eb0e7903d0e75f",
+    "size": 4844,
+    "previous_sha256": "82f58c820ffc6ddb67425fe120a1c4811c80b4b89b519bf01437010220426eca",
+    "previous_git_blob": "49a8f19a39350afdc1796f95b4a3f727e2dafc0b"
+  },
+  {
+    "path": "电子版/data/manifest.js",
+    "sha256": "f8af1385ec5c20613cf044d5f5db4104b0de5463ad6849408c677a49b60b237c",
+    "git_blob": "0ea5359f979cda26f508f75690b9978fbc6f63df",
+    "size": 2554,
+    "previous_sha256": "8a25c19775b21e60f7299cc559c6865631e2ac378dd41b73d8850881fc9ce72d",
+    "previous_git_blob": "3cac6e7ce1cbda0b378b4867bcec9fcaa43d89be"
+  }
+]

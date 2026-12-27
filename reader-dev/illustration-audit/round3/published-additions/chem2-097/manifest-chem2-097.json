@@ -1,0 +1,62 @@
+[
+  {
+    "key": "化学_2/097",
+    "volume": "化学_2",
+    "id": 97,
+    "title": "为什么未成熟的水果又酸又硬又涩，成熟的水果又甜又软又香？",
+    "author": null,
+    "metadata_status": "public stable title verified; no original wording changes",
+    "path": "rogiers2017-shiraz-fig1-public-rgb.png",
+    "sha256": "8de8e082e16b18b5553d0ea169b5b25379f02b7c7ba81a091e608728fe4862e1",
+    "width": 2133,
+    "height": 2118,
+    "mobile_path": "rogiers2017-shiraz-fig1-390.png",
+    "mobile_sha256": "d49721dbf08cd8c10f5ebba99fbeb48d70c4f017f5486b653025a669f600b0a4",
+    "mobile_width": 390,
+    "mobile_height": 387,
+    "role": "science-main-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent native and 390 PASS with full Chinese figure legend; final metadata pending; reader and publication pending",
+    "source": "https://doi.org/10.3389/fpls.2017.01629",
+    "source_label": "Rogiers et al. 2017, Frontiers in Plant Science 8:1629, Fig.1",
+    "sources_additional": [
+      {
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01629/full",
+        "label": "Frontiers 原文、图1与CC BY许可"
+      }
+    ],
+    "caption": "真实科研出版图1，描述澳大利亚暖区设拉子葡萄（Shiraz）的果粒发育概念。横轴为开花后时间，四阶段依次为生长、缓慢生长、成熟与继续生长、衰老。浅紫带表示糖、紫带表示钾、浅蓝带表示水、粗绿转深紫曲线表示果粒质量。成熟第三阶段伴随果色变化、软化、风味与香气变化及苹果酸降解，糖逐渐累积。这些曲线表示不同物质和发育过程的定性趋势，不是同一量纲的实测曲线，不能读作固定时间和数值。图未测量涩味，也不意味着所有水果按同速、同时间或一定变甜。英文小字请点大图，中文图例解释主要信息。",
+    "alt": "真实发表科研示意图：葡萄果粒四个发育阶段、果色变化，糖、钾、水及果粒质量定性曲线，第三阶段伴随软化、香气与苹果酸降解。",
+    "technique": "原刊PDF物理第4页内嵌原生DeviceCMYK JPEG原件提取，保持2133×2118；使用PDF自身色彩转换CMYK→RGB PNG，不裁剪、重绘或升采样。另生成390及原PDF同框色彩参考，原PDF和CMYK完整保留。",
+    "media_attribution": [
+      {
+        "path": "rogiers2017-shiraz-fig1-public-rgb.png",
+        "creator": "Suzy Y. Rogiers; Zelmari A. Coetzee; Rob R. Walker; Alain Deloire; Stephen D. Tyerman",
+        "authors": [
+          "Suzy Y. Rogiers",
+          "Zelmari A. Coetzee",
+          "Rob R. Walker",
+          "Alain Deloire",
+          "Stephen D. Tyerman"
+        ],
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01629/full",
+        "original_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01629/pdf",
+        "original_figure": "Fig.1 on PDF physical page 4, xref461",
+        "paper_title": "Potassium in the Grape (Vitis vinifera L.) Berry: Transport and Function",
+        "publication": "10.3389/fpls.2017.01629",
+        "width": 2133,
+        "height": 2118,
+        "sha256": "8de8e082e16b18b5553d0ea169b5b25379f02b7c7ba81a091e608728fe4862e1",
+        "source_pdf_path": "rogiers2017-shiraz-article-original.pdf",
+        "source_pdf_sha256": "43755743ba6048fa923946cb6780462ef959a45bc5b2132804ef7cfec45d60e2",
+        "original_embedded_path": "rogiers2017-shiraz-fig1-original.jpeg",
+        "original_embedded_sha256": "13c712adb918cbae50c97413e8ce202c4f6c943de94d8bd574b25f00b98a4fc1",
+        "pdf_reference_preview_path": "rogiers2017-shiraz-fig1-pdf-reference-390.png",
+        "pdf_reference_preview_sha256": "16c0de0ea0ae7134483fa42b8b980319d325b74f700cfc5b70ccbdaf19601993",
+        "transformations": "原内嵌CMYK JPEG→PDF自身色彩转换为RGB PNG等像素尺寸；完整保留原曲线、标签、果色和分界。原PDF、原嵌母保留。390等比缩小。"
+      }
+    ]
+  }
+]

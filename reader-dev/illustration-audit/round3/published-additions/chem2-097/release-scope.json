@@ -1,0 +1,21 @@
+{
+  "key": "化学_2/097",
+  "base_master": "f2f594cdd7da40b8d40d24392b82347945d02431",
+  "base_pages": "e1b38f6d84879de316fd7e10fdd60e5aafee0ed0",
+  "only_paths": [
+    "电子版/export/化学_2/097.html",
+    "电子版/export/books/化学_2.html",
+    "电子版/assets/kids-answer.js",
+    "电子版/assets/supplement-figures/review-chem2-097-shiraz-ripening-8de8e082e16b.png",
+    "index.html",
+    "电子版/index.html",
+    "电子版/data/manifest.js"
+  ],
+  "old_figure_removal": 0,
+  "old_html_reverses_exact": true,
+  "coverage_increment": 0,
+  "scope": "append one independently SCI-passed original scholarly figure, preserving existing text/illustrations/age/safety/TTS; unique approvedFigures entry addition only, three entry version token increments as established maintenance; already fixed loader logic unchanged; reader pending. Raw CMYK and PDF original preserved.",
+  "version_from": "reader-figure-r2-20261227-a",
+  "version_to": "reader-figure-r3-20261227-b",
+  "reader_required_addendum": "New figure evidence contains direct same-image link 放大原图, allowing the stated small English labels to be viewed natively in all reading modes; only newly appended figure changed."
+}
