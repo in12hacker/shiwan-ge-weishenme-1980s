@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader_safe_batch (independent direct actual report)",
+  "verdict": "PASS",
+  "purpose": "Prevent proven controlled mixed-new-and-old approved registry/article cache omission, not an established user historical incident. Ordinary normal access previously working.",
+  "candidate_sha256": "516f1500cea67047d3dc8b0e1f57c8985716bf06f589580005d2e321642c27a8",
+  "actual_candidate_validation": "Three exact token substitutions and three exact loader substitutions reverse to original; real production loader normal version URL/no-cache, legacy no version compatibility, same-card deduplication, same 114 two image objects and print HTML, unregistered image rejected, synthetic protected route stays no-store and zero images; actual app checkUpdate uses manifest cache-busted new stamp and reload exactly once, repeat check no repeated notice. Original text, images, age/approved allowlist, protections and TTS unchanged.",
+  "public_verification": {
+    "master": "f2f594cdd7da40b8d40d24392b82347945d02431",
+    "pages": "e1b38f6d84879de316fd7e10fdd60e5aafee0ed0",
+    "workflow": 52054358321,
+    "conclusion": "success",
+    "http_200_exact_count": 4,
+    "ordinary_revisit": "Independent cloud Chrome normal new tab visit after pre-maintenance access, no cache clearing or hard refresh; older and newly added 114 figures both decoded; actual three new token and manifest timestamp probe visible; no erroneous update prompt."
+  },
+  "limits": "Main page HTTP max-age=600 can transiently keep old entry; do not claim zero delay or previously affected user profile. Subsequent accepted image increments update one shared version token in all three entry paths.",
+  "coverage_increment": 0,
+  "new_images": 0
+}

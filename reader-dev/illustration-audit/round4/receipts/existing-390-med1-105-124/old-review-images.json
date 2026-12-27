@@ -1,0 +1,30 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0644.webp",
+    "native_size": [
+      476,
+      480
+    ],
+    "sha256": "681c70e59f6808710becccae0665db1597e4b105cfcaec0fa0170743c01adaa6",
+    "mobile": ".review-stage/round4/existing-390-med1-105-124/cover-color-0644-390.png",
+    "mobile_size": [
+      390,
+      393
+    ],
+    "mobile_sha256": "010e9bb0b85ecbde921860d12b7c04832139487c1931b8a94615a1fd4ab8daef"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-medicine1-108-d1891755a897.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "18eb72f665c3ab2c5058a34d1dbd8f0782c4f75c2b55c5c5d31c81d5eb442617",
+    "mobile": ".review-stage/round4/existing-390-med1-105-124/review-medicine1-108-d1891755a897-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "8bac33f1264ab4c7243f283fee22eb9e623ab860a1f57573d41b269aeb507f2a"
+  }
+]

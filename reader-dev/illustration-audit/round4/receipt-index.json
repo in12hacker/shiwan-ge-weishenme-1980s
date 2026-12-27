@@ -1,0 +1,65 @@
+{
+  "receipts": [
+    {
+      "path": "receipts/existing-390-med-isolated-explicit/old-review-images.json",
+      "sha256": "a026383284e1f9f810654497b077d2d513a518af221615cd481b4426b71c2e3f",
+      "records": 14,
+      "native_and_mobile_actual": true,
+      "isolated_only": true
+    },
+    {
+      "path": "receipts/existing-390-med1-029-046-recovered/old-review-images.json",
+      "sha256": "bcd2e760af92eb0038b6afe2d49f062771c4191e434c8104374e5d65be21ecc4",
+      "records": 13,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    },
+    {
+      "path": "receipts/existing-390-med1-047-065/old-review-images.json",
+      "sha256": "6b00d15fc55e559d101d0a7d4b61c6dc292f8c79bcb2bbccf961b015b329d07b",
+      "records": 5,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    },
+    {
+      "path": "receipts/existing-390-med1-066-084-recovered/old-review-images.json",
+      "sha256": "54bb889e8d2c582a55cb8612d0ba6ec6c10ddc505e359365e87f4b27888a7bab",
+      "records": 13,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    },
+    {
+      "path": "receipts/existing-390-med1-085-104/old-review-images.json",
+      "sha256": "cf61477ed6d7a23112ec3dcafd3a36a0a86a728e2a47efb014801e5c0151823e",
+      "records": 17,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    },
+    {
+      "path": "receipts/existing-390-med1-105-124/old-review-images.json",
+      "sha256": "5ed206d39173e37509dd1d29a7cec9c669b2d7fd6fb8d7ab830250fd216d104f",
+      "records": 2,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    },
+    {
+      "path": "receipts/existing-390-med1-125-132/old-review-images.json",
+      "sha256": "73d29c5cc94aad4a114c85df93d5085a2cedb1a4a1fa53f4e416948056188a75",
+      "records": 3,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    },
+    {
+      "path": "receipts/existing-390-med2-050-068/old-review-images.json",
+      "sha256": "d2e2c85c12ec8a8a3b279e0c28ae27b2d61cb733e7acf09dda07a4ba8569ecc2",
+      "records": 1,
+      "native_and_mobile_actual": true,
+      "isolated_only": false
+    }
+  ],
+  "record_total": 68,
+  "distinct_paths": 68,
+  "original_width_below_390": 1,
+  "producer_actual_sha_dimensions_checked": true,
+  "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+}

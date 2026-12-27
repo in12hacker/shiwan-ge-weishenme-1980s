@@ -1,0 +1,198 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-medicine1-050-density-paper-3ecf78c1789a.webp",
+    "native_size": [
+      1280,
+      1360
+    ],
+    "sha256": "9c0e3c6131dfdd5c74046f7c0a8c56266a5d063a88ff7fd51a3b149715eef0d2",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-medicine1-050-density-paper-3ecf78c1789a-390.png",
+    "mobile_size": [
+      390,
+      414
+    ],
+    "mobile_sha256": "455213f9359d25ef3e245fc2bd2b91fe8ddc05d11ffcbcabac6b084e79f26e9c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-medicine1-050-meissner-1c68025cc3b6.webp",
+    "native_size": [
+      1600,
+      1200
+    ],
+    "sha256": "e9c2175979bcbd6abcc07672ee5f4770fe566cf92a4c3333b5f800be1f23c96a",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-medicine1-050-meissner-1c68025cc3b6-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "d5369a95c7903c846237441d87d6801a2eddb9716d051eec2b2ab06e48d9508b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-medicine1-061-nevus-56917aa32cdf.webp",
+    "native_size": [
+      1487,
+      1103
+    ],
+    "sha256": "9b096e921a25a85d9fd05eead09bb82391351133b0feba4d08364bf89dc34fbd",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-medicine1-061-nevus-56917aa32cdf-390.png",
+    "mobile_size": [
+      390,
+      289
+    ],
+    "mobile_sha256": "c503a975e2e6a14f565e9dd48e7fee6ad7318bd61c5e36004a97f89152fe6908"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-034-nih-platelets-0570.webp",
+    "native_size": [
+      1701,
+      1605
+    ],
+    "sha256": "77ce5ae5e9937c8eba5aee6d4692264441f3a8ac4355501d045761307948d660",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med1-034-nih-platelets-0570-390.png",
+    "mobile_size": [
+      390,
+      368
+    ],
+    "mobile_sha256": "0070d8d4f0ba652c4241dde462a3d113e0e27dd26a7909836d89e07c33b06a87"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-049-generated-0585.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "5ed1dc3a257f1784000c0f659a83643e323628da1990063ec2b80c5202e23ff9",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med1-049-generated-0585-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "9a83ae7e464b19277f7f996bd52909dd5eb5f03e500a7f3382c4498a13dac085"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-055-blausen-0591.webp",
+    "native_size": [
+      2500,
+      2000
+    ],
+    "sha256": "dc24e24da4e87d8ee09415ab159c51a816135014bf4f6ffdee8a76788ad29a8e",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med1-055-blausen-0591-390.png",
+    "mobile_size": [
+      390,
+      312
+    ],
+    "mobile_sha256": "e0a2b386c0f22fc10c1c72133e6b66d756fb95c357ccd723d1368fcafe4969cd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-101-generated-0637.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "957048a0666412ab3811ccc965ac894ee868af07a76557137a70098e79d7fdab",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med1-101-generated-0637-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "94331d6b3ccff1be769eaca01ccb8eb8782a801202df80b32872513e8c6909e6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-103-attention-meta-0639.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "7ec8fcdebdff8f04cd3452e67af77a13b7c0ecc37ce43c11716638d67f55a434",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med1-103-attention-meta-0639-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "4fc3ecd9027987dc87675bc174d74d41f0aa52420b332f5dea620f6b308cab7a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-129-generated-0665.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "928e44f5d1023bd4408a21a86212f200397d23559b301037ffb84607ea8f22a1",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med1-129-generated-0665-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "788f8bb39ca795519f8be1e76a0ab87bc6e509d3d18237a4bd1f74dbf709489a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med2-001-cone-sensitivity-0669.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "6009088751244be5c15ac66d0e12d7f5177b2a2b463e6abc3d76dd7c04a989db",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med2-001-cone-sensitivity-0669-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "7e279d000a7e41a3203516a789eea4e738c1f97d98b5e95de7debacdb8e96726"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med2-005-astigmatism-meridians-0673.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "2f7924e6bfbc681c91fd4fb8ea1521f3de77338dc92d99a4b5723d3d6aeca5db",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med2-005-astigmatism-meridians-0673-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "5af0931893d6f34b58ad87353df0e2ec1a7db807e360e2f5280a5b3a1ff511e5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med2-006-accommodation-age-0674.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "b95c62ad32fedf6dc8f2bbf1f963d78ba02e04b6b1ef8869be4764fa545486b6",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med2-006-accommodation-age-0674-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "3945b8b9afcfb54616ef6c1ed553a0a6c770eea3d4f310fdd77a6c5a014a7f62"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med2-007-corrective-lens-model-0675.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "23bdd611c285f02cee0497a9222461184354c673dd5194d5b728f3a1d8523fa7",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med2-007-corrective-lens-model-0675-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "7c045d379016532e5272982703c8660576ff8bdef00bd2be784931e5c7d1c4cc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med2-080-partial-awakening-0748.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "7a0a04b8198b755b283b698aae91e346d1f376cde62fbf946ff3ac37ed8cd59a",
+    "mobile": ".review-stage/round4/existing-390-med-isolated-explicit/review-med2-080-partial-awakening-0748-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "5f1fad072520cbda43787582dffd478109c07bed0c13200e2b1cf7c9521f93a6"
+  }
+]

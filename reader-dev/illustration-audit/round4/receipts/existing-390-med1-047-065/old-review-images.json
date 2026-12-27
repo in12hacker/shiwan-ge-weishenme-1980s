@@ -1,0 +1,72 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-medicine1-048-e9cca13bdd4d.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "2aaf0f77f54954f8103d15063fabcfbccf34a03b4509cf3f5f23895fd43d37d1",
+    "mobile": ".review-stage/round4/existing-390-med1-047-065/review-medicine1-048-e9cca13bdd4d-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "63f0dd6f121f6d306cca5501fb5c194157e34d92b0a83ccc8c963661f4751897"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-medicine1-059-ddc5be6eb013.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "b304bfe8a35523818082964aec6e216cae2a244281992e5713d286620aebbb39",
+    "mobile": ".review-stage/round4/existing-390-med1-047-065/review-medicine1-059-ddc5be6eb013-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "79beb30e80843a86d163e08fcc6c16e8fc94cb200c4c868a8cbcadb36271e313"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-060-generated-v2-0596.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "1a12b6eda434c634ca084dc989c0a1b6ad685ec21b5f7490fdb9b9fee0f06303",
+    "mobile": ".review-stage/round4/existing-390-med1-047-065/review-med1-060-generated-v2-0596-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "92e5e484dbb0979a28a5bdb1e8834569799237a0b8d7e5a34db09d39d8b19944"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-064-generated-0600.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "627631c0882cd9369a094247f17f2e5bbf254cce73ed65b92f00e139e350f28a",
+    "mobile": ".review-stage/round4/existing-390-med1-047-065/review-med1-064-generated-0600-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fa162515afada2d96a016668d1bc729c98abe70d533bf56653ac597f1572f47b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0600.webp",
+    "native_size": [
+      390,
+      391
+    ],
+    "sha256": "12a5c2129c0105b679b43500fb8b54fcbb5acad94d05138011379c83d72951ef",
+    "mobile": ".review-stage/round4/existing-390-med1-047-065/cover-color-0600-390.png",
+    "mobile_size": [
+      390,
+      391
+    ],
+    "mobile_sha256": "0251e3b26a627afd980bbd929830a85c89b66f620ff6885edf768df6edbc90a1"
+  }
+]

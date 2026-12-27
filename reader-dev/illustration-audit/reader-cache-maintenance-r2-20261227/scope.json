@@ -1,0 +1,20 @@
+{
+  "base_master": "c547f0495693e7f2ee4ab5f1f9c4afc5fb1c38fe",
+  "base_pages": "48b717b252676ac500ca36161841718ad70c5aea",
+  "version": "reader-figure-r2-20261227-a",
+  "purpose": "Prevent proven mixed-version registry and article cache from omitting new approved figures; current normal access is working, no historical user incident established.",
+  "paths": [
+    "index.html",
+    "电子版/index.html",
+    "电子版/data/manifest.js",
+    "电子版/assets/kids-answer.js"
+  ],
+  "reverse_exact": true,
+  "protected_no_store_unchanged": true,
+  "ordinary_revalidate": "versioned URL and no-cache",
+  "approvedFigures_unchanged": true,
+  "new_figure_count": 0,
+  "coverage_increment": 0,
+  "original_text_figures_age_tts_unchanged": true,
+  "reader_independent_pending": true
+}

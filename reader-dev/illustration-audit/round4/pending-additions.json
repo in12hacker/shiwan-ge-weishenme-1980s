@@ -1,0 +1,940 @@
+{
+  "pending_count": 30,
+  "entries": [
+    {
+      "key": "医学_1/032",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "生活哈欠情境保，正常警觉转变机制不应简化为缺氧。"
+    },
+    {
+      "key": "医学_1/039",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实年龄组心率数据正确，仍欠一般每搏输出与代谢需求。"
+    },
+    {
+      "key": "医学_1/040",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "心脏外观与紧张场景保，缺正常神经调节。"
+    },
+    {
+      "key": "医学_1/044",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实身高数据保，欠年龄椎间盘结构变化机制。"
+    },
+    {
+      "key": "医学_1/045",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实重叠群体身高统计保，缺青春期平均生长差异机制。"
+    },
+    {
+      "key": "医学_1/046",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实群体寿命统计保，缺多因素一般原理，不个体预测。"
+    },
+    {
+      "key": "医学_1/134",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "NIH正常中性粒形态保，缺一般白细胞多类型与吞噬功能。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "医学_1/048",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "粗略嵴形态保，缺局部正常发育分叉机制，不鉴识。"
+    },
+    {
+      "key": "医学_1/060",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "一般汗珠情境保，缺正常汗腺及蒸发。"
+    },
+    {
+      "key": "医学_1/064",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "冬天皮肤情境保，缺水分散失与自然屏障机制。"
+    },
+    {
+      "key": "医学_1/067",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "通用脑图和流程不足具体自然痒觉笑机制。"
+    },
+    {
+      "key": "医学_1/068",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "酒窝肖像仅外观，欠正常肌肉和皮肤关系。"
+    },
+    {
+      "key": "医学_1/072",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实晶状体数据保，欠自然曲率与光聚焦关系。"
+    },
+    {
+      "key": "医学_1/073",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "几何眼图保，缺真实泪腺一般自然反馈。"
+    },
+    {
+      "key": "医学_1/074",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "泪滴符号保，缺自然溶解盐离子概念。"
+    },
+    {
+      "key": "医学_1/076",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "需正常双眼协同运动肌肉机制。"
+    },
+    {
+      "key": "医学_1/080",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "暗影院场景保，缺普通光感受适应。"
+    },
+    {
+      "key": "医学_1/083",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "简图保，缺真正正常泪道结构，无诊疗操作。"
+    },
+    {
+      "key": "医学_1/084",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "波形音高声强有值，但欠一般频谱与知觉。"
+    },
+    {
+      "key": "医学_1/089",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "嗅花场景保，缺正常嗅觉适应。"
+    },
+    {
+      "key": "医学_1/090",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "几何头血管图保，欠自然供/散热关系，无测温诊疗。"
+    },
+    {
+      "key": "医学_1/093",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实音高群体数据保，仍欠声带正常大小和振动。"
+    },
+    {
+      "key": "医学_1/094",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现几何声带与概念波形保，缺真实组织关系。"
+    },
+    {
+      "key": "医学_1/096",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "婴儿萌牙外观保，需正常牙胚萌出。"
+    },
+    {
+      "key": "医学_1/097",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "换牙头像保，缺乳恒牙与颌自然变化。"
+    },
+    {
+      "key": "医学_1/098",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真牙冠保，缺正常牙列位置与各齿功能。"
+    },
+    {
+      "key": "医学_1/104",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真肠绒毛静态保，缺普通蠕动以及气液流声音。"
+    },
+    {
+      "key": "医学_1/108",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真食物照片和无量纲条图保，欠自然饱腹与脑整合机制，非个体食用干预。"
+    },
+    {
+      "key": "医学_1/126",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "正常群体数据准确，但两日总摄入易误解；机制欠普通自然科学。"
+    },
+    {
+      "key": "医学_1/130",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实群体运动数据保，缺正常神经肌肉协调原理，不训练。"
+    }
+  ],
+  "single_image_only": [
+    {
+      "key": "医学_1/034",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "只有NIH正常血小板形态现代图，未取旧页。"
+    },
+    {
+      "key": "医学_1/049",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅独立正常热感生活情境图；未取旧页。"
+    },
+    {
+      "key": "医学_1/050",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "原发布真实密度cartogram及Meissner组织两图实际复核质优；不因单图扩读旧页。"
+    },
+    {
+      "key": "医学_1/055",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅Blausen正常大肠/阑尾静态解剖图，不读旧医疗正文。"
+    },
+    {
+      "key": "医学_1/061",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "原公开独立SCI真痣细胞聚集科研图实核保持，不读旧正文。"
+    },
+    {
+      "key": "医学_1/101",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅一般咀嚼与食物团块现代图，不读旧食用建议。"
+    },
+    {
+      "key": "医学_1/103",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅已有注意研究图，未读旧页，不作医学解释或判断。"
+    },
+    {
+      "key": "医学_1/129",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅普通运动场景图，不读旧运动方法。"
+    },
+    {
+      "key": "医学_2/001",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅正常三视锥相对光谱图，不做色觉检查。"
+    },
+    {
+      "key": "医学_2/005",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅普通匿名光路模型，不配镜诊疗。"
+    },
+    {
+      "key": "医学_2/006",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅年龄调节群体曲线，无个体预测。"
+    },
+    {
+      "key": "医学_2/007",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅普通匿名光路模型，无配镜判断。"
+    },
+    {
+      "key": "医学_2/080",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅一般睡眠部分觉醒示意，不诊断或处置。"
+    }
+  ],
+  "metadata_only": [
+    {
+      "key": "医学_1/029",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/030",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/031",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/033",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/035",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/036",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/037",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/038",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/042",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/137",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "医学_1/047",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/051",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/052",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/053",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "既往明确生成保存/内容工作已停止，不重试；本轮仅metadata、非实际看图。",
+      "explicit_prior_stop": true
+    },
+    {
+      "key": "医学_1/054",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/056",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/057",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/058",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/062",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/063",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/065",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/066",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/069",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/070",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/071",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/075",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/077",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/078",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/079",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/081",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/082",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/086",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/087",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/091",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/095",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/099",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/102",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/105",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/106",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/107",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/109",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/110",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/111",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/112",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/113",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/114",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/115",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/116",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/117",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/118",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/119",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/120",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/121",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/122",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/123",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/124",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/125",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/127",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/128",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/131",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_1/132",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/002",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/003",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/004",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/008",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/009",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/010",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/011",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/121",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "医学_2/012",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/013",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/014",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/015",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/016",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/017",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/018",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/019",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/020",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/021",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/022",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/023",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/024",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/025",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/026",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/027",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/028",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/029",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/030",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/122",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "医学_2/031",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/032",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/033",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/034",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/035",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/036",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/037",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/038",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/039",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/040",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/041",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/042",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/043",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/044",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/045",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/046",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/047",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/048",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/049",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/123",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "医学_2/050",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/051",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/052",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/053",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/054",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/055",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/056",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/057",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/058",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/059",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/060",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/062",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/063",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/064",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/065",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/066",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/067",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/068",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/128",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "医学_2/069",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/070",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/071",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/072",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/073",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/074",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/075",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/076",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/077",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/078",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    },
+    {
+      "key": "医学_2/079",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "年龄池未纳入或普通公开适宜性未建立，仅元数据；不宣称必受保护，未读不必要旧内容。"
+    }
+  ],
+  "caption_clarifications_pending": [
+    {
+      "key": "医学_1/126",
+      "text": "这里是每位受试者两天总能量摄入的组均值，不是平均每日。",
+      "status": "pending-additive-only",
+      "old_text_preserved": true
+    }
+  ],
+  "new_candidates_not_counted": [
+    {
+      "key": "医学_1/083",
+      "status": "independent licensed anatomical natural tear drainage candidate identified, not yet acquired or accepted"
+    }
+  ]
+}

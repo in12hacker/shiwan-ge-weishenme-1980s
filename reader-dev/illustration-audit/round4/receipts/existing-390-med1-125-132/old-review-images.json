@@ -1,0 +1,44 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-126-exercise-appetite-cohort-0662.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "6fda46f25267e3e3ff60ec12d77e5f551339b9daad431d90ab8b98481289f4c7",
+    "mobile": ".review-stage/round4/existing-390-med1-125-132/review-med1-126-exercise-appetite-cohort-0662-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "230d0ad84ed9ae67ef455b900f069b4f2f9432fbc3bb417c503ecf554a968025"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-130-strength-area-0666.webp",
+    "native_size": [
+      1560,
+      1120
+    ],
+    "sha256": "e1175d4e1507035e1332317758b88a338ea4e4c28cbd682f5749551a36fe4195",
+    "mobile": ".review-stage/round4/existing-390-med1-125-132/review-med1-130-strength-area-0666-390.png",
+    "mobile_size": [
+      390,
+      280
+    ],
+    "mobile_sha256": "33602c2a4bb42d134f16ef469c81192f695e417cd654b4151155ea2ec472bdf7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0666.webp",
+    "native_size": [
+      476,
+      480
+    ],
+    "sha256": "b235fa035372dfe5ecd2a53f11f9387dca76902fc48f4cda22c63cb816213886",
+    "mobile": ".review-stage/round4/existing-390-med1-125-132/cover-color-0666-390.png",
+    "mobile_size": [
+      390,
+      393
+    ],
+    "mobile_sha256": "f5dff254cc3bac0e59f60d591e6963fad01034f4df4b2f98edd68e702336f75a"
+  }
+]

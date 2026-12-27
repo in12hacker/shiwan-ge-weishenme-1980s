@@ -1,0 +1,184 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-032-generated-0568.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ac5742b42b2269e8b3a55a63177f8fdec74c20b1684717e8ca6aafb0f834ef53",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-032-generated-0568-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "f803fecee12585859b78e5f583c3211811f752d23d2f1d2f7357520ffa0465f2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/health1-032-yawn-original.webp",
+    "native_size": [
+      486,
+      477
+    ],
+    "sha256": "2c7020c42fa5b4828be5ea230674c8106fa532fefc0919a372d86606c1b9fe8f",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/health1-032-yawn-original-390.png",
+    "mobile_size": [
+      390,
+      383
+    ],
+    "mobile_sha256": "3e5ff90530215d98b26c56345d276e2b7c2a21bdc9a2e8ff70751e6e5f18d65e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-med1-134-med1-134-nih-neutrophil.webp",
+    "native_size": [
+      1392,
+      1306
+    ],
+    "sha256": "193fbf8acdbf03bb410805dbc7a145bd4be32a97b33b618c3a25730c6089512c",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-recovered-med1-134-med1-134-nih-neutrophil-390.png",
+    "mobile_size": [
+      390,
+      366
+    ],
+    "mobile_sha256": "4acae4a447a54ff4a79c5f02afba82f53191c3bacfd178bdbea5125d17869d34"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-039-cdc-mean-pulse-0575.webp",
+    "native_size": [
+      1600,
+      1161
+    ],
+    "sha256": "14a774ea6751ee4147d8401ef3b536a6317fba0d3ce8fb84053c32e24db65283",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-039-cdc-mean-pulse-0575-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "91c95c24058ca9447cb632eff6fc49117a798059460733e50f7c049aa8bf98e7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0576.webp",
+    "native_size": [
+      389,
+      399
+    ],
+    "sha256": "26c2c3dd1ccf1e7f5c5ddb3ee1d244ee17f192b379b1a70e6808f7d5025702b7",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/cover-color-0576-390.png",
+    "mobile_size": [
+      389,
+      399
+    ],
+    "mobile_sha256": "06ee4369831f79887a0e8df80caddb7ba77d2437898f118b51f01b0d076654db"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-040-generated-0576.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0ed9b8d1057003e2c0e464a1464cb51defadebd6e97d417f266201b18e50da68",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-040-generated-0576-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "627714529578c5e199b9ea8c7d5f4bfea5a5664ce4bd9a048ff72e95b23bcc0e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-041-exercise-heart-study-0577.webp",
+    "native_size": [
+      1600,
+      1161
+    ],
+    "sha256": "5dfe0235abb07c6431dd46538f6c599abe92f99e4d99f4afd27fd947252bb518",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-041-exercise-heart-study-0577-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "18e49d4fa161e4603d51f1a82e18e3fffd989629f43878c2acdfcc8987797617"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-041-generated-0577.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "3bf0cff9d4f881a2b88daf06f9e3c70fb9afc5420bc7282a9e7e2431b7abf1e6",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-041-generated-0577-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "42f5b49433c76939850e318fb7c01d13c14c3370de8099f6f068f81840750b5b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-043-disc-height-study-0579.webp",
+    "native_size": [
+      1600,
+      1161
+    ],
+    "sha256": "589e32325380beb0f9fdd617ee1892c47922b1c4317e8534151238e5678b9058",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-043-disc-height-study-0579-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "c459ef65bead65019d97a439c20ddb464012ab3a57021f3086961029d4b32b13"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-043-mri-0579.webp",
+    "native_size": [
+      2350,
+      1668
+    ],
+    "sha256": "9a73633beec430bc81da999a92556926c2bb8bfdfd05c35797b738aef69e7a03",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-043-mri-0579-390.png",
+    "mobile_size": [
+      390,
+      277
+    ],
+    "mobile_sha256": "02a5c7beae58d2474f1426e323d1a1383c9fe4026939d45c4f7c4f21c935a511"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-044-adult-height-tracking-0580.webp",
+    "native_size": [
+      1600,
+      1161
+    ],
+    "sha256": "8f650d66e8d871a074a7111283e90bf7db12e56d674c228b17cfd4ee08a7d177",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-044-adult-height-tracking-0580-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "349b80bb5cdc066b151dae81258d1bb00c2a2f4e1bfeb1a7511d5ee78788cf9c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-045-adult-height-overlap-0581.webp",
+    "native_size": [
+      1600,
+      1161
+    ],
+    "sha256": "4e3f5df160da616c8b71f8b2cbfee1c8b81908400c924607738b2f1220da6c2c",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-045-adult-height-overlap-0581-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "0576e67114e8b85f4542fb25f8948e6f5b188dc8b95b8d253c5713cf0ec8a7e4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-046-population-life-expectancy-0582.webp",
+    "native_size": [
+      1600,
+      1161
+    ],
+    "sha256": "fdff95068ae9522d36f506080a0e59955f4bf6eec15c51df34bd33e5d2b300f8",
+    "mobile": ".review-stage/round4/existing-390-med1-029-046-recovered/review-med1-046-population-life-expectancy-0582-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "535041f74cb829566ce435760500138abb444927999d0fb6977542dc8ab5f969"
+  }
+]
