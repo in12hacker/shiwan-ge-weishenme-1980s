@@ -1,0 +1,20 @@
+{
+  "key": "医学_1/083",
+  "base_master": "fbe1f7b3fe31a85f96154aeddfbe40c1c1cc0386",
+  "base_pages": "7651a7327aa8a1ee5e531a4acb74709de6c5a26a",
+  "only_paths": [
+    "电子版/export/医学_1/083.html",
+    "电子版/export/books/医学_1.html",
+    "电子版/assets/kids-answer.js",
+    "电子版/assets/supplement-figures/review-med1-083-tear-system-212a752df83f.png",
+    "index.html",
+    "电子版/index.html",
+    "电子版/data/manifest.js"
+  ],
+  "old_figure_removal": 0,
+  "old_html_reverses_exact": true,
+  "coverage_increment": 0,
+  "scope": "append one independently SCI-passed professional licensed static normal tear drainage anatomical illustration, existing guide/figure/body/age/safety/TTS unchanged. No medical operation or diagnosis. One approvedFigures entry addition only, three coordinated version token substitutions. Direct original-size PNG link, share-alike and creator credit. Reader pending.",
+  "version_from": "reader-figure-r3-20261227-b",
+  "version_to": "reader-figure-r4-20261227-c"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "public_verified",
+  "master": "1514c52eefdb55ec56f22a865f5f0c9477e8bcf3",
+  "gh_pages": "015bdc0fc98d3af0243b0374e8eb90084565c1f9",
+  "workflow": "52057184273",
+  "workflow_status": "completed success",
+  "reader_independent": "seven HTTP200 and exact signed SHA including direct PNG link",
+  "delta_sha256": "0a653c06cbbedea8b3c7b0b95edb35c32e6b3434ec1f5f264989dc863b3aa7c9",
+  "reproduced_all_seven_exact": true,
+  "new_figures": 1,
+  "coverage_increment": 0,
+  "existing_assets_removed": 0
+}

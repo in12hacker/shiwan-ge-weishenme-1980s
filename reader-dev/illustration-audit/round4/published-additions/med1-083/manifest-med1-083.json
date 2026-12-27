@@ -1,0 +1,54 @@
+[
+  {
+    "key": "医学_1/083",
+    "volume": "医学_1",
+    "id": 83,
+    "title": "为什么上下眼皮的内眼角都有一个小孔？",
+    "author": null,
+    "metadata_status": "public stable title verified; no original wording changes",
+    "path": "tear-system-public1608.png",
+    "sha256": "212a752df83f243a7251eb4a0c0092832e4d99b858fd7038969a24ae60ae3676",
+    "width": 1608,
+    "height": 1358,
+    "mobile_path": "tear-system-390.png",
+    "mobile_sha256": "8e2b007e6a8e7fe05bc5b7805eee379736b8904053198cb5c1e1049697e0bc77",
+    "mobile_width": 390,
+    "mobile_height": 329,
+    "role": "science-main-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent native and 390 PASS, final meta and reader pending, not published",
+    "source": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work",
+    "source_label": "National Eye Institute: How Tears Work",
+    "sources_additional": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Tear_system.svg",
+        "label": "Wikimedia Commons original anatomical illustration and exact a–g legend"
+      }
+    ],
+    "caption": "正常泪液排流的专业结构示意。a 为泪腺，b 上泪点，c 上泪小管，d 泪囊，e 下泪点，f 下泪小管，g 鼻泪管。蓝色表示眼表泪液。泪腺在眼眶外上方产生泪液，眨眼使泪液铺展在眼表；其中一部分从内眼角的上下泪点流经泪小管、泪囊和鼻泪管排向鼻腔。内眼角的小孔是自然排流入口，并非泪腺分泌口。各部位为解剖关系示意，非真实比例或医疗操作。",
+    "alt": "专业正常泪道图，眼球外上方黄色泪腺、眼表蓝色泪液、内眼角上下泪点和两泪小管、泪囊、向下鼻泪管。a至g标出各结构。",
+    "technique": "真实授权专业矢量解剖示意，SVG原声明1608.2582×1358.3761，Inkscape正常栅格化名义1608×1358 PNG，字母与构图保持，另390等比缩小。无改绘、操作或诊疗，不冒称解剖真实照片。",
+    "media_attribution": [
+      {
+        "path": "tear-system-public1608.png",
+        "creator": "FML; Erin Silversmith; Jmarchn (2019 redraw)",
+        "author": "FML original; Erin Silversmith vectorization; Jmarchn full redraw, 2019",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tear_system.svg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tear_system.svg",
+        "source_vector_path": "tear-system-original.svg",
+        "source_vector_sha256": "8ea51fbba55e2cfa3b23b0933f08c81dda2bbb566d2e4f4be5cfae29f934fc4a",
+        "source_vector_declared_dimensions": [
+          "1608.2582",
+          "1358.3761"
+        ],
+        "width": 1608,
+        "height": 1358,
+        "sha256": "212a752df83f243a7251eb4a0c0092832e4d99b858fd7038969a24ae60ae3676",
+        "transformations": "原声明尺寸的正常SVG→PNG栅格化；无改绘或缩放插值，保持字母与形貌；390等比缩小。衍生PNG保持CC BY-SA2.5同许可。",
+        "attribution_note": "源页历史版本说明Iris.eye.225px.jpg曾为虹膜来源，照片作者Michael Reeve（https://commons.wikimedia.org/wiki/File:Iris.eye.225px.jpg）；2006历史修订注明移除照片，2019 Jmarchn全图重绘。保源页署名与版本出处。"
+      }
+    ]
+  }
+]

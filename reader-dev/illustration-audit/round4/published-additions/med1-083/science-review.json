@@ -1,0 +1,25 @@
+{
+  "key": "医学_1/083",
+  "reviewer": "illustration_science independent actual native and 390 report",
+  "native_sha256": "212a752df83f243a7251eb4a0c0092832e4d99b858fd7038969a24ae60ae3676",
+  "mobile_sha256": "8e2b007e6a8e7fe05bc5b7805eee379736b8904053198cb5c1e1049697e0bc77",
+  "source_vector_sha256": "8ea51fbba55e2cfa3b23b0933f08c81dda2bbb566d2e4f4be5cfae29f934fc4a",
+  "native_size": [
+    1608,
+    1358
+  ],
+  "mobile_size": [
+    390,
+    329
+  ],
+  "science_accuracy": "PASS",
+  "explanatory_power": "PASS",
+  "publication_quality": "PASS",
+  "mobile_readability": "PASS",
+  "license": "FML/Erin Silversmith/Jmarchn, CC BY-SA 2.5, identical license for PNG",
+  "note": "原生与390真实见a–g字母与眼表泪液/内眦引流通路完整，正确区分泪腺与排流口，正常自然生理非诊疗。",
+  "coverage_increment": 0,
+  "existing_images_preserved": true,
+  "reader_pending": true,
+  "published": false
+}
