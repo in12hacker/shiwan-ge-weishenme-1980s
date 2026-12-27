@@ -1,0 +1,100 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-020-generated-0556.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "573bfaf033803daa6f8676ce8bd5abd80cd2bd8c1dd5c9ac92740466b7eda93c",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-med1-020-generated-0556-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "2f262aa8e13b8cab0a0e5a9c79431be19dc926dfb9da7bc9d89c675a2a4aba74"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-033-nih-rbc-0569.webp",
+    "native_size": [
+      1338,
+      1357
+    ],
+    "sha256": "92052afb214c349f187469d3145402cd610f948edf51f1a76f8c402b966f156b",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-med1-033-nih-rbc-0569-390.png",
+    "mobile_size": [
+      390,
+      396
+    ],
+    "mobile_sha256": "25d86a3098f4839542f6dd98542412708cf3a02426a76d1915b069a95b7c6d89"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-033-sem-blood-0569.webp",
+    "native_size": [
+      1800,
+      2239
+    ],
+    "sha256": "7f078a3aac93f9c81d7ec68b60d5d53314456890509985d64731109ab3c0d3b9",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-med1-033-sem-blood-0569-390.png",
+    "mobile_size": [
+      390,
+      485
+    ],
+    "mobile_sha256": "1c3fa3d31dd4f7813421ee55c80188b3cfa7942389c6b9219a703ea1570c243b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-035-abo-alleles-0571.webp",
+    "native_size": [
+      1600,
+      1186
+    ],
+    "sha256": "ae60f6d773bdacdfcaa1395dc136e0d91a957887b7394f9a26202a7b987d7a31",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-med1-035-abo-alleles-0571-390.png",
+    "mobile_size": [
+      390,
+      289
+    ],
+    "mobile_sha256": "99ce6e0d234e2de5405014829e501068dcccdd1eb1f2c71054b92e586abe7567"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-071-generated-v2-0607.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2dbb42657d15ad74f7f3679955daa6088620f260755dcf03e0eca5d0bf2b4f62",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-med1-071-generated-v2-0607-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "6ee76d962a2e2708e5510e72d8a76eb6cb955d4fc0062f07efb62fc8cb12b127"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-med1-137-med1-137-nih-alveoli.webp",
+    "native_size": [
+      2041,
+      2029
+    ],
+    "sha256": "d6cb13dea90c18a9e2a6ef23341fa51b554c696667d7d11af654df10cf796046",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-recovered-med1-137-med1-137-nih-alveoli-390.png",
+    "mobile_size": [
+      390,
+      388
+    ],
+    "mobile_sha256": "36d5681fbec1af54bf00b0fbe6d0e4ee024c97446811b70ec6a5fcc15f3651a5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-med1-137-med1-137-nih-lungs.webp",
+    "native_size": [
+      1238,
+      1645
+    ],
+    "sha256": "08c2dc165f8df9f40b57d4eff9f62139f1381b11d1bc22bee5e016e10b6fafb0",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch4/review-recovered-med1-137-med1-137-nih-lungs-390.png",
+    "mobile_size": [
+      390,
+      518
+    ],
+    "mobile_sha256": "39b55d5795d0cb78c969ca9a0f59514b5ffa35e96ba387386530fa2088a44269"
+  }
+]

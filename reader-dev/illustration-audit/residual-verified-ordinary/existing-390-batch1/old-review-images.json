@@ -1,0 +1,86 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0131.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "f45e8864030a6348455a83db609acc8224e8d9218183ee2bffb17d882b26b976",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch1/cover-color-0131-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "4af419a009ec70b016908d194eb3229ddfc05dbb216822145b111e334103378b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-goldfish-common-0131.webp",
+    "native_size": [
+      1430,
+      1200
+    ],
+    "sha256": "c05fe3be4800061f79615c32eee5c5b8d97b8d0b015d74100ee6b81eca72b2db",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch1/review-goldfish-common-0131-390.png",
+    "mobile_size": [
+      390,
+      327
+    ],
+    "mobile_sha256": "bf6cf4d72a7f890b3e26918e452730a31b169093aa1283c038d284c4dff8d665"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-goldfish-ranchu-0131.webp",
+    "native_size": [
+      1920,
+      1254
+    ],
+    "sha256": "687db18749391e40062b2956fb5f9a06ffe0f2e4b650ad9c69615c105a2487bb",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch1/review-goldfish-ranchu-0131-390.png",
+    "mobile_size": [
+      390,
+      255
+    ],
+    "mobile_sha256": "8718836d3f04cff5ba6a8f106e5277dd6bfd52a18bc4d14b6475ae3b1d775664"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-142-python-usgs-after-animal2-0142.webp",
+    "native_size": [
+      1920,
+      1732
+    ],
+    "sha256": "c2be9666b604b8ee84f3d79188ca64891c774e45ffecbe2c8871df5ca15b858a",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch1/review-recovered-142-python-usgs-after-animal2-0142-390.png",
+    "mobile_size": [
+      390,
+      352
+    ],
+    "mobile_sha256": "72cc6105fe78460c0c10c5ddc81940a7b9ae58aaa094b2f02b684ad3c71194d4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-142-jayne-python-ab-animal2-0142.webp",
+    "native_size": [
+      473,
+      653
+    ],
+    "sha256": "40aabf5398b2377fc39aeda5a21649305376c30b8f6697081b741673ce2dfe52",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch1/review-recovered-142-jayne-python-ab-animal2-0142-390.png",
+    "mobile_size": [
+      390,
+      538
+    ],
+    "mobile_sha256": "5fa131a4bb4115251267aea8ac3b3b219c5eb4e45527ae637dcde6ff98503ad3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-116-shiitake-commercial-names-can-reflect-fruiting-body-appearance-1415.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "6554b76bbf478cdaf0e9d5c2c3c8fcde218259af9e89004e4f6d1f0641863956",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch1/review-plant2-116-shiitake-commercial-names-can-reflect-fruiting-body-appearance-1415-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "bcd04d8b5d9937e6a671810815eb6d8fb00a87dbcef5d59d6b13a414b4cee2af"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "scope": "Separate targeted residual increment; frozen ten-round ledger unchanged. Only selected known ordinary public modern figures reviewed from metadata, original historical text and artwork not opened. Positive new-illustration tags and exact file metadata alone do not confer quality or whole-page eligibility.",
+  "source_public_ref": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+  "baseline_audit_dev": "2e256983c7cc397e051306ca99521f0a4092fa2a",
+  "baseline_ledger_sha256": "39eb897c36e5d4e7af3ccb5d4819f8465c6cd87a297ff28864365dfb8fa1376d",
+  "new_selected_modern_asset_count": 103,
+  "new_unique_public_paths": 103,
+  "new_unique_original_sha256": 103,
+  "baseline_path_sha_disjoint": true,
+  "old_real_asset_records_including_historical": 1686,
+  "combined_asset_records_including_historical": 1789,
+  "stable_ids_reviewed_in_increment": 63,
+  "new_partial_from_prior_metadata": 62,
+  "prior_partial_with_extra_image": 1,
+  "new_selected_modern_layer_pass": 16,
+  "new_selected_modern_layer_needs_addition": 46,
+  "prior_partial_extra_modern_image_needs_addition": 1,
+  "classification_after_increment": {
+    "whole_page_classified_unchanged": 1039,
+    "partial_selected_image_only": 276,
+    "metadata_only_not_individually_verified": 603
+  },
+  "remaining_metadata_subreasons": {
+    "mixed_or_unknown_reason_not_individually_proven; no automatic protection claim": 596,
+    "recovered_id_only_metadata_pending": 2,
+    "explicit_no_ordinary_age_pool_not_proof_of_protection": 3,
+    "previous_explicit_stop_do_not_retry": 1,
+    "previous_reader_verified_public_safe_view_not_eligible_for_normal_4_end_publication; not newly examined": 1
+  },
+  "partial_dedup_scope": {
+    "stable_ids": 21,
+    "current_selected_paths": 25,
+    "already_reviewed": 24,
+    "additional_reviewed_path": "plant2-073-maple.webp",
+    "no_whole_page_upgrade": true
+  },
+  "excluded_figure_paths_due_paper_reference": [
+    "cover-first-0202.webp",
+    "cover-first-0207.webp"
+  ],
+  "excluded_historical_named_paths": [
+    "plant1-098-mint-original.webp",
+    "health1-033-redcells-original.webp"
+  ],
+  "published_new_quality_images_before_unchanged": 13,
+  "published_new_images_this_increment": 0,
+  "imagegen_online": 0,
+  "existing_coverage_unchanged": {
+    "covered": 1736,
+    "public_articles": 1918
+  },
+  "batches": [
+    {
+      "batch": "existing-390-batch1",
+      "assets": 6,
+      "stable_ids": 3,
+      "receipt": "existing-390-batch1/old-review-images.json",
+      "receipt_sha256": "261beb4f14b4f3db63a5ebeeb9efcc7adfef18f5b20082a71d0e2731d35d9eb1",
+      "map": "existing-390-batch1/safe-page-img-index.json"
+    },
+    {
+      "batch": "existing-390-batch2",
+      "assets": 37,
+      "stable_ids": 26,
+      "receipt": "existing-390-batch2/old-review-images.json",
+      "receipt_sha256": "758f00a7a0e2a3e0b1bdd89bc7342311454aca2beb5162377a3307d74c169d6b",
+      "map": "existing-390-batch2/article-image-map.json"
+    },
+    {
+      "batch": "existing-390-batch3",
+      "assets": 37,
+      "stable_ids": 26,
+      "receipt": "existing-390-batch3/old-review-images.json",
+      "receipt_sha256": "5a3b57a7f92eed5f6355cc75ddfd43dd3d1da8f1d70f0434d42ef792817fb092",
+      "map": "existing-390-batch3/article-image-map.json"
+    },
+    {
+      "batch": "existing-390-batch4",
+      "assets": 7,
+      "stable_ids": 5,
+      "receipt": "existing-390-batch4/old-review-images.json",
+      "receipt_sha256": "258050b202e8ff7ea6e3d427bfa08fa366202a0df835f3aaffe910c9af3e9d45",
+      "map": "existing-390-batch4/article-image-map.json"
+    },
+    {
+      "batch": "existing-390-batch5-nonreview",
+      "assets": 14,
+      "stable_ids": 14,
+      "receipt": "existing-390-batch5-nonreview/old-review-images.json",
+      "receipt_sha256": "d21d258a211559c6656608b3493dd5ced15beeca64e58d483d40fe483968f680",
+      "map": "existing-390-batch5-nonreview/article-image-map.json"
+    },
+    {
+      "batch": "existing-390-medical-031-078",
+      "assets": 2,
+      "stable_ids": 2,
+      "receipt": "existing-390-medical-031-078/old-review-images.json",
+      "receipt_sha256": "8730f874b9a99e80c3acb92784519e6560fce985cfa8ea37fc77be31ef992132",
+      "map": "existing-390-medical-031-078/article-image-map.json"
+    }
+  ],
+  "dedup_method": "Compared exact path and SHA-256 against all 103 pre-existing ten-round old-review-images receipts. All 103 increment paths and original hashes unique and disjoint; actual source and 390 file hashes re-computed before freeze. No images modified or republished."
+}

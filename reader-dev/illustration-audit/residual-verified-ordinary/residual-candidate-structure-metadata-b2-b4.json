@@ -1,0 +1,756 @@
+{
+  "source_ref": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+  "scope": "Structural fields only; not historical article review or authorization. safe=false means no detected markers, not independent eligibility. Only fixed SCI may approve exact modern current image paths. All candidates await separate whitelist.",
+  "rows": [
+    {
+      "k": "动物_2/027",
+      "sha": "c1947efbdbc9b026d6a841444a3b1451b0657640",
+      "title": "壁虎的尾巴断后会钻到人耳朵里去吗？",
+      "ruby": 354,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-027-regenerated-tail-crop-0167.webp",
+        "cover-first-0167.webp"
+      ]
+    },
+    {
+      "k": "动物_2/052",
+      "sha": "6f2608f12b40644ef4c643cf573170a19e14d7de",
+      "title": "为什么鹦鹉、八哥会学人话？",
+      "ruby": 683,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-052-generated-0192.webp",
+        "review-052-learning-fig1-0192.webp",
+        "review-052-parrot-fws-0192.webp"
+      ]
+    },
+    {
+      "k": "动物_2/062",
+      "sha": "f65b7f15c8dcba65e0f350eff4909d9bc258b0da",
+      "title": "为什么长尾鸡的尾羽特别长？",
+      "ruby": 664,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-062-generated-0202.webp",
+        "review-062-japan-chicken-museum-0202.webp",
+        "cover-first-0202.webp"
+      ]
+    },
+    {
+      "k": "动物_2/063",
+      "sha": "88ab12b635fee09afe8b45052c8385206f7f9956",
+      "title": "鸡为什么喜欢吃小石子？",
+      "ruby": 440,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-063-generated-0203.webp"
+      ]
+    },
+    {
+      "k": "动物_2/064",
+      "sha": "a449f91089d70111edf6986589d04eeff47a82f1",
+      "title": "母鸡为什么有时会打鸣？",
+      "ruby": 385,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-064-generated-0204.webp"
+      ]
+    },
+    {
+      "k": "动物_2/067",
+      "sha": "e42f9fbfbb6791bc807244f442a972299644bb5d",
+      "title": "母鸡生蛋后，为什么会咯咯地叫？",
+      "ruby": 339,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-067-generated-0207.webp",
+        "cover-first-0207.webp"
+      ]
+    },
+    {
+      "k": "动物_2/068",
+      "sha": "257ce6f65419188bea9167b5ef762326d609c5b7",
+      "title": "鸡为什么会生软壳蛋、双黄蛋和无黄蛋？",
+      "ruby": 735,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-068-generated-0208.webp",
+        "review-068-dual-yolk-0208.webp",
+        "cover-first-0208.webp"
+      ]
+    },
+    {
+      "k": "动物_2/069",
+      "sha": "6eaf1b7037aa3e3cd73c297c79b6f30090421932",
+      "title": "母鸡为什么到一定时候会抱窝？",
+      "ruby": 469,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-069-generated-0209.webp",
+        "review-069-hen-brooding-0209.webp",
+        "cover-first-0209.webp"
+      ]
+    },
+    {
+      "k": "动物_2/082",
+      "sha": "60e105cd07ebaa4ce3997d133582ae44045a5c54",
+      "title": "为什么猪喜欢拱泥土和墙壁？",
+      "ruby": 442,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-082-generated-0222.webp",
+        "review-082-red-river-pig-0222.webp",
+        "cover-first-0222.webp"
+      ]
+    },
+    {
+      "k": "动物_2/099",
+      "sha": "6f0cbfd583a9f51a14d2e70e090f801a31b5ce75",
+      "title": "有没有会“飞”的鼠？",
+      "ruby": 306,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-squirrel-perched-0239.webp",
+        "review-squirrel-gliding-0239.webp"
+      ]
+    },
+    {
+      "k": "动物_2/107",
+      "sha": "40e45a8daeced9645bbcd7978dfa709b57c11319",
+      "title": "蝙蝠为什么能在夜间捕到食物？",
+      "ruby": 707,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-107-generated-0247.webp"
+      ]
+    },
+    {
+      "k": "动物_2/108",
+      "sha": "7419cc2290e069dfbe900a0558cb61e2f47d930b",
+      "title": "为什么许多蝙蝠睡觉都是将身体倒挂着？",
+      "ruby": 595,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-108-generated-0248.webp",
+        "review-108-cluster-fws-0248.webp"
+      ]
+    },
+    {
+      "k": "动物_2/111",
+      "sha": "35b3de6af9315ac566d8b90c1611302e8d6a4ce4",
+      "title": "豪猪身上为什么长许多棘针？",
+      "ruby": 566,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-111-generated-0251.webp"
+      ]
+    },
+    {
+      "k": "动物_2/120",
+      "sha": "27d5d4b16c50a8b90cce0885230f954e73364f69",
+      "title": "白鳍豚的鳍是白色的吗？",
+      "ruby": 807,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-120-generated-0260.webp",
+        "review-120-qi-qi-0260.webp"
+      ]
+    },
+    {
+      "k": "动物_2/123",
+      "sha": "79bca0e49b09a4fed78601d2d86314f90e3e22fd",
+      "title": "狼为什么爱在夜晚嚎叫？",
+      "ruby": 552,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-123-howling-wolf-parent-0263.webp",
+        "cover-first-0263.webp"
+      ]
+    },
+    {
+      "k": "动物_2/132",
+      "sha": "a49832dac27dbd11cae397fbabc77b1513f7ecc9",
+      "title": "动物园里的狮、虎、熊、豹白天为什么要睡觉？",
+      "ruby": 832,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-132-generated-0272.webp",
+        "review-132-sungaphiri-lions-0272.webp"
+      ]
+    },
+    {
+      "k": "动物_2/134",
+      "sha": "dc4cd881595951907cabdd1a280ec0f006469ea5",
+      "title": "为什么大象的门牙和鼻子特别长？",
+      "ruby": 573,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-134-elephant-wild-0274.webp",
+        "review-134-elephant-trunk-0274.webp"
+      ]
+    },
+    {
+      "k": "动物_2/135",
+      "sha": "c9e9bd5cbd1fa48d845e1a561d55b87d6c8d9b61",
+      "title": "为什么象用鼻子吸水不会呛入肺里？",
+      "ruby": 550,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-135-generated-v2-0275.webp",
+        "cover-first-0275.webp"
+      ]
+    },
+    {
+      "k": "动物_2/138",
+      "sha": "2362326ca93c598811392116949fdba683e2e789",
+      "title": "猴王是怎样产生的？",
+      "ruby": 515,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-138-macaques-grooming-0278.webp"
+      ]
+    },
+    {
+      "k": "植物_1/076",
+      "sha": "38c440bc32c2ea4246a9233c49f239cc564fb376",
+      "title": "南北引种，为什么往往不开花结实或只开花不结实？",
+      "ruby": 1028,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-076-moving-crop-phenology-match-1238.webp"
+      ]
+    },
+    {
+      "k": "植物_1/087",
+      "sha": "b06cd9669ca9aa323cb267e7c923ddedcf01f8b7",
+      "title": "为什么大立菊一株能开几千朵花？",
+      "ruby": 596,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-087-ozukuri-one-plant-many-flower-heads-1249.webp"
+      ]
+    },
+    {
+      "k": "植物_1/098",
+      "sha": "b6dca4ae8d9def5b0004569f3fa1f7c2d8aeae7d",
+      "title": "薄荷为什么特别清凉？",
+      "ruby": 544,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-098-two-paths-to-menthol-cold-sensation-1260.webp",
+        "plant1-098-mint-original.webp"
+      ]
+    },
+    {
+      "k": "植物_1/099",
+      "sha": "63e1a1ef543af662fae2860d8e813ff06717e377",
+      "title": "甘草为什么这样甜？",
+      "ruby": 693,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-099-different-sweet-substances-same-taste-route-1261.webp"
+      ]
+    },
+    {
+      "k": "植物_1/132",
+      "sha": "02cacfa1408ee0f4533a8ecc21ed981679fc57b9",
+      "title": "为什么单个细胞能长成一株植物？",
+      "ruby": 692,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-132-natural-leaf-edge-regeneration-and-cell-potential-1294.webp"
+      ]
+    },
+    {
+      "k": "植物_2/092",
+      "sha": "dfd38c53135b7b1f6147c633a707291a36b5c3cd",
+      "title": "为什么柿子有的涩有的不涩？",
+      "ruby": 409,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-092-persimmon-soluble-tannins-can-interact-with-salivary-proteins-1391.webp"
+      ]
+    },
+    {
+      "k": "植物_2/147",
+      "sha": "cc5948bf5f4a89f4af8a8690c0302a5d127c5e86",
+      "title": "发了芽的油菜籽为什么榨不出油来？",
+      "ruby": 644,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-147-germinating-rapeseed-stored-oil-can-support-seedling.webp"
+      ]
+    },
+    {
+      "k": "化学_1/007",
+      "sha": "cf258167dcdb36838811a06155e59d19ff16978e",
+      "title": "空气里有些什么东西？",
+      "ruby": 466,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem007-dry-air-data-0288.webp",
+        "review-chem007-noaa-0288.webp"
+      ]
+    },
+    {
+      "k": "化学_1/009",
+      "sha": "efe10530f1eadd3681869b2b727d7aad97126513",
+      "title": "地球上的氧气会用完吗？",
+      "ruby": 826,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem009-parent-0290.webp"
+      ]
+    },
+    {
+      "k": "化学_1/014",
+      "sha": "27ad1c8ab5233e0a1560338f36f72c8db4d7ac70",
+      "title": "水是什么？",
+      "ruby": 1010,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem014-generated-0295.webp"
+      ]
+    },
+    {
+      "k": "化学_1/063",
+      "sha": "a0f05f09a8f630c75c0a392b519aa48474f9ca72",
+      "title": "金、银为什么不会生锈？",
+      "ruby": 461,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem063-gold-0344.webp",
+        "cover-first-0344.webp"
+      ]
+    },
+    {
+      "k": "化学_1/071",
+      "sha": "f2369f4986e780fa706b3d72f78e8befe25fde3f",
+      "title": "铜器的表面为什么容易发暗？",
+      "ruby": 534,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem071-patina-0352.webp",
+        "cover-first-0352.webp"
+      ]
+    },
+    {
+      "k": "化学_1/081",
+      "sha": "ad76c278e782ca62f958ce79e041881b9a3f08ee",
+      "title": "什么金属最轻？",
+      "ruby": 556,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem081-density-data-0362.webp",
+        "cover-first-0362.webp"
+      ]
+    },
+    {
+      "k": "化学_1/083",
+      "sha": "438f56ee3651a654ca8958c2d02fb3d827fb921c",
+      "title": "为什么铝不容易生锈？",
+      "ruby": 553,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem083-generated-0364.webp"
+      ]
+    },
+    {
+      "k": "化学_1/107",
+      "sha": "7dbb6497a3ba65a43a10e8995813470b24d2a6dd",
+      "title": "为什么金刚石特别坚硬？",
+      "ruby": 555,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem107-diamond-lattice-0388.webp"
+      ]
+    },
+    {
+      "k": "化学_1/110",
+      "sha": "f94340f9c10b336f4ae3e298df13a423013454a3",
+      "title": "宝石为什么是五颜六色的？",
+      "ruby": 613,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "cover-first-0391.webp",
+        "review-chem110-sapphire-alt-0391.webp",
+        "review-chem110-ruby-0391.webp"
+      ]
+    },
+    {
+      "k": "化学_1/112",
+      "sha": "dbfa63606e54cbe18ccd4628e21569205c6e7c74",
+      "title": "云母片为什么能撕成薄片？",
+      "ruby": 619,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem112-mica-alt-0393.webp",
+        "review-chem112-mica-research-panel-a-0393.webp"
+      ]
+    },
+    {
+      "k": "化学_1/113",
+      "sha": "519a6e74e5f05f4633d5f23c0ee16b749079672d",
+      "title": "水晶是什么东西？",
+      "ruby": 650,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem113-quartz-0394.webp",
+        "review-chem113-quartz-alt-0394.webp"
+      ]
+    },
+    {
+      "k": "化学_1/115",
+      "sha": "b9a44e6431dfe252f320c5a5f9f8f519519e524f",
+      "title": "为什么大理石有各种各样的色彩？",
+      "ruby": 652,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem115-white-marble-0396.webp",
+        "review-chem115-dark-marble-0396.webp"
+      ]
+    },
+    {
+      "k": "化学_1/117",
+      "sha": "3554e185ed8261e7e6b4c354ac448a9df51cf546",
+      "title": "为什么陶瓷能做成象玻璃一样透明？",
+      "ruby": 715,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem117-porcelain-0398.webp"
+      ]
+    },
+    {
+      "k": "化学_2/008",
+      "sha": "27213c1b91efa1689f967934e9ab6763f567944d",
+      "title": "化学纤维不会霉蛀吗？",
+      "ruby": 760,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-008-generated-0424.webp"
+      ]
+    },
+    {
+      "k": "化学_2/014",
+      "sha": "b678b10c57856672c0c55ce4ccbcb165e73c5b28",
+      "title": "为什么塑料有的硬、有的软、有的象海绵一样有小孔？",
+      "ruby": 690,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-014-generated-0430.webp",
+        "review-chem2-014-foam-paper-fig5-yd100-x2x1-0430.webp"
+      ]
+    },
+    {
+      "k": "化学_2/016",
+      "sha": "852dd8146c7cec86e584f116d6f0858308793968",
+      "title": "为什么有机玻璃跟普通玻璃不一样？",
+      "ruby": 615,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-016-density-0432.webp",
+        "review-chem2-016-generated-0432.webp"
+      ]
+    },
+    {
+      "k": "化学_2/022",
+      "sha": "b09ace6fe238756aa19f27096cc92435e8614778",
+      "title": "橡胶为什么有弹性？",
+      "ruby": 723,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-022-generated-v2-0438.webp",
+        "chemistry2-022-elasticity.webp"
+      ]
+    },
+    {
+      "k": "化学_2/031",
+      "sha": "495b262f1d4db02aa5f0e22690adb57ba0d5c6f1",
+      "title": "颜料与染料是一回事儿吗？",
+      "ruby": 577,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-031-generated-0447.webp"
+      ]
+    },
+    {
+      "k": "化学_2/034",
+      "sha": "35bb2b466b97406e72b56fc5f7bd830dd9a7a54e",
+      "title": "为什么有的布容易褪色，有的布不容易褪色？",
+      "ruby": 945,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-034-colorfastness-table5-deltae-0450.webp",
+        "review-chem2-034-colorfastness-56-61-66-0450.webp",
+        "cover-first-0450.webp"
+      ]
+    },
+    {
+      "k": "化学_2/042",
+      "sha": "98fe4b2df6ca5ccd0f0f48f2f7bd353d6f24c758",
+      "title": "为什么萤火虫能发冷光？",
+      "ruby": 574,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-042-flying-firefly-0458.webp"
+      ]
+    },
+    {
+      "k": "化学_2/045",
+      "sha": "c6a850caf99e9e70d814c4f232c962d8b198baff",
+      "title": "夏天，小湖里为什么常常冒气泡？",
+      "ruby": 627,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-045-generated-v2-0461.webp"
+      ]
+    },
+    {
+      "k": "化学_2/049",
+      "sha": "1b1301993f5491323f9035b46aa145484c06476f",
+      "title": "做铅笔的木头为什么那么松软？",
+      "ruby": 574,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-049-real-pencils-0465.webp"
+      ]
+    },
+    {
+      "k": "化学_2/068",
+      "sha": "7917e64c404a2c5bdcb3ff96bbd77f7fd03b4711",
+      "title": "香料是从哪里来？",
+      "ruby": 1274,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-068-citrus-f1-0484.webp",
+        "review-chem2-068-citrus-f2-a-0484.webp"
+      ]
+    },
+    {
+      "k": "化学_2/070",
+      "sha": "2bd8423cc75266478fa3e30392651f5ac5e6e2af",
+      "title": "水果糖为什么会有水果味？",
+      "ruby": 566,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "cover-first-0486.webp",
+        "review-chem2-070-generated-0486.webp"
+      ]
+    },
+    {
+      "k": "化学_2/119",
+      "sha": "f9d784b1fd142e39d64e08e594d206394f3cdaad",
+      "title": "什么是液晶？",
+      "ruby": 1128,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-119-polarized-0535.webp"
+      ]
+    },
+    {
+      "k": "化学_2/120",
+      "sha": "42be8e8b48a882e2aa2069badf415d08c646baa7",
+      "title": "珍珠为什么会闪闪发光？",
+      "ruby": 490,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-chem2-120-pearls-0536.webp",
+        "review-chem2-120-tahiti-0536.webp",
+        "review-chem2-120-nacre-sem-a-0536.webp",
+        "cover-first-0536.webp"
+      ]
+    },
+    {
+      "k": "化学_2/121",
+      "sha": "2a6bf2d89f022a15695be05208caf94d621495bf",
+      "title": "麦芽糖也是用甘蔗做的吗？",
+      "ruby": 446,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-recovered-chem2-121-maltose-members.webp"
+      ]
+    },
+    {
+      "k": "医学_1/020",
+      "sha": "e702939fbed21c2377b27f5982770bfc595271e7",
+      "title": "为什么要闭上眼才能入睡？",
+      "ruby": 486,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-med1-020-generated-0556.webp"
+      ]
+    },
+    {
+      "k": "医学_1/033",
+      "sha": "056b370e8c1f353d16b57de379de7179feb4261f",
+      "title": "红细胞有什么功用？",
+      "ruby": 877,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-med1-033-nih-rbc-0569.webp",
+        "review-med1-033-sem-blood-0569.webp",
+        "health1-033-redcells-original.webp"
+      ]
+    },
+    {
+      "k": "医学_1/035",
+      "sha": "2a0fe260bc49108e21e929fc21f6e3f7c5670c4c",
+      "title": "为什么血型和遗传有关？",
+      "ruby": 534,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-med1-035-abo-alleles-0571.webp"
+      ]
+    },
+    {
+      "k": "医学_1/038",
+      "sha": "f508df1716abe37d9ec94232444bdff72904f0b2",
+      "title": "心脏为什么能不断地跳动？",
+      "ruby": 0,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-med1-038-openstax-conduction-0574.webp"
+      ]
+    },
+    {
+      "k": "医学_1/137",
+      "sha": "916a521cd66806d1712485fd1bd2317891738cb3",
+      "title": "为什么人要不停地呼吸？",
+      "ruby": 712,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-recovered-med1-137-med1-137-nih-alveoli.webp",
+        "review-recovered-med1-137-med1-137-nih-lungs.webp"
+      ]
+    },
+    {
+      "k": "医学_1/071",
+      "sha": "7c94e489917907391c6b652b3abc97c15145b7d4",
+      "title": "眼珠子为什么不怕冷？",
+      "ruby": 325,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-med1-071-generated-v2-0607.webp"
+      ]
+    }
+  ]
+}

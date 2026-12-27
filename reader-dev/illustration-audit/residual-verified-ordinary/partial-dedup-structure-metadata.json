@@ -1,0 +1,262 @@
+{
+  "source_ref": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+  "scope": "Structural metadata for deduplication only; no page body or prior image reviewed again. 25 current paths, 24 already reviewed in ten-round receipts; plant2-073-maple.webp unidentified by prior receipt, pending independent authorization.",
+  "rows": [
+    {
+      "k": "天文_1/019",
+      "sha": "67c4ed108c3cbba45f0ba24743783845cd617d45",
+      "title": "宇宙中什么天体发出的射电最强烈？",
+      "ruby": 417,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-019-m87-radio-0926.webp"
+      ]
+    },
+    {
+      "k": "天文_1/020",
+      "sha": "d2d229e9d3a5a598476c79ae6b898519f5ca3bac",
+      "title": "宇宙中来的无线电波告诉了我们些什么？",
+      "ruby": 1762,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-020-alma-hltauri-0927.webp"
+      ]
+    },
+    {
+      "k": "天文_1/051",
+      "sha": "13e97a876e328cafc464831051ba29f29077aaf6",
+      "title": "月亮不发光，为什么却能发出无线电波？",
+      "ruby": 561,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-051-moon-thermal-radiation-0958.webp",
+        "review-astr1-051-diviner-0958.webp"
+      ]
+    },
+    {
+      "k": "天文_1/054",
+      "sha": "640000363b2a05804049d00634410e943e8b2f13",
+      "title": "太阳的温度是怎样知道的？",
+      "ruby": 658,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-054-thermal-spectrum-temperature-0961.webp"
+      ]
+    },
+    {
+      "k": "天文_1/055",
+      "sha": "6e306e8cfc41379ae6cf419b0fbcb457f44c4482",
+      "title": "太阳外层有些什么活动？",
+      "ruby": 976,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-055-sdo-prominence-0962.webp",
+        "review-astr1-055-sdo-sunspot-0962.webp"
+      ]
+    },
+    {
+      "k": "天文_1/056",
+      "sha": "3033d47af4c635bb3bed345e0075c9cc6b0d8b11",
+      "title": "太阳上的黑子是什么？",
+      "ruby": 0,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-056-inouye-sunspot-0963.webp"
+      ]
+    },
+    {
+      "k": "天文_1/075",
+      "sha": "f919ca7d04a88b5c71edbebb57619083b9a94279",
+      "title": "我们是怎样知道火星上的情况的？",
+      "ruby": 1517,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-astr1-075-mars-lakebed-0982.webp",
+        "review-astr1-075-mars-jezero-0982.webp"
+      ]
+    },
+    {
+      "k": "植物_1/120",
+      "sha": "9f24700e60f3eb63dc38991bc7c972160006e88b",
+      "title": "世界上最大的和最小的种子是什么种子？",
+      "ruby": 422,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-120-double-coconut-and-tiny-orchid-seeds-1282.webp"
+      ]
+    },
+    {
+      "k": "植物_1/125",
+      "sha": "d02b7c4261384b420b56d4387f3cf01ffffb84cd",
+      "title": "世界上哪些地区的植物多？",
+      "ruby": 643,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-125-tropical-plant-richness-depends-on-sample-area-1287.webp"
+      ]
+    },
+    {
+      "k": "植物_1/126",
+      "sha": "3d24d3f5499755b30cd9aa96b06f486ca93f8d1f",
+      "title": "南北极有植物吗？",
+      "ruby": 703,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant1-126-polar-plants-in-seasonal-ice-free-habitats-1288.webp"
+      ]
+    },
+    {
+      "k": "植物_2/057",
+      "sha": "c9eccaf75ce59a623ddcd9559eaa4d41a9128f46",
+      "title": "为什么油瓜到晚上才开花？",
+      "ruby": 282,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-057-hodgsonia-fringed-flowers-and-night-visitors-1356.webp"
+      ]
+    },
+    {
+      "k": "植物_2/067",
+      "sha": "46ba19aab8179829eb9d2e0ee61b70e1fa8108c9",
+      "title": "桑树为什么不见开花而会长出桑果来？",
+      "ruby": 349,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-067-mulberry-many-inconspicuous-flowers-become-one-multiple-fruit-1366.webp"
+      ]
+    },
+    {
+      "k": "植物_2/070",
+      "sha": "3ba5a4c1015d2f979343178dccdc6e3e228c1221",
+      "title": "木棉为什么称作“英雄树”？",
+      "ruby": 594,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-070-bombax-ceiba-straight-trunk-and-red-flowers-before-leaves-1369.webp"
+      ]
+    },
+    {
+      "k": "植物_2/073",
+      "sha": "b3f5af9429da4a723def41b033535d8bf1bbfb89",
+      "title": "为什么有些木本植物能产糖？",
+      "ruby": 314,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "plant2-073-maple.webp",
+        "review-plant2-073-maples-store-carbohydrates-and-seasonally-change-soluble-sugars-1372.webp"
+      ]
+    },
+    {
+      "k": "植物_2/087",
+      "sha": "3bd385c36cc55dcc138d4303fb9ca07f6308bb76",
+      "title": "无花果真的没有花吗？",
+      "ruby": 383,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-087-fig-syconium-holds-many-small-flowers-inside-1386.webp"
+      ]
+    },
+    {
+      "k": "植物_2/100",
+      "sha": "370043f806385f226377eae440e6e27594b2207e",
+      "title": "杧果生长在什么地方？",
+      "ruby": 443,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-100-mango-grows-mainly-in-warm-climates-1399.webp"
+      ]
+    },
+    {
+      "k": "植物_2/115",
+      "sha": "c50a42e8576792805b812dcb934afabb8ed6dfa7",
+      "title": "茭白会开花吗？",
+      "ruby": 293,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-115-wild-rice-can-flower-and-fungal-association-can-alter-culm-growth-1414.webp"
+      ]
+    },
+    {
+      "k": "植物_2/117",
+      "sha": "a1138792b5ab4073c28a120a7cffca919d8e3994",
+      "title": "春笋、冬笋、毛笋、鞭笋、退笋、扁尖，它们的差别在哪里？",
+      "ruby": 926,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-117-bamboo-shoots-develop-from-underground-rhizome-buds-1416.webp"
+      ]
+    },
+    {
+      "k": "植物_2/119",
+      "sha": "08378df8fa0373092b791dcfffe460cb52db107c",
+      "title": "阴雨天多为什么南瓜就结不好？",
+      "ruby": 534,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-119-rainy-weather-may-reduce-natural-pollinator-visits-to-pumpkins-1418.webp"
+      ]
+    },
+    {
+      "k": "植物_2/149",
+      "sha": "7fdbfaa9a592ec16cd12562ad301a03057bd5b2f",
+      "title": "梅子为什么特别酸？",
+      "ruby": 173,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-149-mume-fruit-sourness-relates-to-organic-acids.webp"
+      ]
+    },
+    {
+      "k": "植物_2/152",
+      "sha": "c40f399e76c85124ac71055affa9e0636495f031",
+      "title": "为什么葵花会朵朵向太阳？",
+      "ruby": 411,
+      "body": "pinyin-on",
+      "safe": false,
+      "audio": true,
+      "figs": [
+        "review-plant2-152-sunflower-young-shoots-track-sun-and-adult-heads-usually-face-east.webp"
+      ]
+    }
+  ]
+}

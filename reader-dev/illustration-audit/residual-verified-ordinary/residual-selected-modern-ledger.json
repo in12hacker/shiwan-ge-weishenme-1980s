@@ -1,0 +1,1376 @@
+[
+  {
+    "stable_id": "动物_1/132",
+    "baseline_round": 1,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "现真金鱼对照和低分旧彩封示外观，缺自然形态差异解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch1",
+        "path": "电子版/assets/supplement-figures/cover-color-0131.webp",
+        "sha256": "f45e8864030a6348455a83db609acc8224e8d9218183ee2bffb17d882b26b976",
+        "mobile_sha256": "4af419a009ec70b016908d194eb3229ddfc05dbb216822145b111e334103378b"
+      },
+      {
+        "batch": "existing-390-batch1",
+        "path": "电子版/assets/supplement-figures/review-goldfish-common-0131.webp",
+        "sha256": "c05fe3be4800061f79615c32eee5c5b8d97b8d0b015d74100ee6b81eca72b2db",
+        "mobile_sha256": "bf6cf4d72a7f890b3e26918e452730a31b169093aa1283c038d284c4dff8d665"
+      },
+      {
+        "batch": "existing-390-batch1",
+        "path": "电子版/assets/supplement-figures/review-goldfish-ranchu-0131.webp",
+        "sha256": "687db18749391e40062b2956fb5f9a06ffe0f2e4b650ad9c69615c105a2487bb",
+        "mobile_sha256": "8718836d3f04cff5ba6a8f106e5277dd6bfd52a18bc4d14b6475ae3b1d775664"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/027",
+    "baseline_round": 1,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "尾再生真照及完整尾彩图未纠正旧神话。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-027-regenerated-tail-crop-0167.webp",
+        "sha256": "602d3eb0bdee23ac04b8851a940e5c4effb595942c30a0e484befda6e88d3615",
+        "mobile_sha256": "5b8a74694694d5797873902a02027af51f0aee252e94391b3930c93c093dfad6"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0167.webp",
+        "sha256": "62960b15861cb5a8a3b824be3c6ac73851e581686f69f36aef4fac05888b4e05",
+        "mobile_sha256": "300b014d8884e84cd7e88b162ab6b4be4d1b3bc03cc8737e752599fbad9922ea"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/052",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "真实自然发声学习研究脑区与鹦鹉照片可解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-052-generated-0192.webp",
+        "sha256": "9c84ac1a0ceb58b4649789e29111d255207b24bb2609112e226985879beff279",
+        "mobile_sha256": "be9a26fdafef9dd0068753ac32696bcfce944a2b8a15aa899e59764b0625bb63"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-052-learning-fig1-0192.webp",
+        "sha256": "c973f541a7bcee9acdc555cacda336f02f21708753ccc9fd7e6269a41b2ba940",
+        "mobile_sha256": "0ea237a10afaba7c2627edb9364c5472a5078f1f864187476630d9408f9b89c4"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-052-parrot-fws-0192.webp",
+        "sha256": "48c5ac1fa5244051a172004f1f32bb0868b0ef98c056e18c8f7b5981e48b697c",
+        "mobile_sha256": "1a4198f59d9d3eb94f345df8871a2277a4b7a8c14b0a43f42ab9f078bfc4d9f0"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/062",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真实长尾鸡形貌不释生长机制；纸本提示彩封未取。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-062-generated-0202.webp",
+        "sha256": "0a2cc1f5a06c3a0d7246ac805f514a94e07d3f23238b88ef4b0248c16030d0df",
+        "mobile_sha256": "cff130842e3bd57c5ca44601df071949eb97fdb91aed920d7e1447df87b6c4b6"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-062-japan-chicken-museum-0202.webp",
+        "sha256": "0f045117195447d3bb650281963ba4c4e42451425d9106df45d390e3468c9651",
+        "mobile_sha256": "fb00b08c532ccd92475aa162281cdc737e22437a5aaccc450ba6fe2b95484736"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/063",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "砂砾与肌胃关系明确。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-063-generated-0203.webp",
+        "sha256": "24531fcf5fe55da6ee02440199a17a72a7274f6cdb98253b5caa5e1bd30b778d",
+        "mobile_sha256": "592c84dfa6ad926a0c53c6c0cd120493b4cf82c4a45dbb8b6afa18811fc2c40b"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/064",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "母鸡发声场景未解释自然行为生理。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-064-generated-0204.webp",
+        "sha256": "ac409aa527beb35c346d48a9bcb7b87a28a3be097a94808dc59ce5d277d6ed36",
+        "mobile_sha256": "c61ccd68ea68f85b6855b01ab4ea02c29724401bcb49ec1fd0c63c89553ce956"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/067",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "产后声场景未解释自然行为生理；纸本提示彩封未取。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-067-generated-0207.webp",
+        "sha256": "346fb550d111bf0926c9f09e1a5a79170cf44d7dcd5f016c28e9eeb5b647a681",
+        "mobile_sha256": "acfa3c5286002f1b8b873fbad2f308c22c225ff6b5cd355d2d6c7015e3ab5dcd"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/068",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "双黄真照与三态概念不释自然形成机制。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-068-generated-0208.webp",
+        "sha256": "43441260267c0a571148d44a56671a9b32f4b5c52bd3d2a7df34561b987efbff",
+        "mobile_sha256": "54f813a375a678607b34a9ca760265367f543b510414db2ab51ae6d2ff93913d"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-068-dual-yolk-0208.webp",
+        "sha256": "402a73fb501f4d198fb8e57dc510499b1aa364220787c53e02a0232b337fea50",
+        "mobile_sha256": "d743342b204c293f913f1ad85b06fad0030569c15feee35aad0d5cbc75218786"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0208.webp",
+        "sha256": "645a9a1ac84733c7d63b1b9b7f116a9da561fb807245d38484a6667436bc797b",
+        "mobile_sha256": "caf9b17e80e95f95f8b4b7b956fe1660e3c49411d2c71515edd02150f8ebe6f6"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/069",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "抱窝真照不释内在生理。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-069-generated-0209.webp",
+        "sha256": "619465b8c2c79601fccea0d72ec50426ae338d730a9546da073240a8a073a62a",
+        "mobile_sha256": "b5835e969c099c7ca65ca1daa1a9af1f804247b3769e55407bd037ebc359d460"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-069-hen-brooding-0209.webp",
+        "sha256": "4ef18e865e80479a7066ca030744ffb8850d0f95ef8b37dd104f263146a328fa",
+        "mobile_sha256": "c2e503c5a22539c25e731892af0d09edd452e770b25267c2dd7f0f36ee60ccc6"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0209.webp",
+        "sha256": "32a4f7a52a80312a0a80bae053ef229e0604e5273a7bf3cce669784e940ed4bb",
+        "mobile_sha256": "6883ab4faac2bdf083d6bfa99630b1316ef60f16ea119f49f9725ef3dd257e4f"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/082",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "真实自然拱土及场景可解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-082-generated-0222.webp",
+        "sha256": "9595a0b5dffa54196bbbdd174c67bf822b2c5e6af2e367c656ee05201216efda",
+        "mobile_sha256": "ac3034df0b2e882910229d120558ddb033a20233074bc31eeae505bbb72d0c58"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-082-red-river-pig-0222.webp",
+        "sha256": "a4e85d7fc999e50c7ae35e74265e27e69da4eff06a89a64d3f2ab803659c0dfc",
+        "mobile_sha256": "cffc8820f50573af52155da646822f9fcf1e6c15f71ee3834669e1f968650128"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0222.webp",
+        "sha256": "d90cf96638bc93ae26d1181c718d94e46d963d9e129b7959e31caf0ee7d12d78",
+        "mobile_sha256": "9347eb8431696c2affc81727c1cb8b09643ddc3299d1ba36a19208fda0be13f0"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/099",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "两真照片显示滑翔膜展开收起。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-squirrel-perched-0239.webp",
+        "sha256": "a812e8bf778126169b758a98554a39fe3ca9605cd427406e341e98ae9bf1f8b5",
+        "mobile_sha256": "7f4d67d3ca820a76aa6730952641014bab07a013579885ccdba5edc76eee86f5"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-squirrel-gliding-0239.webp",
+        "sha256": "3e5587195c8f32e67432b90a38a00d5ba8026cf8df11f101861dc1c0f28cfa07",
+        "mobile_sha256": "e7387b5de8ad6ddcd7a63ac01ba7d0c2044f9bfbe94a6fe3940c22dc4b3b0ca0"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/107",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "夜间觅食未解释自然回声。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-107-generated-0247.webp",
+        "sha256": "d607b51a8a6177a9393f4b25d6323551436cafd6888604b38a3304845f5a8b88",
+        "mobile_sha256": "6501edc62641b987eaf652a208285bb7e3b6a3be20b5b452d1b321abefa19127"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/108",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "倒挂实照未说明普通自然足部稳定机制。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-108-generated-0248.webp",
+        "sha256": "347340602b77d33c7640ff11d69106b04e8e3e13cf10f9bc94c75bde2382f437",
+        "mobile_sha256": "32aba241f2bfce98c5b02cc69ba35eb001bf9b0f52c3ce390911e8bbe76476bb"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-108-cluster-fws-0248.webp",
+        "sha256": "dbba45283beffafdd4e1fd6d736d92bc32d727089eae629a349231d43798b4f0",
+        "mobile_sha256": "545defdf290f224eb495ef7d45f060e7119e3ca4b387d8d10e915d03b3fe51cc"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/111",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "棘外貌不足以解释自然功能。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-111-generated-0251.webp",
+        "sha256": "b8fb78401682cf2ece50c5595aec39df29868dcb877c26be7971a2dc6bda9f70",
+        "mobile_sha256": "43177de78f1fbea63a57a7b0e5c0b423d6debe3588fc7c6e75c1dc69f635a60d"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/120",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "馆藏褪色与插画不足以证活体鳍色。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-120-generated-0260.webp",
+        "sha256": "374fcc1aa51743bf55ca54dd3c3898318605abbc67305b615fd322f38a4fc169",
+        "mobile_sha256": "20c61c05ceb14a2b171479844915ec06fe5973e2a09c12cc0ae662a281d42028"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-120-qi-qi-0260.webp",
+        "sha256": "90131d1e111454951f7b2e399a3de8b35a2e104c8010ab6fb1aa8ba2477dba96",
+        "mobile_sha256": "f2ad4dae1617f7e55c1820dc7f7fe07b90bbbd7718037836c5d7f654861a3a75"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/123",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "狼嚎照片尚未说明自然交流功能。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-123-howling-wolf-parent-0263.webp",
+        "sha256": "573ea46f1ada83b0a133d5bfb82a535c09c4f9dad5f1ca067d3a3c33649c4825",
+        "mobile_sha256": "809b6df99195cce2a5004beac1529279dde84207379247e497c7ba2c40b9742d"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0263.webp",
+        "sha256": "0da1bcd56a43d0d308e86009d8342a6a07be7d64dcdc6dc5aad5d4bd6d5d278e",
+        "mobile_sha256": "3f336526c414a0b7735c72c7bb95df087807d2f69bedff1208bd0c3fa5f62d9d"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/132",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "昼夜对照加群狮实际休息，限定不一概而论。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-132-generated-0272.webp",
+        "sha256": "5aff8edb8e8828f9a07f8761dcbeb26155bcbf6b1299ed56ff2a8e534f632c84",
+        "mobile_sha256": "369173aeaae2b8aa3c73c79460de55c785dfc0e7ec993c1f031fb28eaabfc6c4"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-132-sungaphiri-lions-0272.webp",
+        "sha256": "4016cd93136b1bc51dc9749181effd9c4513c49399abb5a50bcd94eef474655b",
+        "mobile_sha256": "dd6c55f8d0dfcb0cc55dd2339718ef0b75548a6c43dde8265f7d18738bfdc20a"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/134",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真实象照未直接解释长牙与鼻的功能。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-134-elephant-wild-0274.webp",
+        "sha256": "d4d214c107f2ccf6be97cb798073c6935b3f4e8f560091e259af1305d51d8234",
+        "mobile_sha256": "29a035267bf4a5deb03fd66ea1cecbf93a41034e4343ef40fad4de015ce8cbba"
+      },
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-134-elephant-trunk-0274.webp",
+        "sha256": "d0fa922d7d42dae59c6279206a364f2a2c007e937d8753ae09f859a09c179142",
+        "mobile_sha256": "37bae46003c94ab653c02cc2b914b13790d649c2f1afc1156fc5ac3aabb4eaab"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/135",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "生成水流位置疑混乱，缺自然口鼻气道关系。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-135-generated-v2-0275.webp",
+        "sha256": "092741e367624319a6164892fe62d429524d72f5aee577100ed9c343aad66a17",
+        "mobile_sha256": "71269b1a6b3886973242850148b062ab54b8ff67d853ef365b382a84e642172d"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0275.webp",
+        "sha256": "ace809e5fe85c3deecabb738c816233c7c6d9c24ea495cc65e2791f369fb9cff",
+        "mobile_sha256": "63b60e148e7190a3eb4df36f183d1b581d02be41b340da3f81d30caba34982c0"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/138",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真理毛照片没有解释自然群体地位。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-138-macaques-grooming-0278.webp",
+        "sha256": "620f26f42e4279e47099bd637597e573874e887b2fb4adfd4e79bb6c0d412a0c",
+        "mobile_sha256": "b0df8a36c334aa9211f9d6ed7e2e8580b663185c2343be74d8a9d69cb8fe9cfa"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "动物_2/142",
+    "baseline_round": 1,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "USGS真外观和Jayne真实颌骨/关节图直解自然颌部活动，非操作。",
+    "images": [
+      {
+        "batch": "existing-390-batch1",
+        "path": "电子版/assets/supplement-figures/review-recovered-142-python-usgs-after-animal2-0142.webp",
+        "sha256": "c2be9666b604b8ee84f3d79188ca64891c774e45ffecbe2c8871df5ca15b858a",
+        "mobile_sha256": "72cc6105fe78460c0c10c5ddc81940a7b9ae58aaa094b2f02b684ad3c71194d4"
+      },
+      {
+        "batch": "existing-390-batch1",
+        "path": "电子版/assets/supplement-figures/review-recovered-142-jayne-python-ab-animal2-0142.webp",
+        "sha256": "40aabf5398b2377fc39aeda5a21649305376c30b8f6697081b741673ce2dfe52",
+        "mobile_sha256": "5fa131a4bb4115251267aea8ac3b3b219c5eb4e45527ae637dcde6ff98503ad3"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/007",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "空气成分比例和来源真实数据清楚。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem007-dry-air-data-0288.webp",
+        "sha256": "e6403204e56d61480d6e1ff7cc819a3be5a95e1cc2697d756ed4c8fc4c050e9c",
+        "mobile_sha256": "6d58c4c30753ef657dcabf83750a06a1545e2e29877197be2bc805d6f7ba2a50"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem007-noaa-0288.webp",
+        "sha256": "88e642b795f115769ffb4f17e2dac1706bf1e158f80c818048aa1970106eec17",
+        "mobile_sha256": "3a81380e23030d4b73060dd97504d843c170b65fb653f679da5f0af1b4219d8c"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/009",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真藻照片未直接呈自然氧循环。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem009-parent-0290.webp",
+        "sha256": "08f4525f8e52cd59660a37a268b64302c2e5fef9743547ae2ed5aa5617a1e25c",
+        "mobile_sha256": "1d4c390c263fd9e53b352ed8e536ec986550195d2c1628450a03aa36570d5726"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/014",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "水景未说明分子结构。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem014-generated-0295.webp",
+        "sha256": "7a3351bbbe1b294fb19c4ceb4793f97f0d26b0f48e035425d52e38488d8606c7",
+        "mobile_sha256": "8ad7b983292b1e18a195945745e16a8b0c0903d0041904694116f0d196f6b59a"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/063",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真静态金银外貌不足解释一般反应性。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem063-gold-0344.webp",
+        "sha256": "01f958d831b85af6e95219a200a730f530eff550eace97468ce23b3b614db63c",
+        "mobile_sha256": "880a65cc093112c08b1322d0a8c185e119f3c7352c373dbcb2a100d6ee8cf335"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0344.webp",
+        "sha256": "6de197b929dae09d816a8bec842be68213e70f6c3dbf55fba66646b7a2e5482f",
+        "mobile_sha256": "7031848d2bf226275c17da797983a534a5a66827c78785f449565614f05022ef"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/071",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真铜色变化缺一般表面反应机制。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem071-patina-0352.webp",
+        "sha256": "f54470815cbbae45d6627822cfbd7195a07828a7f7bd0d46c50da28c3268abdc",
+        "mobile_sha256": "48ab8a6504cb9eaa597ec0dd202e22c5d971d71e768fd565a3032ef0f3cafed5"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0352.webp",
+        "sha256": "a63a6049bd5ed491daedcd3add9a9e7ad93361a1179cb395001312e4a688e3bc",
+        "mobile_sha256": "1a642967717e99474942b8d7cc3cc96e1e7572c9715e3daf803fb3edab41f97c"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/081",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "同体积密度真实数据对照准确。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem081-density-data-0362.webp",
+        "sha256": "3b2043fdd6aaf76a4432275a0f05af2e7948a9cb06712c22deca71722c95693f",
+        "mobile_sha256": "94f1fdf650e521be14d391de3c50d4a1b71a360c0575cc6480a2ed4380e44e7b"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0362.webp",
+        "sha256": "cacf229dbb815c266bd43b057d91f9d731a2364442167ccb25dc564c141d88ac",
+        "mobile_sha256": "c78a1a18f27d4907b0f015c51899d0e5aea6e541f2008d343d2b095f02085aeb"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/083",
+    "baseline_round": 2,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "表面薄膜视觉过弱，缺一般阻隔关系。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem083-generated-0364.webp",
+        "sha256": "a8704265b75a4ac01adaa4cfdd125d6b036c0cc8e15e474ac1d29967a9265f7d",
+        "mobile_sha256": "ad6f61f539e2a9a8d66b6d2b96146fec5681f05cfc66d57216a35f500474c3a4"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/107",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "钻石四面体网络科学明确。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem107-diamond-lattice-0388.webp",
+        "sha256": "4c3235e2097129cda1843774cc02d148f87ccf07ea1d5ddb0b8ecdddd5999abf",
+        "mobile_sha256": "43dceba9b947803cd9cb24c2d76cbf5115d2cb9d6ba400a9a2aa472527b38796"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/110",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "宝石外观缺颜色成因。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem110-sapphire-alt-0391.webp",
+        "sha256": "744308a9f3521d71b9aa4c969090f4699b2288bff94c5f6eb0a7518391f6842c",
+        "mobile_sha256": "10fbbe35bf90b5dfaac0c3e69f8863dae98e229163d317c504d3fc1a3e915e1b"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem110-ruby-0391.webp",
+        "sha256": "5148bfb2870f73c02ad9ec00f5e9b52a3f29fca2d87959ab845d7a1dda4e70e7",
+        "mobile_sha256": "5b0e8c032817806568fcc102eefffb06cb21029a6e4c2cfbf9b25b3f22d235b0"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0391.webp",
+        "sha256": "7b965a1a5d44fdad79075f4cdc780780de640b147db4957928faa43b30c6481d",
+        "mobile_sha256": "c4873dfd66d5978edaf333fe431cf1741b1aca7c8f4e021266bff9565c61aa6e"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/112",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "真实层片与结构证据解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem112-mica-alt-0393.webp",
+        "sha256": "1695901f845abd31bfa22ed9f26bd76819b3e7795311bc20cd2995b07c1a25e0",
+        "mobile_sha256": "7e09ac0a46dd2bd1a9e209c65c27db3634e1771c29d7292bf1739d68151f7042"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem112-mica-research-panel-a-0393.webp",
+        "sha256": "4f263a22fb54394bdd533831d7ea47c005db0daea8adf78ac3a84754aa33c8e9",
+        "mobile_sha256": "7828878cc5964068ece3e04bac8d336169839aa2c7b4474d4754e1f2a7302a49"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/113",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "真实晶体样本与自然形态清楚。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem113-quartz-0394.webp",
+        "sha256": "f88c54c05bac3d9ecca11b366f05ffdac9b9e8e736740ea1e3195bb6ff120d73",
+        "mobile_sha256": "fa495d26fd7d22757e9fe5d5fcd7f4770290c2d681631884647870c9bd23cc7b"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem113-quartz-alt-0394.webp",
+        "sha256": "27c71d8bfa2b4b4eb6398f095e2e99e7819d96c94246cc7427c57ea4060ede25",
+        "mobile_sha256": "085d8836bad0c108933c0b2cd28b20792be0389fcc87cb5db682ede6539cc08b"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/115",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "真实不同色泽和纹理对照。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem115-white-marble-0396.webp",
+        "sha256": "ceb19e5d19f04bd82c411476b4559eb41e8eea89dd87ac8868dfcd7c3f1c6b85",
+        "mobile_sha256": "782f3d0d4ce27a1ddbf837355d0c77d42c468dbf6aa2f390de28b8f4957f9a2a"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem115-dark-marble-0396.webp",
+        "sha256": "c75c3514757a81cd27d473a52e509d4e41305195e72681ee9a2f00d7f48181bb",
+        "mobile_sha256": "d344f01d78e003f63b8231b93337a97e2c9257e251f024a59e36289f6afcd29c"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_1/117",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "透光外观缺一般散射结构解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem117-porcelain-0398.webp",
+        "sha256": "e872fd82262da22a4d166b81f7bf0d2c2e2a652e3ec834816874505befc271db",
+        "mobile_sha256": "b754144a0c3eb4957bc5fbb81718d5397641c48ebe5a4452bf2a71171fa67f8e"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/008",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "现状示意缺自然损伤原因。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-008-generated-0424.webp",
+        "sha256": "7e5ecb7ff35ab0c3c5dd09f5a809be3e13a0e53b57fb9e47ca70f8174de1bf60",
+        "mobile_sha256": "fe0809ae3cdd58666acff36008bfbe9e079597066aa6f030ecea205c3fb25837"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/014",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "泡孔真图有价值，缺硬/软物性解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-014-generated-0430.webp",
+        "sha256": "96fa094017c0074be74367684c4d0e6773feb45593f4b26145a059583fbc748a",
+        "mobile_sha256": "95babb48e71c2f0792fbbd7d92873273ff6ce253fcbc65f37e91fe2d73cfbe0b"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-014-foam-paper-fig5-yd100-x2x1-0430.webp",
+        "sha256": "7ee6e0800aab2bafbe6bda87e0b446a310208c2e850b8b10b02509761f2c0cf7",
+        "mobile_sha256": "f59c4db3bc3e93dd1462d717c587dd816ea71136b6058deeba98d826def8d980"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/016",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "同体积密度对照及两材料清楚。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-016-density-0432.webp",
+        "sha256": "1408c237b89eaf78d3094e5166eb41087366d5c521f4bab9dd6d54cf27d23dd6",
+        "mobile_sha256": "717d0d971c21b3cb68e704ea98957b691ec6577f3aeeb9ef435d1f76b0393b98"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-016-generated-0432.webp",
+        "sha256": "c69618b8a5e64c4780f5ce4f0a371b1500d54fad7ae670623d2b9826adbe6289",
+        "mobile_sha256": "ec15dda411a6f42f513fb0943ffafd5304a621bba2ed07789b3cbc91e26e0530"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/022",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "弹性和链示意解释一般物性。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-022-generated-v2-0438.webp",
+        "sha256": "04e90285a0001f13a110d15340d27142102e1fa9072a5a349f603b66ccacd728",
+        "mobile_sha256": "281c2a8d85e22ac932081eee03c0e535b2e8a425415bb0f2ae899f276d5caf01"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/chemistry2-022-elasticity.webp",
+        "sha256": "dc0f106fcfa550aa8e36a473918f23dd31624d066fbca9ae658026d26d36d22a",
+        "mobile_sha256": "ab6cd7aa0cb290a96828d72d7bf727de3ecd671c168c3745730c068cb09d7cc5"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/031",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "一般溶解与分散概念清楚。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-031-generated-0447.webp",
+        "sha256": "ed749ee78d0a8d4768b144a16d3c90226aaf9b9a34ab13721f9d4d2d6b8a9913",
+        "mobile_sha256": "473b6b67cb5ad51e464ca6750a7677ae958326e42541c187cf37fae78bc27910"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/034",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "PASS",
+    "reason": "实际纺织样片与研究数据直接解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-034-colorfastness-table5-deltae-0450.webp",
+        "sha256": "8dd45b6bfcd21817f16357bcbdb64a4d3b3a582056ab1d412a49c5b2c1748d7a",
+        "mobile_sha256": "531b3fc69ef8b0d96a2877238934202a71ca9155c27fb540481f92bfca1a4200"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-034-colorfastness-56-61-66-0450.webp",
+        "sha256": "b15cc7919ea3a56f456334259f35cc272dbdcf7886d815f4317beab06e2effcd",
+        "mobile_sha256": "64b32fccd07023f988133eba3b4c417687c04c5aac0484af4c6d6c637109b234"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0450.webp",
+        "sha256": "55c56abbb056c7ffc2d51bd4d8cb1ae1b880deb85b59e1b8ff46a45e976cc921",
+        "mobile_sha256": "c900819fe6b6e28457f2e181620d004756bde9f3726c87ce25c5970b340e9054"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/042",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "萤火虫真实照片未解释发光机制。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-042-flying-firefly-0458.webp",
+        "sha256": "a7d5216b0f0bca392f67894fd56317153ef5006f0bd27ac2b30f057ab7998c90",
+        "mobile_sha256": "cfd7854b6d3e0aa47d2d0ee7be2c20265be2c4fab1981f618f9e4ddab734aa66"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/045",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "气泡外观未解释自然来源。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-045-generated-v2-0461.webp",
+        "sha256": "2e37e470d3c73822befdab5c7c2833ba19a0f4cd28bd0b275e94b552109cf0e2",
+        "mobile_sha256": "078afa9afaee499deb4c25c8020cd6373179cb7d600719a27bc770b60dda3b96"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/049",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真实铅笔外观缺木组织解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-049-real-pencils-0465.webp",
+        "sha256": "c29a2f48808affd16e2cd339c8f68fc37cc53195660fe960c967fd43f0da3ca4",
+        "mobile_sha256": "3442044e05234dd47a44d18af29282a7e7378027e4155596ce4485c4c6948014"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/070",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "糖果水果照片缺一般气味机制。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-070-generated-0486.webp",
+        "sha256": "df11f6f05ef540e898bb17756954a2eae56ad5c20f9328722ce2b087819b4453",
+        "mobile_sha256": "4f3642c80bc47e75a326eac9df945e0eea420177061445947417a13bfcd7b377"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0486.webp",
+        "sha256": "5e6b2ca7723c1e791555229d90cd948cd55648565e67a74da72dbd3aeae8b232",
+        "mobile_sha256": "244eb5a7ee9992c4e30bb28e7b80fb2c9a97095414603310dda12a8ab24bd554"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/119",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "偏光照片缺一般有序态解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-119-polarized-0535.webp",
+        "sha256": "577743cff272cff8c4973867067e4f8d2344f076f2dee4e54d290b7160a8b4ef",
+        "mobile_sha256": "ba8d6ebb7f3630b2ff3b0f9711a04f4da68bff1739a569939691e233383b6b23"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/120",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "珍珠真照及SEM缺光与层结构关系。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-120-pearls-0536.webp",
+        "sha256": "7db4044668096e1f53d74ef5a25b16e5b3932bc45e074eead13da131dc8efd11",
+        "mobile_sha256": "2eda4f11674d684b6958dda8949bbf8ffe26bed24bea85bb5b4fb9bf547c5446"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-120-tahiti-0536.webp",
+        "sha256": "bd87448172be35629d59c34bc2d106a89939ca8206a17f42a4079696705d7b6d",
+        "mobile_sha256": "2a8aff2467e5ab97f1c2dfe639b2a4526fcd12ade037c33bdc5ff59f6af231b2"
+      },
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-chem2-120-nacre-sem-a-0536.webp",
+        "sha256": "e8356e9d85acc9496b7358177964cf0dc31d72da5537003a2f341440914bf111",
+        "mobile_sha256": "f8d9dee1a7f6407b1a3872696a01c9908c1a62382473e8c6fbfb1f529bc73ac2"
+      },
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/cover-first-0536.webp",
+        "sha256": "e125367859a56e379ecf0ff9c635c938082c371b0bb8d2b838a15fa252dc124f",
+        "mobile_sha256": "a2e9c6a8e0c122ade36a1837854956a38ce8014262fe75ec34ed795ad7efce5b"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "化学_2/121",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "组成图未解释自然麦芽来源。",
+    "images": [
+      {
+        "batch": "existing-390-batch3",
+        "path": "电子版/assets/supplement-figures/review-recovered-chem2-121-maltose-members.webp",
+        "sha256": "665c56f03481d9bec0e90c59a2346bab2d76ce0345a574e265ea448876fe4c63",
+        "mobile_sha256": "fe0ebcdac81fd7c1c310ebc77abbcf79b154c2d0acde03f6a059f7a48e0310a4"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/020",
+    "baseline_round": 3,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "睡眠情境未解释自然闭眼与较少视觉输入。",
+    "images": [
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-med1-020-generated-0556.webp",
+        "sha256": "573bfaf033803daa6f8676ce8bd5abd80cd2bd8c1dd5c9ac92740466b7eda93c",
+        "mobile_sha256": "2f262aa8e13b8cab0a0e5a9c79431be19dc926dfb9da7bc9d89c675a2a4aba74"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/031",
+    "baseline_round": 4,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "新生儿情境无首次自然呼吸机制。",
+    "images": [
+      {
+        "batch": "existing-390-medical-031-078",
+        "path": "电子版/assets/supplement-figures/review-med1-031-generated-0567.webp",
+        "sha256": "313e3ded391b723640ff8d96ea67655ab6af3d3c8f68832a5fb0f0538a2b2ed5",
+        "mobile_sha256": "ac0cc56f32b5d28578078aa0e22df8dd3180c2fbbd92c527e1ce24e17e5ab607"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/033",
+    "baseline_round": 4,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "真实SEM呈红细胞形态，缺一般携氧功能。",
+    "images": [
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-med1-033-nih-rbc-0569.webp",
+        "sha256": "92052afb214c349f187469d3145402cd610f948edf51f1a76f8c402b966f156b",
+        "mobile_sha256": "25d86a3098f4839542f6dd98542412708cf3a02426a76d1915b069a95b7c6d89"
+      },
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-med1-033-sem-blood-0569.webp",
+        "sha256": "7f078a3aac93f9c81d7ec68b60d5d53314456890509985d64731109ab3c0d3b9",
+        "mobile_sha256": "1c3fa3d31dd4f7813421ee55c80188b3cfa7942389c6b9219a703ea1570c243b"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/035",
+    "baseline_round": 4,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "普通ABO表准确但简略，基因与抗原关系待更好解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-med1-035-abo-alleles-0571.webp",
+        "sha256": "ae60f6d773bdacdfcaa1395dc136e0d91a957887b7394f9a26202a7b987d7a31",
+        "mobile_sha256": "99ce6e0d234e2de5405014829e501068dcccdd1eb1f2c71054b92e586abe7567"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/071",
+    "baseline_round": 4,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "眼表拟真剖面缺一般自然热平衡解释。",
+    "images": [
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-med1-071-generated-v2-0607.webp",
+        "sha256": "2dbb42657d15ad74f7f3679955daa6088620f260755dcf03e0eca5d0bf2b4f62",
+        "mobile_sha256": "6ee76d962a2e2708e5510e72d8a76eb6cb955d4fc0062f07efb62fc8cb12b127"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/078",
+    "baseline_round": 4,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "眼角放大情境无正常分泌积累或清除机制。",
+    "images": [
+      {
+        "batch": "existing-390-medical-031-078",
+        "path": "电子版/assets/supplement-figures/review-med1-078-generated-0614.webp",
+        "sha256": "e5e2b660ea29ebad0475eb116e978611f029f7b582d9bb8df1eee460ce9e0079",
+        "mobile_sha256": "9150238e7889eae60f2715b6db507226a9e24fef72d36c9b30403fcf2762973f"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "医学_1/137",
+    "baseline_round": 4,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "肺与肺泡形态清楚，缺普通双向气体交换关系。",
+    "images": [
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-recovered-med1-137-med1-137-nih-alveoli.webp",
+        "sha256": "d6cb13dea90c18a9e2a6ef23341fa51b554c696667d7d11af654df10cf796046",
+        "mobile_sha256": "36d5681fbec1af54bf00b0fbe6d0e4ee024c97446811b70ec6a5fcc15f3651a5"
+      },
+      {
+        "batch": "existing-390-batch4",
+        "path": "电子版/assets/supplement-figures/review-recovered-med1-137-med1-137-nih-lungs.webp",
+        "sha256": "08c2dc165f8df9f40b57d4eff9f62139f1381b11d1bc22bee5e016e10b6fafb0",
+        "mobile_sha256": "39b55d5795d0cb78c969ca9a0f59514b5ffa35e96ba387386530fa2088a44269"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_1/076",
+    "baseline_round": 7,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "一般自然花期概念合理但图形过简。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant1-076-moving-crop-phenology-match-1238.webp",
+        "sha256": "ad1a3332d513244d3bc0f2af1a507326b50278b550cad348e1434f8e84d2486a",
+        "mobile_sha256": "63a4a532a16a39c6e8097f2f4a4a2497e7b84d2432873fdc403690d40c3a5c06"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_1/087",
+    "baseline_round": 7,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "花头形态概念过简，真实证据不足。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant1-087-ozukuri-one-plant-many-flower-heads-1249.webp",
+        "sha256": "957926b4d98a5c097633df010172c538ebfad73d09f1742a6c98a831cf121be2",
+        "mobile_sha256": "c45fed9e18cd475a4e58c46801cbf1ecfb21cd452d0422bcdcddee272d9e9011"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_1/098",
+    "baseline_round": 7,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "一般感觉机制概念合理但形态/分子符号过简。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant1-098-two-paths-to-menthol-cold-sensation-1260.webp",
+        "sha256": "66e45dfdd8212236531dce78c019aee56e3b08e7d576a74124f6ad1ba33f381a",
+        "mobile_sha256": "4f82f0511cee4a4e6c29d99e5181ac2fc8661f099182e8b89875027a1bab3e18"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_1/099",
+    "baseline_round": 7,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "一般味觉概念合理但符号过简。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant1-099-different-sweet-substances-same-taste-route-1261.webp",
+        "sha256": "b502989627afefba1b02dbce0039b43a7aada263568d74a589e6f95212bdeae1",
+        "mobile_sha256": "114135bcb5fe09e46d5dc562092ef9a83aa5342379b7759d2be3425d3740bc04"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_1/132",
+    "baseline_round": 8,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "自然再生示意不能直接证明单细胞起源。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant1-132-natural-leaf-edge-regeneration-and-cell-potential-1294.webp",
+        "sha256": "da3e7fc99b4a941e69f4f5d7af58af94885b7181757a994357b6aef9db9e3d05",
+        "mobile_sha256": "9a1140043a92383b4929ed82d21871aad2f842891ed838635a068b4cf3c96395"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_2/073",
+    "baseline_round": 8,
+    "baseline_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "三联外观未解释树液来源或糖形成；原PARTIAL不升级。",
+    "images": [
+      {
+        "batch": "existing-390-batch5-nonreview",
+        "path": "电子版/assets/supplement-figures/plant2-073-maple.webp",
+        "sha256": "4e88e923dca99b3f00ec3cceb4092021e6e8cc91a896b826766287d750dfa7aa",
+        "mobile_sha256": "5e97471aa78fc24763666fb6ef7734395b75dd905a1a2935a8ea5d934afcc641"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_2/092",
+    "baseline_round": 8,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "一般自然涩感概念合理但分子符号过简。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant2-092-persimmon-soluble-tannins-can-interact-with-salivary-proteins-1391.webp",
+        "sha256": "fb209fbe15f60e3533bd63e77dbe7f3d10cdf0cafbb6f4c2336be425aa6a695d",
+        "mobile_sha256": "37cd06e73dff77c7792a35a33bb1550746ddb7c9c45f4e607df3e602dbf4287b"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_2/116",
+    "baseline_round": 8,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "一般真菌称谓合理但基本形态图，缺真实不同子实体。",
+    "images": [
+      {
+        "batch": "existing-390-batch1",
+        "path": "电子版/assets/supplement-figures/review-plant2-116-shiitake-commercial-names-can-reflect-fruiting-body-appearance-1415.webp",
+        "sha256": "6554b76bbf478cdaf0e9d5c2c3c8fcde218259af9e89004e4f6d1f0641863956",
+        "mobile_sha256": "bcd04d8b5d9937e6a671810815eb6d8fb00a87dbcef5d59d6b13a414b4cee2af"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  },
+  {
+    "stable_id": "植物_2/147",
+    "baseline_round": 8,
+    "baseline_verdict": "METADATA_ONLY_UNVERIFIED",
+    "delta_verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+    "selected_modern_layer_quality": "NEEDS_ADDITION",
+    "reason": "储备概念太简，不能表示油脂全部耗尽。",
+    "images": [
+      {
+        "batch": "existing-390-batch2",
+        "path": "电子版/assets/supplement-figures/review-plant2-147-germinating-rapeseed-stored-oil-can-support-seedling.webp",
+        "sha256": "0c652539af7ea9b5e236872a417a9790b0992280a166e08c8cada401cd663668",
+        "mobile_sha256": "48f352d2d70bba2105e3aa116452bd53596a7785a3c1c84b32b9c9b4d0a6e61f"
+      }
+    ],
+    "whole_page_or_historical_content_reviewed": false,
+    "published_new_image": false
+  }
+]

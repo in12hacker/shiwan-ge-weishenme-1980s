@@ -1,0 +1,520 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/chemistry2-022-elasticity.webp",
+    "native_size": [
+      1536,
+      512
+    ],
+    "sha256": "dc0f106fcfa550aa8e36a473918f23dd31624d066fbca9ae658026d26d36d22a",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/chemistry2-022-elasticity-390.png",
+    "mobile_size": [
+      390,
+      130
+    ],
+    "mobile_sha256": "ab6cd7aa0cb290a96828d72d7bf727de3ecd671c168c3745730c068cb09d7cc5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem007-dry-air-data-0288.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "e6403204e56d61480d6e1ff7cc819a3be5a95e1cc2697d756ed4c8fc4c050e9c",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem007-dry-air-data-0288-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "6d58c4c30753ef657dcabf83750a06a1545e2e29877197be2bc805d6f7ba2a50"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem007-noaa-0288.webp",
+    "native_size": [
+      600,
+      422
+    ],
+    "sha256": "88e642b795f115769ffb4f17e2dac1706bf1e158f80c818048aa1970106eec17",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem007-noaa-0288-390.png",
+    "mobile_size": [
+      390,
+      274
+    ],
+    "mobile_sha256": "3a81380e23030d4b73060dd97504d843c170b65fb653f679da5f0af1b4219d8c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem009-parent-0290.webp",
+    "native_size": [
+      2854,
+      2160
+    ],
+    "sha256": "08f4525f8e52cd59660a37a268b64302c2e5fef9743547ae2ed5aa5617a1e25c",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem009-parent-0290-390.png",
+    "mobile_size": [
+      390,
+      295
+    ],
+    "mobile_sha256": "1d4c390c263fd9e53b352ed8e536ec986550195d2c1628450a03aa36570d5726"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem014-generated-0295.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "7a3351bbbe1b294fb19c4ceb4793f97f0d26b0f48e035425d52e38488d8606c7",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem014-generated-0295-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8ad7b983292b1e18a195945745e16a8b0c0903d0041904694116f0d196f6b59a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem063-gold-0344.webp",
+    "native_size": [
+      2592,
+      3456
+    ],
+    "sha256": "01f958d831b85af6e95219a200a730f530eff550eace97468ce23b3b614db63c",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem063-gold-0344-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "880a65cc093112c08b1322d0a8c185e119f3c7352c373dbcb2a100d6ee8cf335"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem071-patina-0352.webp",
+    "native_size": [
+      4032,
+      2181
+    ],
+    "sha256": "f54470815cbbae45d6627822cfbd7195a07828a7f7bd0d46c50da28c3268abdc",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem071-patina-0352-390.png",
+    "mobile_size": [
+      390,
+      211
+    ],
+    "mobile_sha256": "48ab8a6504cb9eaa597ec0dd202e22c5d971d71e768fd565a3032ef0f3cafed5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem081-density-data-0362.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "3b2043fdd6aaf76a4432275a0f05af2e7948a9cb06712c22deca71722c95693f",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem081-density-data-0362-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "94f1fdf650e521be14d391de3c50d4a1b71a360c0575cc6480a2ed4380e44e7b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem083-generated-0364.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a8704265b75a4ac01adaa4cfdd125d6b036c0cc8e15e474ac1d29967a9265f7d",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem083-generated-0364-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ad6f61f539e2a9a8d66b6d2b96146fec5681f05cfc66d57216a35f500474c3a4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem107-diamond-lattice-0388.webp",
+    "native_size": [
+      1858,
+      2024
+    ],
+    "sha256": "4c3235e2097129cda1843774cc02d148f87ccf07ea1d5ddb0b8ecdddd5999abf",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem107-diamond-lattice-0388-390.png",
+    "mobile_size": [
+      390,
+      425
+    ],
+    "mobile_sha256": "43dceba9b947803cd9cb24c2d76cbf5115d2cb9d6ba400a9a2aa472527b38796"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem110-ruby-0391.webp",
+    "native_size": [
+      2731,
+      4096
+    ],
+    "sha256": "5148bfb2870f73c02ad9ec00f5e9b52a3f29fca2d87959ab845d7a1dda4e70e7",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem110-ruby-0391-390.png",
+    "mobile_size": [
+      390,
+      585
+    ],
+    "mobile_sha256": "5b0e8c032817806568fcc102eefffb06cb21029a6e4c2cfbf9b25b3f22d235b0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem110-sapphire-alt-0391.webp",
+    "native_size": [
+      2076,
+      1675
+    ],
+    "sha256": "744308a9f3521d71b9aa4c969090f4699b2288bff94c5f6eb0a7518391f6842c",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem110-sapphire-alt-0391-390.png",
+    "mobile_size": [
+      390,
+      315
+    ],
+    "mobile_sha256": "10fbbe35bf90b5dfaac0c3e69f8863dae98e229163d317c504d3fc1a3e915e1b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem112-mica-alt-0393.webp",
+    "native_size": [
+      3234,
+      2426
+    ],
+    "sha256": "1695901f845abd31bfa22ed9f26bd76819b3e7795311bc20cd2995b07c1a25e0",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem112-mica-alt-0393-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "7e09ac0a46dd2bd1a9e209c65c27db3634e1771c29d7292bf1739d68151f7042"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem112-mica-research-panel-a-0393.webp",
+    "native_size": [
+      1035,
+      501
+    ],
+    "sha256": "4f263a22fb54394bdd533831d7ea47c005db0daea8adf78ac3a84754aa33c8e9",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem112-mica-research-panel-a-0393-390.png",
+    "mobile_size": [
+      390,
+      189
+    ],
+    "mobile_sha256": "7828878cc5964068ece3e04bac8d336169839aa2c7b4474d4754e1f2a7302a49"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem113-quartz-0394.webp",
+    "native_size": [
+      2543,
+      2000
+    ],
+    "sha256": "f88c54c05bac3d9ecca11b366f05ffdac9b9e8e736740ea1e3195bb6ff120d73",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem113-quartz-0394-390.png",
+    "mobile_size": [
+      390,
+      307
+    ],
+    "mobile_sha256": "fa495d26fd7d22757e9fe5d5fcd7f4770290c2d681631884647870c9bd23cc7b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem113-quartz-alt-0394.webp",
+    "native_size": [
+      832,
+      882
+    ],
+    "sha256": "27c71d8bfa2b4b4eb6398f095e2e99e7819d96c94246cc7427c57ea4060ede25",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem113-quartz-alt-0394-390.png",
+    "mobile_size": [
+      390,
+      413
+    ],
+    "mobile_sha256": "085d8836bad0c108933c0b2cd28b20792be0389fcc87cb5db682ede6539cc08b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem115-dark-marble-0396.webp",
+    "native_size": [
+      2809,
+      1924
+    ],
+    "sha256": "c75c3514757a81cd27d473a52e509d4e41305195e72681ee9a2f00d7f48181bb",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem115-dark-marble-0396-390.png",
+    "mobile_size": [
+      390,
+      267
+    ],
+    "mobile_sha256": "d344f01d78e003f63b8231b93337a97e2c9257e251f024a59e36289f6afcd29c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem115-white-marble-0396.webp",
+    "native_size": [
+      3584,
+      1892
+    ],
+    "sha256": "ceb19e5d19f04bd82c411476b4559eb41e8eea89dd87ac8868dfcd7c3f1c6b85",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem115-white-marble-0396-390.png",
+    "mobile_size": [
+      390,
+      206
+    ],
+    "mobile_sha256": "782f3d0d4ce27a1ddbf837355d0c77d42c468dbf6aa2f390de28b8f4957f9a2a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem117-porcelain-0398.webp",
+    "native_size": [
+      3648,
+      2736
+    ],
+    "sha256": "e872fd82262da22a4d166b81f7bf0d2c2e2a652e3ec834816874505befc271db",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem117-porcelain-0398-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "b754144a0c3eb4957bc5fbb81718d5397641c48ebe5a4452bf2a71171fa67f8e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-008-generated-0424.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "7e5ecb7ff35ab0c3c5dd09f5a809be3e13a0e53b57fb9e47ca70f8174de1bf60",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-008-generated-0424-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fe0809ae3cdd58666acff36008bfbe9e079597066aa6f030ecea205c3fb25837"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-014-foam-paper-fig5-yd100-x2x1-0430.webp",
+    "native_size": [
+      1820,
+      1372
+    ],
+    "sha256": "7ee6e0800aab2bafbe6bda87e0b446a310208c2e850b8b10b02509761f2c0cf7",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-014-foam-paper-fig5-yd100-x2x1-0430-390.png",
+    "mobile_size": [
+      390,
+      294
+    ],
+    "mobile_sha256": "f59c4db3bc3e93dd1462d717c587dd816ea71136b6058deeba98d826def8d980"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-014-generated-0430.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "96fa094017c0074be74367684c4d0e6773feb45593f4b26145a059583fbc748a",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-014-generated-0430-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "95babb48e71c2f0792fbbd7d92873273ff6ce253fcbc65f37e91fe2d73cfbe0b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-016-density-0432.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "1408c237b89eaf78d3094e5166eb41087366d5c521f4bab9dd6d54cf27d23dd6",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-016-density-0432-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "717d0d971c21b3cb68e704ea98957b691ec6577f3aeeb9ef435d1f76b0393b98"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-016-generated-0432.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c69618b8a5e64c4780f5ce4f0a371b1500d54fad7ae670623d2b9826adbe6289",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-016-generated-0432-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ec15dda411a6f42f513fb0943ffafd5304a621bba2ed07789b3cbc91e26e0530"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-022-generated-v2-0438.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "04e90285a0001f13a110d15340d27142102e1fa9072a5a349f603b66ccacd728",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-022-generated-v2-0438-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "281c2a8d85e22ac932081eee03c0e535b2e8a425415bb0f2ae899f276d5caf01"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-031-generated-0447.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ed749ee78d0a8d4768b144a16d3c90226aaf9b9a34ab13721f9d4d2d6b8a9913",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-031-generated-0447-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "473b6b67cb5ad51e464ca6750a7677ae958326e42541c187cf37fae78bc27910"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-034-colorfastness-56-61-66-0450.webp",
+    "native_size": [
+      1022,
+      468
+    ],
+    "sha256": "b15cc7919ea3a56f456334259f35cc272dbdcf7886d815f4317beab06e2effcd",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-034-colorfastness-56-61-66-0450-390.png",
+    "mobile_size": [
+      390,
+      179
+    ],
+    "mobile_sha256": "64b32fccd07023f988133eba3b4c417687c04c5aac0484af4c6d6c637109b234"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-034-colorfastness-table5-deltae-0450.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "8dd45b6bfcd21817f16357bcbdb64a4d3b3a582056ab1d412a49c5b2c1748d7a",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-034-colorfastness-table5-deltae-0450-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "531b3fc69ef8b0d96a2877238934202a71ca9155c27fb540481f92bfca1a4200"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-042-flying-firefly-0458.webp",
+    "native_size": [
+      2849,
+      2279
+    ],
+    "sha256": "a7d5216b0f0bca392f67894fd56317153ef5006f0bd27ac2b30f057ab7998c90",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-042-flying-firefly-0458-390.png",
+    "mobile_size": [
+      390,
+      312
+    ],
+    "mobile_sha256": "cfd7854b6d3e0aa47d2d0ee7be2c20265be2c4fab1981f618f9e4ddab734aa66"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-045-generated-v2-0461.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2e37e470d3c73822befdab5c7c2833ba19a0f4cd28bd0b275e94b552109cf0e2",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-045-generated-v2-0461-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "078afa9afaee499deb4c25c8020cd6373179cb7d600719a27bc770b60dda3b96"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-049-real-pencils-0465.webp",
+    "native_size": [
+      1472,
+      1232
+    ],
+    "sha256": "c29a2f48808affd16e2cd339c8f68fc37cc53195660fe960c967fd43f0da3ca4",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-049-real-pencils-0465-390.png",
+    "mobile_size": [
+      390,
+      326
+    ],
+    "mobile_sha256": "3442044e05234dd47a44d18af29282a7e7378027e4155596ce4485c4c6948014"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-070-generated-0486.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "df11f6f05ef540e898bb17756954a2eae56ad5c20f9328722ce2b087819b4453",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-070-generated-0486-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4f3642c80bc47e75a326eac9df945e0eea420177061445947417a13bfcd7b377"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-119-polarized-0535.webp",
+    "native_size": [
+      3840,
+      2561
+    ],
+    "sha256": "577743cff272cff8c4973867067e4f8d2344f076f2dee4e54d290b7160a8b4ef",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-119-polarized-0535-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ba8d6ebb7f3630b2ff3b0f9711a04f4da68bff1739a569939691e233383b6b23"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-120-nacre-sem-a-0536.webp",
+    "native_size": [
+      504,
+      515
+    ],
+    "sha256": "e8356e9d85acc9496b7358177964cf0dc31d72da5537003a2f341440914bf111",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-120-nacre-sem-a-0536-390.png",
+    "mobile_size": [
+      390,
+      399
+    ],
+    "mobile_sha256": "f8d9dee1a7f6407b1a3872696a01c9908c1a62382473e8c6fbfb1f529bc73ac2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-120-pearls-0536.webp",
+    "native_size": [
+      3008,
+      2000
+    ],
+    "sha256": "7db4044668096e1f53d74ef5a25b16e5b3932bc45e074eead13da131dc8efd11",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-120-pearls-0536-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "2eda4f11674d684b6958dda8949bbf8ffe26bed24bea85bb5b4fb9bf547c5446"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-120-tahiti-0536.webp",
+    "native_size": [
+      1280,
+      1148
+    ],
+    "sha256": "bd87448172be35629d59c34bc2d106a89939ca8206a17f42a4079696705d7b6d",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-chem2-120-tahiti-0536-390.png",
+    "mobile_size": [
+      390,
+      350
+    ],
+    "mobile_sha256": "2a8aff2467e5ab97f1c2dfe639b2a4526fcd12ade037c33bdc5ff59f6af231b2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-chem2-121-maltose-members.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "665c56f03481d9bec0e90c59a2346bab2d76ce0345a574e265ea448876fe4c63",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-batch3/review-recovered-chem2-121-maltose-members-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fe0ebcdac81fd7c1c310ebc77abbcf79b154c2d0acde03f6a059f7a48e0310a4"
+  }
+]

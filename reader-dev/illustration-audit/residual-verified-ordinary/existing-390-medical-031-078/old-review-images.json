@@ -1,0 +1,30 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-031-generated-0567.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "313e3ded391b723640ff8d96ea67655ab6af3d3c8f68832a5fb0f0538a2b2ed5",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-medical-031-078/review-med1-031-generated-0567-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ac0cc56f32b5d28578078aa0e22df8dd3180c2fbbd92c527e1ce24e17e5ab607"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-078-generated-0614.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "e5e2b660ea29ebad0475eb116e978611f029f7b582d9bb8df1eee460ce9e0079",
+    "mobile": ".review-stage/residual-verified-ordinary/existing-390-medical-031-078/review-med1-078-generated-0614-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "9150238e7889eae60f2715b6db507226a9e24fef72d36c9b30403fcf2762973f"
+  }
+]
