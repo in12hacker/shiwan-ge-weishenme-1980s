@@ -1,0 +1,15 @@
+{
+  "status": "public_verified",
+  "master": "89ee83664002b4f9ffdf12022c11b81f0c27843e",
+  "gh_pages": "d6176ac2d1ca74f3bd7345daa67fb63a75861af7",
+  "workflow_id": "52061146904",
+  "workflow_status": "completed success",
+  "reader_independent": "9/9 real HTTP200 and exact frozen SHA including direct original JPEG links and synchronized r7-e",
+  "delta_sha256": "a48dfe4054de433078fd513cb4c13f440b00fa8ede9c5eb72519959565f84ed2",
+  "new_images": 2,
+  "main_quality_additions": 1,
+  "auxiliary_quality_additions": 1,
+  "new_covered_articles": 0,
+  "existing_assets_removed": 0,
+  "reproduced_all_nine_exact": true
+}

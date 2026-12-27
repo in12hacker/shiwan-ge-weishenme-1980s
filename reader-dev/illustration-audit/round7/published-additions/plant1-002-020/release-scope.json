@@ -1,0 +1,25 @@
+{
+  "keys": [
+    "植物_1/002",
+    "植物_1/020"
+  ],
+  "base_master": "4436f28806e644d9adc8219e7508cd2f056c8925",
+  "base_pages": "af7fcdf7883cc88efc87150e9976f0d615ccf100",
+  "only_paths": [
+    "电子版/export/植物_1/002.html",
+    "电子版/assets/supplement-figures/review-plant1-002-rhoeo-cell-walls-319ea174a159.jpg",
+    "电子版/export/植物_1/020.html",
+    "电子版/assets/supplement-figures/review-plant1-020-tilia-secondary-growth-51cd427bf756.jpg",
+    "电子版/export/books/植物_1.html",
+    "电子版/assets/kids-answer.js",
+    "index.html",
+    "电子版/index.html",
+    "电子版/data/manifest.js"
+  ],
+  "old_figure_removal": 0,
+  "old_html_reverses_exact": true,
+  "coverage_increment": 0,
+  "scope": "two independent plant microscopy quality additions, one natural cellular morphology auxiliary and one wood secondary growth natural comparison. Existing text, figures, ages, safety, TTS unchanged; only two registry additions and synchronized version. Direct original JPG links. Reader pending.",
+  "version_from": "reader-figure-r6-20261227-d",
+  "version_to": "reader-figure-r7-20261227-e"
+}

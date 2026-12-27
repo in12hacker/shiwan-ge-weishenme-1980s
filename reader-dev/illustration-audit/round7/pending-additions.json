@@ -1,0 +1,322 @@
+[
+  {
+    "key": "数学_1/086",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "古平地模型不是地球真实形貌，需现代地球曲率与近似平行日光对照"
+  },
+  {
+    "key": "数学_1/114",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "成本关系与运费矩阵可视"
+  },
+  {
+    "key": "数学_1/118",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "具体一般信息处理关系，非技术结构"
+  },
+  {
+    "key": "数学_1/119",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通计算和认知差异，非通用智能排名"
+  },
+  {
+    "key": "植物_1/002",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "细胞壁与膨压真实细胞形态，独签质壁分离辅助待正式上线"
+  },
+  {
+    "key": "植物_1/003",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实花粉核/细胞显微"
+  },
+  {
+    "key": "植物_1/012",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实植物多样性变化"
+  },
+  {
+    "key": "植物_1/013",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实种子胚轴子叶自然对应"
+  },
+  {
+    "key": "植物_1/014",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实细根观察"
+  },
+  {
+    "key": "植物_1/015",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "根茎两侧差异生长"
+  },
+  {
+    "key": "植物_1/020",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "需要真实木本组织；椴树显微独签待正式上线"
+  },
+  {
+    "key": "植物_1/026",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然花筒结构"
+  },
+  {
+    "key": "植物_1/027",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实小檗雄蕊形态/自然动作"
+  },
+  {
+    "key": "植物_1/029",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实藕丝螺旋加厚微照"
+  },
+  {
+    "key": "植物_1/035",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实柑橘胚形态"
+  },
+  {
+    "key": "植物_1/036",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实向光性差异生长"
+  },
+  {
+    "key": "植物_1/038",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然叶绿体/氧来源机制"
+  },
+  {
+    "key": "植物_1/042",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然根呼吸真实组织"
+  },
+  {
+    "key": "植物_1/043",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然根呼吸真实证据"
+  },
+  {
+    "key": "植物_1/047",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "季节生态相异"
+  },
+  {
+    "key": "植物_1/048",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真正叶片离层组织"
+  },
+  {
+    "key": "植物_1/052",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通植物自然结构，无有害激素用途"
+  },
+  {
+    "key": "植物_1/053",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然水果风味形成"
+  },
+  {
+    "key": "植物_1/056",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实膜通道科学示意"
+  },
+  {
+    "key": "植物_1/058",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "盐腺真实微观证据，勿将玻璃草等同"
+  },
+  {
+    "key": "植物_1/066",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "缠绕、卷须真实形态"
+  },
+  {
+    "key": "植物_1/070",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然沙漠草种时序"
+  },
+  {
+    "key": "植物_1/071",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "秋茄自然发育繁殖体"
+  },
+  {
+    "key": "植物_1/072",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "红树滩真实生态"
+  },
+  {
+    "key": "植物_1/073",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "榕树支柱根实景"
+  },
+  {
+    "key": "植物_1/074",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "根系深浅自然结构"
+  },
+  {
+    "key": "植物_1/078",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实拟南芥生活史"
+  },
+  {
+    "key": "植物_1/079",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "猪笼草形态及自然机制"
+  },
+  {
+    "key": "植物_1/080",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然根茎及芽恢复"
+  },
+  {
+    "key": "植物_1/081",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "树荫与蒸腾真实观测"
+  },
+  {
+    "key": "植物_1/082",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真叶气孔结构"
+  },
+  {
+    "key": "植物_1/083",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通斑点构造非诊断"
+  },
+  {
+    "key": "植物_1/084",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实湿地生态关系"
+  },
+  {
+    "key": "植物_1/085",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "树木及声音真实证据"
+  },
+  {
+    "key": "植物_1/088",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实花群形态对照"
+  },
+  {
+    "key": "植物_1/091",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实盆景生长史图库"
+  },
+  {
+    "key": "植物_1/094",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通虫菌生态，不鉴食或药用"
+  },
+  {
+    "key": "植物_1/101",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/102",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/103",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/104",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/105",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/106",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/108",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/109",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/111",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/112",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/113",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更真实普通植物科普机制"
+  },
+  {
+    "key": "植物_1/114",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实叠层石层纹"
+  },
+  {
+    "key": "植物_1/115",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "花粉层位真实多型显微"
+  },
+  {
+    "key": "植物_1/118",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实黄山松对照"
+  },
+  {
+    "key": "植物_1/119",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实长白松对照"
+  },
+  {
+    "key": "植物_1/138",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然传粉/组织形态"
+  },
+  {
+    "key": "植物_1/141",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然生态"
+  },
+  {
+    "key": "植物_1/142",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然状态对照"
+  },
+  {
+    "key": "植物_1/143",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通自然性状，不做实验"
+  },
+  {
+    "key": "植物_1/144",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然组织"
+  },
+  {
+    "key": "植物_1/148",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通自然结构，不做药食"
+  },
+  {
+    "key": "植物_1/149",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然组织形态"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "group": "existing-390-isolated-explicit",
+    "path": "existing-390-isolated-explicit/old-review-images.json",
+    "asset_records": 16,
+    "sha256": "90dc7e08afdab0816a43c472bfe302a79cfd8711dd69519abfb288e775dc5b31"
+  },
+  {
+    "group": "existing-390-math1-068-087-recovered",
+    "path": "existing-390-math1-068-087-recovered/old-review-images.json",
+    "asset_records": 21,
+    "sha256": "0b0894b86e24abf81b646cc765a33dc06d3ca465c5ac36cdb12f7d49c45cd66c"
+  },
+  {
+    "group": "existing-390-math1-088-107",
+    "path": "existing-390-math1-088-107/old-review-images.json",
+    "asset_records": 15,
+    "sha256": "9b0485bf943a900cebd8650d87140cb96585581f5d77bcd3b1ffb8f7233dd3a9"
+  },
+  {
+    "group": "existing-390-math1-108-119-recovered",
+    "path": "existing-390-math1-108-119-recovered/old-review-images.json",
+    "asset_records": 14,
+    "sha256": "ce06472da35aa55f12ed16ed1b966e9b9956b0c300c65522a278a4906d688662"
+  },
+  {
+    "group": "existing-390-plant1-001-020",
+    "path": "existing-390-plant1-001-020/old-review-images.json",
+    "asset_records": 27,
+    "sha256": "6640c2873993be850903a8b214c05f8db9fdb066c6ac93115bb52f3b23ce8ed3"
+  },
+  {
+    "group": "existing-390-plant1-021-040",
+    "path": "existing-390-plant1-021-040/old-review-images.json",
+    "asset_records": 29,
+    "sha256": "0805101251911805adc8b43adc98cc599148d43e2133093dd1c5f4d2cb5b01d7"
+  },
+  {
+    "group": "existing-390-plant1-041-060",
+    "path": "existing-390-plant1-041-060/old-review-images.json",
+    "asset_records": 17,
+    "sha256": "3cc53496065ad57b5b434fd42e8e5ca7192911903e0f1c35875e27cecd756e8b"
+  },
+  {
+    "group": "existing-390-plant1-061-080",
+    "path": "existing-390-plant1-061-080/old-review-images.json",
+    "asset_records": 22,
+    "sha256": "3213eb6c381fdc85691ad65d5a05c077b120e2d3ef9559260b06312acf62acd7"
+  },
+  {
+    "group": "existing-390-plant1-081-100",
+    "path": "existing-390-plant1-081-100/old-review-images.json",
+    "asset_records": 8,
+    "sha256": "5741e37abe24ebfd965a258de667ff851ffa3f107b8fdd291853b906ef8bc111"
+  },
+  {
+    "group": "existing-390-plant1-101-119",
+    "path": "existing-390-plant1-101-119/old-review-images.json",
+    "asset_records": 16,
+    "sha256": "28c58fa52e8adb6261614c6fc416c9c0cd3da3d099bf6ce0f0af8899aeaf8dce"
+  },
+  {
+    "group": "existing-390-plant1-recovered-explicit",
+    "path": "existing-390-plant1-recovered-explicit/old-review-images.json",
+    "asset_records": 9,
+    "sha256": "e474fcbd72d6808c8b8f85475dbb12ad22246d16db97ea878c55d6d2a045e46d"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-001-maize-sowing-date-observed-yield-1300.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "553664b7d178adbccf7f1e49786f9ac03e661890a7a039d6236d759cef468c5a",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-001-maize-sowing-date-observed-yield-1300-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "13149577289495eb08e49cb119b6caf13191d2a62d8d021964f330334d243c84"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-002-maize-density-light-and-yield-study-1301.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4724a6cbfde9d98fee4cc8425910964c5b24b38933667f88b0e174927ffc338d",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-002-maize-density-light-and-yield-study-1301-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "54e33c1b9619e7c91a3378b6b9d556482f7feecb523e6e908f68a786d37198a5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-003-seed-reserves-and-early-growth-not-yield-1302.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "743a4b28ec49763dd787374524ce3684fe3cef9f1d6736a72a31687dc8b7ac37",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-003-seed-reserves-and-early-growth-not-yield-1302-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "5fcea76b6e7b647099db8cbdcd4b85adb501f37488b2d126dcbf5628024b7a06"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-006-multisite-maize-trials-change-relative-results-1305.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "6b871ffc6fc536fd64f90710735f5fc02f2f9fe00c554a3951b222c88f8c90de",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-006-multisite-maize-trials-change-relative-results-1305-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "e912c84a108c6daa1b61c371825168ee5c603bc39892c2fb27a4d715a25ea7f9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-007-maize-hybrids-better-parent-three-traits-1306.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "219aaf3ea2f31905e95b7e7bd74977207440fa2832ab07545297be820d93d646",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-007-maize-hybrids-better-parent-three-traits-1306-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "b4545c7351310bf0413a2a0daefa62dc016a9db6f8ba89ae83177edf7524c179"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-017-shallow-paddy-water-compared-to-fully-submerged-rice-1316.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "a3424309a8875a039c1271a2bb34346268d5035858a8f22f1431d119beca353a",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-017-shallow-paddy-water-compared-to-fully-submerged-rice-1316-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "9309ab33e7a13f6e240578a7538304a61631fb18ae875e6aa5e725d603065964"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-019-guttation-tip-versus-condensation-on-rice-leaf-1318.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "78c571e00a7026a0257aabf849f47fa1291a7ab3c12dc10b20de5795189084d9",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-019-guttation-tip-versus-condensation-on-rice-leaf-1318-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "985ba35e7afab2f7d99af100c1ec90a0e35004626deab49a78fe747ec4c1ba02"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant2-020-heat-during-rice-flowering-can-reduce-filled-grains-1319.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "9dc8a61b230379886637a239c845157ba891d9a6e73b10c2d1bca4be1628cd6c",
+    "mobile": ".review-stage/round8/existing-390-plant2-001-020/review-plant2-020-heat-during-rice-flowering-can-reduce-filled-grains-1319-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "9cfc74a62eebb47bf0650210114a0fa168769e75a685e7fb42b2d0d66e3a2136"
+  }
+]

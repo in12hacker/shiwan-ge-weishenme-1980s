@@ -1,0 +1,62 @@
+[
+  {
+    "group": "existing-390-isolated-explicit",
+    "path": "existing-390-isolated-explicit/old-review-images.json",
+    "asset_records": 24,
+    "sha256": "ec822f9c7487454cff4911a8a47bfbae0c2bda036818215edae75709991df05b"
+  },
+  {
+    "group": "existing-390-plant1-120-137",
+    "path": "existing-390-plant1-120-137/old-review-images.json",
+    "asset_records": 9,
+    "sha256": "9ddcb124df11a64da7576b517e67295ba9e12ee6c6ce61f40e09f7435e3279c1"
+  },
+  {
+    "group": "existing-390-plant2-001-020",
+    "path": "existing-390-plant2-001-020/old-review-images.json",
+    "asset_records": 8,
+    "sha256": "cc35c55b9ed9becc5abff4171f5bfc2861071e382883c591974f75481e41ca54"
+  },
+  {
+    "group": "existing-390-plant2-021-040",
+    "path": "existing-390-plant2-021-040/old-review-images.json",
+    "asset_records": 17,
+    "sha256": "86eac11ee94aa15f479ca4f31a06619fe7818cf50590b6f59df1220786d54938"
+  },
+  {
+    "group": "existing-390-plant2-041-060",
+    "path": "existing-390-plant2-041-060/old-review-images.json",
+    "asset_records": 6,
+    "sha256": "56e13b56b04fb2af62629c046b985ada801d6f29aad9094f523135cde8ec936e"
+  },
+  {
+    "group": "existing-390-plant2-061-080",
+    "path": "existing-390-plant2-061-080/old-review-images.json",
+    "asset_records": 7,
+    "sha256": "3cc6275aaa1b599c225fc0f1c42319bfe12004638a886be34be7cc69429a5ba8"
+  },
+  {
+    "group": "existing-390-plant2-081-100",
+    "path": "existing-390-plant2-081-100/old-review-images.json",
+    "asset_records": 12,
+    "sha256": "3051210a5ed086e8b9ca94fbc7e7da7ee06bf132e71ed5c99cd2748061ba411e"
+  },
+  {
+    "group": "existing-390-plant2-101-120",
+    "path": "existing-390-plant2-101-120/old-review-images.json",
+    "asset_records": 14,
+    "sha256": "dfa708e6ff6b769b59af363f46e825a7c7728f0a55ca59f730af9d670c5e6271"
+  },
+  {
+    "group": "existing-390-plant2-121-153",
+    "path": "existing-390-plant2-121-153/old-review-images.json",
+    "asset_records": 11,
+    "sha256": "71c42edd7565190492f5f8db1d43871685d28dd56d99bb1d66013a5e9da279ff"
+  },
+  {
+    "group": "existing-390-weather1-001-020",
+    "path": "existing-390-weather1-001-020/old-review-images.json",
+    "asset_records": 18,
+    "sha256": "8b10329d7539f9f8cf5a7fcc67e0c43909724011d8b90365180747129337af07"
+  }
+]

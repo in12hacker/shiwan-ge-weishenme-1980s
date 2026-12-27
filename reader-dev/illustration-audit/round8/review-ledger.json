@@ -1,0 +1,990 @@
+{
+  "round": 8,
+  "baseline_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "scope": "普通植物和气象全页或孤立现代图；不扩农艺、药毒、旧仪器或观日行为。年龄池非保护证明。",
+  "rows": [
+    {
+      "key": "植物_1/120",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_1/121",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_1/122",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "王花真形态/无根萍微观花体"
+    },
+    {
+      "key": "植物_1/123",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "所指古柏真实证据"
+    },
+    {
+      "key": "植物_1/124",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "南洋杉真形态"
+    },
+    {
+      "key": "植物_1/125",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "植物_1/126",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_1/127",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然海洋微观植物形态"
+    },
+    {
+      "key": "植物_1/128",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_1/129",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通DNA与染色体层级出版示意"
+    },
+    {
+      "key": "植物_1/130",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_1/131",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_1/132",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_1/133",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_1/134",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_1/135",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然相容花粉管结构，不扩育种技术"
+    },
+    {
+      "key": "植物_1/136",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_1/137",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/001",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/002",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/003",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实种胚"
+    },
+    {
+      "key": "植物_2/004",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/005",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/006",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/007",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/008",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/009",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/010",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/011",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/012",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/013",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/014",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/015",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/016",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/017",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实通气组织显微"
+    },
+    {
+      "key": "植物_2/018",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/019",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "吐水露水正常自然形态"
+    },
+    {
+      "key": "植物_2/020",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "稻花自然结构"
+    },
+    {
+      "key": "植物_2/021",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/022",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/023",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/024",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/025",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/026",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/027",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/028",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/029",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/030",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/031",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/032",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/033",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/034",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/035",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/036",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/037",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然作物竞争光水和养分，旧图措辞需澄清"
+    },
+    {
+      "key": "植物_2/038",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/039",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/040",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然组织发育真实依据"
+    },
+    {
+      "key": "植物_2/041",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然叶蜡和气孔"
+    },
+    {
+      "key": "植物_2/042",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "储藏根块茎自然构造"
+    },
+    {
+      "key": "植物_2/043",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/044",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然根瘤共生"
+    },
+    {
+      "key": "植物_2/045",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/046",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/047",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/048",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "豆象自然生命周期"
+    },
+    {
+      "key": "植物_2/049",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/050",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "花生自然果针"
+    },
+    {
+      "key": "植物_2/051",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/052",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/053",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "花生自然发育观察"
+    },
+    {
+      "key": "植物_2/054",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/055",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/056",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/057",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/058",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/059",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/060",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/061",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/062",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/063",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然旺盛受冷状态真实证据"
+    },
+    {
+      "key": "植物_2/064",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/065",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/066",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/067",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/068",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "寄生根自然吸器"
+    },
+    {
+      "key": "植物_2/069",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然离子与植物组织"
+    },
+    {
+      "key": "植物_2/070",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/071",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实花果形态"
+    },
+    {
+      "key": "植物_2/072",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/073",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/074",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "植物_2/075",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/076",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/077",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然花果机制"
+    },
+    {
+      "key": "植物_2/078",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/079",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/080",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "果树自然形态，不扩嫁接操作"
+    },
+    {
+      "key": "植物_2/081",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/082",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/083",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/084",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/085",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实单瓣重瓣花对照"
+    },
+    {
+      "key": "植物_2/086",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/087",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/088",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实种子差异，不鉴野食"
+    },
+    {
+      "key": "植物_2/089",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/090",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/091",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/092",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/093",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/094",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/095",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/096",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/097",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/098",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/099",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然茎花现象树干果实真照"
+    },
+    {
+      "key": "植物_2/100",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/101",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实花型自然结构"
+    },
+    {
+      "key": "植物_2/102",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然果皮形态"
+    },
+    {
+      "key": "植物_2/103",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/104",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/105",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/106",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/107",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/108",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/109",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/110",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通鳞片真实结构，旧引线误导只追加澄清"
+    },
+    {
+      "key": "植物_2/111",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/112",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/113",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更高质量真实自然植物组织证据"
+    },
+    {
+      "key": "植物_2/114",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实色素体显微"
+    },
+    {
+      "key": "植物_2/115",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/116",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/117",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/118",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/119",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/120",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实花型不扩育种"
+    },
+    {
+      "key": "植物_2/121",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/122",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/123",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然枝叶结构真实证据"
+    },
+    {
+      "key": "植物_2/124",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/125",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/126",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/127",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然根系真实证据"
+    },
+    {
+      "key": "植物_2/128",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/129",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/130",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/131",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/132",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/133",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/134",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/135",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/136",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/137",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧白皮松中英文名混译。Pinus bungeana 三针，北美 Pinus albicaulis 五针；只追加纠正，原图保。"
+    },
+    {
+      "key": "植物_2/138",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/139",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "植物_2/140",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然树形与具体形态"
+    },
+    {
+      "key": "植物_2/141",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然树形与具体形态"
+    },
+    {
+      "key": "植物_2/142",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更可靠自然生态概念"
+    },
+    {
+      "key": "植物_2/143",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/144",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "植物_2/145",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/146",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然枝叶真实证据"
+    },
+    {
+      "key": "植物_2/147",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "植物_2/148",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/149",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "植物_2/150",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/151",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/152",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量仍需改善，不读或评价未核旧整页。"
+    },
+    {
+      "key": "植物_2/153",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "普通公开适宜性未建立或未确认安全现代图；仅元数据，非自动保护判断，不读取未核历史。"
+    },
+    {
+      "key": "气象_1/001",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然天空科学证据"
+    },
+    {
+      "key": "气象_1/002",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/003",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/004",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然空间与物理解释"
+    },
+    {
+      "key": "气象_1/005",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "气象_1/006",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "气象_1/007",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺孤立图自身质量合格，不作整篇判断。"
+    },
+    {
+      "key": "气象_1/008",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/009",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/010",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/011",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/012",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通光学现象证据"
+    },
+    {
+      "key": "气象_1/013",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通光学现象证据"
+    },
+    {
+      "key": "气象_1/014",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通云与自然空气结构"
+    },
+    {
+      "key": "气象_1/015",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/016",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/017",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/018",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "季风空间和科学机制"
+    },
+    {
+      "key": "气象_1/019",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学关系及解释力通过，保全部原图。"
+    },
+    {
+      "key": "气象_1/020",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "天气自然机制真实观测"
+    }
+  ],
+  "counts": {
+    "PARTIAL_SINGLE_IMAGE_ONLY": 24,
+    "PASS": 25,
+    "NEEDS_ADDITION": 73,
+    "METADATA_ONLY_UNVERIFIED": 69
+  },
+  "asset_counts": {
+    "full_pages": 102,
+    "isolated": 24,
+    "total": 126
+  },
+  "new_public_figures_round_at_snapshot": 0,
+  "coverage_increment": 0,
+  "existing_assets_deleted": 0,
+  "clarifications_pending": [
+    {
+      "key": "植物_2/137",
+      "note": "中文白皮松Pinus bungeana三针，北美Pinus albicaulis五针；原页左景未确认同树种。应只追加科学纠正并保原图。"
+    },
+    {
+      "key": "植物_2/037",
+      "note": "旧太阳时语句不清，只追加普通自然光水养分竞争。"
+    },
+    {
+      "key": "植物_2/110",
+      "note": "原鳞片引线压字和落内层，追加外纸质/内肉质结构澄清。"
+    }
+  ]
+}

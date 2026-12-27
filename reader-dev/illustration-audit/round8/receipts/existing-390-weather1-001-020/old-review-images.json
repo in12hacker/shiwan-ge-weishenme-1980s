@@ -1,0 +1,254 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-001-earth-atmosphere-evolved-over-geologic-time-1444.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "021df2fef5fa7794c29b4f16f755c236312d481029731e30c39638e29f4bb1bd",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-001-earth-atmosphere-evolved-over-geologic-time-1444-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "17ee8f2fc507801602d212ce687249e242bbba00d915b069c9580ab2c2155558"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-002-earth-atmosphere-has-gradual-outer-transition-1445.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "9bf951e67f93f069c00766ccc6c000da03bc7f9cec3b15effed7f6762708c97d",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-002-earth-atmosphere-has-gradual-outer-transition-1445-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "4bdcb32f84837385cf2875363e2e7f42c8b57ff8fb55a6b09845a1d76364aeed"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-003-standard-air-density-decreases-with-altitude-1446.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "f12ac07691a763a987884c0777a53861d982fb23ec19809d5b32743efd92811f",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-003-standard-air-density-decreases-with-altitude-1446-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "c2a93d95f5ad0cf716b74fcd3184142cb1875bbeb67ebd1d221d6dce53058f35"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-004-blue-light-is-scattered-more-by-air-molecules-1447.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "1501f6a27da1fbbe392584cdc78ba73951c05757e8df60b305ba5a900205cfee",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-004-blue-light-is-scattered-more-by-air-molecules-1447-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "416ce2d7c9aa25e803d1cbe15d90148a5089e767af2473bf1aac274bbbcafe83"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-008-mirages-result-from-continuous-refraction-in-air-1451.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "cb54b75982ce5fe32181e7d7059477ffde6bc6e6a497444763123f5267dc086b",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-008-mirages-result-from-continuous-refraction-in-air-1451-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "71af1254515c463eb19c67799354335a1a03ad203567ec3ae378db775dcd197c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-009-cloud-color-depends-on-lighting-and-cloud-optical-properties-1452.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "1cb474edee450712b3b8a0fa0860ffae80cbb80d4952073a29ab87ab391c2e87",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-009-cloud-color-depends-on-lighting-and-cloud-optical-properties-1452-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "ee3919f34814accb86dd9b8cc8ec32f193e3071deb016dad2378da0bd46b9c80"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-010-dawn-and-dusk-colors-do-not-guarantee-weather-1453.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "34e376923c78d2aa2bd26f9093100c524551a5df15a45e33f5a0f9fc78f640c3",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-010-dawn-and-dusk-colors-do-not-guarantee-weather-1453-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "926a902b0843aff3bf3ec1c1d5f1859e4410cbab3441d020db339d13da2015f5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-011-auroras-occur-when-upper-atmosphere-gases-emit-light-1454.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "120d01e4d52d6da1b50fcf4751510b7590194c8c0825e60211919a5fc0f1500c",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-011-auroras-occur-when-upper-atmosphere-gases-emit-light-1454-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "85da9494dad9c92f49b85e8ddb2c0d407f8c6307571675618e1713fe995903fa"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-012-primary-rainbow-forms-through-refraction-and-one-internal-reflection-1455.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "5163a15942a6cb8cc3a3ea339e41ba1f5139e8788a46a8a13d1e36c86c6d0fcf",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-012-primary-rainbow-forms-through-refraction-and-one-internal-reflection-1455-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "455266d6c3459de5bfb3e0ae10b00c1a19b9a650cc11beffb1de164927f2e7a5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-013-cloud-cover-can-change-when-sunlight-becomes-visible-1456.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "55081f193b1a551d8b68b5eca90619ad2da5ba148b1fb5fcd5d6fea4788d263a",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-013-cloud-cover-can-change-when-sunlight-becomes-visible-1456-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "968bf645b7fad9a63fe78f84c4dfec475f7ea9dad00990323f0d01c1f4690c03"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-014-clear-night-skies-do-not-guarantee-a-hot-next-day-1457.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "934bfae8db8742ff05feaa4b2a894fb996ccc92adfb87a09d2925823a2c50f2a",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-014-clear-night-skies-do-not-guarantee-a-hot-next-day-1457-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "907f774ae7c7f6260a455863e194c299a84dfafb8059d705a57cbcaadeb4b9e2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-015-weather-is-short-term-and-climate-is-long-term-statistics-1458.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "3f0857c329933beb570311c9c3a1517b2e00e97ca107ef70e42898b9a21339cf",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-015-weather-is-short-term-and-climate-is-long-term-statistics-1458-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "62ae7534d227b4ef144dd3cbfb198fabf6b5fcb7179a587e2911961235d6ad6f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-016-astronomical-and-meteorological-seasons-have-different-boundaries-1459.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4d0128b25e3c78c61bb5f7bc36dbc1cf229ec37bf758e375ce1d254840986eb9",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-016-astronomical-and-meteorological-seasons-have-different-boundaries-1459-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "e3ad0545c0b97056531f6f54f1b0708a2acb5fa87b859edadd2f6fe731e00ba7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-017-astronomical-season-lengths-differ-because-orbital-speed-varies-1460.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4c28d3ef7aaf6bf1778ec29da0c13cd3be2684167d517345e5a4561cc4d83729",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-017-astronomical-season-lengths-differ-because-orbital-speed-varies-1460-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "d2324e624098f5598f560a11ac50bcda92c8d02b7f75e2c3dd83335b60d94e64"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/weather1-017-season-length-original.webp",
+    "native_size": [
+      516,
+      269
+    ],
+    "sha256": "91a4010a13833129cadaa7ad3ab6f6d853b7e5e62653e617acc05af9d71f8a02",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/weather1-017-season-length-original-390.png",
+    "mobile_size": [
+      390,
+      203
+    ],
+    "mobile_sha256": "f75e89a9712f464ae36810b7684b62be6a0694862a46315e58d1c126f4432555"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-018-latitude-and-sun-angle-create-astronomical-climate-belts-1461.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "d041e9846427bc9e4c3e0a090360678436e135f07adbb5c661ad652a497a4a47",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-018-latitude-and-sun-angle-create-astronomical-climate-belts-1461-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "cf2f511328b985a711b13bc6fcd731c6c8e1a5a112eb0874c767173ebc6bdc8f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-019-darwin-rainfall-climatology-shows-wet-and-dry-seasons-1462.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "e9921d501167de058f6b7c97e8ec1d45d6d0157e9cf4da697028a8d319020823",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-019-darwin-rainfall-climatology-shows-wet-and-dry-seasons-1462-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "ef3abdc123efe5859a04c7c920daa832f5a2c2f521cca55195014493ed276c03"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weather1-020-east-asian-monsoon-shifts-winds-and-moisture-by-season-1463.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "d1a09a7a13d6937c8d9d5dad13ea382055e60fec4700efc575f41d015dda8136",
+    "mobile": ".review-stage/round8/existing-390-weather1-001-020/review-weather1-020-east-asian-monsoon-shifts-winds-and-moisture-by-season-1463-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "d9705ac3114f14cb21e9a3178743ba93d0fecc1412a44c7a136026b8259b6e56"
+  }
+]

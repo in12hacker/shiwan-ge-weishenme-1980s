@@ -1,0 +1,114 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-081-shade-and-evapotranspiration-1243.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "93ef6a99cd7fd0b5e70e86cbf1e1ab495c08dce0584d05a91dc412b770702f5a",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-081-shade-and-evapotranspiration-1243-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "58dace8deacdab05154522bafa7b422f919608539bb4387594ee180e0f64518a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-082-ozone-enters-leaf-stomata-1244.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "0f6839583d43347ebaa16d43462e491932a65f21248e1b7aa13c6d1584bf82d5",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-082-ozone-enters-leaf-stomata-1244-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "4ebc2f2dede052d0323bfabab19ceba00eb002261648845b81ce07221e43d36e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-083-plant-indicators-and-air-monitoring-1245.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "b48bba2ab1133cafbdddd766936b5a1e81640dd42fe7d367dfd38db80bbc1c8d",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-083-plant-indicators-and-air-monitoring-1245-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "bcaee6259bbdfb2574a45f1a2c8ed029f05d0f64f0d00ff71cddd458099fa0a5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-084-wetland-partial-pollutant-removal-1246.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "0c814ae995e6db9c4e48f8ae001c03af0acd3634c43f9f800548ffe214fc5a28",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-084-wetland-partial-pollutant-removal-1246-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "1a64f47417e6d6b6884ce47a4cacbf656fda5cb860f9aafdf6bbf0389216b4a3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-085-tree-belts-change-sound-propagation-1247.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "9006d624bb51337485c15cc96188d8a6f43433e11373218043f26175bb75249a",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-085-tree-belts-change-sound-propagation-1247-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "5e1bb463b28d40b278e5688bf531c9e60a3f48b4bf6f3da996c646a161138582"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-088-chrysanthemum-floret-shapes-1250.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "567b4fb482c77073f6a7fde9f86e82536ca054a55e2351f2b0d37d38ae700a42",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-088-chrysanthemum-floret-shapes-1250-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "d10768b58fe5db80f2a4152486bf88d60611269871617191ef75e065a5c14b8f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-091-bonsai-shape-not-age-1253.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "09f93cd64385dce877c523d2d070ce258228d832af05a4361ac89f8fe901656e",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-091-bonsai-shape-not-age-1253-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "a0ff14fa3dc7af54c1fcfe524dbef26c5754d63ed6750489906dbcd3017771ee"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant1-094-caterpillar-fungus-two-organisms-1256.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "48915770256be95ca94306383e49a3b024a7dbfb3e612894ec41dc500587b17f",
+    "mobile": ".review-stage/round7/existing-390-plant1-081-100/review-plant1-094-caterpillar-fungus-two-organisms-1256-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "96c1350224494ba3f15df73f0e62e9ed9fec641081556457a550d508b6316742"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "reviewer": "illustration_science",
+  "verdict": "PASS quality addition; 002 auxiliary and 020 main, no increased coverage; actual final caption and all metadata PASS",
+  "rows": [
+    {
+      "key": "植物_1/002",
+      "native_sha256": "319ea174a1591b3fca75a5bd381f05eb810b095fa9b6de436903af89ffb787b9",
+      "mobile_sha256": "aa094ed59b34ca8e14f9f2ae15f5645cdb5a455dd8849cdf93d8aae79d200463",
+      "verdict": "PASS"
+    },
+    {
+      "key": "植物_1/020",
+      "native_sha256": "51cd427bf756878646f0cc96fadbdc7b1d43453cb3a9f592e5265a5064823b9c",
+      "mobile_sha256": "45bd5e61a2c57b3069cd6f792a93de8c4f8e4ff0d6b0284d2701e5309adb0ddc",
+      "verdict": "PASS"
+    }
+  ],
+  "science_final_manifest_sha256_before_status_only": "2cd8414dde844e78cce2249afd90dd54dab8394c322c54f218941ea5cd2ec78e",
+  "manifest_sha256_status_only": "51a44d0ccc72342064a2bff0d6b9c1faa343c46fc3ecbf0d9b2de4801e9a9e53",
+  "scope": "only review-state status updated after SCI and reader; no pixels, caption, source or release path bytes changed",
+  "reader_delta_independent_PASS": "a48dfe4054de433078fd513cb4c13f440b00fa8ede9c5eb72519959565f84ed2"
+}
