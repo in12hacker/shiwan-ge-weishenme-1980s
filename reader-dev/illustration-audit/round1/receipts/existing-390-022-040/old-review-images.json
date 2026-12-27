@@ -1,0 +1,602 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0021.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "6bc1cd885e7038c0c624f6f291bba1ec636ce5b39dc153e4b1a85128280e49b0",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0021-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "38ea8f1e1c6ec8e4c5e37c614792db20a52dab9bb9016263aaef41007e76969b",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-crab-bubbles-0021.webp",
+    "native_size": [
+      1800,
+      1493
+    ],
+    "sha256": "987278630d081089900acda20fd011681cf750510153aaddac2a693c741e3c00",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-crab-bubbles-0021-390.png",
+    "mobile_size": [
+      390,
+      323
+    ],
+    "mobile_sha256": "2a8a3825cefde4ea7be42d4daa2adba26145956a987ad9808f8fc9d99fec495d",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-shore-crab-sideways-0022.webp",
+    "native_size": [
+      1920,
+      1441
+    ],
+    "sha256": "347559b7c93af9c73cf950cdca4200ccea72e62892763822832039417b1582d3",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-shore-crab-sideways-0022-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "103652101ed45940149fedaa4637ec92360f477869777b3fe928c0172c45f200",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-spider-crab-forward-0022.webp",
+    "native_size": [
+      1920,
+      1648
+    ],
+    "sha256": "68258323ea23c7250c007a9c949952a52597bf99a4338b9f1ff8e808403a6703",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-spider-crab-forward-0022-390.png",
+    "mobile_size": [
+      390,
+      335
+    ],
+    "mobile_sha256": "d0ad3d80a81ce9440edf30877d433b392057242800e33023f308166b7617b8b3",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-crab-regeneration-0023.webp",
+    "native_size": [
+      1400,
+      1500
+    ],
+    "sha256": "f609d405b77765a4785d3ea41e47fb77eb5f03bf9a64b373ecde0d6f55b4c5f8",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-crab-regeneration-0023-390.png",
+    "mobile_size": [
+      390,
+      418
+    ],
+    "mobile_sha256": "17f10c8fd8e4d4a5a28d777439a081eb4c6d8ca53ff352d105122b3d8672c6d6",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0024.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "3c4a759c10d8c0a8b8d1800ba115f48b21221f1c500a710d757cd6ed7b3c8f02",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0024-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "31f632096b57a3522723477ee4640cab227cc62ace366138ebdb35e88b6b5464",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal1-025-crab-p047.webp",
+    "native_size": [
+      1152,
+      682
+    ],
+    "sha256": "ff25c9e860b5c907b5df29105907863c4b3584e79645997ffa38acda5e64fae4",
+    "mobile": ".review-stage/round1/existing-390-022-040/animal1-025-crab-p047-390.png",
+    "mobile_size": [
+      390,
+      231
+    ],
+    "mobile_sha256": "7b3ebc9d1d677a402ef508608ba83207df064d9556623123fb1cab15cd55307a",
+    "historical_reference": true
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-mitten-crab-migration-0024.webp",
+    "native_size": [
+      1440,
+      1200
+    ],
+    "sha256": "f4b392ac248330f7a8e44129e493b987dc61e86cb6a7014bfaedd79758205f53",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-mitten-crab-migration-0024-390.png",
+    "mobile_size": [
+      390,
+      325
+    ],
+    "mobile_sha256": "ae7145df607e5dabaf5ed500650d9a54c1baf8ae98efca25610c1ec6891c8fe0",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-mitten-crab-adult-0024.webp",
+    "native_size": [
+      1920,
+      1079
+    ],
+    "sha256": "78b1dfc007842f88c898cfb53b6d3c3584376e8e7197ab77784173a7436e2527",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-mitten-crab-adult-0024-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "e561e7ee533bf095119ee3d711dd4eead96a7f6535f031ace00a6398510241da",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0026.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "1ec6d315b7209d9a90834c48d292c23c08e7694163300c69858b53188bf2ef32",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0026-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "77054f8ade49e501a07e5aa67e309fa88a05158685bd58248a78fbf8dc73d4b8",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-hermit-crab-shell-0026.webp",
+    "native_size": [
+      1920,
+      1278
+    ],
+    "sha256": "f867fce3c8dd251bd03009d46d56086e735bf44892a277f1d739e92db8b88a66",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-hermit-crab-shell-0026-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5dec9645d383b6d52b76f6294f3e169a582b29e019dc120a08359cb6fa8271d4",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-hermit-crab-abdomen-0026.webp",
+    "native_size": [
+      1920,
+      1617
+    ],
+    "sha256": "56590e2ecad819ee5d491bf2d4e835e22c3a9e3f3e1e678853a2526678f1fb39",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-hermit-crab-abdomen-0026-390.png",
+    "mobile_size": [
+      390,
+      328
+    ],
+    "mobile_sha256": "dcde45b4377a137e01860feb9c67a6c4c315b6b262288e2a75f6c79ae986a77e",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0027.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "a2b361adffc43c534ca92c8cd20a00380c84576fbac693b873086ce265363b3d",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0027-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "4bba443ff1e598721a9badc13d00a47c5ce4daa4ab91e1c4afab711cd1c35494",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-shrimp-shell-color-0027.webp",
+    "native_size": [
+      1400,
+      1400
+    ],
+    "sha256": "25df5f90b67eb1e030d7c16d22d07b573da77893a5a946a57f83d0c94b4db6ff",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-shrimp-shell-color-0027-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f858ad8737864109e06f6fc4830c732c93d44519ca0891eb2ac59c9d314d0ff4",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-centipede-specimen-0028.webp",
+    "native_size": [
+      1920,
+      1084
+    ],
+    "sha256": "97f25048ce17e04311da9559c97ca44c36959851335ca8eec0c6bdde25556a05",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-centipede-specimen-0028-390.png",
+    "mobile_size": [
+      390,
+      220
+    ],
+    "mobile_sha256": "4df711c0fbe76fe3842b9c3137d901c03187cbf439739708d3343b9021318e74",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-centipede-count-0028.webp",
+    "native_size": [
+      1358,
+      1600
+    ],
+    "sha256": "170e0613ca2bd4682f4b3e0e741ea7b3a2b3ac0d334f59b82eb079a2fb9b333e",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-centipede-count-0028-390.png",
+    "mobile_size": [
+      390,
+      459
+    ],
+    "mobile_sha256": "06fba5a8534921a8da2bcb22eb30b3035e5debe37eda9f322209f007d94c4edf",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0029.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "42e64b374ca3c52ca8e55a2f132ca81f093cae1ab133898ade895c8c5017f53c",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0029-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "1a75e94c97d3aaf33935735dafca69e9b750d16f554f7eb237c4eebdf3f39411",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-sea-cucumber-aestivation-0029.webp",
+    "native_size": [
+      1400,
+      1500
+    ],
+    "sha256": "1cf24ac96942287b23e330f3af1b932c614a8ccc85336139003dae27b9b49c7b",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-sea-cucumber-aestivation-0029-390.png",
+    "mobile_size": [
+      390,
+      418
+    ],
+    "mobile_sha256": "9632eb48e0ce3b92b02e0aa1b7bab9e9b86bb27d396321fa8e1f7e95d9ea4252",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0030.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "03ebb5d088ecd073c159f238910260d0cf760eae0a96d70e27c08237c364bef6",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0030-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "980c5c92ac81a2c3325afe97c896cb59c76808cc231cceb43596015a8bea2fce",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-sea-cucumber-regeneration-0030.webp",
+    "native_size": [
+      1440,
+      1450
+    ],
+    "sha256": "6c747b4d452bba01094c39a1b4673f4ca31504e4b6de427e66a2cbabdc2e4f58",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-sea-cucumber-regeneration-0030-390.png",
+    "mobile_size": [
+      390,
+      393
+    ],
+    "mobile_sha256": "656077f5d82980956e3a09cdd850a2c8bb3a78babfdbe1bec9f045f5ebf06e43",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-sea-cucumber-normal-0030.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "6ed815364d2ee6ea8129dbd7e9c426eef861ad7bfa7e2ef45bbc136180dee219",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-sea-cucumber-normal-0030-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "47d13d5bedabaf042c28e808d020f5b96e3f753bbe51dd05090fb0f8dc96a153",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0031.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "164d8529a4725ba80ec723d9d52b723a37d0c43ac459f3f9b7315a5c0384b1dd",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0031-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "ede3f3a6f9657cc2e2554097c474360b5859d92e7673a46b98c8499c2b14c185",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-spider-bridge-0031.webp",
+    "native_size": [
+      1440,
+      1600
+    ],
+    "sha256": "5484a54cf0a612eb68e3032d58d2a2ec268748dfbc9a55a22afd8736c2329598",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-spider-bridge-0031-390.png",
+    "mobile_size": [
+      390,
+      433
+    ],
+    "mobile_sha256": "53ca26c54c200b10eb665948950b35da85376e1048baaf05f1bc0e5d2961437f",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0032.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "d165ebc0afa23f7227ab2b2f62d46a78f152758bd1ff267e6c72cc9f1ecb9f66",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0032-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "1c0c818957ec166f963b344e7d9a0a73ff9185c33041c365f826be4e1fa4e3c2",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-spider-digestion-0032.webp",
+    "native_size": [
+      1440,
+      1440
+    ],
+    "sha256": "873497c13eedb263610bc138f5569d4a79efe8c0677587182307ef7bc420e8b4",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-spider-digestion-0032-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f11dbd12db587f45580ec1cb7f891e031f2f5134782a101d42d2328e259f52c5",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0034.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "59271d1b9d4c3f8229dc6d3690416ff89e3cf80c350b2f74f8d5231867fe77a0",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0034-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "48e2c2d2ee77065585643ce51ecc0a710af06a8c0d89b7a80e3e5600a8fc532d",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-tarantula-legs-0034.webp",
+    "native_size": [
+      1315,
+      1920
+    ],
+    "sha256": "6d64fd94fbfd96074a75dcb7ec0222bebfb4110327a0ac019937c9f5ac5c5661",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-tarantula-legs-0034-390.png",
+    "mobile_size": [
+      390,
+      569
+    ],
+    "mobile_sha256": "a0ec7fe24b8eaebac1e90b0e14cfe928508d05c453ab7cd4b23c89833be13d44",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-beetle-legs-0034.webp",
+    "native_size": [
+      1587,
+      1920
+    ],
+    "sha256": "04337286e2cd26a2ca0f56e8b57d43d8eed3fec1ac4dbc614d6e95407808fddf",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-beetle-legs-0034-390.png",
+    "mobile_size": [
+      390,
+      472
+    ],
+    "mobile_sha256": "f6fffd31b4583404f5aa2c39a6dd4390c630defece2e4c4cea699dc5d49ce9f8",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0035.webp",
+    "native_size": [
+      1000,
+      500
+    ],
+    "sha256": "a7e1fbf167c1ba5d1220b5cb0c14ee7be164a503858d30aa11f80c6359f2484b",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-first-0035-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "458cf01a1b199a7ab0260dd6acb211c28fc4fc10299a1b5839fc04d81408f2cf",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-insect-diversity-0035.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "35edfd759177f4db3ebaaf9cc4a9232560fe750893d8bfad2e264cf00064abd6",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-insect-diversity-0035-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "84a5cf59226f667ce83aa9d81213ae1f1c705ecf0626fec76723a243cbcc8e0d",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-monarch-life-stages-0035.webp",
+    "native_size": [
+      1600,
+      1920
+    ],
+    "sha256": "e185e183d258c3bd49091c40f874b1dc95aed9e5d546023c84230dc84966bba1",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-monarch-life-stages-0035-390.png",
+    "mobile_size": [
+      390,
+      468
+    ],
+    "mobile_sha256": "e1994b7b60af12f915a7af45a405a25958f08ccca8686873135e8fce57d68c1d",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0036.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "a5dfd08c5a4728df37d41fd54431da40f82f68919cf82cdf119dd012962db3ca",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0036-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "efa25904386adc3da90d674f8f44390618f4d0e78750c5e72e380afbb48a726a",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-bee-sensilla-0036.webp",
+    "native_size": [
+      1500,
+      1500
+    ],
+    "sha256": "edc18ef99816b0906a833df3828dcffa3ee59c0b323ee2a3724c9c83c1387acd",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-bee-sensilla-0036-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2e07d8374301bd41bfad05219c4b90a764ae6eecbe6606503be75009e15977de",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cricket-ear-0036.webp",
+    "native_size": [
+      1500,
+      1500
+    ],
+    "sha256": "cc56c9c11f1b9b50c1906214809a1aff5253b84fbc8d17381dbce2a9000a190f",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-cricket-ear-0036-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "06d696abb478752109aac15f11f7c06e29f155595554301bbf885c6b4bd3bdf7",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0037.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "abe948401fb0633f261374505f7aad2ca012eb5e25048a44e3d3ad471c7225f6",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0037-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "e15e5edc7215217e971fc0a63bfc238b826ec96f79acaba0f43deb845f763ab7",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-insect-sound-0037.webp",
+    "native_size": [
+      1422,
+      1600
+    ],
+    "sha256": "afafa937d7c30cb73043fe736fc2591afd2a2e074f162307d01e0206ea575c24",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-insect-sound-0037-390.png",
+    "mobile_size": [
+      390,
+      439
+    ],
+    "mobile_sha256": "25f8a43d71b3ab3a2764463a82d05dc8a818db79a430168fa931bdf67e5963af",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0038.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "e702dd3af144984e034159586fc68ade8a4bb657d85b782882c0edf18414dcbd",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-color-0038-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "09526c305bce7017eac39a81d501332fe8871780a11b8c3cebedabceefcfe2f6",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-insect-light-orientation-0038.webp",
+    "native_size": [
+      1396,
+      1600
+    ],
+    "sha256": "638b9cc229d4243416b13ecb982fe4483918bf0abcc4097a46bbb3ceec95499b",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-insect-light-orientation-0038-390.png",
+    "mobile_size": [
+      390,
+      447
+    ],
+    "mobile_sha256": "d04da2284c52dc458508a5d4132c8555a7571a25482f49deedc1ee49c2484b45",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cicada-molt-sequence-0039.webp",
+    "native_size": [
+      1920,
+      1920
+    ],
+    "sha256": "cf5ce720a5039fc71d2643a3578f6f0b0e385b765eaf65ec3e63d22716418b95",
+    "mobile": ".review-stage/round1/existing-390-022-040/review-cicada-molt-sequence-0039-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f84b510fed91368377704f6c2163906d111fee085b71e80ef7fb926a4b25d7a1",
+    "historical_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0039.webp",
+    "native_size": [
+      398,
+      400
+    ],
+    "sha256": "417ba77b29f1f7fce30a6745869d7ac587102d4f9945d8e737e182a34c8c4ad9",
+    "mobile": ".review-stage/round1/existing-390-022-040/cover-first-0039-390.png",
+    "mobile_size": [
+      390,
+      392
+    ],
+    "mobile_sha256": "456325fef80b6c6ed6306a10bd85ecba0287c6d344f04da142038f582a73c5be",
+    "historical_reference": false
+  }
+]

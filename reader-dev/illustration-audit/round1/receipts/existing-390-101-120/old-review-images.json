@@ -1,0 +1,646 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0100.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "becceb76a837f4107ad6d463f510d405b3ec3fb7372ce3808e9ca8e1c8f6a4ae",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0100-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "adf039dc91e2b00afc6b285af5a299124978b5c15054d9086e1f53bef703e67e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cuttlefish-classification-0100.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "0f9bdff5998ef391036a360ad15a520620da1d4da2ea4e1be71d73cd9289d165",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-cuttlefish-classification-0100-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "3597fcd9d785ad123804404480cb168a0dd5edfec3adc17d58f6c9805e0e9345"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-crocodile-classification-0100.webp",
+    "native_size": [
+      1920,
+      1190
+    ],
+    "sha256": "82b8572d613762ea049f0da178b54fd1227386ca5eeac6092321f11d56994778",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-crocodile-classification-0100-390.png",
+    "mobile_size": [
+      390,
+      242
+    ],
+    "mobile_sha256": "67a7bcec73875ad829c3fdf594341e6530276150c10b135947bd90a6b5884004"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-whale-classification-0100.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "e9200e6fad2662895f6e7d123a87118a2128509c7b774e1c3349f8a247125b5f",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-whale-classification-0100-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "6b5f46a20b527cb222916b8042f9b4d32845f63af6117ae27514ce53789bf839"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-seahorse-classification-0100.webp",
+    "native_size": [
+      1920,
+      1731
+    ],
+    "sha256": "25fd6e7e867b87b1d01b9fbf40ec7ca1a8599e3a1e3b07e054956230fb18d2db",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-seahorse-classification-0100-390.png",
+    "mobile_size": [
+      390,
+      352
+    ],
+    "mobile_sha256": "0c2539a147306750b305ed47cd45425ddabc032a0f144ce7eb0f629327c60654"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0101.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "9f492e8a02c9447fd21b9925e7b3883aa9faa846784ac6406a46fcc75327fd19",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0101-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "3606ff7f7207b522ec6d5886fa31eb392a3e5d567d926c2ba2f1c1f4f60a56f0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-sand-lance-shelter-0101.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "c88ab95cbdf0a330d4fb413d3f14230bdec7f9380de9981042286e2f9bf83439",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-sand-lance-shelter-0101-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "f223be85ca3a2c76e71d9768a99c5f8e016d7f9c9e816729944093fe89250681"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-zebrafish-day-night-0101.webp",
+    "native_size": [
+      1510,
+      1470
+    ],
+    "sha256": "3d1737407d1b415d29e24390d88152c9d167fca0a232882525c9ab93645cca6d",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-zebrafish-day-night-0101-390.png",
+    "mobile_size": [
+      390,
+      380
+    ],
+    "mobile_sha256": "353e96a5685e10b1b3bb6e2c0211b4473bd72a5e8f9c08e8aece714ad53ed26c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0102.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "ff9844025b8524039789a03899588c351f4dbcc36a0dde6bed0207296bf66a08",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0102-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "91d44a6fa9fbf8ac8e145b2b7cf2b2b9d27cec48061d2dc99935ddc0de5fbe0d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-lumpfish-0102.webp",
+    "native_size": [
+      1096,
+      1143
+    ],
+    "sha256": "573d280c6242df6d140b7628b4c95b323b4752059588546bd7960a6c518b85ad",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-lumpfish-0102-390.png",
+    "mobile_size": [
+      390,
+      407
+    ],
+    "mobile_sha256": "2b4e0d96ec5c934aea5e625304e5183b3868e71ea383b8d13ad1091f9a624696"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-lumpfish-skin-0102.webp",
+    "native_size": [
+      542,
+      414
+    ],
+    "sha256": "495bbedfdbac94280d5765bf58c5df88ced59fdf2885a8ca88d611afc7467a2d",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-lumpfish-skin-0102-390.png",
+    "mobile_size": [
+      390,
+      298
+    ],
+    "mobile_sha256": "bc9ee95a8a9e71b7b2329c9b6a882c4ebaccd639837c68e4a3767ecedd58ce01"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-scale-lines-0103.webp",
+    "native_size": [
+      1920,
+      1229
+    ],
+    "sha256": "f1d4bb993f9f48bbbb7613129688c6171e2ec15d942ea67b823d5a2e5d0096ee",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-scale-lines-0103-390.png",
+    "mobile_size": [
+      390,
+      250
+    ],
+    "mobile_sha256": "c2caa4a93c9e7e433deba4f7df94452575f97453a5bc6d7c7c048673f9698eef"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-weakfish-age-0103.webp",
+    "native_size": [
+      799,
+      800
+    ],
+    "sha256": "2e40e8b137c21d2447f1de5f31e1c7b6a8652c90867d0194ec0fc59b18333e5a",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-weakfish-age-0103-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "0bda09a12e3a56dbfe6d113b3b019178ad01a9c76c8608e181e4d9f7759ed659"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-carp-varieties-0104.webp",
+    "native_size": [
+      1920,
+      1484
+    ],
+    "sha256": "6658d46db10ad20baa2d493df73cc8ab1165ab2c2c8aa26e480aad74d0f78aef",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-carp-varieties-0104-390.png",
+    "mobile_size": [
+      390,
+      301
+    ],
+    "mobile_sha256": "df05cda0bac9647580cdca114ae26d5603686e0a8c1d0bb28214eb310cad3b90"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-catfish-0104.webp",
+    "native_size": [
+      1920,
+      1536
+    ],
+    "sha256": "bb2cc9f47432d2dd04f7bee4cc3416f9a7cee932d2181cb66e64e5257651da84",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-catfish-0104-390.png",
+    "mobile_size": [
+      390,
+      312
+    ],
+    "mobile_sha256": "b624b2e077775f963fb466c911e98a6f98d468ee882f3d1de9149a46e9a9fc7c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0104.webp",
+    "native_size": [
+      768,
+      512
+    ],
+    "sha256": "3e5ba3d87442e206f1c7798e3c104a2ffa37a202e31ced8c6828ba3db06a8902",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-first-0104-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "f16eb45bb88f5e6b5c5b62e892237f5c29b541b8b98fb8a9083f48cb3fa91a92"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-intermuscular-0105.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "625ac0739c143548eae77f2b9dedb64216ac4601c927355d960a5a772be05bc9",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-intermuscular-0105-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8b87e75b7a006acfd9d34ca421dc1db5c9ed43443042ae73a206df7aa2a6bab5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-bone-research-0105.webp",
+    "native_size": [
+      709,
+      402
+    ],
+    "sha256": "087932630b601916156bd9b46b4ad52c9a3a6ee90cb31f00fccb153031e595fe",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-bone-research-0105-390.png",
+    "mobile_size": [
+      390,
+      221
+    ],
+    "mobile_sha256": "ca25d453b9433242b0b90f989d00baadd2f6d55bc00ed02a8bdfc25119fafa3f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0106.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "d7cbe64118d94607757b09584d3f474d3d7d0f0f6da963784ea0e3d4b57aa23d",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0106-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "a602d43971eab9e29d8a87ba569371bcaa9e8771cca0763ce2008e0d27f6a17d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-flood-connectivity-0106.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "b3a4f8d3756a196db564207d7bca3d68b05c7d34809032054929a64178c3a699",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-flood-connectivity-0106-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ab0aa0c819cdd521a1d53a9f761379bebab5b50900f0bc8d1c0520cfc2d8d841"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal1-108-anglerfish.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "1fd8e816c18f0353b4b3e83667e62dcc81ace2be6cdf270106c2fc0957277282",
+    "mobile": ".review-stage/round1/existing-390-101-120/animal1-108-anglerfish-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1ee38c52fca470abdaa9ba3055db1c74f684984e8451495e60d3da28dcf57b6b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0108.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "1f36f157f21299b8564efec2d24a7ec97c9d2600260eda6c64df47d9b0c4e458",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0108-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "0780be0f719ceb8b4a2dd9866088bb26da85fb15479a8a2aa64f621b4c9d31eb"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-guppy-male-0108.webp",
+    "native_size": [
+      1920,
+      1165
+    ],
+    "sha256": "7295fa7b8995e3e90f8cf628e3d70d4ab838ab064bbfc7cad9ec29cd209097e6",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-guppy-male-0108-390.png",
+    "mobile_size": [
+      390,
+      237
+    ],
+    "mobile_sha256": "3d98e55a45e69bcbe44533bce5da55029712820ebe97ae961dbb5723f258165f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-guppy-pigment-0108.webp",
+    "native_size": [
+      849,
+      696
+    ],
+    "sha256": "11c657d42f8ecac2dfc6c4d962e1c67631bda7ba58e8e4d242e8322140060f6b",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-guppy-pigment-0108-390.png",
+    "mobile_size": [
+      390,
+      320
+    ],
+    "mobile_sha256": "7489d8daedc405adc7ee8791786183ee02c3d3a4722cc4bdb3ccc38ddf28ed65"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0109.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "1db7dd597b01cdaac8218d0b8d385509c0af1ea3a0a6c574017e8ec7ef3dc800",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0109-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2f7e162feb2fca2a57087d0c56152eac203544e0968253e16791e47746b69301"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-lateral-line-0109.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c0da305201793057ea191e48fd913be366846ecf4ac2a6c34fa25cad4157de7b",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-lateral-line-0109-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "c6e227f4dd86323ebc3b69522d8c6279aab5d7328003535e96f63722c4d42c51"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-neuromasts-0109.webp",
+    "native_size": [
+      1181,
+      886
+    ],
+    "sha256": "7372e2b3db349f966b17b1e9ba0697081850a897e739c7e87622309d3904233b",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-neuromasts-0109-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "5138b6936ec847c38d9c2ec12303a2095e8090dcb6a2a585c46ab49e2f3ecd24"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-swordtail-sex-0110.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "8b6aadc01576b04c5a32a72684d4208491323f8bbbbc14561c75472cacf01c6c",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-swordtail-sex-0110-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "47f033a80bdde6893fa2406addac904d81c1406306ea2e445ec55e1eb3f03158"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0110.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "265606f9034629f6011760a63b8dc2e0f4bb908bedaa8d95c1d5c2fefd625e79",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-first-0110-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "db70a663c8364c636ef0e38dce08bd60e31702ac04e7a2955eac7654c6c3d100"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-ice-oxygen-0111.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2618008edc378abb778fbcff853db531b448bf84b0786913fa9f20852053769b",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-ice-oxygen-0111-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3887550daa653247c143dd1079ace913e7a08b70f7640efa14f6468f4b279cc6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0111.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "a259527b1c6322e5385dad23decd54162ea2baee895e781016b8fa919a1b743f",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-first-0111-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "a2d542f182f2175ee1211712abd12331597032ed979579fd3bdb75a17e8370b6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0113.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "95242961031097caac1703a3344478ec08b725e7bb36f3d59ceaa3f785e2d5bc",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0113-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "a386a8c5bf192518debdcd912e899bd55680a6102c8ae30e46ddf10891bae628"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-yangtze-sediment-0113.webp",
+    "native_size": [
+      1920,
+      1279
+    ],
+    "sha256": "6fb3f4c4fec5cb955c9177ea58ffe16f8c04da5560bb7c97304d7c86c8d455ce",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-yangtze-sediment-0113-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e5b2a53dcb87eb7e870b88dc5c7839efe2311cfe60369fd00b07fbc0cc38ec32"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0114.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "ffa41dc6c4ce7491f79b400a5b205bb51a58a62cbbfe01e92faec7e791663eb5",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0114-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "3c1166a7cdb1072dc67535fc3b8295666ac94be63f75fdc251430b13c513e6b1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cavefish-0114.webp",
+    "native_size": [
+      1920,
+      1233
+    ],
+    "sha256": "978581e15b75bed74e9f096784384aaf23c20e7365e0a17e6f7b1cddbae55d36",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-cavefish-0114-390.png",
+    "mobile_size": [
+      390,
+      250
+    ],
+    "mobile_sha256": "adb9eb5917fa2b9699b8c29d800bf6958a2e1834bea81b168c94c1d4630b8590"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cavefish-surface-0114.webp",
+    "native_size": [
+      800,
+      533
+    ],
+    "sha256": "fd201bd3dd872ae79c4d31746e98dc3ba085cf27c22c60e6c24673e6b181ed94",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-cavefish-surface-0114-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e45253a420c17df15e768fed5b0fbd70fcfca7ac83a77db18e91fe3cc51b32c5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-swim-bladder-xray-0115.webp",
+    "native_size": [
+      1920,
+      1187
+    ],
+    "sha256": "fe1564784979e409d955b926d71d71c8651a9513fa47e439aa236ca50b626985",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-swim-bladder-xray-0115-390.png",
+    "mobile_size": [
+      390,
+      241
+    ],
+    "mobile_sha256": "c4c73a373fb4ddb507e43dfc3575c1bbc36b8bb307ba303a2cf34435a5f2bc18"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0115.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "3f944ca6c1cd001503475157af15ae751ca83913c67cc5eacfeec817c87c1193",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0115-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "25521a25fcc2d8294f2e36a657b6e8d5674c452ba954a86ad22fad22ab7512cd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0116.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "bc2df369ebbde5156f457c7fc8fdb8cc86eaeaf1fdfb3165bc16e032c6a0f6bf",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0116-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b49ab9bcdda94f8069dc1a047f577a48cea478704ed82fdd10d7e7cef2de18e4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chinook-migration-0116.webp",
+    "native_size": [
+      1920,
+      1285
+    ],
+    "sha256": "6ae97b7885cbff2d0c160dfb971dfc715f4efa51796370710c9adf42e21142b3",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-chinook-migration-0116-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "f2a4f77267c979b36cb567d4c78b3e952f80a32476b7bd46cdf2b4bccf7c3fff"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-fish-ladder-0117.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "97c370d56810a3501981382ecd6c14b9790e01c8af3cfc9fbb7fcf0e2bc0ecf4",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-fish-ladder-0117-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "260ca6cb312c91dafd72021951e234d7dcac5d0a61a33aeee401dc2b0ab5fad5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0117.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "bcd5ac11af210b6ca6dfe5f8cbc22042441ff06fa4b30bc2bedb5f2bde120570",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0117-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "d35360b4e51bf9487ab1364c97632ef2d7193a1fc958c2e70fb562e194cb6d50"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0118.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "3f0b3674972a31aeae2d6e6c422452c1bf1c3c4407e6905c9e44afbab0fd1d3e",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0118-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b90f9ac10cdde99b48c4b8e13c59bdb92ed524fa62c168be285f4b25995ed1d5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-salmon-run-0118.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "f04e2b50b0a6572a2df9124822089c171181b951ee3d1ce5372f6d90b2b4366e",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-salmon-run-0118-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "b5932d9a7baf0d0a1ff99e44546e6cc3914b620f1f9377631197eb541578f7d3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0119.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "fbf4df9157ac4b4a8d7520470cfca1aa8de65e3efca89e79719b7605a4f428cc",
+    "mobile": ".review-stage/round1/existing-390-101-120/cover-color-0119-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "6d6d2547c0d98a374d57ec70b67f229ba2e9f363df206d17d30df2adb69191dc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-catshark-egg-case-0119.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "3286d17f793d04d188018d79a97ce46b9f516d15ea4fdd93abe8c303a66a21db",
+    "mobile": ".review-stage/round1/existing-390-101-120/review-catshark-egg-case-0119-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "c3c80ebb307a372fa7afe287ab7e1bd741a7482c5730fe77363ded1e7ed4388c"
+  }
+]

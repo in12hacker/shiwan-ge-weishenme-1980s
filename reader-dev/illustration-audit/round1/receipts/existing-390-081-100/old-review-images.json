@@ -1,0 +1,482 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0080.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "b790ded6f39d4e8cad7202a41bfa94a2939d790eb7767a91a55f7790de3231a8",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0080-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "aa1df8ebb1fe315855ae70cb1f66acac939c7dc686f645522371872ba1d4d798",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-bagworm-case-0080.webp",
+    "native_size": [
+      1530,
+      1400
+    ],
+    "sha256": "9d1f623d8788a87b1768dcdeefc292da6c6c15fe3a8a7de217e5d78c23ad2b41",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-bagworm-case-0080-390.png",
+    "mobile_size": [
+      390,
+      357
+    ],
+    "mobile_sha256": "10478aa15529c14a7b505dacd1e5a36c138a3c5ae20d77ae9d5fe43a6961acd6",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-flight-sound-0143.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "4a421dc33e8b5e25413f46d517ea1546fe56ef6804f515aebf9eb5f3dee0a4ad",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-recovered-flight-sound-0143-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5f7af3911c86c37bd3da1bb61eb7e0e7330657447dda72b05afe02b38faf7efe",
+    "restored_article_reference": true
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-housefly-0143.webp",
+    "native_size": [
+      1920,
+      1457
+    ],
+    "sha256": "fc840955eed6a124141f05ce2b99888f55adc2f6f6d8c6dbc9b50ab9b30119f5",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-recovered-housefly-0143-390.png",
+    "mobile_size": [
+      390,
+      296
+    ],
+    "mobile_sha256": "81642b188ecea561b461f37ec926141c7c5aef162e94a11b0c85d74c222904ed",
+    "restored_article_reference": true
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-fly-mosquito-winter-0082.webp",
+    "native_size": [
+      1530,
+      1480
+    ],
+    "sha256": "907ad3f6effa9fb6bca1b59c608cfe4fb9d12ae3e7bce41919f31fff8347358b",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-fly-mosquito-winter-0082-390.png",
+    "mobile_size": [
+      390,
+      377
+    ],
+    "mobile_sha256": "a6bd96ab333cc2864de8e48305b595ff06fd6f8c2d9b0f9e5a9758f4f9c221c7",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0082.webp",
+    "native_size": [
+      501,
+      822
+    ],
+    "sha256": "d18fbaa1643a8e6a4b6b6459f8d0e106ed2f4b6395fa9687d7ed3e5b65d35a20",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-first-0082-390.png",
+    "mobile_size": [
+      390,
+      640
+    ],
+    "mobile_sha256": "8f8a7901bddee4df7f69ec816cab0314608c5e95eb69a3392ddffd53f21c66a9",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0087.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "c5191518cf6c661bbcf6e422dfbe7074e9b3a140bff41aa5402a97ccdc4680a9",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0087-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "fd51dd64045cb5151608e6749b376870c7b392727cc672a895fe34e130203181",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-mosquito-female-male-0087.webp",
+    "native_size": [
+      1440,
+      1920
+    ],
+    "sha256": "986dcb53f3ba97833006960b8ec0553b64a04614642570a89fe6e5def13cd2d7",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-mosquito-female-male-0087-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "d1ec8f54d555da9b2fe4b62f263b8a118bfb251afa6b07fe00ce854d25f6ae3b",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-mosquito-swarm-tracks-0088.webp",
+    "native_size": [
+      1530,
+      1500
+    ],
+    "sha256": "fc191bed216107a40013837a4f40e5b9828ef1bef826b1e4809c5d900880b10b",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-mosquito-swarm-tracks-0088-390.png",
+    "mobile_size": [
+      390,
+      382
+    ],
+    "mobile_sha256": "d8a68c0dfcd35928f6ad03956768a200089ba086f2bb8cbb068562cdd41ffff0",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0088.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "bc14fc4ce5d0030cb95460fdf582b138f9020c1df6b677d665ec00d6bcb679a0",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-first-0088-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "acb329826b22a6654ce904af76d517af29004ba7ba3a02895bd3589d620d3c7e",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-rain-puddle-0089.webp",
+    "native_size": [
+      1446,
+      1920
+    ],
+    "sha256": "2a9dc63f76b30db8e394513c841b1041eb5ddafb6a894aa4886f9f76f4a31f62",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-rain-puddle-0089-390.png",
+    "mobile_size": [
+      390,
+      518
+    ],
+    "mobile_sha256": "e3f5b3d711cc7d6cf5e84119ca93fc7ca89c3210e78d57b5fa4d80d4f8ba1c6f",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0089.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "b66dea3c4e1f0cb1cfafe7ad2b1a06cf04aeb5600e16d2bc97db59ff3f9bd663",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0089-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "e5f62749851275cbc20305132eaac11b426a1f77eb79b6c14f186a6d9c28592b",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-honeybee-flower-0091.webp",
+    "native_size": [
+      1372,
+      1920
+    ],
+    "sha256": "906aefc2cdce6418871ef638b04c8df375340bf78b6717a137dc4418985f331d",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-honeybee-flower-0091-390.png",
+    "mobile_size": [
+      390,
+      546
+    ],
+    "mobile_sha256": "0ca9fe2ce7de86b959109605b3c96ed8fff8216caac84f93314257066379212d",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-honeybee-barbs-0091.webp",
+    "native_size": [
+      1500,
+      1400
+    ],
+    "sha256": "f3bab9e56cf9052bac1a02ed7ccb080861278e79ac4064448b12280e7032d4b5",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-honeybee-barbs-0091-390.png",
+    "mobile_size": [
+      390,
+      364
+    ],
+    "mobile_sha256": "5e3ed605ad3664e0b870db81a1b47b0bfa3c7151c5225b71862611959a2f0079",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0091.webp",
+    "native_size": [
+      505,
+      822
+    ],
+    "sha256": "8b5a40c6b8f100292d46acbf6a01e125b3e4b5c8036b172eea4f363b429b5e01",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-first-0091-390.png",
+    "mobile_size": [
+      390,
+      635
+    ],
+    "mobile_sha256": "b31e6c527c48de579f777f6362b51b41aad5b0bb38c9559829587cebf73b8d73",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-bee-waggle-research-0092.webp",
+    "native_size": [
+      645,
+      1803
+    ],
+    "sha256": "b68ead99bae6d6288dfdfc3bb098f27a0c29b33593e1dc5fcaa45d6dcbc88b0a",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-bee-waggle-research-0092-390.png",
+    "mobile_size": [
+      390,
+      1090
+    ],
+    "mobile_sha256": "9864e44bcdb7e0a24320a544f6e665904270fe5d66b1abba2498b11c25a6bcdd",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal1-093-waggle.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "30a30e26da09b80027a4e09a3b5c857f47f3db8bbfdae51dfa49f99b7a431130",
+    "mobile": ".review-stage/round1/existing-390-081-100/animal1-093-waggle-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "15f06892d2bb517b99c631394e08ce5171f4d920ae5afadcde3aea77ab1b2ede",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0093.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "110bb29ec51364f02207d41df4b9375d03a1e90ecd72bff89db3ad4cdc3b47dc",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0093-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2a850324b264d1ab7661711360cc2b055dec17ead1a6d07bba5ec9ee713c4e19",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-bee-queen-workers-0093.webp",
+    "native_size": [
+      1920,
+      1275
+    ],
+    "sha256": "c59c8c4ea737f5f7aeaf057eba14b296c4bad21aeea77e5fd8a0134a64f59e4e",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-bee-queen-workers-0093-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "c4d22388fd5d65b9e0b930ccd5b2fc4a2e84a9a073563355881585ec1bf4a0b5",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-honeybee-lifespan-0093.webp",
+    "native_size": [
+      1530,
+      1390
+    ],
+    "sha256": "342d9c2fa29e4d69fca85163e365aa62c8106dd28a2c4936ff6fd4b0df903e30",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-honeybee-lifespan-0093-390.png",
+    "mobile_size": [
+      390,
+      354
+    ],
+    "mobile_sha256": "6798f6c872a7814a2caf73b55a3f03fe42200263f5337aff1c3c6fe065558331",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0094.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "ebe0547321b53b87f4fae35047f5a108dd76b5317f3007f5c61216e03a0dcb02",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0094-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "004e4798fa6011765a86f027c7d0cd0d7eb155096dc8803dbc3779ecfcd084fc",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-bee-pollen-0094.webp",
+    "native_size": [
+      1920,
+      1762
+    ],
+    "sha256": "836910033b04f32796a8ec69c2b77106c7fd9c5e2adf6a236464bcbb85658870",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-bee-pollen-0094-390.png",
+    "mobile_size": [
+      390,
+      358
+    ],
+    "mobile_sha256": "e8eb86008e6e158b20ae5f32b8d0052aa914678edbbd85c2de01ddbb5df5dd57",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-pollination-0094.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "cee6bdeb0b9960b6cea7b094fe4d91c43df0b04c509ebb4a2229dd4fc18c882f",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-pollination-0094-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fd19ea1ac5ec81487b7ecfa62d9307448cff66e57728397120c692b829e11a3a",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-ant-cooperative-photo-0096.webp",
+    "native_size": [
+      1920,
+      1080
+    ],
+    "sha256": "1659752b77ef8c8a864e90e208eb85c6bfc87b06dacbd48ed7bfcc2826393732",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-ant-cooperative-photo-0096-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "98dd378d963abcb3142c3a0044a0004a6e5e3afa478eae4b42e9493389bd26b3",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-ant-coop-study-0096.webp",
+    "native_size": [
+      625,
+      495
+    ],
+    "sha256": "dbdf962380e6a3788bd6e2c5e8a1406dbfb85aeaa205500d75e19e74b17a5e54",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-ant-coop-study-0096-390.png",
+    "mobile_size": [
+      390,
+      309
+    ],
+    "mobile_sha256": "3ac13ff0d5575b8387191e7488972c4b0172f03e60ae421c610a9425dfd683b2",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-ant-recruitment-study-0096.webp",
+    "native_size": [
+      1813,
+      636
+    ],
+    "sha256": "722b114f23fe6c01c65b7ad3f967d3857f15dc1750889740054ab9e61e21ad92",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-ant-recruitment-study-0096-390.png",
+    "mobile_size": [
+      390,
+      137
+    ],
+    "mobile_sha256": "b95f9087d0be391c7cde04c6090d5eb03b7a614469cbd7fd62148d2fe6fe65b6",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0096.webp",
+    "native_size": [
+      768,
+      512
+    ],
+    "sha256": "a1a190e5765681d15c264ddacb9d95c25fd8368a0aa34a03acac02d38834db49",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-first-0096-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e1acb80591816f42215cbcdf96ae3931352eacf8b294fc0d894d5b523bfb2679",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0097.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "1cb1dc06efae93ebf87076316fac9f0390dc302e28ab4b7faa7d8718733474c9",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0097-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "057fc5982119e209da8a58ce3ac14dba7683c7a045ca62ec5e099a7b1e319df4",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-ant-path-integration-0097.webp",
+    "native_size": [
+      1200,
+      1629
+    ],
+    "sha256": "589bdc24d42b710c64fb2ddfd7501f5caa579979816b6f639da8be8969b6529f",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-ant-path-integration-0097-390.png",
+    "mobile_size": [
+      390,
+      529
+    ],
+    "mobile_sha256": "d96b847bafb8a661037fb3c628f2da1145e30afb2ad7dc6f1950f79bebee5f15",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0098.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "9d6aa358da4957f18944c147bfb2b4fdf3e49badef1edac650303e5dd74cf705",
+    "mobile": ".review-stage/round1/existing-390-081-100/cover-color-0098-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "efc68c982ecefbacbea5244309c4ce500db388347117780c1784948958a3164e",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-meat-ants-0098.webp",
+    "native_size": [
+      1920,
+      1277
+    ],
+    "sha256": "77e5b454f39fad42600ce1d7a0f123a9d9c31e139011bc475e17667089500578",
+    "mobile": ".review-stage/round1/existing-390-081-100/review-meat-ants-0098-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "cc7b6d64d77f8cf94467db28106749db38cedbb13f5e8e5cadd11b0636b75f0e",
+    "restored_article_reference": false
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-ant-antenna-sensilla-0098.webp",
+    "native_size": [
+      965,
+      1173
+    ],
+    "sha256": "39d453dabd22196001fa4d5ca2c12a658a7c4e755d4bc97f796c78232d50f9c3",
+    "mobile": ".review-stage/round1/existing-390-081-100/art-review-ant-antenna-sensilla-0098-390.png",
+    "mobile_size": [
+      390,
+      474
+    ],
+    "mobile_sha256": "579228df7fafb7dd8d48f313205229c56daf0954bde046feebd0195f0de27483",
+    "restored_article_reference": false
+  }
+]

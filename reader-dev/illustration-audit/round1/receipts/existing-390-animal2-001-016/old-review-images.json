@@ -1,0 +1,450 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-fins-to-limbs-0141.webp",
+    "native_size": [
+      2576,
+      1295
+    ],
+    "sha256": "d948375391d8c2f1bc9fe20f212fe7e3b40db03c582189b0900f434e944b4efc",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-fins-to-limbs-0141-390.png",
+    "mobile_size": [
+      390,
+      196
+    ],
+    "mobile_sha256": "12e960c3f93b65c3adbb9403b6aaecfcae3dd4efa6529b0313c40a772e44dbd3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-tiktaalik-cast-0141.webp",
+    "native_size": [
+      1920,
+      1394
+    ],
+    "sha256": "6fb8e4d937743b10e948d5ea88df2934386767136b57b4543e01147a1822b8f6",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-tiktaalik-cast-0141-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "338b91cf549c2ee8db73445f5455b3bf19f6fc57a0bff140978e6128fa56ce14"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-002-crab-eating-frog-0142.webp",
+    "native_size": [
+      1440,
+      1920
+    ],
+    "sha256": "10e387670c809bc5c9d91dcca0963909a7a862008f479a2c2ec3ac0e5c665d9f",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-002-crab-eating-frog-0142-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "fe8241ac59e7ff8fe68e15e2455dcda570263cded721a48bb29ca4a42353782a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0142.webp",
+    "native_size": [
+      1000,
+      312
+    ],
+    "sha256": "7c97e3ca7372fd5d1a1b16380ddd18b6b0d3c88766a52c1f682ff40d50a8cdb9",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-first-0142-390.png",
+    "mobile_size": [
+      390,
+      122
+    ],
+    "mobile_sha256": "d21d9fe9d2ca561e012ef0b288000ec95add1312e6766abd21b58ee9402bb2b4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0143.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "111421dfd1610355947653409ae6b112b7b734aee3bdfff4fe0cc70fda9947e4",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0143-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f48b154a2b884e1da9f061b6c0b392e1868dc9bd105f04ae72401c1d0fc8fc6c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-003-giant-salamander-0143.webp",
+    "native_size": [
+      1920,
+      1057
+    ],
+    "sha256": "0c6d2de75c1673c5738c59e3129852a779b8507119191b7fb9e099bd6abc1479",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-003-giant-salamander-0143-390.png",
+    "mobile_size": [
+      390,
+      215
+    ],
+    "mobile_sha256": "351eca05535def67756b21ad94c501f85527e8aae12102fdea18c6b66444ba2b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-004-buccal-inspiration-crop-final-0144.webp",
+    "native_size": [
+      1920,
+      1204
+    ],
+    "sha256": "8b29f8a7ba728300832ea5566e8fc7e12e01ced12288e53db382d3dc4c2c08d3",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-004-buccal-inspiration-crop-final-0144-390.png",
+    "mobile_size": [
+      390,
+      245
+    ],
+    "mobile_sha256": "e854a24d2e781312c687a98c24778b52089c44b07be82b56bbc2f83358d5e0fd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-004-common-frog-0144.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "dd657bf3e113610d93777468c469c18c7af142ff705d0a9f1a49c184f4f2ce23",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-004-common-frog-0144-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3fd91a64b28c02869ab0f7fe8b4640d0f54cd91d3fec8e377ef90839172eb1e2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0144.webp",
+    "native_size": [
+      733,
+      365
+    ],
+    "sha256": "437ceb23b44b84067814c706577587ae567abdebbab4354f220aae62b47b7ffa",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-first-0144-390.png",
+    "mobile_size": [
+      390,
+      194
+    ],
+    "mobile_sha256": "555ecafa685c18272b55f0aeb501a69139ca495ad7436fd91d5a6c35a315bd0a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-005-pool-frog-calling-crop-0145.webp",
+    "native_size": [
+      1920,
+      1222
+    ],
+    "sha256": "01fbece71a7c6483f2ae5987db9a7dacc7e742eddd063151dde119a31ec7d933",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-005-pool-frog-calling-crop-0145-390.png",
+    "mobile_size": [
+      390,
+      248
+    ],
+    "mobile_sha256": "ec59b88b1d2e1f998b80dc3a1e22c41a655890f0d95c67af465248a9ddeb7f51"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0145.webp",
+    "native_size": [
+      421,
+      416
+    ],
+    "sha256": "186554f9d1a38c0dc9062543e610e4869f2578af92972a7af052e288fe6d8659",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0145-390.png",
+    "mobile_size": [
+      390,
+      385
+    ],
+    "mobile_sha256": "33161e94b495b048f625483451b55aead4ccbc0a9f5b4709e6a1937e675afd04"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-006-frog-wetland-generated-0146.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2f7f573a37363b15991f754fcb86b87e8353d495ec553faa0e2b9c36e1deeae4",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-006-frog-wetland-generated-0146-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7c20c87cda6254f3e5a0eddb1393eb279a62d1a88d51308974055f5dfb741b86"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0146.webp",
+    "native_size": [
+      420,
+      416
+    ],
+    "sha256": "7c69048231f4230ce562810ab9e6dde89c1f171ab9603b0a637a0771c14ad0e3",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0146-390.png",
+    "mobile_size": [
+      390,
+      386
+    ],
+    "mobile_sha256": "bea0fa065cd1baf8a3078e36f779ca5987fc44c45769bc5bc2fa820204ea56da"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-007-tongue-mechanism-fig3-0147.webp",
+    "native_size": [
+      1416,
+      1056
+    ],
+    "sha256": "d53c36b6e2c34bc7a6a3429b61e0819cd47e4602148e70c3cdc27afa246ff2ea",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-007-tongue-mechanism-fig3-0147-390.png",
+    "mobile_size": [
+      390,
+      291
+    ],
+    "mobile_sha256": "f93c229918ca0aa4c0b772b1e65d41acde5b8c26b0c5f783660dd7c54090c561"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-007-frog-tongue.webp",
+    "native_size": [
+      1536,
+      655
+    ],
+    "sha256": "ffa47c097fc9b025d62a3688402b5df36d3eebc3ab346b50c4ed284293a5796e",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/animal2-007-frog-tongue-390.png",
+    "mobile_size": [
+      390,
+      166
+    ],
+    "mobile_sha256": "5ead34a7d9d6bf625237b395b135e1d155221eb061c5766c5b7f19faabc0d08f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-008-eggs-science-generated-0148.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "fdafc9e06a31dab57c7b03f7731c45c4b3b3d49dd1acb97f8349263c3b736212",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-008-eggs-science-generated-0148-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ea643dbae2d0bf6aa1276ecc91bd234ce05e51813136fcb73855cbdf4a0bb33e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-008-frog-spawn-0148.webp",
+    "native_size": [
+      1920,
+      1277
+    ],
+    "sha256": "5a9a29a0883374cac94794a3d9e268ad82290e283a550315382cdc63fd4815b5",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-008-frog-spawn-0148-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "37b84d5d072a8bcad62feaf556da360faae12c3d987cea2c35aefc72fc1eaa3c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-008-frog-tadpole-0148.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "4b1dca16b9d1e4649cc9fecdf3c50f00ea500b5964f4c5d9bbc362dff8381f1c",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-008-frog-tadpole-0148-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "9088a72138c97e08f177489854debdcc49f48286101099a52ea7a835ad1ee1f7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0148.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "5e4d59dc4dc57016ea26ace150d07239aa26b031b6017f3c3cfd9b0b91d9ec54",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0148-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "ad2e6e2d21da83bb281b146fb9d6a90f8e63fbf6cb3dc02a4dd91375a1cb6a4f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-010-foam-paper-fig1-0150.webp",
+    "native_size": [
+      661,
+      702
+    ],
+    "sha256": "d6cdd469b7e845e6a105c1754070b0b4fcdef0d260ba99b52f5611a38636ada2",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-010-foam-paper-fig1-0150-390.png",
+    "mobile_size": [
+      390,
+      414
+    ],
+    "mobile_sha256": "9fd41c6fc694646cdb2665dac9b5affddfeaa5f044f89582a57f017170de9814"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0150.webp",
+    "native_size": [
+      840,
+      831
+    ],
+    "sha256": "5f685a93d764a6908d673a357aff362913f43c20af44807d6428225b37105f41",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-first-0150-390.png",
+    "mobile_size": [
+      390,
+      386
+    ],
+    "mobile_sha256": "48fce36a0f21d3020bc6d547897eae267eae1086191b6e6e88aaf4a5c0750470"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0151.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "70950c877a8180227692913ad1a16ed3f4e2e5bce3250b61e4ee49d67a38dd3d",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-first-0151-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f5bca552cb384787254429f3e5a1bc0d34a5cadd291dd88381fb5c45ccbfd019"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-011-amniote-phylogeny-fig1a-0151.webp",
+    "native_size": [
+      1117,
+      1311
+    ],
+    "sha256": "1a5c3502a7d3701c811b1cf991b282b45a23188967a123f9d210f4241135ab95",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-011-amniote-phylogeny-fig1a-0151-390.png",
+    "mobile_size": [
+      390,
+      458
+    ],
+    "mobile_sha256": "71e1abb31f82af36cf083784d44544d042a8e587dc2acb45a5ef0d848def47e9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-012-generated-0152.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "3cf032ded09fd8b4c07acc684550b0a14bb983df10aa84735fe7ac158cbd1fd9",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-012-generated-0152-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "937a666f0316ccce133511a8d1be0a766b43261e060099da8bceb571f9c8cf49"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-012-nasa-yucatan-0152.webp",
+    "native_size": [
+      1692,
+      1920
+    ],
+    "sha256": "a422015fc6e079d812d01f68dabcc3cffd40154ef1dab74d1ab207abdc2ba45a",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-012-nasa-yucatan-0152-390.png",
+    "mobile_size": [
+      390,
+      443
+    ],
+    "mobile_sha256": "c3b67162ec40334df3296d91966bb1c92fd520867b3e229e412f728fcf316167"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0152.webp",
+    "native_size": [
+      421,
+      416
+    ],
+    "sha256": "0f642e3c6422ea0b4da6d58033bcd6c583469959f6afbc77aefe862ddaab23d3",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0152-390.png",
+    "mobile_size": [
+      390,
+      385
+    ],
+    "mobile_sha256": "9b05026d115fc847a410a9aeefc8e7c3f83cd3737229e6428251a401ffc75a46"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-013-generated-0153.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c10a0422d8042594cf39f147631abdfa35ec2820907f376d38066ee21c00bf4e",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-013-generated-0153-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3b9c74e8393badd9d009702fe1545f39bfb33000ee6f86a351e851ca0967b498"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-013-alligator-nps-0153.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "d991c4155f53911ea05fd522c9b24e474ed7b173c6489ff8783055c809c7b4fd",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-013-alligator-nps-0153-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "f44586335febc03bcf7d908c798c5cbb5ac50c37fb925e57e6ed4039bd542681"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-014-generated-0154.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "50e41cce875030e31f489ad97ddd936860c91b58208f76f45e3451572dec63ae",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-014-generated-0154-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "a0471bd8189c6dbbcdc04522059af03707d7bdc5db353136e440919245faf25a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0154.webp",
+    "native_size": [
+      421,
+      415
+    ],
+    "sha256": "4bc371ed31705573d3ae51e9da5920749e3e240b4923668472902479cd743fc5",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0154-390.png",
+    "mobile_size": [
+      390,
+      384
+    ],
+    "mobile_sha256": "4e962e4d073a84cc35a45347b7cad8cfa4c64c9b804f7e84e9dff90fa335e043"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-016-generated-0156.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ef33bf1ff15435e7e2cd40d65d851a593aee5c05e0a120bc57e9de22643bb207",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/review-016-generated-0156-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "92ffefa247397fa4c079f1849947fd6cdff659ceb1cbf522bdcc3f4fa49df3a4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0156.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "7371c21a031bd3cfd57aca0fb70a6fbf8754f4237da5f959d421607222210a50",
+    "mobile": ".review-stage/round1/existing-390-animal2-001-016/cover-color-0156-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "4942e2aa0490cb8dd3c2983f27c41d2a3751fa11dd5f0acd367ff16f1453ac04"
+  }
+]

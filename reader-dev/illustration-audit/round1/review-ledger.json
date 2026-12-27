@@ -1,0 +1,1072 @@
+{
+  "round": 1,
+  "base_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "tree": "81500d474e6856771a3451822534852c302949ad",
+  "scope": "第一轮固定192公开稳定ID分流；156实际现图原生与390独立审，36仅保护/待审元数据，未看图。仅追加独签内容，所有原文、已有图与保护规则不变。",
+  "reviewer": "illustration_science via direct independent report",
+  "old_preview_receipt": "existing-390/old-review-images.json",
+  "old_preview_receipt_sha256": "881bc3b429aab3ae22119018e7750b630cda9ab14b4bccbda5e6c53e5bdf5cd5",
+  "old_images_deleted": 0,
+  "new_images_published": 1,
+  "rows": [
+    {
+      "key": "动物_1/001",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧真虾蟹关节图有价值，另旧488²鱼鸟兔仅排列，不呈共祖分枝；新ImageGen候真实生成但保存工具拒绝，未落盘，不计；不得重复该传输。"
+    },
+    {
+      "key": "动物_1/002",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现1254²草履虫结构精美保；旧488²三生物仅摆放，需说明一个单细胞完成多功能且非最低等动物等级。"
+    },
+    {
+      "key": "动物_1/003",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧污水厂景和工程图未呈自然微生物摄食；OUP原研PDF正规一次HTTP403，不绕过，不计。"
+    },
+    {
+      "key": "动物_1/004",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧简剖无箭及领细胞，缺细胞协作/水流连通；新增CC BY4原研图候尚待独立四门。"
+    },
+    {
+      "key": "动物_1/005",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧圆形阶段图过简，现衣藻团藻非动物祖先；真实领鞭毛虫原研PDF正常一次HTTP403，未取，不计。"
+    },
+    {
+      "key": "动物_1/006",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧高清自然海蜇外观未呈自然刺细胞；仅静态自然机制候，不读保护原文。"
+    },
+    {
+      "key": "动物_1/007",
+      "verdict": "PASS",
+      "reason": "真珊瑚群与独立口/触手示意原生及390通过，保全部现图。"
+    },
+    {
+      "key": "动物_1/008",
+      "verdict": "PASS",
+      "reason": "图示连续蚯蚓洞、根系与土壤剖面可读，保全部现图。"
+    },
+    {
+      "key": "动物_1/009",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "不读保护正文/旧图，不修改保护。"
+    },
+    {
+      "key": "动物_1/010",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "不读保护正文/旧图，不修改保护。"
+    },
+    {
+      "key": "动物_1/011",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真成螺保；幼体的三符号过简，缺育幼腔及阶段真实证据。"
+    },
+    {
+      "key": "动物_1/012",
+      "verdict": "PASS",
+      "reason": "现优质真实感蜗牛腹足与石上连续涎线原生/390通过。"
+    },
+    {
+      "key": "动物_1/013",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现纯文字框对比，缺鳃与外套腔肺的真实结构。"
+    },
+    {
+      "key": "动物_1/014",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现真蚌开口照片保；流程框缺鳃与水流连通，待真实剖面。"
+    },
+    {
+      "key": "动物_1/015",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "卡片式双足图缺自然蚌足固定与壳体移动的真实解释。"
+    },
+    {
+      "key": "动物_1/016",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实珍珠质显微保；概念同心圈不足以解释外套膜/珍珠囊形成。"
+    },
+    {
+      "key": "动物_1/017",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真岩孔保，旧小插图未呈自然海笋形态与孔关系。"
+    },
+    {
+      "key": "动物_1/018",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真木洞保，旧小插图未呈自然木中船蛆头壳和水管关系。"
+    },
+    {
+      "key": "动物_1/019",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现图为符号，需准确自然墨囊/漏斗解剖。"
+    },
+    {
+      "key": "动物_1/020",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真化石与旧彩图保；需现代古生代自然生物多样化及三叶虫体轴而非霸王字样。"
+    },
+    {
+      "key": "动物_1/021",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/022",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/023",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/024",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/025",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/026",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/027",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/028",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/029",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/030",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/031",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/032",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/033",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/034",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/035",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/036",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/037",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/038",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/039",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/040",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/041",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/042",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/043",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/044",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真树脂/琥珀照片保留；自然形成过程需准确补充，不作操作。"
+    },
+    {
+      "key": "动物_1/045",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/046",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧低像素单蜻蜓自弯图易误导；保留，待真正双个体现代自然科学图准确解释。"
+    },
+    {
+      "key": "动物_1/047",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/048",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/049",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/050",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/051",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/052",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Independent SCI actual original/390 indicates explanation or publication-quality deficit; preserve all existing assets; additional candidate not yet accepted."
+    },
+    {
+      "key": "动物_1/053",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "Metadata only; do not read or modify protected historical contents."
+    },
+    {
+      "key": "动物_1/054",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/055",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/056",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/057",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/058",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/059",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/060",
+      "verdict": "PASS",
+      "reason": "Independent SCI opened actual existing source and real 390 preview; current scientific explanation and image quality pass, keep unchanged."
+    },
+    {
+      "key": "动物_1/061",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/062",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/063",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/064",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然滚粪球的育幼功能不足，非饲养。"
+    },
+    {
+      "key": "动物_1/065",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/066",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/067",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "发光照片精美，缺细胞内自然发光机制。"
+    },
+    {
+      "key": "动物_1/068",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/069",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/070",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实晒翅只见外观，缺肌肉温度与飞行联系。"
+    },
+    {
+      "key": "动物_1/071",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/072",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/073",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/074",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/075",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/076",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/077",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真吐丝及SEM保留，缺丝腺生成蛋白机制。"
+    },
+    {
+      "key": "动物_1/078",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真幼虫蛹茧保留，缺储存能量支撑变态。"
+    },
+    {
+      "key": "动物_1/079",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/080",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真成蛾保留，缺成虫依赖已储能量，非饲养。"
+    },
+    {
+      "key": "动物_1/081",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/082",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/083",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/084",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/085",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/086",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/087",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/088",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然取食营养差异，非叮咬或繁殖操作。"
+    },
+    {
+      "key": "动物_1/089",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/090",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "天气短时活动与种群变化时间区别，非预测。"
+    },
+    {
+      "key": "动物_1/091",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/092",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/093",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/094",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真蜂王及寿命数据有价值，缺普通生理/生活分工原因。"
+    },
+    {
+      "key": "动物_1/095",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/096",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/097",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/098",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真导航研究图保，缺自然多感觉线索解释。"
+    },
+    {
+      "key": "动物_1/099",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/100",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/101",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "多真照保，缺分类关键特征与亲缘。"
+    },
+    {
+      "key": "动物_1/102",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/103",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真鱼与黏液细胞图保，缺表面黏液自然保护机制。"
+    },
+    {
+      "key": "动物_1/104",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/105",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/106",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/107",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/108",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现鮟鱇画缺自然光器及共生菌。"
+    },
+    {
+      "key": "动物_1/109",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/110",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/111",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/112",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "冰下鱼图缺自然溶氧交换原因，非冰孔操作。"
+    },
+    {
+      "key": "动物_1/113",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文或历史图、不扩大。"
+    },
+    {
+      "key": "动物_1/114",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "遥感为沉积而非营养实测，缺一般生态食物链。"
+    },
+    {
+      "key": "动物_1/115",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真洞/表层鱼保，缺洞穴自然水连通与能量来源。"
+    },
+    {
+      "key": "动物_1/116",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真鱼鳔X片保，缺体积密度与浮力关系。"
+    },
+    {
+      "key": "动物_1/117",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "鱼洄游真照保，缺自然生命周期关联。"
+    },
+    {
+      "key": "动物_1/118",
+      "verdict": "PASS",
+      "reason": "独立SCI实开现图原生和390，保全部现图。"
+    },
+    {
+      "key": "动物_1/119",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真繁殖鱼保，缺一生一次繁殖物种自然资源耗竭机制。"
+    },
+    {
+      "key": "动物_1/120",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真卵鞘保，缺部分物种母体内正常发育概念。"
+    },
+    {
+      "key": "动物_1/142",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "独立恢复ID，仅元数据待审。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "动物_1/144",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "独立恢复ID，仅元数据待审。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "动物_1/143",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "独立恢复ID，普通翅振声差异解释不足，真现图保。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "动物_1/121",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文和历史图。"
+    },
+    {
+      "key": "动物_1/122",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真电鳐外形保；缺普通自然生理，非电器/任何接触。"
+    },
+    {
+      "key": "动物_1/123",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现洄游体况差，缺自然储能消耗。"
+    },
+    {
+      "key": "动物_1/124",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/125",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/126",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/127",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文和历史图。"
+    },
+    {
+      "key": "动物_1/128",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文和历史图。"
+    },
+    {
+      "key": "动物_1/129",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文和历史图。"
+    },
+    {
+      "key": "动物_1/130",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "缺泥鳅正常后肠吸氧内部关系。"
+    },
+    {
+      "key": "动物_1/131",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/132",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文和历史图。"
+    },
+    {
+      "key": "动物_1/133",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/134",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真弹涂鱼照片保，缺湿润呼吸自然机制。"
+    },
+    {
+      "key": "动物_1/135",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真养殖船非机制，缺普通海鱼生理差异，不扩养殖。"
+    },
+    {
+      "key": "动物_1/136",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "缺鱼耳石与内耳感知关系。"
+    },
+    {
+      "key": "动物_1/137",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/138",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/139",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，现图保留。"
+    },
+    {
+      "key": "动物_1/140",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "缺河豚胃内吞水自然生理，无诱发、取毒或接触。"
+    },
+    {
+      "key": "动物_1/141",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅元数据，未读保护正文和历史图。"
+    },
+    {
+      "key": "动物_2/001",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/002",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真食蟹蛙仅外貌，需自然皮肤渗透与水分平衡，非养殖。"
+    },
+    {
+      "key": "动物_2/003",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/004",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/005",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现声囊保，需湿润天气与自然繁殖活动联系，非预报。"
+    },
+    {
+      "key": "动物_2/006",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/007",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/008",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "卵对照保，缺蟾蜍蝌蚪自然发育对照，非采食或捕捉。"
+    },
+    {
+      "key": "动物_2/009",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护内容。"
+    },
+    {
+      "key": "动物_2/010",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/011",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/012",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/013",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "眼鼻外观不能说明分类旧等级，需现代共祖分支。"
+    },
+    {
+      "key": "动物_2/014",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现成体加幼体不能直接证胎生，需真实育幼自然对照。"
+    },
+    {
+      "key": "动物_2/015",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护内容。"
+    },
+    {
+      "key": "动物_2/016",
+      "verdict": "PASS",
+      "reason": "独立SCI实开真实原生及390，既有现图保留。"
+    },
+    {
+      "key": "动物_2/142",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "动物_2/017",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/018",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护正文或历史图。"
+    },
+    {
+      "key": "动物_2/019",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护正文或历史图。"
+    },
+    {
+      "key": "动物_2/020",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护正文或历史图。"
+    },
+    {
+      "key": "动物_2/021",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/022",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通蛇自然能量储备、低代谢不足，现微绒毛图保，不做饲养停食。"
+    },
+    {
+      "key": "动物_2/023",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/024",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现海龟眼边真照保，缺自然盐腺位置与排盐关系。"
+    },
+    {
+      "key": "动物_2/025",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护正文或历史图。"
+    },
+    {
+      "key": "动物_2/026",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/027",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护正文或历史图。"
+    },
+    {
+      "key": "动物_2/028",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "石龙子静态外观保，缺普通自然食物关系。"
+    },
+    {
+      "key": "动物_2/029",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/030",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/031",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现真喙照片保，缺鸟喙及自然食物对应真实证据。"
+    },
+    {
+      "key": "动物_2/032",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真鸣管定位保，缺普通空气/组织振动及鸟类交流。"
+    },
+    {
+      "key": "动物_2/033",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然栖止足屈肌和腱机制不足。"
+    },
+    {
+      "key": "动物_2/034",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/035",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/036",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "飞行高度和速度需不同真实测量证据。"
+    },
+    {
+      "key": "动物_2/037",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/038",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/039",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真鸵鸟腿奔跑研究保，缺自然失去飞行能力解剖原因。"
+    },
+    {
+      "key": "动物_2/040",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/041",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "单腿静立减少裸露表面热交换机制不足。"
+    },
+    {
+      "key": "动物_2/042",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅稳定ID元数据，不读保护正文或历史图。"
+    },
+    {
+      "key": "动物_2/043",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "V队形现图缺真实翼侧上洗空气自然机制。"
+    },
+    {
+      "key": "动物_2/044",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/045",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/046",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保留。"
+    },
+    {
+      "key": "动物_2/047",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "杜鹃寄养自然孵育喂雏关系需真证据。"
+    }
+  ],
+  "old_preview_receipt_011_020": "existing-390-011-020/old-review-images.json",
+  "old_preview_receipt_011_020_sha256": "98e0840ed563df786a040ac401914dc1384eaf4bd22ef13bf94ce521f6c06630",
+  "additional_candidates": [
+    {
+      "key": "动物_1/004",
+      "science_review": "PASS",
+      "science_review_sha256": "a4678b746bc5dc81881fe4ad268683b10f41c121e197fa9f6f3de84636f0b374",
+      "reader": "PASS",
+      "publication": "verified-live",
+      "image_sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+      "coverage_increment": 0,
+      "online_proof": {
+        "master": "1f26680ebc5f8e6985797dbb2a423640bd1551cd",
+        "gh_pages": "c601048a62c7e5b2e1700a517e896d61a6c0a8b1",
+        "workflow": 52045868966,
+        "http_exact": 4
+      },
+      "resolves_baseline_science_gap": true
+    }
+  ],
+  "coverage_increment": 0,
+  "old_preview_receipts": {
+    "021-040": {
+      "path": "existing-390-022-040/old-review-images.json",
+      "sha256": "0ae81f905710b4bb08670d3fec778d293bf8b8f551f9cf8bcab12b668ac45492"
+    },
+    "041-060": {
+      "path": "existing-390-041-060/old-review-images.json",
+      "sha256": "889dd846511080f7a0b872b7865679d5800860f239e4f13777b3decee353e48d"
+    },
+    "061-080": {
+      "path": "existing-390-061-080/old-review-images.json",
+      "sha256": "ca17bddcb3a9acafd31e6e231ef0fc8118d2ed860cabeac1394a301a8034ab71"
+    },
+    "081-100": {
+      "path": "existing-390-081-100/old-review-images.json",
+      "sha256": "2b7942fcf17093b10a606f3bc139bb3e4582acb1d64b821cddad5e166864109f"
+    },
+    "101-120": {
+      "path": "existing-390-101-120/old-review-images.json",
+      "sha256": "fb22b48a972fcf0f42dbda66129c3e411f6c7c11c467d936e216eb1f76667745"
+    },
+    "121-141": {
+      "path": "existing-390-121-141/old-review-images.json",
+      "sha256": "d1f03b69428b889746ff6f4193ea11a72bfaf88a30a436d41742c9a0ac4ab963"
+    },
+    "animal2-001-016": {
+      "path": "existing-390-animal2-001-016/old-review-images.json",
+      "sha256": "222ae520458dbe4b29a439c1a8735754a4cbea6081ff1ec433ab3c27c1cd112f"
+    },
+    "animal2-017-032": {
+      "path": "existing-390-animal2-017-032/old-review-images.json",
+      "sha256": "5c5055609991ff1bf5d894020a419cf746c11627c9abda42f9444611c5c11b4c"
+    },
+    "animal2-033-047": {
+      "path": "existing-390-animal2-033-047/old-review-images.json",
+      "sha256": "4b8417fdc7f080de611d9f7a1dc3529d9e082fd32ba4b153cbdc396519570d0e"
+    }
+  },
+  "additive_caption_clarifications_pending": [
+    {
+      "key": "动物_1/004",
+      "science_reviewer": "independently requested",
+      "text": "以这幅简单管状海绵为例，水由体壁许多小孔进入，经过中央腔，最后从顶端较大的出水口流出。不同海绵的水道结构可以不同。",
+      "source": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+      "status": "pending-next-approved-increment",
+      "old_text_preserved": true
+    },
+    {
+      "key": "动物_2/001",
+      "science_reviewer": "independently requested",
+      "text": "第一幅是化石骨骼形态的比较示意图，不是五件标本实拍。",
+      "status": "pending-next-approved-increment",
+      "old_text_preserved": true
+    }
+  ],
+  "round_final_science_report": "固定 illustration_science 独立逐批实看后，192分流：78现图充分、78基线解释不足、36保护或未获阅读许可仅元数据；004已唯一新增并实上线，余77需补，覆盖增量0。",
+  "summary": {
+    "stable_ids": 192,
+    "visual_reviewed_ids": 156,
+    "existing_sufficient": 78,
+    "baseline_needs_addition": 78,
+    "published_additions": 1,
+    "remaining_additions": 77,
+    "metadata_only": 36,
+    "original_asset_records": 368,
+    "old_images_deleted": 0,
+    "coverage_increment": 0
+  },
+  "actual_publication_count": 1,
+  "publication_refs": {
+    "master": "1f26680ebc5f8e6985797dbb2a423640bd1551cd",
+    "gh_pages": "c601048a62c7e5b2e1700a517e896d61a6c0a8b1",
+    "reader_dev_before_audit": "5ce415c69fa804213d0631f5f435e077f5139b62"
+  }
+}

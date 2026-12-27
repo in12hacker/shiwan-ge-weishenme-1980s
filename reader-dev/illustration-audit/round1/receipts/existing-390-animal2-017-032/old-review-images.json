@@ -1,0 +1,394 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-017-research-shed-0157.webp",
+    "native_size": [
+      3278,
+      1371
+    ],
+    "sha256": "fd5ec004d18fdbf1c7b181ac10d76b2d7206231b29b4c4f61d6cb868dab7adad",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-017-research-shed-0157-390.png",
+    "mobile_size": [
+      390,
+      163
+    ],
+    "mobile_sha256": "e37b2a8758c084628ea1fbef2c6f0e4caa642a48dc485b7bf08c774b0569283b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0157.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "5d90ab39b141313842ff7f27d8b16d06a414cb60873880b9740c587411ca59df",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-color-0157-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "bf23d5641d38970d8e08f811edbe5aac4240a8781945b89e16cba911681bc70b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-021-generated-0161.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a58cbbef7183790710dd36f2cf8dbf2e30d741401f21c5088306e71069abc04c",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-021-generated-0161-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "b0e52bd50a0652663ca1398693401fd45ee85aabfb30eb3fb42018dc7269ce58"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-021-rattle-nps-0161.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "6cddeb37e549fb28aa5821f819d5039847699e56015f02cf1eca9f1610128a98",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-021-rattle-nps-0161-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "a62a226915d45eacc1cb6ccf27ec7805a81735a452d7799a45aaf9a296d953d7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-021-rattle-nps-tail-crop-0161.webp",
+    "native_size": [
+      571,
+      396
+    ],
+    "sha256": "adf886e566fefbfeeb8159bda6c2d2f19ae1f4c7b790167499c7bbe8bd571f34",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-021-rattle-nps-tail-crop-0161-390.png",
+    "mobile_size": [
+      390,
+      270
+    ],
+    "mobile_sha256": "3a8871828c207bbdce8344f8cef0ef4aa54d5d7eed2769585c219cc184c1d3a3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0161.webp",
+    "native_size": [
+      810,
+      465
+    ],
+    "sha256": "74901b7ae68933910df4638fe3b2026846dc2e46e453ae973fd315f023a6bc27",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-first-0161-390.png",
+    "mobile_size": [
+      390,
+      224
+    ],
+    "mobile_sha256": "a26fe8e20283cb97fe6207258fb590e4e983f7a1ae13b1b5a4127d4eb7f147ea"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-022-boa-usgs-0162.webp",
+    "native_size": [
+      1440,
+      1920
+    ],
+    "sha256": "ae7c7e1cfafed0299889412dee8e4d7f0196510448e19cd18d3b986c0a4aa571",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-022-boa-usgs-0162-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "9790b21b7f5eca71a7c6c7c39acf4b4d1ff48d1852e8b1536a5b91f43cc6abc3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-022-boa-fig1a-0162.webp",
+    "native_size": [
+      1944,
+      756
+    ],
+    "sha256": "fd2d74dec71aaee4a7e712c6654aca88032d6564a3d95d6d5d3f8b86e8db63a4",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-022-boa-fig1a-0162-390.png",
+    "mobile_size": [
+      390,
+      152
+    ],
+    "mobile_sha256": "d873545a53e7d764b6485ce170aa289583257876ec5e3720e95aa330029c2998"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-023-generated-0163.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "151ec9523f72f59530bd4f8dfaab3e357f05cbf8f1488cc4a907e875e8cf802f",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-023-generated-0163-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "d39704419429a72eb79210aac170534992fb41f8f7523601c055fc376bc1c24e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-023-chameleon-paper-fig1-0163.webp",
+    "native_size": [
+      946,
+      1008
+    ],
+    "sha256": "a946c290779b378d766b3b5844148301b3ff5fec81f422a3ae2889fbd2b7c674",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-023-chameleon-paper-fig1-0163-390.png",
+    "mobile_size": [
+      390,
+      416
+    ],
+    "mobile_sha256": "b27af6bd59cdfbf29378ee41d148a4bd2c39962424050626d104f56e9dd87a70"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0163.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "c0924afb0d0b092911acc3702263a057db0824d8e903aa04274ebabca5478d74",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-color-0163-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "caf4437e1306ec400ea5fdc2e2d2b7411ed32e70b2516e114d80d88ffa6cffca"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-024-green-sea-turtle-eye-0164.webp",
+    "native_size": [
+      1920,
+      1272
+    ],
+    "sha256": "4abc7a6b8584d59e72fd7d93659dd41ce1e9a9def787bcd7968401460d6ab82b",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-024-green-sea-turtle-eye-0164-390.png",
+    "mobile_size": [
+      390,
+      258
+    ],
+    "mobile_sha256": "7efa0d7583cdf6d08ece434b69227a933d3bdd05a4d032eddb0e0f13d58c5245"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0164.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "481154151e11ea355c033ba4a94e663def0d49d8b7951a39202ad5ebd600b853",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-color-0164-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "31a6d007b0dfdd7a9d73beeb1faf242ec05d570c983f66486a8e567d74709cf5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-026-gecko-foot-true-0166.webp",
+    "native_size": [
+      1838,
+      1920
+    ],
+    "sha256": "6b430cdaca023f7f12da36c7895fc60b0c75a4225349a9bb19de99aa1750c04c",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-026-gecko-foot-true-0166-390.png",
+    "mobile_size": [
+      390,
+      407
+    ],
+    "mobile_sha256": "1691c42f6ccc049f18311a9eda0a0be727549ac894322d0f4b1bf57871e1e2ac"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-026-beilstein-bc-0166.webp",
+    "native_size": [
+      553,
+      219
+    ],
+    "sha256": "06a0207e6b2eb9d3625f1a4474a66a79c04f636fcec136022232dfb9e679a8ad",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-026-beilstein-bc-0166-390.png",
+    "mobile_size": [
+      390,
+      154
+    ],
+    "mobile_sha256": "022a0f871259236ecb275f1da000a978788494b76d4940d34ad32ed2062f4f04"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-028-five-lined-skink-nps-0168.webp",
+    "native_size": [
+      1920,
+      1281
+    ],
+    "sha256": "d35fe5eef0d4a986e7e525009ae9347e1a5bdd9353c1adf2afb64eb6c45de6d2",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-028-five-lined-skink-nps-0168-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fa821efac2d12378783fcd37e5019e0e424b95f7dbae1aa2453c6a6c16cb98ec"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0169.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "06373723665fce813405cf09e6e60c4e3e392f5a59e1d5856252c7c342ba0082",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-color-0169-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b23461298cb468b2e1f58c198d2f90ace3a012b26ae5fb2e42fe8e0eb26f6d5d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-029-smithsonian-phoenix-0169.webp",
+    "native_size": [
+      1200,
+      780
+    ],
+    "sha256": "3feeb9ecfb904561b7a73cecca6a0dff6cfa57e0c69b7d7c34e28e75255ced6a",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-029-smithsonian-phoenix-0169-390.png",
+    "mobile_size": [
+      390,
+      254
+    ],
+    "mobile_sha256": "a66c3b6facb6feb1c95aa043c0894329464aa788861b84b1039bd00a4e2a098a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-029-pheasant-zoo-crop-0169.webp",
+    "native_size": [
+      1650,
+      1090
+    ],
+    "sha256": "0b728d4af2ed592f2ed57f5b48a502b02df3dc33f11b56ff47f3ab2848f59887",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-029-pheasant-zoo-crop-0169-390.png",
+    "mobile_size": [
+      390,
+      258
+    ],
+    "mobile_sha256": "1f504130c9c3ba8868702e1c022148a0ad0d03dc2ca5250c14fd9d4211f99f26"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-030-generated-0170.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "d1bd63de9943953dcc89440fc8f10efd01c5d9e46146e4308807c65df32e97e0",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-030-generated-0170-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "72ba4b978068aeccd669b26005ea044db4dabe4afe203e14823bbba02e542bad"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-030-bird-island-0170.webp",
+    "native_size": [
+      1024,
+      768
+    ],
+    "sha256": "464550939a996342404a50e11955d1b8c8f21ec24fedbe59d29241dad8913123",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-030-bird-island-0170-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "811aa1106351c8b97b2bf7061ba730150280139e7066bb5c6d74736853e5bf65"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0170.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "e6f1e6e5a4fba908609b437cdf524a999360f54b6e3d3a538f16fa3d39b6c6a9",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-color-0170-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "9d9559bcb01308e2bc9d84ff75e5194d1e3fbddf93fe1b932820366c04f22d0b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-031-beaks-original.webp",
+    "native_size": [
+      290,
+      1043
+    ],
+    "sha256": "8302ae34077495e1b7231bc7954a446d005e2e089fa74fc747c1beb964b9f257",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/animal2-031-beaks-original-390.png",
+    "mobile_size": [
+      290,
+      1043
+    ],
+    "mobile_sha256": "b859ad18bbcaecbaf88e906e2910adbe6b9c448ff50b561730b4de3f466cedb3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-031-crossbill-fws-crop-0171.webp",
+    "native_size": [
+      1291,
+      1920
+    ],
+    "sha256": "312b57ebbdccf82c8e7c633469c1bdc8b4429b6c118fbced199e5eea5a96f72d",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-031-crossbill-fws-crop-0171-390.png",
+    "mobile_size": [
+      390,
+      580
+    ],
+    "mobile_sha256": "468d8d3fab4aac79dd387a79e5288cf07b6ab27c1cabc7b129e25eda19edce6b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-031-pelican-fws-0171.webp",
+    "native_size": [
+      1920,
+      1920
+    ],
+    "sha256": "d8880cde99addfef6609ccc9f00a93a0c90d4632baed0cbe515d1940d2be5830",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-031-pelican-fws-0171-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "0337f7fa8a45e9c599e93b7f7d7a3fd96d8b49b51c85b1b2d8e4be49f38a05c4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0171.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "943223eddf7b11cb37b1e65ae4df9ac4d1cfc35b8bc28413e60f11d3cd001327",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/cover-color-0171-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "ad3d6d737b3442d1dd1e68df90be3e532f7309337752c6bced9a886b5b905a82"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-032-zebra-finch-0172.webp",
+    "native_size": [
+      1920,
+      1279
+    ],
+    "sha256": "6a495d9de593de66644accce4c7678195593ffaa4771fc7bf42d9584ca1556ce",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-032-zebra-finch-0172-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "a78f2209adeafc9c18df37a77095c8017cfffc1161e23fc04eaa92c49c284cef"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-032-syrinx-paper-c-0172.webp",
+    "native_size": [
+      629,
+      456
+    ],
+    "sha256": "f2f7583424e5db3cfb3dc68a9235f9d72a82b428887cb7ea7bbe3de56a7f9766",
+    "mobile": ".review-stage/round1/existing-390-animal2-017-032/review-032-syrinx-paper-c-0172-390.png",
+    "mobile_size": [
+      390,
+      283
+    ],
+    "mobile_sha256": "7d0a96c441efd28aca299c84569ea617cb76304071fd71f9e2bb52b0abbbfa5a"
+  }
+]

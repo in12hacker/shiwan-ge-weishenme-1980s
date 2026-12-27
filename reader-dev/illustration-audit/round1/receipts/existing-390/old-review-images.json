@@ -1,0 +1,212 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/animal1-007-coral-polyp.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "4043907d9a288737a83b27264d5b3370743feb2ab36fc459ef5b60f2cc510be7",
+    "mobile": ".review-stage/round1/existing-390/animal1-007-coral-polyp-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "acca20d786b5e391d793c6d3a69e4772cdeae8683481382e8e8a9a22a8f04e86"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0000.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "b65f343d01cc0cb817265b268ab573f30f26aabb262b65c156147cdfd36b28bd",
+    "mobile": ".review-stage/round1/existing-390/cover-color-0000-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "c107aef42a7ef0bfc16303bc61416ee082a685057e2860f00cd0b21aab5855a7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0001.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "926feb0f0a98ef45db4e056c9ebf556f6b31be32ae0cb236925357f257b6d39e",
+    "mobile": ".review-stage/round1/existing-390/cover-color-0001-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "3035a049e17be18499c738736e5ab6eb3e76c96a7dbb461c9b780e999ab7fd40"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0003.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "778a2497a9f6a4be65bb44381d61bef4af69ff048ee62d2ee8f21e2435fbd3cf",
+    "mobile": ".review-stage/round1/existing-390/cover-color-0003-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f6fe225f496cd4b3d19bcec2f14c4d09a247ea3fa159b07cf78963e3a66df8a0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-fine-0007.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "8e3ec63be273bcbf582a85ed2b68d17a3dbdbae2a78b77d8e087adbb892ff74b",
+    "mobile": ".review-stage/round1/existing-390/cover-fine-0007-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "deff56e5dc14878abf3d13f5168b51093e01a527136ea36a36ba5e8d503ce653"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0002.webp",
+    "native_size": [
+      621,
+      621
+    ],
+    "sha256": "4ea6698808e0fca097aaa939e3cbad182ac94c31250233ee33d87529627de176",
+    "mobile": ".review-stage/round1/existing-390/cover-first-0002-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2905a36a59635e13eb88a485e9df47186c5ef83041f5bdc16299c285d139e7fb"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0004.webp",
+    "native_size": [
+      1000,
+      500
+    ],
+    "sha256": "29f3fe4879a7a552b730d8ecd758c11b36dc99446e16b637fe8bcba7f63c5da5",
+    "mobile": ".review-stage/round1/existing-390/cover-first-0004-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "0a5d6a2e81b234ff214bd1ec4efe159751e9b607dbc1e7998ac599928a74c590"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cilia-0001.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "02485b03451263088ab82284cccaa27ac99f5d7e6fe2406de2e5f21bb9a898b9",
+    "mobile": ".review-stage/round1/existing-390/review-cilia-0001-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b878da3c05b78d96edfb082c15f3477f824a4a886c2367a70904343852b68c6e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-coral-colony-0006.webp",
+    "native_size": [
+      1800,
+      1753
+    ],
+    "sha256": "89c63dce91379fed76c71fabc11c2aec41c8936964b1c1fd19d1f6d2d7625c25",
+    "mobile": ".review-stage/round1/existing-390/review-coral-colony-0006-390.png",
+    "mobile_size": [
+      390,
+      380
+    ],
+    "mobile_sha256": "6144c9976c0559c34034af53c02cd72c812298a6d26e478aa8bf253a8e8c40e2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-crab-0000.webp",
+    "native_size": [
+      1800,
+      1351
+    ],
+    "sha256": "f126e5eb813833346df4c02dc79c3f8082ada72afab1daccbb236d9801606e55",
+    "mobile": ".review-stage/round1/existing-390/review-crab-0000-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "ef4f5a8a52b562fa5c65063a872405ac05f45a8fcc3e1705d75d18b132514087"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-jelly-real-0005.webp",
+    "native_size": [
+      1800,
+      1205
+    ],
+    "sha256": "b529e62236d09473938d9a60bbbaa68fd16cd537310aed21c8f8a83678b05f14",
+    "mobile": ".review-stage/round1/existing-390/review-jelly-real-0005-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "15359c4a655568abaed0a9436a4a5d5ff3cf5bd150b7d8ab26473f5ec95a57db"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-shrimp-0000.webp",
+    "native_size": [
+      1800,
+      1350
+    ],
+    "sha256": "b30e2e6e3a23f90d519f96389f3b3a2cc94ee51e8cf0af556501f7b8e156803a",
+    "mobile": ".review-stage/round1/existing-390/review-shrimp-0000-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "36c6ce79fb2c95fa6d3fefeb5279e727ea67c17469715b61a6b52e1829b42936"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-sponge-flow-0003.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "56a889e06b7c927bfce0deb178a4503bf25c4b4fd17f3fcc24a5028fc86a1d30",
+    "mobile": ".review-stage/round1/existing-390/review-sponge-flow-0003-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b83ae873e6c859834e1d7a1cdce34086b692dca05c784014e000891c03e54935"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-treatment-0002.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "0de9f86d5b816b725e568482a444eafb7a57f95342a9af64369f696883da5ff4",
+    "mobile": ".review-stage/round1/existing-390/review-treatment-0002-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2038a1647cbb165d500fd0e7862bef9c7acaeb44a8f62a3423cc6873a04784c9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-volvox-division-0004.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "c856a9f99fecfecdf017d02b5f52402f3255de03a80bca9a62c056a0e7a12a59",
+    "mobile": ".review-stage/round1/existing-390/review-volvox-division-0004-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2724f15f70f8cbcdb26f11717adca3a3e0f5be9898db2b4a44083a0d2650b8a9"
+  }
+]

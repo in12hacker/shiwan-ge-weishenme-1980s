@@ -1,0 +1,725 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-horned-gall-0060.webp",
+    "native_size": [
+      1500,
+      1920
+    ],
+    "sha256": "63f3ee6beb4dbfe888222a0ce9ff8c99861ba4367b272c35b1019f9828b024e5",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-horned-gall-0060-390.png",
+    "mobile_size": [
+      390,
+      499
+    ],
+    "mobile_sha256": "4dca136cde06bf44a61f01cfe13734bff2f2229dcf67234de16263f572f15b54",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0060.webp",
+    "native_size": [
+      488,
+      488
+    ],
+    "sha256": "2a819d272c1eabce5846ff61a80be175bbc8194ab7ebae4bd48e56591d9333ee",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0060-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "3815edb24fbd3b0c58de75e33d719efadcc300a22c4b08b9f0c017bd2feedf8b",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-stink-bug-adult-gland-0061.webp",
+    "native_size": [
+      1550,
+      1600
+    ],
+    "sha256": "626550dfad4a58843a8a23c85fa93c7ce6c824d2cce090b4d73348e8db309831",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-stink-bug-adult-gland-0061-390.png",
+    "mobile_size": [
+      390,
+      403
+    ],
+    "mobile_sha256": "b3013c896522c33296467b542ab387feff56bbbb8c645ce832adb763048db732",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-stink-bug-nymph-0061.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "88f5bd5c4403688ad9f16b0ed1caed1fdfa04f797461f0c494e3dfe4153c360d",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-stink-bug-nymph-0061-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "b56d9b7e69a1db0d0c576b43649c5f582528f64c235592f15e6b8536f6e3f707",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0061.webp",
+    "native_size": [
+      1000,
+      667
+    ],
+    "sha256": "f1da7b2d8ac80d11e3fee7fd29c8985a08263f95f0b7c7cdf08f619ed8d44ced",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0061-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "42e6f61acab6a69f45ee8417052269b9d756fe756f5fe18643bd536dcd21fae8",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0062.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "43adc64ea3ef06d23fd25bbecc0802aeccf2fd158ad9ff3524243b0b1d897ac0",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-first-0062-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "e40faaaae9b1be7a5a1b62f8ad5a8bc9587a81e9922cf6fa66af6f068a011376",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-flea-sem-0062.webp",
+    "native_size": [
+      1920,
+      1244
+    ],
+    "sha256": "6433d2ea7aa385eae0d4c83ef5f138b9919d026e3483032873a71f0eb300fc3e",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-flea-sem-0062-390.png",
+    "mobile_size": [
+      390,
+      253
+    ],
+    "mobile_sha256": "2d21612bf39189f8a4719e1c5d1428e61422084f60c2e92a610d39f94e5dc5c8",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-flea-resilin-0062.webp",
+    "native_size": [
+      1920,
+      1727
+    ],
+    "sha256": "959385a6c96485d51ddc501e83cc893ddc817d2dbe3f87c329fc7e0ec62d4857",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-flea-resilin-0062-390.png",
+    "mobile_size": [
+      390,
+      351
+    ],
+    "mobile_sha256": "fe1149a27c87242dd799529402c5de92d46fa35882c2e9d2049e071f716b221a",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0063.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "39c336c79810a974381d61783ac13e20ff07dfab6b8fe41073f99d7700887740",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0063-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "94e690f7bb9b9bcc5681df00b4b2a9246a31163323797de5aae0a80e65744ebf",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-dung-beetle-rolling-0063.webp",
+    "native_size": [
+      1786,
+      1196
+    ],
+    "sha256": "4a2857297a70a66d095117834857d1e46548b53d8842720847745bfc2604c27b",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-dung-beetle-rolling-0063-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "51cd30158c26af19649ce338b932f67fe9e52f257760e4f5d934e38585c99d28",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0064.webp",
+    "native_size": [
+      398,
+      400
+    ],
+    "sha256": "91def84c663b0646c67afe8c1b9351d1907a177165359dd93d840ea05e1c70e1",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-first-0064-390.png",
+    "mobile_size": [
+      390,
+      392
+    ],
+    "mobile_sha256": "39e941b7dc3e8bb095f99fd185ad998cd7491273fdf3e8050da0368096ff8e55",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-click-beetle-poses-0064.webp",
+    "native_size": [
+      1600,
+      1420
+    ],
+    "sha256": "98d255f7cdfd382b2207fc789e489e28e1410382bb643021401c471ad5b34dbc",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-click-beetle-poses-0064-390.png",
+    "mobile_size": [
+      390,
+      346
+    ],
+    "mobile_sha256": "dfd693f89381b0b896a75341b8f2d279b76a94055fce2c3d08ef33288e2cd057",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-click-beetle-latch-0064.webp",
+    "native_size": [
+      1520,
+      1600
+    ],
+    "sha256": "912f19ce91a36f5b959575c7d782c7956799a24b46a5cdda124e1159d69adda2",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-click-beetle-latch-0064-390.png",
+    "mobile_size": [
+      390,
+      411
+    ],
+    "mobile_sha256": "0de84dd7dca82d655ea01949bc545475de13e7ca94e432998129cdaa70bcc5d9",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0065.webp",
+    "native_size": [
+      621,
+      621
+    ],
+    "sha256": "e256f0f3590eadad4f6bcc857d7255b3fdc4f75ee4642c4eb312d38ab9ee287c",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-first-0065-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "42bfd5c3a16e4362cb80bebb16246250a739df6f2b1a58f94a9e8eccc5b22451",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-burying-beetle-0065.webp",
+    "native_size": [
+      1386,
+      1036
+    ],
+    "sha256": "cc74550681a5f1f07aca00106605c80d889ef6039a1174591790aab89062af29",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-burying-beetle-0065-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "1578941f7d0b4547150775a765b1a9b0980ff0ce5778296739bd6b27744a301a",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-burying-beetle-nest-0065.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ffa3dc275076e73eb0b46a86e9cd0b5ebd69bd5bf32c0b525832247827c9b0be",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-burying-beetle-nest-0065-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "65bf4045ab478c4455fdccdc3147f8d90a1c6f2bd31b9ae08ef1d840ce1706de",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-firefly-light-0066.webp",
+    "native_size": [
+      1920,
+      1536
+    ],
+    "sha256": "343111d257d1e6225272e8dccb6c2d740c343f6d61ec5eba73a0d88227cc1858",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-firefly-light-0066-390.png",
+    "mobile_size": [
+      390,
+      312
+    ],
+    "mobile_sha256": "599614f50f84eb5a6f9125c436c844919f66a5bd41dabe2c4ea634af57e28f04",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-firefly-light-0066.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "556ab04cb3a5bac3b894600b4f2fa98d12a0d6a1465951240471a2ae2823b54c",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-firefly-light-0066-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "e1dd3e2cf6d6bd4cd19d215db13262a35ad1ec2d348b145b3eadef2f49dfc7af",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-glowworm-larva-0067.webp",
+    "native_size": [
+      1920,
+      1313
+    ],
+    "sha256": "668a77a3aa365335140ce501133c1cbb307d639c93defabc85b4ccb78cc8ff5f",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-glowworm-larva-0067-390.png",
+    "mobile_size": [
+      390,
+      267
+    ],
+    "mobile_sha256": "8732af679d322f7622153f5db8440331ff36947d43f7b783c88598d4da388c25",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-glowworm-female-0067.webp",
+    "native_size": [
+      1920,
+      1285
+    ],
+    "sha256": "10b1af13dce1083c7b1eab148a27baba7a05fd17554107d79b85a5a831fa7498",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-glowworm-female-0067-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "81f6ea1197752bb7f677c1a77e122bbac40e8a5ccef071c7e4861343d6d205a5",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0067.webp",
+    "native_size": [
+      398,
+      400
+    ],
+    "sha256": "75d997fbc06cc0d1cd0911102efe0182a75a032f150c83b2ea0df4017d4d38fc",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-first-0067-390.png",
+    "mobile_size": [
+      390,
+      392
+    ],
+    "mobile_sha256": "ced4c22cb4aead04b09ce1767fd519a809d781587faaeb150b0843e0e35ea452",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0068.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "fd41a7c5e36890d4a4ed47016b015d2de53b8b9409dee1ab19e37c7babfb92d7",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0068-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "6bf1454549b78746f7ee5b0821079dfab7dc4e75c614e07e5562652c8c70009f",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-seven-spotted-ladybird-0068.webp",
+    "native_size": [
+      1920,
+      1406
+    ],
+    "sha256": "f225e980f2cc35741e96c08f1da4c1dd1fb99c54929a2d23a3b875b095e60f36",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-seven-spotted-ladybird-0068-390.png",
+    "mobile_size": [
+      390,
+      286
+    ],
+    "mobile_sha256": "ab18c7b43114f38fe02a3b1fa6ee9bc37c5b085d782dc22cb7fc3ee3af643385",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-plant-eating-ladybird-0068.webp",
+    "native_size": [
+      1546,
+      1182
+    ],
+    "sha256": "9d3e9f4a86324f9d66b1907acad2b3ac48184b606e7b4f11d1bce6471ced681d",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-plant-eating-ladybird-0068-390.png",
+    "mobile_size": [
+      390,
+      298
+    ],
+    "mobile_sha256": "00898a7c8961b5f9a6c1aae3004f1f6b6360e61e2107759813d2afc63cc71f76",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-butterfly-basking-0069.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "8ecf0a745e0f84621ea5978de73fd947f006f163cb6f469a4be3034160927d45",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-butterfly-basking-0069-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "78a20a883431bedc2415122fdba946405d56f31071a255a47acdb12b709d8e08",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0069.webp",
+    "native_size": [
+      398,
+      400
+    ],
+    "sha256": "28a3793317ad85b598b06b911ae06461c164476ef3667fe9e86fdb89382bcbaf",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-first-0069-390.png",
+    "mobile_size": [
+      390,
+      392
+    ],
+    "mobile_sha256": "7a76045e0c33b80cce23ad1b1166efaa9166310aea80ecdb73d6d60059703374",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-fine-0070.webp",
+    "native_size": [
+      1122,
+      1402
+    ],
+    "sha256": "fc97498f99ad56451fe6bb3e9b720dee00bdb8132a34464c51be0fd75e017180",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-fine-0070-390.png",
+    "mobile_size": [
+      390,
+      487
+    ],
+    "mobile_sha256": "72675b8f579eee6cb6af0eb7ce75bf6011e1e24fefd4a3eeb32aa471cb48d9e1",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-butterfly-wing-microstructure-0070.webp",
+    "native_size": [
+      1540,
+      1460
+    ],
+    "sha256": "35c27b4f8ec8abc4304826754e2b4fc59c595fceb28a3452b8118ee266e4e7ad",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-butterfly-wing-microstructure-0070-390.png",
+    "mobile_size": [
+      390,
+      370
+    ],
+    "mobile_sha256": "20828e3ea65ff65115fe688e93219075c930b93e59bf350afd37c86fb0ce3797",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0071.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "95fd90be581fde7f4756193340a16bda99b01b91e50e1b4d4af4143e4d9ec17e",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0071-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f6992c77a0cc25fe2103272898ae983bca48ace312059897cda25081aa2e0abe",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-butterfly-puddling-0071.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "7f374dc32a068d87ca14d68ef029de496ab9627a96bd4da20f361fac2f462e72",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-butterfly-puddling-0071-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5cb0f822eb39f8ef8735f447d9504c3d0eefcd991cdd458837dd52bd59363015",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-butterfly-fruit-feeding-0071.webp",
+    "native_size": [
+      1440,
+      1920
+    ],
+    "sha256": "8f592cb7e07030ed11883ed93d2e7b0c6bb4128a4ed3aa204661e2d976573e2a",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-butterfly-fruit-feeding-0071-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "88127d06ef789b98e05f698305738a60b10693a7c2e836801b20058582c0cca2",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0072.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "a6520f39b4ac798554294d293c9fedebf448041867bbd6684b5ae6ceba965b46",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0072-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "c16c615737c2b81514b4ef976a350ccd4115e42bb2bf50b62199327fc276f27a",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-butterfly-clubs-0072.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "05b54ca07cd9694a72ae376fcac8e28c32efb48a5fd9475471dd2f687c2fe07a",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-butterfly-clubs-0072-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "10b1e28306934fd8017cbb10057cb17a5d4637faf942cf9e5f15516b5b07be28",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-moth-antennae-0072.webp",
+    "native_size": [
+      1808,
+      1324
+    ],
+    "sha256": "900706b04c5ae65fd5d15e485abf6fc1553cdb51055156784f5813d61d43dadb",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-moth-antennae-0072-390.png",
+    "mobile_size": [
+      390,
+      286
+    ],
+    "mobile_sha256": "fc1180c5978ea0681c3b1cf03e073049736742c2897b2bd60b4fe80f83d255b2",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-day-flying-moth-0072.webp",
+    "native_size": [
+      1280,
+      1920
+    ],
+    "sha256": "dea4f3eaf5add8a524c63b153269f081ef2e5f474f655e8b8891f6a57c7ad041",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-day-flying-moth-0072-390.png",
+    "mobile_size": [
+      390,
+      585
+    ],
+    "mobile_sha256": "8d297998dec38ec6a20f33991e39db4c67fc74f81b673c181603345164565290",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cabbage-white-0073.webp",
+    "native_size": [
+      1272,
+      1920
+    ],
+    "sha256": "931db72ba600dfefae8ab36f9bf319d35520ef096b3d4d39f1ae2bca433e6460",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-cabbage-white-0073-390.png",
+    "mobile_size": [
+      390,
+      589
+    ],
+    "mobile_sha256": "3577bb78f74e30eec208a83b1d255d97808993e8340c64bbda36be8bb3eb4b5c",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cabbage-white-egg-0073.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "9693f6461fd1cf504ccb5d71771a358b69f3582da9ed740f9f6339e712b85c60",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-cabbage-white-egg-0073-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "0a38dbd2124af67069b7c4c26a3e4e0220682cb6f2bc9ff75ac0fcfa1c9d36ae",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cabbage-white-larva-0073.webp",
+    "native_size": [
+      1920,
+      1130
+    ],
+    "sha256": "9afae3714142c006c68381b509d86ada4cf058f29963d9f9e844819de1510703",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-cabbage-white-larva-0073-390.png",
+    "mobile_size": [
+      390,
+      230
+    ],
+    "mobile_sha256": "1bf995d524f25bf1cfdcda5e695f3ea47c0687d66b1a080b457b8fff87d41466",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0073.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "3bdf1c20a303f50c3cebd4bb02106bcc8e270849bfa031b465532cf36942399b",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0073-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "de27d269424459fb03ddd2ebf656a27743d40a097b11ff99d74a929d2b8188ab",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0075.webp",
+    "native_size": [
+      504,
+      504
+    ],
+    "sha256": "cda6b53dcafd5f6afddbe9e3e48a85740e864dcb71f63b7c085f5a391a64b3a4",
+    "mobile": ".review-stage/round1/existing-390-061-080/cover-color-0075-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "406a4420257c25e6edb38ce572d2f128543a96a6d9ead860143e4329e9f50ab7",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-silkworm-larva-0075.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "da63df1841b54fc76cc380cb9764ba42efb63f34c899b2dfda2b854575f52fcd",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-silkworm-larva-0075-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "14de5bd9e51673cdc9246c3b0f16ef007f66c1037d8ade652e6d15f0c84b9453",
+    "reused_current_figures": [
+      "动物_1/076",
+      "动物_1/078"
+    ]
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-silkworm-feeding-0075.webp",
+    "native_size": [
+      1530,
+      1500
+    ],
+    "sha256": "837477095eb9bd425b73f75ce7870fbdf3e038b7999b1175af516d195dfb0b3b",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-silkworm-feeding-0075-390.png",
+    "mobile_size": [
+      390,
+      382
+    ],
+    "mobile_sha256": "a3bc281d434a32115f8482912fb683cf33e79ab39fc3c7d3e4444285762f7cac",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-silkworm-spinning-0076.webp",
+    "native_size": [
+      1920,
+      1272
+    ],
+    "sha256": "1663e99fe40508ba72e708ef4251d6f6b166000586cb7e8b20565ab9de11b509",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-silkworm-spinning-0076-390.png",
+    "mobile_size": [
+      390,
+      258
+    ],
+    "mobile_sha256": "088de020186f82812e099fa30770e80c652a5ef0794ae589c59faecbe26ac27d",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-raw-silk-sem-0076.webp",
+    "native_size": [
+      725,
+      504
+    ],
+    "sha256": "e7e0d37506cbc933571867992baf27340b41db26d53eb0262b8a3dc90bb75712",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-raw-silk-sem-0076-390.png",
+    "mobile_size": [
+      390,
+      271
+    ],
+    "mobile_sha256": "eb14fe46b04ad344e5fe1b6185c5dcc4b9f1ed8b6fd838a9633fd7a09b719992",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-silkworm-cocoon-0077.webp",
+    "native_size": [
+      1920,
+      1277
+    ],
+    "sha256": "08a7c86e16292d843ed1d98c6ef4522fa9f1bbe33f93cb6161edcc5f0c6fb0f5",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-silkworm-cocoon-0077-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "7d98037aa6698ae58035770bc8ffaefc29eebd3f66756d8db8da9fbb44b30cbf",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/art-review-silkworm-pupa-0077.webp",
+    "native_size": [
+      1650,
+      1060
+    ],
+    "sha256": "7f828aa97686037cf631c89fc4e094b025faf35ea87835cfb3bf13c9ebf3a968",
+    "mobile": ".review-stage/round1/existing-390-061-080/art-review-silkworm-pupa-0077-390.png",
+    "mobile_size": [
+      390,
+      251
+    ],
+    "mobile_sha256": "5fa0bfd2409fe7bc3623e8d6a8bd7bcb04088943b97939ed7222ce18de07718d",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-cocoon-yield-0078.webp",
+    "native_size": [
+      1530,
+      1500
+    ],
+    "sha256": "69f589e3fe200d28b0c2141f9c9cedae8e6e46620ba0b78ae2cdaf799b1e46b6",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-cocoon-yield-0078-390.png",
+    "mobile_size": [
+      390,
+      382
+    ],
+    "mobile_sha256": "c0c3f9af9086b183bbbe72cb82b3557174faa6990fc70ef3a6c935bdbbc91088",
+    "reused_current_figures": []
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-silkworm-adult-0079.webp",
+    "native_size": [
+      1920,
+      1278
+    ],
+    "sha256": "35c12fdce5f288a07bc0e62daa151e066c641d786aac971e3366c94059eb7b9d",
+    "mobile": ".review-stage/round1/existing-390-061-080/review-silkworm-adult-0079-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3e23cb3aa15f93297101cac9468e26a8cf61576c4eb9eff65d846c8650a983dd",
+    "reused_current_figures": []
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-electric-ray-0121.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "5482f10b2cc626ec0c166bd457ec00743229ca8acc644d0bf2b278baa3dc5c34",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-electric-ray-0121-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "015161750ca4b231d46ad98c3f48464623c2c3d1da89e49cc315923fb25be51c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0121.webp",
+    "native_size": [
+      1000,
+      307
+    ],
+    "sha256": "0b4914eeb2b2a94a2b46e4453120f7f06d3a58b865577379de7060d45b6775e3",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-first-0121-390.png",
+    "mobile_size": [
+      390,
+      120
+    ],
+    "mobile_sha256": "ffc5a5a26a3a1ca54fd3b26666f2fddc164b7cbaf6eb1a42e58644c2a0d969c4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-shad-condition-0122.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "9c4384f293aada095e281e6d86bf1695b857be4388a43a1e0d87fccb04f44128",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-shad-condition-0122-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "46588461c0021a5baf04e6699547d843309212676501fda4910d324ae6cfa1a8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0122.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "b58f93d0567476de10f7aa56756c9f24c2f46a5320aad8fe16c61dd4256fa7d2",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-first-0122-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "763e1330d11b488e13dbbfad26c42338c2e18330cadb2cde13fe58cf3fc1eb93"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-coilia-sample-data-0123.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "56f54f12af87d352258b637b37cc2b297f54e06003b8f48938854ccff44a0077",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-coilia-sample-data-0123-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "49126c0485392860526931ed1c8710000c08c6a82880c0bf1693c226b2a2b4a3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-coilia-archive-0123.webp",
+    "native_size": [
+      656,
+      283
+    ],
+    "sha256": "63c85655187fc72c7c055e36d1e9a1bfdf3c3a7b174c61b5a92544dc81a2d578",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-coilia-archive-0123-390.png",
+    "mobile_size": [
+      390,
+      168
+    ],
+    "mobile_sha256": "1c99a178ed1d585eb789b005f3bc37d8c6cecea7105eeb6ab2437a7eacff03b7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0124.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "d0f1edcbddeacecff45fe96dc08cc36019535e0e67ac61f49e5ddcee25d806c3",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0124-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "dd288fbbc3d8145bf4e19a07aa576c0970571a6331322b84c6cee859cda31b02"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-carp-jump-0124.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "d00f5af2fc989e0d57216ed29f9467fafa72051a354724046079e1d4c137b242",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-carp-jump-0124-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "2c2d73c7156e1cc1036495c33623aeedaaed96f1b4349d7414497d2c30942025"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-bitterling-mussel-0125.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "cc886abd5148cfbbd214aed818d6090747867f366a3184354be32f1a7ddb9ee3",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-bitterling-mussel-0125-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "045e2803bf8dea2a2f8e9c5aeae6094d5440dc9d26cb94e1ada4be7a7c3f1b50"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0125.webp",
+    "native_size": [
+      724,
+      438
+    ],
+    "sha256": "0c5c705516b0b069d9bd6c00d78884e707e9f06d2f33b37c61c0e54e6446bce0",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-first-0125-390.png",
+    "mobile_size": [
+      390,
+      236
+    ],
+    "mobile_sha256": "84398910e1f605b6cdea73620cb0977427e4dcabfce879d9d039a805508ccde0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-loach-air-0129.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "687c84e53ff3265e4ffc495a56e1c839d5ad633c4ac005d742873ab15df50d59",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-loach-air-0129-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "85637c648449d28d7a8726ff12dfc81fe7d4c37cfaf58cc27f0f07a994f215ce"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0129.webp",
+    "native_size": [
+      723,
+      367
+    ],
+    "sha256": "7b9283b6bc4078c6088f9be4d5f6da217c83e5c12775432260af2c82407dda1b",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-first-0129-390.png",
+    "mobile_size": [
+      390,
+      198
+    ],
+    "mobile_sha256": "8f86541748c53b17fa992aa63ba1a39b4ef7aa3cc5ba7af1bb7ad46cfdc9f798"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-eel-tissue-stages-0130.webp",
+    "native_size": [
+      1792,
+      682
+    ],
+    "sha256": "2b9e07a011789e3fd52da1bcf71669b731ddeefefe03b8e5d901683d80c19f93",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-eel-tissue-stages-0130-390.png",
+    "mobile_size": [
+      390,
+      148
+    ],
+    "mobile_sha256": "e2c8bfd5d7cc0921ba64e5e94d4ca7e1e65a4412a025dafa0d35583c09b4da8d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0130.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "296a06aa476331974331d02fbc8aae55c1c75935750e2bad240bc62f63ce0799",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0130-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "a6a12759f49b18ff1bd8b2b65704a882306d336c51eedb7ca4bba4305955f1c5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-flying-fish-flight-0132.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "90d00d7feb728ad73fe4eb9b05d1dab4ee76eb789e7967e47b51ea41e48212da",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-flying-fish-flight-0132-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "63e3488b0e32328533d4a40636cffe9994fd881560473af6257d90df806782ab"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-flying-fish-noaa-0132.webp",
+    "native_size": [
+      1440,
+      1864
+    ],
+    "sha256": "f2f8e5929133e99472aa19a4fd165f81dbe02c136fb6e3c463eb75abaf01e894",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-flying-fish-noaa-0132-390.png",
+    "mobile_size": [
+      390,
+      505
+    ],
+    "mobile_sha256": "bb0383a1f8fd3a011433705c24a8fbf0e694fdf37f66564c813cd430814b29d2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0132.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "08fd66363418fa3a38bd98a05b2b283c37750b4ee1594deb347df9b77d901023",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0132-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "ee672ff157f24b4cf1e2092852d9477f949dd087b3927319a0ddd715ec61367c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-mudskipper-wet-mud-0133.webp",
+    "native_size": [
+      1659,
+      1056
+    ],
+    "sha256": "e263254a6ffa366ffa2c6310d723a9e0a2dd9d1bf88037d3a268c1c8c2d75503",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-mudskipper-wet-mud-0133-390.png",
+    "mobile_size": [
+      390,
+      248
+    ],
+    "mobile_sha256": "7b3ad63d6a9dd561af8a8bfab97e9423481eee9ea6996ffc85ecb186e1cc6c24"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0133.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "f92c29c35fadf927044e0c47f4aacc1233b3a4111b490c69c97284dd83295993",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0133-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "82bff88b905a660901214beee5932dbc6488e0122386ebed5e4a8bdc98ac3981"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-croaker-aquaculture-0134.webp",
+    "native_size": [
+      1509,
+      1967
+    ],
+    "sha256": "5f3608fc4ecb9a1a088e2d64c731b90ae961a8148ba1848657278cc979313ad6",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-croaker-aquaculture-0134-390.png",
+    "mobile_size": [
+      390,
+      508
+    ],
+    "mobile_sha256": "d7862caeccf7a17f2d60fab4ea285a7cbeb900b28184bbb2a0f334d12f8ac151"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0134.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "735f46516b54d70275e45e3d57a35edc0591bf9daad45595e4ad98aff8459b06",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0134-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "cf63bcd9ca7eab4934d8701abf6ab16433c2d8ea43a27649bd32ed63fcd817c9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-croaker-otolith-0135.webp",
+    "native_size": [
+      3568,
+      1714
+    ],
+    "sha256": "e85bab13ce639a49971a881db0ed4853c7e2e6d72a70a0a5e38edd02d76197f4",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-croaker-otolith-0135-390.png",
+    "mobile_size": [
+      390,
+      187
+    ],
+    "mobile_sha256": "96c345712bae3ccc49759848a467565a3f1976c5263b7c8c1bb75292d4231281"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0135.webp",
+    "native_size": [
+      421,
+      415
+    ],
+    "sha256": "aa9673787d7b7404be6f6231ac17ce5faf019e51e20c0c4e89edc507e5f4274c",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0135-390.png",
+    "mobile_size": [
+      390,
+      384
+    ],
+    "mobile_sha256": "28d5fcea5a9e2e8bde2e90db0d00ec514137a47a3a714a9900a0b6b1f9c9b633"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-flatfish-metamorphosis-0136.webp",
+    "native_size": [
+      3404,
+      1123
+    ],
+    "sha256": "6b63947513092515d1c239956e672c9eaabe69d93157204abaa9662469005790",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-flatfish-metamorphosis-0136-390.png",
+    "mobile_size": [
+      390,
+      129
+    ],
+    "mobile_sha256": "85e72315bd5bd345f5abe626d3784d1e44b3994fac15d6024e37c71dd4941d19"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0136.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "552976bd1d27f68c2244432b1b7a62f57a98b11957107d17f3e54daeef985d8f",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0136-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "7db2511aafda52beebb648b9ff1b81a8cab5c566502cf3f5fb469becb95889fb"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-remora-turtle-0137.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "4878279de8006eeb8ca58bbab03a7b0a8cbbd91be39cfc7b12ecdbc36ac14f3a",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-remora-turtle-0137-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "7e2d76190dd722529eb8919b9a3f7ab6b9d17f529382a155bc8e072990da6196"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-remora-disc-research-0137.webp",
+    "native_size": [
+      675,
+      430
+    ],
+    "sha256": "c6ef8cb892adc88133c566b945a2564ee4e213b9e43a006d5523f61bef335317",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-remora-disc-research-0137-390.png",
+    "mobile_size": [
+      390,
+      248
+    ],
+    "mobile_sha256": "09ae5456bbe6abf40895da706890b16d71d01657f9b8c90e84580893c73e50b2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-seahorse-paternal-brooding-0138.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a6165d609140b040342a6aefe509fe22a985bb74b1f175d1d54ce7b0004a73cc",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-seahorse-paternal-brooding-0138-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8e8747c31235c72db69a49180f5014cef64f8bd20cb7b29b3fb8ca335d1deefb"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0138.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "eaffc3250403a34dd3137612dc385e449461847d1370700f6a91017cf4e852fe",
+    "mobile": ".review-stage/round1/existing-390-121-141/cover-color-0138-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "79c32951720fa6fe18a003893b5f757857dc5063aafe55c57bd8c90d650e412e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-puffer-inflation-0139.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "8f2d0c8cb63c2a8080b54e5bbdd6f4f3cb380c9a08caf2214d7c5063ab6703b1",
+    "mobile": ".review-stage/round1/existing-390-121-141/review-puffer-inflation-0139-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1be08619d897cb61eaa22e631459e6324c7fa7b88a94d7118aab19a9f693dff6"
+  }
+]

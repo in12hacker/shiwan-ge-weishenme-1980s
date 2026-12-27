@@ -1,0 +1,85 @@
+{
+  "receipts": [
+    {
+      "path": "receipts/existing-390/old-review-images.json",
+      "sha256": "881bc3b429aab3ae22119018e7750b630cda9ab14b4bccbda5e6c53e5bdf5cd5",
+      "records": 15,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-011-020/old-review-images.json",
+      "sha256": "98e0840ed563df786a040ac401914dc1384eaf4bd22ef13bf94ce521f6c06630",
+      "records": 19,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-022-040/old-review-images.json",
+      "sha256": "0ae81f905710b4bb08670d3fec778d293bf8b8f551f9cf8bcab12b668ac45492",
+      "records": 40,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-041-060/old-review-images.json",
+      "sha256": "889dd846511080f7a0b872b7865679d5800860f239e4f13777b3decee353e48d",
+      "records": 40,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-061-080/old-review-images.json",
+      "sha256": "ca17bddcb3a9acafd31e6e231ef0fc8118d2ed860cabeac1394a301a8034ab71",
+      "records": 48,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-081-100/old-review-images.json",
+      "sha256": "2b7942fcf17093b10a606f3bc139bb3e4582acb1d64b821cddad5e166864109f",
+      "records": 32,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-101-120/old-review-images.json",
+      "sha256": "fb22b48a972fcf0f42dbda66129c3e411f6c7c11c467d936e216eb1f76667745",
+      "records": 46,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-121-141/old-review-images.json",
+      "sha256": "d1f03b69428b889746ff6f4193ea11a72bfaf88a30a436d41742c9a0ac4ab963",
+      "records": 30,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-001-016/old-review-images.json",
+      "sha256": "222ae520458dbe4b29a439c1a8735754a4cbea6081ff1ec433ab3c27c1cd112f",
+      "records": 32,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-017-032/old-review-images.json",
+      "sha256": "5c5055609991ff1bf5d894020a419cf746c11627c9abda42f9444611c5c11b4c",
+      "records": 28,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-033-047/old-review-images.json",
+      "sha256": "4b8417fdc7f080de611d9f7a1dc3529d9e082fd32ba4b153cbdc396519570d0e",
+      "records": 38,
+      "native_and_mobile_actual": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    }
+  ],
+  "record_total": 368,
+  "distinct_original_paths": 368,
+  "native_width_below_390": 1,
+  "hash_validation": "Producer separately verified all actual source and mobile file SHA256 and actual image dimensions; image bytes are not duplicated here."
+}

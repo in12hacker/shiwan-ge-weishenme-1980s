@@ -1,0 +1,534 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-033-owl-sleeping-0173.webp",
+    "native_size": [
+      1206,
+      1242
+    ],
+    "sha256": "ee4026f057ea8319d80ee5804f9e91ac9ce7171530e16b3706bce9e18c1fd3f5",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-033-owl-sleeping-0173-390.png",
+    "mobile_size": [
+      390,
+      402
+    ],
+    "mobile_sha256": "9c8ddac9c05b21a56b1bdd909892456be68ff18039c7493959151230d6e48d11"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0173.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "c11e267d9852c0e2bcbecdd0be34c65b23c44ba4a58cf7d9fddfaa3451223a22",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0173-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "be088a0d92f326c3339f2bc78e029ed0739a3c7b9098b55c08f9b18ce80ae745"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-033-perch-original.webp",
+    "native_size": [
+      431,
+      421
+    ],
+    "sha256": "4b856d5073517506dd4397961d9c9afa9dc0e7b957a090d4d8ca3965a7042462",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/animal2-033-perch-original-390.png",
+    "mobile_size": [
+      390,
+      381
+    ],
+    "mobile_sha256": "b1760017eed4d8a997997ff824164d5343c6a7d632afa57821f6c5bcf499ca3c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-034-jay-real-0174.webp",
+    "native_size": [
+      1600,
+      1200
+    ],
+    "sha256": "e98220e3ae890555357e7bd7a9bc778d441e696757a5853683cc5f4bde6cb478",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-034-jay-real-0174-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "c7a5d83b13a1c5bbf628340ac006ebaba3180b359271410b5a1d9effc86700fc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-034-jay-fig1-0174.webp",
+    "native_size": [
+      2100,
+      1299
+    ],
+    "sha256": "5b8d4e0174f89b0f24dab55254ba648a5fa1e3b68ad9e3037ec8810d1aab4573",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-034-jay-fig1-0174-390.png",
+    "mobile_size": [
+      390,
+      241
+    ],
+    "mobile_sha256": "2f7c7617092cf60103bc7dbf0f3f33668d52b5675ed89e90c1655605b8881746"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0174.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "0af101641180ad0897a8878761ea89f52b0ebdc00fa59a04d2b706553debbbb7",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0174-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "ba66eb6e820d86766bf6b2d9418aa7a5e9926906fb4d393ef06a7d2268868f60"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-035-pigeon-flight-0175.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "30b71fc3a861f58aa113bb3c757d8ef59397d73332e8896fe117822448ba46ab",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-035-pigeon-flight-0175-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "de8204ced2e3a1a82f682f1ab864bae5224496cd70069519e4adc8f3b14ad86d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-035-parrotlet-flight-d-0175.webp",
+    "native_size": [
+      1986,
+      402
+    ],
+    "sha256": "0464fd1f2ce2f7e4117fcbaf37f3e5aade2ed4a3b66220fdf28e7dcd4e24ebee",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-035-parrotlet-flight-d-0175-390.png",
+    "mobile_size": [
+      390,
+      79
+    ],
+    "mobile_sha256": "cb40bb100b75b7ade87eed4263890c1a75d06e69bc0dee2de567bc1b73ebd412"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0175.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "e1f1fc4685140947d24873cba30a8fe07cbef551d1aca3e51757d37db78e7eb9",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0175-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "fd48b5ad5a36e6a5deee72672e99c9112756135fcef86f1b0f7e137fdc2ec32d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-036-vulture-flight-0176.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "a388554c40070b3634b93b36be7fdb70be080d70771a262719efe3ed78ac9c29",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-036-vulture-flight-0176-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "88575a318495e38197f532df4753ce997ba74a31826fafd85fce8288d6407d64"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-036-peregrine-focus-0176.webp",
+    "native_size": [
+      1570,
+      1070
+    ],
+    "sha256": "5797c701b8e4534ace53df39693375337a172564191162e20535f269630cf867",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-036-peregrine-focus-0176-390.png",
+    "mobile_size": [
+      390,
+      266
+    ],
+    "mobile_sha256": "c497889229c4b84d97d9aa8f33c2d4b8eba82c48537992305fe54d5758f5756f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-037-generated-0177.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "d8b55386388b1730ecf88fbdfebcd95ebf0e2175c620ce511873c10c875f50f5",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-037-generated-0177-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "78afa4e91af5413173ec3eaf0a2bfc5c56eecbb21b27bac8b6fec1ec1875d092"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-037-godwit-fws-0177.webp",
+    "native_size": [
+      1920,
+      1281
+    ],
+    "sha256": "64e4072ccf48e0517168a1c9cb9412281da04a3659cda7931148578001caa7aa",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-037-godwit-fws-0177-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "42bf9525319bf8bcd5a048d3bba6d8569d29c090f49bf9cfd0fad0db0d40742d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0177.webp",
+    "native_size": [
+      420,
+      415
+    ],
+    "sha256": "fdf23e92e1b2c32dcc2651903f2893e4360775519a2d4fb9695b9c4b9a898bad",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0177-390.png",
+    "mobile_size": [
+      390,
+      385
+    ],
+    "mobile_sha256": "b7e048ec2d776bc9b566a69013b7fcc77779ad39608fbc3b5f8654faa9e25eb9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-038-generated-0178.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a830aa7c82a8bb916b0c2c7464920681497ac6631c0299ab983c64376ead606b",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-038-generated-0178-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "f7bd5a9ab850c1064db0d072c7510cd9757d6fad1ead77f0cf7ba37f7e74298b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-038-zhalong-crane-0178.webp",
+    "native_size": [
+      1024,
+      768
+    ],
+    "sha256": "976e39391e66a502269ebf8a11491067530a4523d8170f002ff1277198c91d50",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-038-zhalong-crane-0178-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "da3d688b46934b068ca6189b0d7f3c1e2b94d8514ceec1abf344d953cc3bcc00"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-038-goose-zhalong-0178.webp",
+    "native_size": [
+      1578,
+      997
+    ],
+    "sha256": "fe599ab19f1d69ed8ceffccc43ba46386da7288f8648725a131304481bba7304",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-038-goose-zhalong-0178-390.png",
+    "mobile_size": [
+      390,
+      246
+    ],
+    "mobile_sha256": "9feb7068dabd1cd08f2f246292df0d7fec6cbd3d0b3cce1e28124bb5e7292eab"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0178.webp",
+    "native_size": [
+      412,
+      412
+    ],
+    "sha256": "b5216df28ef583ff6312efadbc5368fb8fdbe6b28a6b0e340632ef502bee1b51",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-first-0178-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "a2265fdb487c15f55f398c5ae68a03a27d221baf954ddab189157a20d91fa5d3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-039-ostrich-composite-0179.webp",
+    "native_size": [
+      4096,
+      1807
+    ],
+    "sha256": "2bd8055f435c48b9b73f35a3ceef4c8604c52fdbd64c98eb0e066fa468640037",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-039-ostrich-composite-0179-390.png",
+    "mobile_size": [
+      390,
+      172
+    ],
+    "mobile_sha256": "812c9688d156ea0f37f3127fede274b005f1bfbee369e0b0b62279c5076a86ce"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-039-ostrich-fig1-0179.webp",
+    "native_size": [
+      1845,
+      1157
+    ],
+    "sha256": "85d4cde15113f429aea8dddff8cec4deb901a5f5d9bf78df0d66901e04ce8670",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-039-ostrich-fig1-0179-390.png",
+    "mobile_size": [
+      390,
+      245
+    ],
+    "mobile_sha256": "e9ea4f7bf42560f3d3dc766408933dda4aae6c2828741ac5e4f2988c6251fe03"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0179.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "6768c0069186df9ba72a4a252de660b758f22178a9890c37e6a4ee93db5e0c9f",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0179-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b4e58d186c806ac2609c5b1a95e53c22166ed90fe8191144983de855dde8fdce"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-040-generated-0180.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0e8246e8485f3ec263c45fcb41bbfc73a0090c24a0311966492eab4e714a422c",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-040-generated-0180-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8bcb74e966c9072204563570aeb3a08200c8d53444e68690d128e23b4bb14e90"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-040-emperor-colony2-0180.webp",
+    "native_size": [
+      1920,
+      1192
+    ],
+    "sha256": "fb4b44419041753173cc03b43c902e4e7d6d5a22c36d949433cb9b4322007bb5",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-040-emperor-colony2-0180-390.png",
+    "mobile_size": [
+      390,
+      242
+    ],
+    "mobile_sha256": "44b37b0083b579817cf51e369da4f457f679d732ad4eccb3683f40bfaf9a3d4b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0180.webp",
+    "native_size": [
+      418,
+      418
+    ],
+    "sha256": "f0cb0d06ef8520eb99eb194a72ca454f39416837eb94f2a184e2f71752c8b5d8",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0180-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "8b0e32a02eba28fb8d428a51eb711a1e4305f7e7144ac9589402ff35c50072b1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-041-egret-one-leg-0181.webp",
+    "native_size": [
+      1280,
+      1920
+    ],
+    "sha256": "b7cd9dec842157dbc262e789084aff7417fa00786da55d240e5206fdb36b9f78",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-041-egret-one-leg-0181-390.png",
+    "mobile_size": [
+      390,
+      585
+    ],
+    "mobile_sha256": "0e3daae72f0410f671e6dff99d542b8dafc25d11c0556a610d5f274f702f036f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-041-one-leg-original.webp",
+    "native_size": [
+      569,
+      570
+    ],
+    "sha256": "6946617c95210347638fb2bbfe99f4faa7b9b37997165423b24a398dd6fc5020",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/animal2-041-one-leg-original-390.png",
+    "mobile_size": [
+      390,
+      391
+    ],
+    "mobile_sha256": "2b451f9afb94338dd9f0a01a0e8052310b56eb9615da9d2e27b55c0ea0edfad3"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0181.webp",
+    "native_size": [
+      421,
+      415
+    ],
+    "sha256": "dd7d6094faba85f1fdf5dce224abfc0e8272d0ac5112124f7c8ef7e287c45b07",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/cover-color-0181-390.png",
+    "mobile_size": [
+      390,
+      384
+    ],
+    "mobile_sha256": "d96309e4e380d928bec1d2da10c7788d7e3b38a4803b4491ee6dc87ebde5b86b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-043-generated-v2-0183.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "639b365d8569d96cdbaeda013b2eafc7bbac322fd2aeee9ab558d5587bd02acb",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-043-generated-v2-0183-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7210c78a2614056f8d0bf70ae7e30dec41f7f0547ca564725e56ce26157fbeaf"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-043-geese-fws-0183.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "d9ad39e138bf4d4e4d90f3cad84b800908bfc6cab5889ecb2987018128a2ef56",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-043-geese-fws-0183-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3484e6fc719ff8a4ebc8ed9e5c9ccad36816362b462a522943ab6dd1136d6e97"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-044-eagle-p076.webp",
+    "native_size": [
+      448,
+      177
+    ],
+    "sha256": "b3472820449c3e7d111092649c26fd5b08940e78c57f85bf30cb31441e5aa659",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/animal2-044-eagle-p076-390.png",
+    "mobile_size": [
+      390,
+      154
+    ],
+    "mobile_sha256": "791b272c55626b23dc1204d72a905eb8cbdcdd9a78f12d866288de4352c1de26"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-044-generated-0184.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "cc625f441bdd6dca116ab91e7b97486f25190dd9cfb07bfab601901c848dc5bc",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-044-generated-0184-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ec251de6d918a86ad4d736e8212fef4142053108cbc0307ba8e3fb30fa2a71da"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-044-golden-eagle-fws-0184.webp",
+    "native_size": [
+      1200,
+      1649
+    ],
+    "sha256": "5284ef73761e32efab47fb4db4d470306c2ceed66f21d972ee3077710cf3bb32",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-044-golden-eagle-fws-0184-390.png",
+    "mobile_size": [
+      390,
+      536
+    ],
+    "mobile_sha256": "f9a52b75677bceb9b700d4871750e0541f2c3aedd9c16d45fe8b5b9291f0b476"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-045-peacock-fig1-0185.webp",
+    "native_size": [
+      2133,
+      1752
+    ],
+    "sha256": "682ad7406ba76627760344ca6d0e5922f858d2c2ef900fa2e3efd4c8dd361ac7",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-045-peacock-fig1-0185-390.png",
+    "mobile_size": [
+      390,
+      320
+    ],
+    "mobile_sha256": "04dc89be1af9e4e5d8822382fbe6da71353c5194843d053f6d5d38f848e8c34d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-045-peacock-p078.webp",
+    "native_size": [
+      780,
+      529
+    ],
+    "sha256": "75f8a5548563e1e17be47baaf29d29b689cb0615124b3451ab05a52b6ea59e54",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/animal2-045-peacock-p078-390.png",
+    "mobile_size": [
+      390,
+      265
+    ],
+    "mobile_sha256": "7f601905c1aa4a188a48be77b11ca64bff2fccf531c1895b8678a7ee987dd468"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-046-generated-v2-0186.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "463387344ca2a29e5ab00d2158fc61563097fc497330e4f8619971ea9eaf84c8",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-046-generated-v2-0186-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "6ef2a705ea81e28511ded155e581a11b5d733ee6455a2fe9362aef25d541ca85"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-046-gull-tracking-fig6-0186.webp",
+    "native_size": [
+      2000,
+      1767
+    ],
+    "sha256": "597c82ae2963c6b8564ebf2969e7bea0b9ce4214d59414b4bc1fcf9f566fc634",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-046-gull-tracking-fig6-0186-390.png",
+    "mobile_size": [
+      390,
+      345
+    ],
+    "mobile_sha256": "9b160ba93e96518b60b8ed69004fa5f645f9cf9e4914c80ab37be362d28d2f5e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-046-gulls-p079.webp",
+    "native_size": [
+      820,
+      368
+    ],
+    "sha256": "a10226652ae5c4ee7a7d093363c30c57a5407c890c9139604112f56ca1d49ff2",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/animal2-046-gulls-p079-390.png",
+    "mobile_size": [
+      390,
+      175
+    ],
+    "mobile_sha256": "d8a39b5a47c4d0489d319879521e881ea7972d96bc874a3fe8430ddfe2f28fc4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-047-cuckoo-nest-museum-0187.webp",
+    "native_size": [
+      1920,
+      1200
+    ],
+    "sha256": "83cd8d8fba7c49f9d7922e1ecc72992a2492642b2981077bbe3689b12671e804",
+    "mobile": ".review-stage/round1/existing-390-animal2-033-047/review-047-cuckoo-nest-museum-0187-390.png",
+    "mobile_size": [
+      390,
+      244
+    ],
+    "mobile_sha256": "63189c7688b94df444268e253781f3571bafd7b1e7b6b5d5b5edf6ebff2e9cbf"
+  }
+]
