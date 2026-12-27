@@ -1,0 +1,36 @@
+{
+  "scope": "原创专业科学数据可视化，非科研照片/原刊图；不用AI文字示图或既往未获准图。",
+  "values": {
+    "air": {
+      "density_kg_m3": 1.2,
+      "bulk_modulus_MPa_adiabatic_approx": 0.142,
+      "sound_speed_m_s": 343
+    },
+    "water": {
+      "density_kg_m3_approx": 1000,
+      "bulk_modulus_MPa_adiabatic_approx": 2190,
+      "sound_speed_m_s": 1480
+    },
+    "density_ratio": 833.3333333333334,
+    "bulk_modulus_ratio": 15422.535211267606,
+    "speed_ratio": 4.314868804664723
+  },
+  "sources": [
+    {
+      "url": "https://engineering.purdue.edu/~wassgren/teaching/ME30900/NotesAndReading/CompressibleFlow_SpeedOfSound_Reading.pdf#page=4",
+      "claim": "Water adiabatic bulk modulus 2.19 GPa, density approx1000kg/m3 and sound speed1480m/s."
+    },
+    {
+      "url": "https://www.nist.gov/system/files/documents/2019/05/29/section-9-reference-tables-20190506.pdf#page=11",
+      "claim": "Table9.9 near 20C and101.32kPa air at 50% relative humidity density~1.20 kg/m3; approximate air."
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength",
+      "claim": "20C air343m/s and fresh water1480m/s, rigidity/compressibility and density jointly determine speed. Facts only, no art copied."
+    }
+  ],
+  "air_bulk_modulus": "Derived approx rho*c^2 = 1.2*343^2 Pa ≈0.1412MPa; using standard air adiabatic ~1.4 times 101.3kPa ≈0.142MPa; rounded values, not direct experiment.",
+  "license": "Original chart, CC BY 4.0; underlying scientific numerical facts cited, no third party artwork copied.",
+  "native_sha256": "e4e6ad6cabb78252b7bceccfd42d2239e9505d464083436082f3a2414e43b302",
+  "mobile_sha256": "1f057cac52e02046c54613b50f0eb5aadd15fec88fde4db8ba26be65c35c55ce"
+}

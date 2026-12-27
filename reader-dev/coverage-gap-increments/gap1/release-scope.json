@@ -1,0 +1,13 @@
+{
+  "scope": "One new ordinary previously uncovered scientific main image for 物理_1/111 (independent SCI PASS), 057 precise alt only; only nine paths. Existing sound.webp remains unchanged and unregistered. Existing single 111 old figure remains; previous book had none. No original content, any prior images or reading protection, pools or TTS changed. Version sync only.",
+  "master_base": "725ddcb4d9bdcadfbf0cff101f5b4f3dcc92511c",
+  "pages_base": "d3a24dae95a90c2e8eea1241b5832460e506ec3e",
+  "science_main_id": "物理_1/111",
+  "pending_coverage_delta": 1,
+  "coverage_before": 1736,
+  "denominator": 1918,
+  "native_sha256": "e4e6ad6cabb78252b7bceccfd42d2239e9505d464083436082f3a2414e43b302",
+  "mobile_sha256": "1f057cac52e02046c54613b50f0eb5aadd15fec88fde4db8ba26be65c35c55ce",
+  "version_old": "reader-figure-r10-20261227-caption-g",
+  "version_new": "reader-figure-gap1-20261227-h"
+}

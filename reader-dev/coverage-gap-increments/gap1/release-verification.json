@@ -1,0 +1,66 @@
+{
+  "science_independent": "Fixed illustrator SCI PASS native e4e6ad6cabb78252b7bceccfd42d2239e9505d464083436082f3a2414e43b302 and 390 1f057cac52e02046c54613b50f0eb5aadd15fec88fde4db8ba26be65c35c55ce; real authoritative data, original visualization; no prior rejected figure.",
+  "reader_candidate": "Independent exact9, all old bytes reverse; ordinary loader mount/print, same approved source and credit, no-store synthetic protected and rogue refused; 057 precise alt-only and old clarification intact.",
+  "reader_live": "Pages workflow52100275874 success, independent 9/9 actual HTTP200 and complete frozen SHA exact, Chrome actual normal single/dynamic 111 old/new decoded, 057 new alt and visible clarification preserved. Browser viewport 1363×936, actual 390 image reviewed separately; browser viewport resize API unavailable, not claimed 390 whole page.",
+  "master_commit": "8c960e240c7933a803094d8154a8d2785409f1f1",
+  "master_tree": "a6758f341af1015f16bc8c1f7c71fe9a55013780",
+  "pages_commit": "c9f59977788b8f9a483e263c61ebda54a380e251",
+  "pages_tree": "fd91853f062669cf47dd5538c98665cbd928e03e",
+  "workflow": 52100275874,
+  "http": [
+    {
+      "path": "电子版/assets/supplement-figures/review-physics1-111-sound-speed-physical-properties-e4e6ad6cabb7.png",
+      "status": 200,
+      "sha256": "e4e6ad6cabb78252b7bceccfd42d2239e9505d464083436082f3a2414e43b302"
+    },
+    {
+      "path": "电子版/export/物理_1/111.html",
+      "status": 200,
+      "sha256": "61124bc9abc9262c6c6523694b016aa00c3e094075f1b632401f469a7e3eaf64"
+    },
+    {
+      "path": "电子版/export/books/物理_1.html",
+      "status": 200,
+      "sha256": "14c90288b78e56b89f6f46c4d5b140999d235dfd4781eca254bf9fbf89d55c6e"
+    },
+    {
+      "path": "电子版/assets/kids-answer.js",
+      "status": 200,
+      "sha256": "f77c15b4ff00bd6a70057700fed396fa274e60e1f698f0c3011b69137501d8fd"
+    },
+    {
+      "path": "电子版/export/动物_2/057.html",
+      "status": 200,
+      "sha256": "eeb4eb3273cb5c79ff3bc28464dab7a2a89a5b62869b44171c6bb2f737963bf2"
+    },
+    {
+      "path": "电子版/export/books/动物_2.html",
+      "status": 200,
+      "sha256": "c7fd087b651c1c76cf94eea9c083db8b396e50d1c6ca42fe1a3d3f6a53fcd30c"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "fefe270cba2cc9c17a9a9f699110efdf742d75438b0b14ca8b8edd2919436535"
+    },
+    {
+      "path": "电子版/index.html",
+      "status": 200,
+      "sha256": "65e311da64e3dcb9eda6c98a5353194ad6a2b780e7ebdbd250441b624fdb9b8d"
+    },
+    {
+      "path": "电子版/data/manifest.js",
+      "status": 200,
+      "sha256": "45020601d2ad9a3cdb30a01fd4757e7669511fd1095da3ee28f2e8c2a0957a53"
+    }
+  ],
+  "coverage_before": 1736,
+  "coverage_after": 1737,
+  "denominator": 1918,
+  "remaining_gap": 181,
+  "remaining_exact_ids": 180,
+  "historical_count_discrepancy": 1,
+  "new_science_main": 1,
+  "legacy_alt_correction_coverage_delta": 0,
+  "protected_unchanged": true
+}
