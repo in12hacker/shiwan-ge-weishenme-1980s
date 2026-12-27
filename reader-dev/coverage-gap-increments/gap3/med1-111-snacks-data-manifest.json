@@ -1,0 +1,18 @@
+{
+  "scope": "Original professional visualization of real official population survey facts, no calorie goals, dietary restrictions or individual advice.",
+  "source": "USDA ARS FSRG Dietary Data Brief No.52, April 2024, Fig5, WWEIA NHANES 2017–Mar2020 day1 U.S. ages2–19 who reported snacks that day.",
+  "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/DBrief/52_Snacks_Consumption_by_Children_1720.pdf#page=5",
+  "values_percent": {
+    "能量": 27,
+    "添加糖": 42,
+    "碳水化合物": 31,
+    "蛋白质": 16,
+    "膳食纤维": 26,
+    "维生素C": 33
+  },
+  "definition": "Share of total daily intake of each nutrient contributed by snacks among snack consumers; not composition of each food, serving-size suggestion, or personal cause.",
+  "scientific_reference": "https://www.nidcr.nih.gov/health-info/tooth-decay",
+  "license": "Original professional data visualization CC BY4, underlying public government numerical facts; no figure artwork copied.",
+  "native_sha256": "f3916c9065aa11dfa36a51072cefcca69a0f6f816170106ed77ddabcbfec1c8d",
+  "mobile_sha256": "f93e2e5b82278ca1bc3fa8834149e07b06b64fbf6f3f3bc49a56eea3f51d2223"
+}

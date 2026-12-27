@@ -1,0 +1,27 @@
+{
+  "scope": "New educational layout of actual licensed publication Figure10 upper mechanism; no diagnosis, testing, exposure/elicitation, treatment, or clinical instructions.",
+  "source": "Ohyama et al. 2022 Frontiers in Physiology DOI 10.3389/fphys.2022.891759 Fig10",
+  "source_url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.891759/full",
+  "license": "CC BY 4.0",
+  "original_mother": "med2-038-ohyama-xref280.jpeg",
+  "original_mother_sha256": "65ea957e08fb87681b8e660fb2be3a5f1d7d38fea665b2b4eaa51473659dcbdd",
+  "original_pdf_sha256": "26ec52029ef18f77b53e36b757940659ad4bf883e4646ad1eb4bbde79cc7dd17",
+  "original_native": [
+    1500,
+    1132
+  ],
+  "crop_xyxy": [
+    0,
+    0,
+    1500,
+    617
+  ],
+  "display_size": [
+    1439,
+    592
+  ],
+  "changes": "Crop original full-width upper mechanism, proportionally downsize only, omit detailed molecular legend in published educational excerpt, preserve full mother and original link; Chinese explanatory captions added without altering original graphical arrows.",
+  "scientific_limit": "Temperature change may induce dentinal-fluid movement, neighboring odontoblast activation/signaling and pulp sensory nerve activity; one research mechanism, not every pain cause, no individual inference. Arrow shows one example direction.",
+  "native_sha256": "2b65bccc0f0dda74e2cdb0c0950a1629e1ca268982288ada2870b083b5e35d8e",
+  "mobile_sha256": "467c7a2a72ed5bfbfe1968921518f9210617d561010a8fdd5441926a687ee13f"
+}

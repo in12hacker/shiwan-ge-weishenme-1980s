@@ -1,0 +1,204 @@
+[
+  {
+    "key": "医学_1/077",
+    "file": "med1-077-optical-fields-original.jpg",
+    "mobile": "med1-077-optical-fields-original-390.png",
+    "name": "review-medicine1-077-binocular-fields-b4e191cb1091.jpg",
+    "sha": "b4e191cb109115fc6e91faa69f883a3ccd8d8d69483794217179f2ee1af49495",
+    "mobile_sha": "6408dbb8d9e151578cbe95839636aa8318365a9534d3f83c49193c8fd07df84c",
+    "size": [
+      1500,
+      1571
+    ],
+    "alt": "专业教材视觉通路图，两眼视野有各自区域和重叠区域；右视野绿线通往左侧视觉皮层、左视野紫线通往右侧视觉皮层。",
+    "lead": "OpenStax College（2013）原始正常视觉教材图，未改原图。",
+    "caption": "两只眼睛分别接收画面，脑可将信息合并，双眼整体视觉不一定能显示每只眼各自的差异。",
+    "body": "原图从脑底观察。Right/Left visual field为右/左视野，Binocular field为双眼共同视野，Visual field of right/left eye为右/左眼各自视野，Right/Left side为右/左侧。绿色是来自右视野的信息进入左视觉皮层，紫色是左视野进入右视觉皮层，不是左右眼各一颜色。Optic nerves视神经、Optic chiasm视交叉、Optic tract视束、Lateral geniculate nucleus of thalamus丘脑外侧膝状体、Right/Left visual cortex右/左视觉皮层、Pituitary gland垂体、Suprachiasmatic nucleus of hypothalamus下丘脑视交叉上核、Inferior view脑底观察。只解释一般视觉生理，不是视力测量、检查或自我判断方法。",
+    "links": [
+      [
+        "原教材图与版权",
+        "https://commons.wikimedia.org/wiki/File:1420_Optical_Fields.jpg"
+      ],
+      [
+        "正常视觉科学参考",
+        "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      ],
+      [
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    ],
+    "anchor": 2
+  },
+  {
+    "key": "医学_1/111",
+    "file": "med1-111-snacks-real-data-main.png",
+    "mobile": "med1-111-snacks-real-data-main-390.png",
+    "name": "review-medicine1-111-snack-nutrient-data-f3916c9065aa.png",
+    "sha": "f3916c9065aa11dfa36a51072cefcca69a0f6f816170106ed77ddabcbfec1c8d",
+    "mobile_sha": "f93e2e5b82278ca1bc3fa8834149e07b06b64fbf6f3f3bc49a56eea3f51d2223",
+    "size": [
+      1600,
+      1120
+    ],
+    "alt": "美国一日饮食调查数据：调查日吃零食者，零食贡献全天能量27%、添加糖42%、碳水31%、蛋白质16%、膳食纤维26%、维C33%；不同零食营养不同。",
+    "lead": "原创真实官方调查数据图，非个体饮食建议。",
+    "caption": "零食不是一种营养成分，不同食物、不同整体膳食提供的营养差别很大。",
+    "body": "USDA FSRG简报52（2024）Fig5使用2017年至2020年3月美国2–19岁儿童及青少年一日饮食调查，统计在调查日有零食的受访者：各项目是零食占全天该项目摄入的百分比，不是某一种零食的组成或个人建议量。添加糖的平均贡献较能量高，一些含较多添加糖的食物反复被摄入时，口腔细菌产酸可使牙齿矿物流失。同时零食也贡献纤维、维生素等，不能以零食标签一概而论。此图不代表中国儿童或任何个人，不作饮食限制或健康判断。",
+    "links": [
+      [
+        "USDA原始统计Fig5",
+        "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/DBrief/52_Snacks_Consumption_by_Children_1720.pdf#page=5"
+      ],
+      [
+        "口腔自然科学参考",
+        "https://www.nidcr.nih.gov/health-info/tooth-decay"
+      ],
+      [
+        "原创图 CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "anchor": 5
+  },
+  {
+    "key": "医学_2/029",
+    "file": "med2-029-nasal-vessels-main.png",
+    "mobile": "med2-029-nasal-vessels-main-390.png",
+    "name": "review-medicine2-029-nasal-mucosa-vessels-aaa60ddcc19b.png",
+    "sha": "aaa60ddcc19b5befaecc8268be3fff1aa00539500dda4eb833f5d7be28f55307",
+    "mobile_sha": "305f82fdf1e74f72589e8a28ae8ce6dd507a5a38481c2985e9ca8bb99a7f8253",
+    "size": [
+      1600,
+      1120
+    ],
+    "alt": "左正常鼻腔专业解剖，右真实匿名人鼻黏膜组织显微照片，右上可见血管横断面，原标尺保留。",
+    "lead": "真实专业解剖与组织显微合版；两图非同人、非同一部位对比。",
+    "caption": "鼻黏膜有丰富血管；浅表小血管在干燥或受伤时可能破裂，鼻出血的成因并不唯一。",
+    "body": "左鼻腔正常解剖由Blausen.com staff（2014）绘制，nasal cavity为鼻腔、nasal conchae为鼻甲；右为Josef Reischig及其继承人提供的真正匿名鼻黏膜显微图，右上血管横断面可见、原0.1毫米标尺保留。它并不显示或证明该血管位于鼻腔某一特定部位，不能用于个人病因判断。只解释正常血管结构和一般自然生理，不示任何接触、损伤或处理方式。两原母完整保留，仅等比缩小合版。",
+    "links": [
+      [
+        "Blausen正常鼻腔原图（CC BY 3.0）",
+        "https://commons.wikimedia.org/wiki/File:Blausen_0872_UpperRespiratorySystem.png"
+      ],
+      [
+        "Reischig显微原图（CC BY-SA 3.0）",
+        "https://commons.wikimedia.org/wiki/File:Nasal_mucosa_-_human_(254_09).jpg"
+      ],
+      [
+        "鼻腔结构科学参考",
+        "https://med.stanford.edu/ohns/OHNS-healthcare/sinuscenter/resources/patient_guides/sinus-anatomy.html"
+      ],
+      [
+        "合成版 CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    ],
+    "anchor": 10
+  },
+  {
+    "key": "医学_2/034",
+    "file": "med2-034-decay-structure-main.png",
+    "mobile": "med2-034-decay-structure-main-390.png",
+    "name": "review-medicine2-034-tooth-decay-structure-e0a95d5eace1.png",
+    "sha": "e0a95d5eace1ed0138f6bff15543c9e0cba5f06f3527a819fce09bc83967d1c0",
+    "mobile_sha": "7c5aadcad756030ada918f9b986a15c62aafdd0504e43575f2cce0b050d718ce",
+    "size": [
+      1600,
+      1120
+    ],
+    "alt": "两个独立专业牙齿结构示意：左正常牙组织，右示例为龋洞造成硬组织缺失，严重进展可能影响牙髓。",
+    "lead": "Blausen.com staff（2014）真实专业结构图，非同一牙齿或临床病例。",
+    "caption": "口腔细菌产酸可使牙齿矿物流失；已经形成的实质龋洞的缺损硬组织不能自行长回。",
+    "body": "早期尚未形成龋洞的矿物流失有可能逆转；但已经出现实质组织缺失时情况不同。左正常牙外层牙釉质（Enamel）、内部牙本质（Dentin）保护牙髓（Pulp）；右Decay为龋坏，Infected pulp为受影响牙髓的例子，Abscess为根部较严重进展的例示，并不表示所有龋洞都会发展到此。两原母完整保存，按比例缩小合版。不展示诊疗步骤、不能用于个人判断。",
+    "links": [
+      [
+        "正常牙原图",
+        "https://commons.wikimedia.org/wiki/File:Blausen_0863_ToothAnatomy_02.png"
+      ],
+      [
+        "龋坏科学图原件",
+        "https://commons.wikimedia.org/wiki/File:Blausen_0864_ToothDecay.png"
+      ],
+      [
+        "原作者出版资料",
+        "https://doi.org/10.15347/wjm/2014.010"
+      ],
+      [
+        "龋坏机制科学参考",
+        "https://www.nidcr.nih.gov/health-info/tooth-decay"
+      ],
+      [
+        "CC BY 3.0",
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    ],
+    "anchor": 6
+  },
+  {
+    "key": "医学_2/051",
+    "file": "med2-051-itch-research-original.png",
+    "mobile": "med2-051-itch-research-original-390.png",
+    "name": "review-medicine2-051-itch-sensory-research-90c25d73b315.png",
+    "sha": "90c25d73b31546d17be51f77dd86421e18f3bb797760482a93b1d287d0ff6c89",
+    "mobile_sha": "4a1bfb4b4b4d82da8f71927bd976a4d079df8208abdfdeffee7688bd568d20b7",
+    "size": [
+      3640,
+      2780
+    ],
+    "alt": "真实研究示意皮肤表层、表皮与真皮，外来致痒物、免疫细胞释放信号和皮肤感觉神经关联。绿色为异位性皮炎相关示例，非油漆病例。",
+    "lead": "Harrison 与 Spada（2019）论文图1，真实全科研图原件。",
+    "caption": "某些外界物质可直接刺激皮肤，也可能引起免疫炎症，影响感觉神经而产生发痒；不是每种物质或每个人都会如此。",
+    "body": "原图角质层（Stratum corneum）、颗粒层（Stratum granulosum）、棘层（Stratum spinosum）、基底层（Stratum basale）、表皮（Epidermis）和真皮（Dermis）展示皮肤结构。Exogenous pruritogens为外源致痒信号，图中经受损角质层仅指研究示例，不表示所有接触均已损伤皮肤；Pruritogen致痒因子，Immune cells免疫细胞（如肥大细胞），Endogenous pruritogen内源致痒信号（组胺仅一例），蓝色C-fibers感觉神经纤维、红色Itch痒觉信号，到中枢（To CNS）。绿色表示异位性皮炎AD相关的表皮纤维分布示例，并非油漆病例或每个人的情况；不能据图判断个人原因、不演示接触、实验或处置。",
+    "links": [
+      [
+        "原科研图与文章",
+        "https://www.mdpi.com/2305-6320/6/3/76"
+      ],
+      [
+        "一般接触炎症科学参考",
+        "https://www.mdpi.com/1422-0067/24/16/12975"
+      ],
+      [
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "anchor": 7
+  },
+  {
+    "key": "医学_2/094",
+    "file": "med2-094-real-metabolism-main.png",
+    "mobile": "med2-094-real-metabolism-main-390.png",
+    "name": "review-medicine2-094-bilirubin-normal-metabolism-40ca6aed57a2.png",
+    "sha": "40ca6aed57a2ad5a417bb63b27cb7f5976eb9724eb99954be4139c6a1a866580",
+    "mobile_sha": "0e316be64d247cbde040886c427f2305b7482fb8ac4b2839eb75daecf580a383",
+    "size": [
+      1600,
+      1120
+    ],
+    "alt": "真实研究图展示血红蛋白分解产生胆红素、血液运输、肝脏加工和胆汁肠道路径；旁为正常眼球结构示意，结膜覆盖眼白。",
+    "lead": "Yi、Tao、Wu（2025）真实科研图1与OpenStax College（2013）正常眼眶科学图合版。",
+    "caption": "胆红素是黄色代谢产物。生成过多或代谢、清除等异常可能让眼白表面的球结膜显黄色。",
+    "body": "原研究图的Hemoglobin为血红蛋白、Heme血红素、Biliverdin胆绿素、Bilirubin胆红素，Blood血液、Albumin白蛋白、Liver肝脏、Bilirubin diglucuronide结合胆红素、Intestine肠道、Urobilinogen尿胆原、Stercobilin粪胆素、Kidney肾脏，Enterohepatic circulation为肠肝循环。图示一般正常代谢，眼眶图中的Conjunctiva是结膜，覆盖部分眼球表面；两真实专业母图原样等比缩小，非实际眼变色病例。显黄色不能确定某个个体的病因，不介绍检查或治疗。",
+    "links": [
+      [
+        "正常胆红素代谢原科研Fig1",
+        "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2025.1570288/pdf"
+      ],
+      [
+        "正常眼眶教材原图（CC BY 3.0）",
+        "https://commons.wikimedia.org/wiki/File:1411_Eye_in_The_Orbit.jpg"
+      ],
+      [
+        "结膜科学资料",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6490280/"
+      ],
+      [
+        "科研图及原创版式 CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "anchor": 6
+  }
+]

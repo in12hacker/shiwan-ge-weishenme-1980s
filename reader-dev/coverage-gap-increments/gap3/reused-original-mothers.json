@@ -1,0 +1,10 @@
+{
+  "med2-029": {
+    "reused_mother": "../gap2/med2-030-upper-respiratory-original.png",
+    "sha256": "c07ef4892204208c8927b20383587674dcbb78b4e37550cd080f8f222403a2ca"
+  },
+  "med2-034": {
+    "reused_mother": "../gap2/med2-041-blausen-original.png",
+    "sha256": "135bdf720bd48f021bd1e2533a30c87df63e1bf03866ad6f5aa1f9c1b2e50c21"
+  }
+}

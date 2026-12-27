@@ -1,0 +1,94 @@
+{
+  "science_independent": "Fixed SCI independently reviewed each native+390 and final manifest metadata. Native/mobile hashes in source manifest correspond actual original works, CC licenses and scientific limits.",
+  "reader_candidate": "Fixed reader PASS exact14; four ordinary production loader/mount/print 1 each, source credit, previous 111/057 and protected synthetic no-store/rogue negative; all old bytes reverse.",
+  "reader_live": "Run52102157013 success, exact actual independent HTTP200 14/14 frozen full hashes. Chrome real normal reload gap2-i, four new images actual decoded with title/stable ID and 5/6/4/5 links, prior 111 and 057 actual preserved. Real 390 image previews checked separately, no claim of mobile whole-page viewport.",
+  "master_commit": "195dc4f3ce3d278d12bbc9ec7d410ebbadf2fa50",
+  "master_tree": "85e0e33398b2650a81ba8573c9f604cac77f2f2d",
+  "pages_commit": "d507c5b4cd35a976353a397a8b7fa2c61ea1a75b",
+  "pages_tree": "14c8ce49feba1bffbb6231d2f69b3d4cfe935363",
+  "workflow": 52102157013,
+  "http": [
+    {
+      "path": "电子版/assets/supplement-figures/review-physics1-109-temperature-inversion-data-b59ba8cc6c30.png",
+      "status": 200,
+      "sha256": "b59ba8cc6c301f16452ed9252aeb8a4639c18af3c82dc0f43777ccb5bdcbe072"
+    },
+    {
+      "path": "电子版/export/物理_1/109.html",
+      "status": 200,
+      "sha256": "28801e7f384a01c2df187599a72b27d32ae4def21a15e5fe73256a5bd0253e6d"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-030-nasal-mucosa-inflammation-7fd3caadfee4.png",
+      "status": 200,
+      "sha256": "7fd3caadfee4d41e7dc3926bfeba07b103bd77218906f3b528bc189e5d331ed0"
+    },
+    {
+      "path": "电子版/export/医学_2/030.html",
+      "status": 200,
+      "sha256": "eb3c4884798fe811c61ac2bd58e58e876957956170c51b50ee3dae350c71e82b"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-038-dentinal-fluid-research-2b65bccc0f0d.png",
+      "status": 200,
+      "sha256": "2b65bccc0f0dda74e2cdb0c0950a1629e1ca268982288ada2870b083b5e35d8e"
+    },
+    {
+      "path": "电子版/export/医学_2/038.html",
+      "status": 200,
+      "sha256": "e54f9357ce784a3982095e1e159f79a097b712634a00ebfb69fe6a98df815041"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-041-tooth-anatomy-natural-color-135bdf720bd4.png",
+      "status": 200,
+      "sha256": "135bdf720bd48f021bd1e2533a30c87df63e1bf03866ad6f5aa1f9c1b2e50c21"
+    },
+    {
+      "path": "电子版/export/医学_2/041.html",
+      "status": 200,
+      "sha256": "a44b16e2b2df5242d82b0d18e3a9a8f382e56fe45efa8858ba328a5019f1e2b5"
+    },
+    {
+      "path": "电子版/export/books/物理_1.html",
+      "status": 200,
+      "sha256": "c0f26496df82ba17a88084834d1319e941315c340dfbeb28b240c77d788fbe5e"
+    },
+    {
+      "path": "电子版/export/books/医学_2.html",
+      "status": 200,
+      "sha256": "bcab8ad514faef35abd23f1065c85d16ca401a06540adfde4473406ec3f95f84"
+    },
+    {
+      "path": "电子版/assets/kids-answer.js",
+      "status": 200,
+      "sha256": "b1ba61adc0793917d5203b5d6785c16f974e99b55f096d0c18487868a1f31ef6"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "3cdcb05d9e9e2c7009e06776dbac52d5c9c4cb2b488d295200ba543b71b4cfdf"
+    },
+    {
+      "path": "电子版/index.html",
+      "status": 200,
+      "sha256": "0f7716d239c56f65700eda4b7e078a02ffd6c4ed96a2e8cbbc41357a4228df43"
+    },
+    {
+      "path": "电子版/data/manifest.js",
+      "status": 200,
+      "sha256": "70e459b57d16e3e786e488cc8c8a94bfd8dd34942e441b62f968628eadb7f65e"
+    }
+  ],
+  "coverage_before": 1737,
+  "coverage_after": 1741,
+  "remaining_gap": 177,
+  "remaining_exact_ids": 176,
+  "historical_difference": 1,
+  "denominator": 1918,
+  "new_main_ids": [
+    "物理_1/109",
+    "医学_2/030",
+    "医学_2/038",
+    "医学_2/041"
+  ]
+}

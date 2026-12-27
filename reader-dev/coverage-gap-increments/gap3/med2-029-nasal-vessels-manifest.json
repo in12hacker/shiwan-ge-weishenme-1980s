@@ -1,0 +1,39 @@
+{
+  "scope": "Normal nasal cavity anatomy and anonymous real nasal-mucosa microscopy, ordinary physiology and generic mechanism, no sensitive exact anatomical target, injury induction, treatment, diagnosis or tests.",
+  "sources": [
+    {
+      "author": "Blausen.com staff (2014)",
+      "license": "CC BY3",
+      "url": "https://commons.wikimedia.org/wiki/File:Blausen_0872_UpperRespiratorySystem.png",
+      "mother": "med2-030-upper-respiratory-original.png",
+      "sha256": "c07ef4892204208c8927b20383587674dcbb78b4e37550cd080f8f222403a2ca",
+      "native": [
+        2500,
+        2200
+      ],
+      "display": [
+        598,
+        526
+      ]
+    },
+    {
+      "author": "Josef Reischig / estate",
+      "license": "CC BY-SA3",
+      "url": "https://commons.wikimedia.org/wiki/File:Nasal_mucosa_-_human_(254_09).jpg",
+      "mother": "med2-029-nasal-mucosa-original.jpg",
+      "sha256": "e7a05d176e6dc0d4a6c6dd260a93e21206f9fa4bc5cdf85ed924f2168306c5f0",
+      "native": [
+        3750,
+        2400
+      ],
+      "display": [
+        714,
+        457
+      ]
+    }
+  ],
+  "scientific_reference": "https://med.stanford.edu/ohns/OHNS-healthcare/sinuscenter/resources/patient_guides/sinus-anatomy.html",
+  "changes": "Full originals proportionally downsampled, original microscopy scale retained; Chinese captions, composite CC BY-SA3. Not same person or exact site.",
+  "native_sha256": "aaa60ddcc19b5befaecc8268be3fff1aa00539500dda4eb833f5d7be28f55307",
+  "mobile_sha256": "305f82fdf1e74f72589e8a28ae8ce6dd507a5a38481c2985e9ca8bb99a7f8253"
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "New professional collage of two independently licensed true professional anatomical illustrations. NOT cold cases, paired subjects, diagnostic evidence or measurements; no treatment or operation.",
+  "sources": [
+    {
+      "author": "Blausen.com staff (2014)",
+      "doi": "10.15347/wjm/2014.010",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Blausen_0872_UpperRespiratorySystem.png",
+      "original": "med2-030-upper-respiratory-original.png",
+      "sha256": "c07ef4892204208c8927b20383587674dcbb78b4e37550cd080f8f222403a2ca",
+      "native": [
+        2500,
+        2200
+      ],
+      "display": [
+        591,
+        520
+      ],
+      "description": "Normal upper respiratory anatomy."
+    },
+    {
+      "author": "Blausen.com staff (2014)",
+      "doi": "10.15347/wjm/2014.010",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Blausen_0015_AllergicRhinitis.png",
+      "original": "med2-030-allergic-rhinitis-example-original.png",
+      "sha256": "010b0f1dc4fc30f14a4513f4ee6efcf3fe22be4c3b23937a5692a639596d5439",
+      "native": [
+        1024,
+        768
+      ],
+      "display": [
+        653,
+        490
+      ],
+      "description": "Allergic rhinitis illustration, only an example of general mucosal inflammatory red swelling, NOT common cold."
+    }
+  ],
+  "mechanism_reference": "https://www.ncbi.nlm.nih.gov/books/NBK593205/",
+  "changes": "Original two images preserved separately, no crop or upsample; only proportional downsizing, juxtaposition and original Chinese captions. Composite CC BY 3.0.",
+  "native_sha256": "7fd3caadfee4d41e7dc3926bfeba07b103bd77218906f3b528bc189e5d331ed0",
+  "mobile_sha256": "cd9b2c5da3e84c028e24a4ed42dff306af85b7b790ec5def033c9e6dd3ec23d2"
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "原创真实气象数据科普图，非原研究图或测声实验照片；不做声路预测、不示技术操作。",
+  "data": {
+    "height_m": [
+      2,
+      10,
+      60,
+      100
+    ],
+    "temperature_c": [
+      7.8,
+      10.0,
+      12.6,
+      13.3
+    ],
+    "type": "One published real near-ground evening temperature profile, 4 points; connection guide only, no continuous measurement implied.",
+    "source": "NSW EPA 2014 report Table 1, historical 2010-07-19 evening 15-minute observation; chart does not present location or practical sound guidance."
+  },
+  "sources": [
+    {
+      "url": "https://www.epa.nsw.gov.au/sites/default/files/140011invstrength.pdf#page=11",
+      "claim": "Table1 actual four height-temperature observations; original report also discusses physical temperature refraction principles, no operational details reused."
+    },
+    {
+      "url": "https://www.weather.gov/lmk/inversion",
+      "claim": "Natural nocturnal inversion, ground cools and lower atmosphere may be cooler than above; no forecast or instructions."
+    },
+    {
+      "url": "https://medienportal.siemens-stiftung.org/en/sound-refraction-102397",
+      "claim": "General acoustic temperature dependence/refraction explanation. No original image copied."
+    }
+  ],
+  "qualifications": "Day panel qualitative only; no invented measured values, no measurement of sound, no generalization to every night; wind, weather, environment noise matter.",
+  "license": "Original chart CC BY4; no third-party artwork reproduced; facts cited.",
+  "native_sha256": "b59ba8cc6c301f16452ed9252aeb8a4639c18af3c82dc0f43777ccb5bdcbe072",
+  "mobile_sha256": "b8ab5e43800aa7b7b4edfe4acaf7139c058bee3449315453d69c20b13ddb750e"
+}

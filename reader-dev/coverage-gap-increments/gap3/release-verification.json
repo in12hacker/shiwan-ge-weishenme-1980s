@@ -1,0 +1,116 @@
+{
+  "science_independent": "Fixed SCI independently reviewed all six actual native+390, exact source/license, Chinese explanation, and final frozen metadata.",
+  "reader_candidate": "Fixed reader PASS exact18, six single/two volumes reverse previous full byte, only six registry keys and version tokens; actual production dynamic/print six normal images once each, sources and links, protected synthetic no-store/rogue negative; gap2, 111, 057 fully regressed.",
+  "reader_live": "Run52104254848 success, 18/18 exact HTTP200 and full frozen SHA; actual real same Chrome normal reload into gap3-j, each of six correct stable dynamic IDs actual image decode, credits4/4/5/6/4/5. Gap2 four, physics1/111 and 057 old bird/clarification/corrected alt actual preserved. Separate real 390 image assets checked, not claiming actual mobile whole-page viewport.",
+  "master_commit": "683ce06249b1e45b403daf7a1e0e37d212f07775",
+  "master_tree": "a91da7fde2df7bd08d347729844b7659c2292aac",
+  "pages_commit": "5b78c5804b8efa109967922ada469709681790d1",
+  "pages_tree": "9b7dbf5c7c5e1ef0ab3f1799090603ce26f53907",
+  "workflow": 52104254848,
+  "http": [
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine1-077-binocular-fields-b4e191cb1091.jpg",
+      "status": 200,
+      "sha256": "b4e191cb109115fc6e91faa69f883a3ccd8d8d69483794217179f2ee1af49495"
+    },
+    {
+      "path": "电子版/export/医学_1/077.html",
+      "status": 200,
+      "sha256": "06700c28749d4c17600e4fbece72cfe35985e6e883eee0f6f9d39a6da88f5bb5"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine1-111-snack-nutrient-data-f3916c9065aa.png",
+      "status": 200,
+      "sha256": "f3916c9065aa11dfa36a51072cefcca69a0f6f816170106ed77ddabcbfec1c8d"
+    },
+    {
+      "path": "电子版/export/医学_1/111.html",
+      "status": 200,
+      "sha256": "09f76db3b7787444dbc0430fd94bf7aeade1305662bdd548181343c18d47c75e"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-029-nasal-mucosa-vessels-aaa60ddcc19b.png",
+      "status": 200,
+      "sha256": "aaa60ddcc19b5befaecc8268be3fff1aa00539500dda4eb833f5d7be28f55307"
+    },
+    {
+      "path": "电子版/export/医学_2/029.html",
+      "status": 200,
+      "sha256": "f982f0fe10df11b03b805869b3641a42f4ff1d83935fac2c5a394d9a6848efeb"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-034-tooth-decay-structure-e0a95d5eace1.png",
+      "status": 200,
+      "sha256": "e0a95d5eace1ed0138f6bff15543c9e0cba5f06f3527a819fce09bc83967d1c0"
+    },
+    {
+      "path": "电子版/export/医学_2/034.html",
+      "status": 200,
+      "sha256": "5cafa09e5e96b1841c6f99a8bfc4e19a07e00ab9b9d72574b47d4eb58c1e0365"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-051-itch-sensory-research-90c25d73b315.png",
+      "status": 200,
+      "sha256": "90c25d73b31546d17be51f77dd86421e18f3bb797760482a93b1d287d0ff6c89"
+    },
+    {
+      "path": "电子版/export/医学_2/051.html",
+      "status": 200,
+      "sha256": "f6b82fff06cbf34a530fa2595792c481625e1dde6c1db09f83885a31717435e1"
+    },
+    {
+      "path": "电子版/assets/supplement-figures/review-medicine2-094-bilirubin-normal-metabolism-40ca6aed57a2.png",
+      "status": 200,
+      "sha256": "40ca6aed57a2ad5a417bb63b27cb7f5976eb9724eb99954be4139c6a1a866580"
+    },
+    {
+      "path": "电子版/export/医学_2/094.html",
+      "status": 200,
+      "sha256": "6af695f4da81519075165ace70d3ac655d74ecf20deaee94fa09acbc5740d6f3"
+    },
+    {
+      "path": "电子版/export/books/医学_1.html",
+      "status": 200,
+      "sha256": "2237f22c5fd4704416ad1aa7c7f1a349278d373f90bcac178d8e43602404cd02"
+    },
+    {
+      "path": "电子版/export/books/医学_2.html",
+      "status": 200,
+      "sha256": "6aba1fe8090855cadb4831359f8cd92b47db7364f87fda4ceb0be581217204d0"
+    },
+    {
+      "path": "电子版/assets/kids-answer.js",
+      "status": 200,
+      "sha256": "35a116633d756734f484627fd604ddede05f29b3cb77a347bf91f5bc5e825e80"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "72c107e74b64af86ca6bf77ae2203cab20850a0619caa59749b0c81af6c31eef"
+    },
+    {
+      "path": "电子版/index.html",
+      "status": 200,
+      "sha256": "1627d4463c5b506f447f3c89fd5b6857bc475d51300652465b01ed7434bcf18e"
+    },
+    {
+      "path": "电子版/data/manifest.js",
+      "status": 200,
+      "sha256": "7f7538fa15391c73b06bd60226e5126d86adbded92af20ae8a85f88a6903a19c"
+    }
+  ],
+  "coverage_before": 1741,
+  "coverage_after": 1747,
+  "denominator": 1918,
+  "remaining_gap": 171,
+  "remaining_exact_ids": 170,
+  "historical_difference": 1,
+  "new_main_ids": [
+    "医学_1/077",
+    "医学_1/111",
+    "医学_2/029",
+    "医学_2/034",
+    "医学_2/051",
+    "医学_2/094"
+  ]
+}

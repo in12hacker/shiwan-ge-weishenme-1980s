@@ -1,0 +1,39 @@
+{
+  "scope": "Two different professional normal/decay physical anatomical diagrams, only ordinary natural mineral/tissue loss mechanism; no diagnosis or filling procedure, no individual inference.",
+  "sources": [
+    {
+      "author": "Blausen.com staff (2014)",
+      "license": "CC BY3",
+      "url": "https://commons.wikimedia.org/wiki/File:Blausen_0863_ToothAnatomy_02.png",
+      "mother": "med2-041-blausen-original.png",
+      "sha256": "135bdf720bd48f021bd1e2533a30c87df63e1bf03866ad6f5aa1f9c1b2e50c21",
+      "native": [
+        1500,
+        1500
+      ],
+      "display": [
+        520,
+        520
+      ]
+    },
+    {
+      "author": "Blausen.com staff (2014)",
+      "license": "CC BY3",
+      "url": "https://commons.wikimedia.org/wiki/File:Blausen_0864_ToothDecay.png",
+      "mother": "med2-034-blausen-decay-original.png",
+      "sha256": "5c456d304a9c060e97c9e2136798a93d353363c91ddcf04781a526d2600d16e5",
+      "native": [
+        1500,
+        1500
+      ],
+      "display": [
+        520,
+        520
+      ]
+    }
+  ],
+  "science": "https://www.nidcr.nih.gov/health-info/tooth-decay",
+  "changes": "Full original two diagrams proportionally downsampled; added Chinese educational captions; no source graphic alteration, no upsample, new composition CC BY3.",
+  "native_sha256": "e0a95d5eace1ed0138f6bff15543c9e0cba5f06f3527a819fce09bc83967d1c0",
+  "mobile_sha256": "7c5aadcad756030ada918f9b986a15c62aafdd0504e43575f2cce0b050d718ce"
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "Separate incremental coverage ledger derived from frozen 181 identified stable gap IDs from reader-dev/final-coverage-gap plus1 purely historical count difference; no historical article reading, no alteration of ten-round archive.",
+  "baseline_public_verified_coverage": 1736,
+  "denominator": 1918,
+  "actual_new_main_count": 11,
+  "actual_final_coverage": 1747,
+  "actual_final_percentage": 91.0845,
+  "nominal_gap": 171,
+  "concrete_remaining_ids": 170,
+  "historical_count_discrepancy": 1,
+  "historical_discrepancy_key": null,
+  "mutually_exclusive_remaining_groups": {
+    "current_no_store_protection_confirmed": 51,
+    "current_safe_narration_no_ordinary_pool": 21,
+    "previous_stop_or_not_approved": 6,
+    "ordinary_eligibility_or_source_not_established": 1,
+    "ordinary_entry_confirmed_no_qualifying_direct_illustration": 7,
+    "historical_safety_auxiliary_not_main": 22,
+    "historical_metadata_pending_not_reopened": 55,
+    "historic_science_candidate_no_public_approval": 7
+  },
+  "aggregate_groups": {
+    "current_reading_boundary_positive_evidence": 72,
+    "ordinary_positive_no_qualifying_direct_illustration": 7,
+    "prior_scope_or_pending_no_public_approval_or_unknown": 91
+  },
+  "age_pool_metadata_initial": {
+    "positive": 50,
+    "zero": 131,
+    "note": "Zero pool alone does not prove protection, pool positive alone does not approve figure; current no-store and safe-narration evidence separately."
+  },
+  "ordinary_positive_no_main_detail": {
+    "quality_or_scientific_fit_failed": [
+      "物理_1/112",
+      "医学_2/059",
+      "医学_2/079",
+      "医学_1/121"
+    ],
+    "ordinary_entry_but_no_appropriate_direct_new_scope": [
+      "医学_1/109",
+      "医学_2/066",
+      "医学_2/120"
+    ]
+  },
+  "verified_live_ids": [
+    "医学_1/077",
+    "医学_1/111",
+    "医学_2/029",
+    "医学_2/030",
+    "医学_2/034",
+    "医学_2/038",
+    "医学_2/041",
+    "医学_2/051",
+    "医学_2/094",
+    "物理_1/109",
+    "物理_1/111"
+  ],
+  "scientific_review_live_increment": {
+    "gap1": 1,
+    "gap2": 4,
+    "gap3": 6
+  },
+  "independent_HTTP_verified": {
+    "gap1": 9,
+    "gap2": 14,
+    "gap3": 18
+  },
+  "all_old_image_assets_unchanged": "Each actual commit only adds new image paths and modifies exact single/book/registry/version files; validated 1+4+6 added asset blobs, zero deletions, all old figure, PDF, original article, reading age/safety/TTS bytes unchanged. 057 alt-only correction in gap1 is explicitly authorized and old visible caption/clarification remains.",
+  "imagegen_online": 0,
+  "original_data_visualizations": 3,
+  "new_public_master": "683ce06249b1e45b403daf7a1e0e37d212f07775",
+  "new_pages": "5b78c5804b8efa109967922ada469709681790d1",
+  "scope_closed": "All currently positively certified suitable ordinary public candidates with qualifying explanatory sources delivered. Remaining not automatically reattempted; no further broad scan."
+}
