@@ -1,0 +1,13 @@
+{
+  "status": "public_verified",
+  "master": "4436f28806e644d9adc8219e7508cd2f056c8925",
+  "gh_pages": "af7fcdf7883cc88efc87150e9976f0d615ccf100",
+  "workflow_id": "52058926566",
+  "workflow_status": "completed success",
+  "reader_independent": "9/9 real HTTP200 and exact frozen SHA including direct original JPEG links and synchronized token",
+  "delta_sha256": "3c559eb85f94178dffaf3ed2bdbcb83b4cfb2e0e05ca58ab7a30e81147f6ba8c",
+  "new_figures": 2,
+  "new_covered_articles": 0,
+  "existing_assets_removed": 0,
+  "reproduced_all_nine_exact": true
+}

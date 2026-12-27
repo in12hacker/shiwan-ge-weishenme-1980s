@@ -1,0 +1,22 @@
+{
+  "reviewer": "illustration_science",
+  "verdict": "PASS: original and 390 actual four gates; exact final label/alt and all metadata independently reviewed",
+  "rows": [
+    {
+      "key": "天文_1/017",
+      "native_sha256": "cfb0ec259d7767b84bda1abbd09a8f08fee037a3cf9f3a7f9075fe02b7167c15",
+      "mobile_sha256": "6fa46dd294eae14fa04da01a0edc8d9d71324c717a17badfef244c7dc65fe490",
+      "verdict": "PASS"
+    },
+    {
+      "key": "天文_1/052",
+      "native_sha256": "9b39df4d5e5dfcb330dd67d36cf79fee54a5dc04342f31069fdb6804add0b61d",
+      "mobile_sha256": "a83568c59b6590c891fbc39275677832410acbca738bed7208b3a9abb1d143e6",
+      "verdict": "PASS"
+    }
+  ],
+  "science_final_manifest_sha256_before_status_only": "2a54e45d88dc8342320913fb3f8fd4b511d0a1d4fbcbab53400d58465adb32c5",
+  "manifest_sha256_status_only": "ade439e3d63cd6afce06d0ed2ef3a809f109a46052b65d9a2c7df205a1a3b718",
+  "scope": "only status metadata changed after final science approval; no caption, source, pixel, or release-file change",
+  "reader_delta_independent_PASS": "3c559eb85f94178dffaf3ed2bdbcb83b4cfb2e0e05ca58ab7a30e81147f6ba8c"
+}

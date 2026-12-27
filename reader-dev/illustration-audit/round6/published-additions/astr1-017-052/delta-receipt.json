@@ -1,0 +1,74 @@
+[
+  {
+    "path": "电子版/export/天文_1/017.html",
+    "sha256": "c11d0342572f349a1f0b8cf35dba74af5251953d6a50e64ebebc411f44d96a20",
+    "git_blob": "30fa357ddfe7b9de5484799007bb1d430e7857cb",
+    "size": 21771,
+    "previous_sha256": "69524399d61685d2603daa6114c800557a61d44d6db5c852a0970e43a1914308",
+    "previous_git_blob": "e359e65e9da98e56438dcb0da225f2343b7460bb"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-astr1-017-neutron-star-merger-afterglow-cfb0ec259d77.jpg",
+    "sha256": "cfb0ec259d7767b84bda1abbd09a8f08fee037a3cf9f3a7f9075fe02b7167c15",
+    "git_blob": "2e050cc7e298b129bfeed35782b7d966fdac0100",
+    "size": 546114,
+    "previous_sha256": null,
+    "previous_git_blob": null
+  },
+  {
+    "path": "电子版/export/天文_1/052.html",
+    "sha256": "c9c695d3f4196a42b6320149226e313fa3da15de867c3c9c422f4cd913b0a7c5",
+    "git_blob": "66fd8245462456ab95de97d2c0f179d71901f520",
+    "size": 35077,
+    "previous_sha256": "4e1881832271e45d4d737243248050b8f8093a8d1c47e54cb5bba5212bd67f72",
+    "previous_git_blob": "869b303c1d462388fbe84831d9909ac9a16505e3"
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-astr1-052-nasa-sun-layers-9b39df4d5e5d.jpg",
+    "sha256": "9b39df4d5e5dfcb330dd67d36cf79fee54a5dc04342f31069fdb6804add0b61d",
+    "git_blob": "0d6b4e80ccd3b598ead2c484531f03aaa5f24186",
+    "size": 195187,
+    "previous_sha256": null,
+    "previous_git_blob": null
+  },
+  {
+    "path": "电子版/export/books/天文_1.html",
+    "sha256": "045925b1843054fc7577256ec23f8c37dab8808c7c610f4de00b8c4b8fd9568b",
+    "git_blob": "d4d70ca07766233c689d152a206db53f15785f1c",
+    "size": 4084700,
+    "previous_sha256": "a70ca13abd59971803ae0c8d183dd23f190dbe548641bd752bf297af745373bd",
+    "previous_git_blob": "84a86435b009d66f839b935382f049e4d3b04e82"
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "sha256": "e2acd529e036e9163442492e09a18f167f0251d87f14dcaf6f60e661e3d59bd5",
+    "git_blob": "dba71298865eed8ac4c8d01df7133fcfcaeaae9e",
+    "size": 144545,
+    "previous_sha256": "cbbe28b3a879fb8d9c1e50838c8c0d1384047bdf11bb0d697871ccc9fabddb45",
+    "previous_git_blob": "4df1f3950ef9d52718cc78cb4ec59f8f00333936"
+  },
+  {
+    "path": "index.html",
+    "sha256": "083f5a43bd5c63367842ce0a85bae28997a91d2fc26deb786d3536939c15388e",
+    "git_blob": "45291a5e87f1397b94782a1e1e45c3e8f92b0969",
+    "size": 10879,
+    "previous_sha256": "f4dd1a318af2e3c97c0bce69a56e325d77337dfdd4edc531216434bc4f960a84",
+    "previous_git_blob": "61001e63cf8d99236a18e7b272f20b9c334c6165"
+  },
+  {
+    "path": "电子版/index.html",
+    "sha256": "5a929b401e59c1d4534a821471ec656e0a4e6e79765bbb79657d70bd5a757ef3",
+    "git_blob": "c610122302fe621616ea6735d204c447ce87a2a7",
+    "size": 4844,
+    "previous_sha256": "0b06fbc4521f8e7b818db7a2c1e90b5443b4714cf71a58452fbf480ffddde9fc",
+    "previous_git_blob": "d9af7224fd7b25c469cae34d016c6f5823c094a1"
+  },
+  {
+    "path": "电子版/data/manifest.js",
+    "sha256": "34a4876364f747f4252b06690744aa01b3fb96ef5e3059e52ca7a9ae30bc2d3d",
+    "git_blob": "c94d8604c1f678664c34d737695fea5fe98ef5d6",
+    "size": 2554,
+    "previous_sha256": "7a19db250a1718d490d8a8233f9fcdebbc8fe4190d68ead8224460fdd46189cb",
+    "previous_git_blob": "1642aacdfe44fcd364019af65701d4cafa67511b"
+  }
+]

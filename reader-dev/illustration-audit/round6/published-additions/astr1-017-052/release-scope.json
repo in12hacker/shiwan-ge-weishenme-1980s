@@ -1,0 +1,25 @@
+{
+  "keys": [
+    "天文_1/017",
+    "天文_1/052"
+  ],
+  "base_master": "1514c52eefdb55ec56f22a865f5f0c9477e8bcf3",
+  "base_pages": "015bdc0fc98d3af0243b0374e8eb90084565c1f9",
+  "only_paths": [
+    "电子版/export/天文_1/017.html",
+    "电子版/assets/supplement-figures/review-astr1-017-neutron-star-merger-afterglow-cfb0ec259d77.jpg",
+    "电子版/export/天文_1/052.html",
+    "电子版/assets/supplement-figures/review-astr1-052-nasa-sun-layers-9b39df4d5e5d.jpg",
+    "电子版/export/books/天文_1.html",
+    "电子版/assets/kids-answer.js",
+    "index.html",
+    "电子版/index.html",
+    "电子版/data/manifest.js"
+  ],
+  "old_figure_removal": 0,
+  "old_html_reverses_exact": true,
+  "coverage_increment": 0,
+  "scope": "two independent SCI-passed ordinary static astronomical source figures appended to existing 017 and052. All previous figure text, existing guide, body, ages, safety, TTS unchanged. Two approvedFigure registrations and three version token changes only. Direct original JPG links and full source/credit. Reader pending.",
+  "version_from": "reader-figure-r4-20261227-c",
+  "version_to": "reader-figure-r6-20261227-d"
+}

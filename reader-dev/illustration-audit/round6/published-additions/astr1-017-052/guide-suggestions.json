@@ -1,0 +1,12 @@
+{
+  "天文_1/017": {
+    "caption": "真实天文观测｜2017年8月22日、26日和28日，哈勃太空望远镜在同一星系中记录与两颗中子星合并相关的千新星光源。框内同一事件的光源逐渐变弱。天体可以在相互引力作用下靠近并合并；这组照片记录的是合并事件后出现的光，而不是撞击瞬间的直接照片。这样的事件并不意味着普通恒星经常相撞。",
+    "source": "https://esahubble.org/images/heic1717a/",
+    "scope": "仅追加图释，不改原文、旧图。"
+  },
+  "天文_1/052": {
+    "caption": "NASA专业立体剖面示意｜从太阳内部向外，core（核心）、radiative zone（辐射区）、convection zone（对流区），再到Photosphere（光球）、Chromosphere（色球）和Corona（日冕）。光球是通常可见的太阳表面所在区域，色球和日冕是外层大气。图上Sun spots（太阳黑子）、Prominence（日珥）、Flare（耀斑）、Coronal Hole（冕洞）表示不同的自然太阳现象。Subsurface flows 是表层以下流动。颜色、边界及厚度仅帮助理解层次，不是太阳内部实拍或精确比例；不涉及观日操作。",
+    "source": "https://science.nasa.gov/blogs/the-sun-spot/2023/09/26/layers-of-the-sun/",
+    "scope": "仅追加图释，不改原文、旧图。"
+  }
+}
