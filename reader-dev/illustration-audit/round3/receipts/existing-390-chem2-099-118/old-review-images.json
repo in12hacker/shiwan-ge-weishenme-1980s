@@ -1,0 +1,86 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-099-generated-0515.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "dfd544119b17849ab7e2441c21cd51b8e1a9642e831df4b067033941676d2c73",
+    "mobile": ".review-stage/round3/existing-390-chem2-099-118/review-chem2-099-generated-0515-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "65acc7e977ecfaeccf1dd22eedda0dfba689e0fb22202e0f0c84038175731a7f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-099-chilling-panel-a-0515.webp",
+    "native_size": [
+      594,
+      512
+    ],
+    "sha256": "927d80b8455dda6b50ea730d0ea6f596487f637e0675d25bc801f9b46f374df3",
+    "mobile": ".review-stage/round3/existing-390-chem2-099-118/review-chem2-099-chilling-panel-a-0515-390.png",
+    "mobile_size": [
+      390,
+      336
+    ],
+    "mobile_sha256": "1120d3f12dc1778e334c9ad281fae951c1bf9f707e8632301416a9b2611b1416"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-100-generated-0516.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "20117cd9a0c4e36d4ab7b8acf45a97acc22c311fa5389aeea77d65df45b5a21a",
+    "mobile": ".review-stage/round3/existing-390-chem2-099-118/review-chem2-100-generated-0516-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "a0173c610e92d12fa82ba6df66304ab2e237f4444324cb16d98cdcd78c46616b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-102-generated-0518.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "293d2640773c2fe04b469ef7da160614569ef86a9afc3615172e87a32f95385e",
+    "mobile": ".review-stage/round3/existing-390-chem2-099-118/review-chem2-102-generated-0518-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ce72f283f95c80220194bb93d1155a8c8d1aaff6bead70d60cc829570d3bc442"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-114-generated-0530.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "4c2ac05a7d6febc5985ea1b66a8217c558db667ef0b4edea6be9abb2018173fa",
+    "mobile": ".review-stage/round3/existing-390-chem2-099-118/review-chem2-114-generated-0530-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7546ce5699be03a8a7c41a53c6b1bb93f3673fc94adf6e19899d4552a5e8e854"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/chemistry2-114-milk-original.webp",
+    "native_size": [
+      344,
+      387
+    ],
+    "sha256": "28673f7ecc5f15aa076a7a3f82fe73a778d8f4dbb8e9a6d27661b0eaf78de332",
+    "mobile": ".review-stage/round3/existing-390-chem2-099-118/chemistry2-114-milk-original-390.png",
+    "mobile_size": [
+      344,
+      387
+    ],
+    "mobile_sha256": "efb593bc4b60f8a777ea81c1332884517e8f6d1f8f58aa456f5fc3eec5621a0a"
+  }
+]

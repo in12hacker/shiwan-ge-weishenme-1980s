@@ -1,0 +1,212 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-001-nih-brain-0537.webp",
+    "native_size": [
+      1716,
+      1376
+    ],
+    "sha256": "5fd2abc53398bbb44cc20a2447a7ac63aab301cde3af5eacb13bb5e7a5be5b15",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-001-nih-brain-0537-390.png",
+    "mobile_size": [
+      390,
+      313
+    ],
+    "mobile_sha256": "944372fcf4514469d2143106174e52eede1f1f8412732d844f8ea7df8b7512e7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-002-generated-0538.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "3cc6e94b32408c96d405c6af79427c20a94f84195cad1bcd63a07163cd968028",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-002-generated-0538-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "24ddc4f91c931aa7753cd62186ceffd24cc013ff23840801d6bc11575788d008"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0538.webp",
+    "native_size": [
+      400,
+      411
+    ],
+    "sha256": "f88800dc4ecb26a3e8fd9d6a97a2be2994294e71abc05c671922650278e6fcde",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/cover-first-0538-390.png",
+    "mobile_size": [
+      390,
+      401
+    ],
+    "mobile_sha256": "d4363d13c2086bdd8c258faa8cc0778a5c98a6a9e643238ff2c90000c67188fc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0539.webp",
+    "native_size": [
+      506,
+      506
+    ],
+    "sha256": "904d24b35498511e98bf4b3f816c9f0d5cedfc5d250889201b02f2092753157b",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/cover-first-0539-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "ca384b877a240edf167be75c8df3e5e5b62fd621160b59897596804d25e4b01a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-003-generated-0539.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2877073f44154a61ad50346b49d4eebb80561505b6ba462804e76ed5e89b26d9",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-003-generated-0539-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "9ed2997d738bc6e70d4805d29da7d8332061bbc03d91ce22e06f6af470b8be5e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-004-generated-0540.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ab018a40ac5959827b5b213d134840c24f4976db0a101aa05dd58400b38b9f39",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-004-generated-0540-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "40788be93b7ba2b3608f46052879883f0d0438d20d954a8d69fe61b1e02228f6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0540.webp",
+    "native_size": [
+      399,
+      411
+    ],
+    "sha256": "ec76c366d04ed7c8c9883ed55ac7b1c993b2dd01c43f29b985164e3b9d4347b6",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/cover-first-0540-390.png",
+    "mobile_size": [
+      390,
+      402
+    ],
+    "mobile_sha256": "17566de68b7d6305015ff13ca538b24620da6d6a27b96b55734ce4203914769c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-005-generated-0541.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2610a0802824b925fde0a6fd3f83a30f60d96378b2513a58b55fd76f83f924ce",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-005-generated-0541-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "84fd4fa7635666625e0636080138c5c2d1cc2f94347649e7477c700c747b9b53"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-006-generated-0542.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "b4c2483ce346ce225f938d3b551f900905087e4efa26fcafdd353a8e7488370f",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-006-generated-0542-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "0eb43346233b9536cbbd5d9479cfca9a9d7508b79914a6e1dbfec68eb27e70d9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-007-generated-0543.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "799d11175673c1a4451ac6e30a6cbefc816fd65a809c05f75878324501d5de43",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-007-generated-0543-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "83dc96d7f7691a7999404895a58ef07700f1a892c62140dfdc3cf957abbca90c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-008-generated-0544.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "79594624b6ecd8fba859bcf45434ebf153418005da8dc3a79810ba7c1cb53295",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-008-generated-0544-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5a10e9aa6457080d29865dcaeef18d8f0dc6feb15bc7c4366048a3ae097b3942"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-010-salivary-0546.webp",
+    "native_size": [
+      1500,
+      1500
+    ],
+    "sha256": "941fc5f40ea08925f4932365ba51d3b61cb7820be196ffccfb957b7bb93e15b5",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-010-salivary-0546-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b67427baecaddfc5f30034f891c0b19efa9126c02ba1724a7a0ed5c863ea6a8c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-011-generated-0547.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "eaa1fc0fbdfbc69e2602b1bcd811290325d15252db34d18e6a0666f1dd1635d8",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-011-generated-0547-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "9693040c29b05fe6fac079b6e1a19666851410b6c3b78c1a9f1ef6f7bd394ce1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0553.webp",
+    "native_size": [
+      388,
+      389
+    ],
+    "sha256": "1dc3884313a882c84c07882d5db0f67747375c59ee4edc4cb79c6f5220bf84e9",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/cover-color-0553-390.png",
+    "mobile_size": [
+      388,
+      389
+    ],
+    "mobile_sha256": "930da2013308308591eeb5047de4895d8fc125822cfefabd4f0225ff241f1f07"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-017-cdc-age-ranges-0553.webp",
+    "native_size": [
+      1600,
+      1165
+    ],
+    "sha256": "05240564594492e72ff074fe92d9c1ab37397cd55849dd75c925c86406d992ed",
+    "mobile": ".review-stage/round3/existing-390-med1-001-017-recovered/review-med1-017-cdc-age-ranges-0553-390.png",
+    "mobile_size": [
+      390,
+      284
+    ],
+    "mobile_sha256": "91601a5e6a327b64aafd1de1a1a1a48a2f03f46f60a8138f16b9770bda3ea47c"
+  }
+]

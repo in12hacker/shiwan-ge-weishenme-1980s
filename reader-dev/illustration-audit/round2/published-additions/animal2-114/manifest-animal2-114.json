@@ -1,0 +1,59 @@
+[
+  {
+    "key": "动物_2/114",
+    "volume": "动物_2",
+    "id": 114,
+    "title": "为什么水中会有哺乳动物？",
+    "author": null,
+    "metadata_status": "public stable title verified; no original wording changes",
+    "path": "macrophyseter-mnhn-whales-public2560.jpg",
+    "sha256": "732f783782b19b7b7e0f95478072c2816a8e5d7af393aa8af8bf5926441c40f2",
+    "width": 2560,
+    "height": 1297,
+    "mobile_path": "macrophyseter-mnhn-whales-390.png",
+    "mobile_sha256": "cc8c06588b63e6023ed725392bedd8d0788098eccb66447f9c3171ff4b151dc2",
+    "mobile_width": 390,
+    "mobile_height": 198,
+    "role": "science-main-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent actual public native and 390 four-gate PASS; original mother fully decoded, source preview actually seen, full mother display exceeds tool limit; reader pending, not published",
+    "source": "https://naturalhistory.si.edu/education/teaching-resources/paleontology/whale-evolution",
+    "source_label": "Smithsonian National Museum of Natural History: Whale Evolution",
+    "sources_additional": [
+      {
+        "url": "https://doi.org/10.1007/s12052-009-0135-2",
+        "label": "Thewissen et al. 2009, scientific whale evolution review"
+      }
+    ],
+    "caption": "法国国立自然史博物馆展出的三类古鲸骨架：右下巴基鲸（Pakicetus）保有较长四肢，左下步行鲸（Ambulocetus）兼具水陆运动相关结构，上方 Cynthiacetus 的身体更适于水中生活。它们展示鲸类演化中四肢和身体结构的变化。鲸类祖先来自陆地，现代鲸仍用肺呼吸、用乳汁哺育幼仔；三件展品并非直接祖孙或统一尺度。",
+    "alt": "真实法国国立自然史博物馆展陈照片：右下巴基鲸骨架有四肢、左下步行鲸骨架、上方水生古鲸 Cynthiacetus 骨架。",
+    "technique": "真实博物馆展陈摄影，原始PNG完整保留本地；仅比例下采样宽2560、高1297，LANCZOS，JPEG质量95、4:4:4，无裁剪、无人工插值放大、无改画。390由公开衍生等比缩小。",
+    "mother_source": {
+      "sha256": "14ed790dbc40ba3fc61f76b2492271d1b7eba4b0d4598e8ab328e08a17cbac91",
+      "bytes": 12289061,
+      "width": 4032,
+      "height": 2042,
+      "format": "PNG",
+      "retention": "Full original verified and preserved on root-authorized local production stage; remote archive provides original URL, creator, CC BY4, native dimensions, exact SHA256 and derived published image evidence, without duplicate 12.29MB upload.",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/MNHN_whale_evolution.png"
+    },
+    "media_attribution": [
+      {
+        "path": "macrophyseter-mnhn-whales-public2560.jpg",
+        "creator": "Macrophyseter",
+        "author": "Macrophyseter",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MNHN_whale_evolution.png",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/MNHN_whale_evolution.png",
+        "original_width": 4032,
+        "original_height": 2042,
+        "original_sha256": "14ed790dbc40ba3fc61f76b2492271d1b7eba4b0d4598e8ab328e08a17cbac91",
+        "width": 2560,
+        "height": 1297,
+        "sha256": "732f783782b19b7b7e0f95478072c2816a8e5d7af393aa8af8bf5926441c40f2",
+        "transformations": "原始4032×2042 PNG比例缩小为2560×1297 JPEG，质量95、4:4:4，LANCZOS，无裁剪或上采样；不改变展品。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-025-aging-c-f-0441.webp",
+    "native_size": [
+      1089,
+      1785
+    ],
+    "sha256": "2950920053c91ddec1c92564d2c0ca4e3e0bc527f94d4f67c44105489ae3e5b8",
+    "mobile": ".review-stage/round3/existing-390-chem2-020-039/review-chem2-025-aging-c-f-0441-390.png",
+    "mobile_size": [
+      390,
+      639
+    ],
+    "mobile_sha256": "f37dae42d7730be0eb3d77e431ee030dbd51b47ae185001d11abbd077c847409"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-025-generated-0441.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "2af64e0001c45c2ce548675a1e33668508e4500b8ee738cf44b121592a4dae89",
+    "mobile": ".review-stage/round3/existing-390-chem2-020-039/review-chem2-025-generated-0441-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "944f0c8660024c95b169df4edfd461b2ec5265b5b1a6e2ec167005d5dbd056da"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-035-generated-0451.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c9506078bf5b83f7ab51a0b99c1fe2ebf6ce54717327e7bc189469bcee06b63a",
+    "mobile": ".review-stage/round3/existing-390-chem2-020-039/review-chem2-035-generated-0451-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1914c1f2e1e222bcd516856eb66206a012e48d83a5e5ac71ea058d3cf66aab35"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0451.webp",
+    "native_size": [
+      409,
+      409
+    ],
+    "sha256": "a566ab189b7864345c49e7ac0c02637e4adccc2dfa3980f72d5f85dad2fe0f4c",
+    "mobile": ".review-stage/round3/existing-390-chem2-020-039/cover-first-0451-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "afa3544f88a7a8aa73a2586c6c5f83fbf344f2d685818e04e76d077dcaed0e47"
+  }
+]

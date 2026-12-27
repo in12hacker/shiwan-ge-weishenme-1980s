@@ -1,0 +1,128 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-018-generated-v2-0554.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "68182f4b380d88fd0c5d59a9875aee935714ff86cec5bcce28da93f1bb912b7e",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-018-generated-v2-0554-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "47405847383b3e687052d66887298e0255a4475a3a86bfd3aa2d06003b660993"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-019-generated-0555.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "93cf64fcb10c290638328050edaee79d1364a0a43b8f1076d9526a20cd2426ed",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-019-generated-0555-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "b1aac501d400e5faccfddfd8a51936c716854b5d67ef3aa031e5cf6ce2cc61e9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-021-generated-0557.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "37051c5c87ff29d01b6e6212d2faacf05c4cc7bb065b7f94eee0a07b9e0668c2",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-021-generated-0557-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "953974c1a1a32931e678171ff1d982f57748e44860040503081386d787e7fc2e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-022-generated-0558.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0957d2140b26274735e1ee9d804b9eeff8f96c923497ce3f1756ed9c6a027f02",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-022-generated-0558-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "6b7125c0f8ea353d05fc30c65cdd13c754dad1bb73684075aa2a4ab694df0532"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-023-nap-meta-data-0559.webp",
+    "native_size": [
+      1600,
+      1165
+    ],
+    "sha256": "6bef21067e304e3f9845a7abe8ce81e392f9a20a269d8b81b0a5697bff4c13e2",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-023-nap-meta-data-0559-390.png",
+    "mobile_size": [
+      390,
+      284
+    ],
+    "mobile_sha256": "ac05c3219ec426ea25b362f4fce67db3ad4ef8431107bea45d0db2202b0ffb29"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-024-nih-skin-paperwhite-0560.webp",
+    "native_size": [
+      2084,
+      2084
+    ],
+    "sha256": "d291b68fafdc1b9aaf32473b3beadd17e4fc308533b26d64a7c394c78875016d",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-024-nih-skin-paperwhite-0560-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "dd76e807ca7b296ab196f34ea44d6a260eb925fa8d8eab32d0507d93f2915d4c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0560.webp",
+    "native_size": [
+      389,
+      377
+    ],
+    "sha256": "84da5222d0074b6d5a9b323c4e63513f39d8bd3829f0a6629a98fc54022886df",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/cover-color-0560-390.png",
+    "mobile_size": [
+      389,
+      377
+    ],
+    "mobile_sha256": "3e8e8aca715e96adfebcaabd6d13c99676541b7b23be7e04d15e48201bea656e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-027-strength-meta-0563.webp",
+    "native_size": [
+      1600,
+      1186
+    ],
+    "sha256": "3f10b00e6c3cb3d4d38e937921f19435badf15a8a065a453bd860dff99673925",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-027-strength-meta-0563-390.png",
+    "mobile_size": [
+      390,
+      289
+    ],
+    "mobile_sha256": "2fc5cb97840ecbe0ec5ddda3e666d9d4bdded59187b685aef851a15f507026dc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-med1-027-generated-0563.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "324c227bbc9f31c8c7722e79ef92de5183378a5e950ef93b874385de5debdc87",
+    "mobile": ".review-stage/round3/existing-390-med1-018-028/review-med1-027-generated-0563-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "42f2c8e130c49a29f1c64fc9cab05c3cacc26208bb5ef5d3aa3ebdeb9dd3a9e2"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-071-candies-0487.webp",
+    "native_size": [
+      2768,
+      2792
+    ],
+    "sha256": "3b02e9a479ceac86ea15d91636117ccbd8c373a5c3aeb881a025ef6a748a3179",
+    "mobile": ".review-stage/round3/existing-390-chem2-060-079/review-chem2-071-candies-0487-390.png",
+    "mobile_size": [
+      390,
+      393
+    ],
+    "mobile_sha256": "99fff92d710a40912033b10686e3fefb18c1578770c1d6116a7decde4ed92d55"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-076-generated-0492.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "6836403e1f2ca9101c1e1e762684317101ec26564fada45eb739709981ff5a21",
+    "mobile": ".review-stage/round3/existing-390-chem2-060-079/review-chem2-076-generated-0492-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5103d565bb47161015c3c95ef2c98838a766e241d7bec709d4657e91bda19992"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0494.webp",
+    "native_size": [
+      613,
+      613
+    ],
+    "sha256": "ae2c14e058448a7551ee9bfba2f747dd807e8a1e62173f250dbd1c4baee977a6",
+    "mobile": ".review-stage/round3/existing-390-chem2-060-079/cover-first-0494-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "39db4484f23e78a7c9ba9e6941fb4153f45a95f5e9468dc8bd19a0d4daece7cc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-078-generated-v2-0494.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "3736321728868f8de7e7cdb42a625ee5a6c9d4e8049fef6909d55ec258af7b0d",
+    "mobile": ".review-stage/round3/existing-390-chem2-060-079/review-chem2-078-generated-v2-0494-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "0548c344598889b50c0b5ef0e2604f7e1d12d0f37452942be94f05da92d83e49"
+  }
+]

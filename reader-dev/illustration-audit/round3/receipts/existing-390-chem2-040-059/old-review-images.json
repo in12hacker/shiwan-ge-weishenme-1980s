@@ -1,0 +1,72 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-053-generated-v2-0469.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0cd14f62849b7b8a59939610741b30063e2225202b3cc2aa3703d70999227efa",
+    "mobile": ".review-stage/round3/existing-390-chem2-040-059/review-chem2-053-generated-v2-0469-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ff8dcf08b45319f7e18726dd2cb01c2f9a55ba28b45dbdfe7af214858d3b03be"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-054-glutinous-rice-0470.webp",
+    "native_size": [
+      4096,
+      2731
+    ],
+    "sha256": "a2e5de0a2a44a39e03a5c5de910073180a874e4da0f85cf50a211303c644f61b",
+    "mobile": ".review-stage/round3/existing-390-chem2-040-059/review-chem2-054-glutinous-rice-0470-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "ee740c1cc33d9c5a1fd21e4b2700480cbd17854e86d35e0f54bab863dbc8a511"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/chemistry2-054-rice.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "1d02a291a93e8f0ae29e5620249dd86f5cb9ea0f8642405b5d7c966e68074ffc",
+    "mobile": ".review-stage/round3/existing-390-chem2-040-059/chemistry2-054-rice-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "292d70a2f0ff7d21704fd66e651cc5cea426626566a7cb053239bccaa057dc9f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-055-generated-0471.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "33a77280b8ea8c610e1d62ac588b55adf19a836f46b2656bfcc539be30034d6d",
+    "mobile": ".review-stage/round3/existing-390-chem2-040-059/review-chem2-055-generated-0471-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1f5effa78af2854e8682a0ca2b4337a7a7055c0e6f7fd53764276d4177761ace"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0471.webp",
+    "native_size": [
+      754,
+      498
+    ],
+    "sha256": "05e2727ba223eb391c2bc87b66a22deb1c31d5714e1aaf85bfd68051b7f7a17f",
+    "mobile": ".review-stage/round3/existing-390-chem2-040-059/cover-first-0471-390.png",
+    "mobile_size": [
+      390,
+      258
+    ],
+    "mobile_sha256": "4e2e4466f3da48178162e57d4f249bac04bef414217b9eebcf2d6c89d83ecb4b"
+  }
+]

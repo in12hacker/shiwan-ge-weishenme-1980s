@@ -1,0 +1,25 @@
+{
+  "key": "动物_2/114",
+  "scope": "Only accepted public derivative JPEG, 390 and source evidence, exact original mother URL/rights/SHA and dimensions; original unmodified PNG remains locally preserved; prior art and sensitive text unchanged",
+  "source_candidate_manifest_sha256": "ba411f69599a61d5a5ab0add674b9392e5549f9ba6eb57931d28c95d82eede81",
+  "normalized_manifest_sha256": "44edffa2cedacc15b74ff54fe3544869569a37e4989b924815d920e8fbc9dc5c",
+  "science_review_sha256": "a8026334d27041dfbae181c7f084d9e23ec9cd4adaf6e941a7df2d75b92b6045",
+  "reader_review_sha256": "31b78ad8c87a23e73ad5603b0a76ed41d623cfe60de28bc384fd8d91a90e6b2b",
+  "delta_sha256": "e24997f06fc7321d6888ead3379c509f8176539d3e98d18b72c48c39aa9a8a5a",
+  "mother_sha256": "14ed790dbc40ba3fc61f76b2492271d1b7eba4b0d4598e8ab328e08a17cbac91",
+  "mother_bytes": 12289061,
+  "mother_native_size": [
+    4032,
+    2042
+  ],
+  "public_image_sha256": "732f783782b19b7b7e0f95478072c2816a8e5d7af393aa8af8bf5926441c40f2",
+  "mobile_sha256": "cc8c06588b63e6023ed725392bedd8d0788098eccb66447f9c3171ff4b151dc2",
+  "source_git_blob": "4acb0ea1afff98edfcc655424356c054d41b6cb2",
+  "master_ref": "c547f0495693e7f2ee4ab5f1f9c4afc5fb1c38fe",
+  "pages_ref": "48b717b252676ac500ca36161841718ad70c5aea",
+  "public_workflow_id": 52052202143,
+  "public_state": "workflow completed success, independent reader all four public HTTP 200 exact SHA",
+  "reproduction_actual": "all four output SHA exact",
+  "new_additional_images": 1,
+  "article_coverage_increment": 0
+}

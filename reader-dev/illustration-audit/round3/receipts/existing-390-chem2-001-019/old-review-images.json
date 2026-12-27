@@ -1,0 +1,128 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-005-generated-0421.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "cbc82602f5189f3c6e5effe7305aca7bfe9f3ac90b193538173a350d8fc05b3a",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-005-generated-0421-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4195475646c0764658bbe93ade0a1bfede698f12fc4af9e656a1c16a721f5ee7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-005-museum-fibre-crop-0421.webp",
+    "native_size": [
+      442,
+      854
+    ],
+    "sha256": "7a22a25f294435560942b92a99f22728dd4eae9e7173dc873fedd3730967053d",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-005-museum-fibre-crop-0421-390.png",
+    "mobile_size": [
+      390,
+      754
+    ],
+    "mobile_sha256": "a6b7eae0fa9f6e0de8a4b21f319e1371deec6981fb3a829dc46ef693d4de0f55"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-006-sem-mobile-0422.webp",
+    "native_size": [
+      1048,
+      3477
+    ],
+    "sha256": "36349a1a81558bcb6cadd17de6a61dbcc60b4fc240676f54481cd5ffaec82573",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-006-sem-mobile-0422-390.png",
+    "mobile_size": [
+      390,
+      1294
+    ],
+    "mobile_sha256": "33a5967779e01e7c17cf35cef1a9363c1df8462a504c8810213774ea5ac20d5a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-006-knit-0422.webp",
+    "native_size": [
+      500,
+      500
+    ],
+    "sha256": "6f57be2fcf509ab6b0e8b8b7b01b8afe81c5ededde2a896883e7e896962c75f7",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-006-knit-0422-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "c3eb4fed5e60cfa1450aa7a3ae99005bce9daf0a0ef155c47cc3d54ab79c61de"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-007-pilling-macro-0423.webp",
+    "native_size": [
+      2750,
+      2152
+    ],
+    "sha256": "07c69e8a0d8592f3119492913d3324f8ed15840ceff78782e83f1865266615ea",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-007-pilling-macro-0423-390.png",
+    "mobile_size": [
+      390,
+      305
+    ],
+    "mobile_sha256": "88e3e924203734eea63d151cc9cb30fbc7aa4db2435cf1f77c8e8ecda42e25b2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/chemistry2-007-pilling.webp",
+    "native_size": [
+      1536,
+      768
+    ],
+    "sha256": "f5a1a5d576a45889909cffda601e75d523afa8254e25db4a875e20fd30f8982a",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/chemistry2-007-pilling-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "2e90741c3f3ed0d6a8a22c35e06534130fad45f5e21b467be322edd092d068ef"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-009-generated-0425.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "bd3087a87bd792208b3587cb0cb6ec0201ec30f7bcedde4b75040e43e8377a85",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-009-generated-0425-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4966cbfb540e25f523d78438000d5705377fc1c005653ebb6c1fca52a2ff40dc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem2-013-modulus-a-0429.webp",
+    "native_size": [
+      1330,
+      1041
+    ],
+    "sha256": "2326c2dee9036672587090fc046e1c55b8b992a53c1c4a7495ebba8d70dd23c6",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/review-chem2-013-modulus-a-0429-390.png",
+    "mobile_size": [
+      390,
+      305
+    ],
+    "mobile_sha256": "61212fa709db4dbbda906b65cb2fec7828eaaa44c62a1959082b83d74e67ba5a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0429.webp",
+    "native_size": [
+      410,
+      409
+    ],
+    "sha256": "d1fb25534fe9710c693fa9b70e9387cbcc3d51ea6c9fb812f546170fbcc741d3",
+    "mobile": ".review-stage/round3/existing-390-chem2-001-019/cover-first-0429-390.png",
+    "mobile_size": [
+      390,
+      389
+    ],
+    "mobile_sha256": "5716e9d73c61f1a1ac8fe9e4595091eab599e69d21ef546cf305dcae8a23dc8d"
+  }
+]

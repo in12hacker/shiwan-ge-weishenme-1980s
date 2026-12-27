@@ -1,0 +1,31 @@
+{
+  "key": "动物_2/114",
+  "reviewer": "illustration_science, actual independent direct report",
+  "mother_sha256": "14ed790dbc40ba3fc61f76b2492271d1b7eba4b0d4598e8ab328e08a17cbac91",
+  "mother_size": [
+    4032,
+    2042
+  ],
+  "mother_full_decode": true,
+  "mother_full_visual_display": "tool output limit; independently viewed original source preview, full public native and 390",
+  "native_sha256": "732f783782b19b7b7e0f95478072c2816a8e5d7af393aa8af8bf5926441c40f2",
+  "mobile_sha256": "cc8c06588b63e6023ed725392bedd8d0788098eccb66447f9c3171ff4b151dc2",
+  "native_size": [
+    2560,
+    1297
+  ],
+  "mobile_size": [
+    390,
+    198
+  ],
+  "science_accuracy": "PASS",
+  "explanatory_power": "PASS",
+  "publication_quality": "PASS",
+  "mobile_readability": "PASS",
+  "source_license": "Macrophyseter CC BY4.0, source licensed and independently verified",
+  "note": "实际公开原图/390三展品右下Pakicetus、左下Ambulocetus、上Cynthiacetus；独立核LANCZOS降采样与JPEG平均绝对像素差1.47/255，无明显内容损失。真实母件全部原字节本地保留。",
+  "coverage_increment": 0,
+  "existing_images_preserved": true,
+  "reader_pending": true,
+  "published": false
+}

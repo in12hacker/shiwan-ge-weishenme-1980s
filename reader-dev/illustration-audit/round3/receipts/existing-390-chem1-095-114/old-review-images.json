@@ -1,0 +1,86 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem096-generated-0377.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "b3e4368d92ab1171050069b1e1183d7a29ea35eefc404a71da44c29c25c7b512",
+    "mobile": ".review-stage/round3/existing-390-chem1-095-114/review-chem096-generated-0377-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "c526e885ee74539b732f3f1d3741b32faf35db99f274e8597be99164845d52a1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem098-generated-0379.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "0f41cd5ee55717720c4eb131fa024a41e5482150b2f499208129aa22b128ef6d",
+    "mobile": ".review-stage/round3/existing-390-chem1-095-114/review-chem098-generated-0379-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "bc1b62188b245e9ce6eadcc8501e65d8a153d8cd90c6d3462aaf615459287de8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem098-lenses-0379.webp",
+    "native_size": [
+      4069,
+      2860
+    ],
+    "sha256": "69abaa8183251b9caf77f722ecf8217a1efe8d68dae03ba69ca4c74e3e845987",
+    "mobile": ".review-stage/round3/existing-390-chem1-095-114/review-chem098-lenses-0379-390.png",
+    "mobile_size": [
+      390,
+      274
+    ],
+    "mobile_sha256": "85ecf8ca38f7398260a344175a6dcddaa815f4071dfaa245d38c2b62cbc0983c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/chemistry1-098-photochromic-original.webp",
+    "native_size": [
+      487,
+      936
+    ],
+    "sha256": "f5e98e09b85eff5f5a0300f92badd5d16cbf475889515cc471fc03a6ea22f5c1",
+    "mobile": ".review-stage/round3/existing-390-chem1-095-114/chemistry1-098-photochromic-original-390.png",
+    "mobile_size": [
+      390,
+      750
+    ],
+    "mobile_sha256": "fd545139f42915f78e520e429d52ec04297cf89399290c706bdd134c5f5d4c7f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem106-generated-0387.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "9f454540697e11b325df5e5c9b9b337d72c1b89fa81289bafeacce6c1ee63650",
+    "mobile": ".review-stage/round3/existing-390-chem1-095-114/review-chem106-generated-0387-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7a6307ece6e921e8288efa3ff6fc7b1b61acf42034eda330f9dc9a5c40aaaf6d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem106-pencil-macro-0387.webp",
+    "native_size": [
+      2680,
+      1663
+    ],
+    "sha256": "444392c34e45fe2c1350b74615afa483c202ce648386a7ad22539edbf3b14894",
+    "mobile": ".review-stage/round3/existing-390-chem1-095-114/review-chem106-pencil-macro-0387-390.png",
+    "mobile_size": [
+      390,
+      242
+    ],
+    "mobile_sha256": "9edc6ab7b51711dbe339e58d065da9069ddf542889ad39f946be20d03802f1f1"
+  }
+]

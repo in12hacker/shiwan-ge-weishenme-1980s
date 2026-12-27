@@ -1,0 +1,44 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem095-quartz-sand-0376.webp",
+    "native_size": [
+      900,
+      900
+    ],
+    "sha256": "597776d7def58dd1d1528f3a014c3ceacd7f63e1530dfd7b1bbb3e3d3ee5e896",
+    "mobile": ".review-stage/round3/existing-390-chem1-isolated-095-116/review-chem095-quartz-sand-0376-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b200e1d1f0e0dc640cbef2a45e8d6763b166997d163d58d639ecaa0b8c513125"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem116-met-0397.webp",
+    "native_size": [
+      1200,
+      802
+    ],
+    "sha256": "ed3d18b21824b692ff12018166e52be00d12326ec5172194a7a4b88749d86000",
+    "mobile": ".review-stage/round3/existing-390-chem1-isolated-095-116/review-chem116-met-0397-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "328b8353aff9a606ed81d1d95151d798a4d491da3bfebad44b987451d45481b4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem116-met-full-0397.webp",
+    "native_size": [
+      4000,
+      3000
+    ],
+    "sha256": "17b3584f6ac2b3300fca5033bf6a00315ac1fdef082a5dd39631270acd99f0c8",
+    "mobile": ".review-stage/round3/existing-390-chem1-isolated-095-116/review-chem116-met-full-0397-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "8c4ead1213945a3327dd7005a9ab67ca75cb14e314bcd6f71df107abcbaa5213"
+  }
+]
