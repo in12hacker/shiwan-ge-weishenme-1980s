@@ -1,0 +1,74 @@
+[
+  {
+    "path": "电子版/export/动物_1/004.html",
+    "sha256": "f12d90fa1960ef5f18f0e9e461a8d5efa39b09669cf9400d42f8b8d6f225eef8",
+    "git_blob": "a75457aed6c9ababf5d125ae4872b3a495a030d9",
+    "size": 60818,
+    "previous_sha256": "7e5f9394f1e6104720175182d5ac11dd6908bc7e9900013aa20520d2f2ccdb7b",
+    "previous_git_blob": "43263391e80717922fda46204a333b328cbbb7ce"
+  },
+  {
+    "path": "电子版/export/books/动物_1.html",
+    "sha256": "a07881fe50212f6206d9cca458717052052c7ea9c086ff3c71c1cb99a84807f6",
+    "git_blob": "36abd71a6108a1ef81ff1c91eaa2123cfc711fd0",
+    "size": 3622235,
+    "previous_sha256": "9530fb3324dfb353a18d5651724e2898979d6cff116c2c49130aa8dea68e54f6",
+    "previous_git_blob": "9f5200d098bf19fffaa712c43a0bbad702ac23ad"
+  },
+  {
+    "path": "电子版/export/动物_2/057.html",
+    "sha256": "ed6f19e54ae7b26e49ecdc587432a53891dd4ad9c92c6259b8fb6b16454b2693",
+    "git_blob": "8a3d34347d0b20d21ad2fa4f9dba93eb9931c7c7",
+    "size": 22982,
+    "previous_sha256": "f0c6212194255f8421ed00e70caab9fa7a86cb6ad2397c7b59178506b5aa9b6f",
+    "previous_git_blob": "6d01d0c6a5fe4ecd58110d6f3175cdeabcb5fcb2"
+  },
+  {
+    "path": "电子版/export/books/动物_2.html",
+    "sha256": "727a1aaedee2eea9976cb9dc9cc11f564e2aba9a51aa30a0c79e0456ceba677c",
+    "git_blob": "ef66b1c64211155d112cbc958cf61979a9327dc5",
+    "size": 3453686,
+    "previous_sha256": "b6c8cbc7f1ed3f88dbd19696d89c778bd49d45ca6a6c433f4e528ef27e62086b",
+    "previous_git_blob": "80e1718d202b4d2a3971bf917501aa807c01f2e3"
+  },
+  {
+    "path": "电子版/export/地学_1/074.html",
+    "sha256": "733bd99177e92ba822a9f302fdd680a0ec885b02cb2d90628b76addd730bced8",
+    "git_blob": "0158b2461c3dec847e672b5438d6e06ea0cdbe52",
+    "size": 32740,
+    "previous_sha256": "10c7ce337282f939b3e029cd5ba486f0e6f26a2d19d604793ee7e19538f84e83",
+    "previous_git_blob": "1abdf14f55a9b2634aa7b30095b4e7eb6ca6d2cf"
+  },
+  {
+    "path": "电子版/export/books/地学_1.html",
+    "sha256": "56900107adc2136d098b7b948789ee4a217460b62b82a9f1a3f62b732a8866f6",
+    "git_blob": "d7bff5cd255bc10243e0c59fd2b9588c69644819",
+    "size": 3705392,
+    "previous_sha256": "97a668fb048dc67ed85c731f3a7dab02fbe9c68028cb763b330b3241d0f089cb",
+    "previous_git_blob": "d64d0fd585f3dce9d1c5183d2017c3aba9831d10"
+  },
+  {
+    "path": "index.html",
+    "sha256": "11a8c05174bbd4c48619fa0fed25a8894180193d96f7dd7e38e1f53e721239fc",
+    "git_blob": "26ae9be0e5ad057366a2128044719386d8a321ed",
+    "size": 10888,
+    "previous_sha256": "bf050e90fa37cc74511b70d4e8418750c759ae2e3fcaccc96ab515b42752dd69",
+    "previous_git_blob": "404acac73808a1b16c28119a257953a0687537d9"
+  },
+  {
+    "path": "电子版/index.html",
+    "sha256": "71b2acc497b9ce393fe25d8a6b4ecfe3b28bf6a49440b05dcd3c24c3ce2d97a6",
+    "git_blob": "47d799c8428bb1a86c440df88eb769dbb1d23896",
+    "size": 4853,
+    "previous_sha256": "54d2942ddd5bb24ef1a44dbb9cd36e440dc52310554e000aa4792385acbfb766",
+    "previous_git_blob": "bd0d99808176646c2c450b637f37f09b2ae77d62"
+  },
+  {
+    "path": "电子版/data/manifest.js",
+    "sha256": "f869cc60eb7fdcd355b6eb1602413d665ca1b900eeece340bf5a308120c7976c",
+    "git_blob": "d4371a9f88b65edc8a5d1793950eff7b8a12c6cc",
+    "size": 2563,
+    "previous_sha256": "79c0b1e76b530f35e33507b9087d7efc4f88a7bcda5757fdb6a4e136a867ec17",
+    "previous_git_blob": "7f6f6db1fdc1707baa7907bba2b274e67ea80c4d"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "scope": "Three independent ordinary scientific reading-caption corrections; old articles, image bytes, old captions, safety gates, age pools and TTS unchanged. No new image or coverage counts.",
+  "science_independent": "/root/illustration_science: three exact evidence-based additions accepted. OpenStax Porifera, PLOS original Figure1 and original Scientific Reports Tuck et al 2021 paper model ratio 1:50.",
+  "reader_independent_candidate": "Actual nine frozen-path PASS, 7 added spans reverse byte-for-byte to previous six reading pages, 3 version tokens reverse to previous blobs. Dynamic production loader/mount/print: notes exactly once at approved targets; original alt/anchors/credits/figure order intact. 004 unregistered old cover not allowed dynamically. 057 note only orchard figure, 074 right piece. no-cache ordinary, protected synthetic no-store with zero image, rogue rejected. Registry SHA493437769289f3dbe51c75dc1009e62ef029a7c246ef33baea5de81c45b23c88 unchanged, 14 PDFs and 2 reading pools unchanged. Independently rechecked SCI three original sources.",
+  "delta_sha256": "e8adf6d0a8a2fbae6315e6e62827f401401e6c1b434a0be82341550b9b8859f3",
+  "scope_sha256": "0a42ed708764e5df62c4130339fbe4fb10ca1c654d9e7617ffe77735dd158595",
+  "master_commit": "725ddcb4d9bdcadfbf0cff101f5b4f3dcc92511c",
+  "master_tree": "ac6bd280c38fe45ab3fbfa4d3100fe364ea21a15",
+  "pages_commit": "d3a24dae95a90c2e8eea1241b5832460e506ec3e",
+  "pages_tree": "c799477e0fc2d0c358fe08d4774a15cc9c2c504b",
+  "pages_workflow_run": 52066956938,
+  "pages_workflow_status": "completed success",
+  "live_http_status": "independent_reader_pass_9_of_9_HTTP_200_and_exact_full_sha256",
+  "public_ref_verified_git_ls_remote": true,
+  "live_http_receipt": [
+    {
+      "path": "电子版/export/动物_1/004.html",
+      "http_status": 200,
+      "sha256": "f12d90fa1960ef5f18f0e9e461a8d5efa39b09669cf9400d42f8b8d6f225eef8",
+      "size": 60818
+    },
+    {
+      "path": "电子版/export/books/动物_1.html",
+      "http_status": 200,
+      "sha256": "a07881fe50212f6206d9cca458717052052c7ea9c086ff3c71c1cb99a84807f6",
+      "size": 3622235
+    },
+    {
+      "path": "电子版/export/动物_2/057.html",
+      "http_status": 200,
+      "sha256": "ed6f19e54ae7b26e49ecdc587432a53891dd4ad9c92c6259b8fb6b16454b2693",
+      "size": 22982
+    },
+    {
+      "path": "电子版/export/books/动物_2.html",
+      "http_status": 200,
+      "sha256": "727a1aaedee2eea9976cb9dc9cc11f564e2aba9a51aa30a0c79e0456ceba677c",
+      "size": 3453686
+    },
+    {
+      "path": "电子版/export/地学_1/074.html",
+      "http_status": 200,
+      "sha256": "733bd99177e92ba822a9f302fdd680a0ec885b02cb2d90628b76addd730bced8",
+      "size": 32740
+    },
+    {
+      "path": "电子版/export/books/地学_1.html",
+      "http_status": 200,
+      "sha256": "56900107adc2136d098b7b948789ee4a217460b62b82a9f1a3f62b732a8866f6",
+      "size": 3705392
+    },
+    {
+      "path": "index.html",
+      "http_status": 200,
+      "sha256": "11a8c05174bbd4c48619fa0fed25a8894180193d96f7dd7e38e1f53e721239fc",
+      "size": 10888
+    },
+    {
+      "path": "电子版/index.html",
+      "http_status": 200,
+      "sha256": "71b2acc497b9ce393fe25d8a6b4ecfe3b28bf6a49440b05dcd3c24c3ce2d97a6",
+      "size": 4853
+    },
+    {
+      "path": "电子版/data/manifest.js",
+      "http_status": 200,
+      "sha256": "f869cc60eb7fdcd355b6eb1602413d665ca1b900eeece340bf5a308120c7976c",
+      "size": 2563
+    }
+  ],
+  "live_science_note_counts": "004 single 2 and book 1; 057 single 1 and book 1; 074 single 1 and book 1; total 7. Three version entrypoints all caption-g exactly once.",
+  "final_coverage": {
+    "previous_online_quality_images_unchanged": 13,
+    "new_figures": 0,
+    "coverage_delta": 0,
+    "existing_coverage": "1736/1918",
+    "imagegen_online": 0
+  }
+}

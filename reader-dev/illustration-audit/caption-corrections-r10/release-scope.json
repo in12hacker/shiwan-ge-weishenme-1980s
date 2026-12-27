@@ -1,0 +1,48 @@
+{
+  "master_base": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+  "pages_base": "f49a2ccf2425b617b4d37d5dc3b70238503b869f",
+  "version_before": "reader-figure-r8-20261227-f",
+  "version_after": "reader-figure-r10-20261227-caption-g",
+  "scope": "Three existing ordinary figure captions only, added text, no images/registry/reading safety or age pool/tts modification; all nine files reverse-exact. In 004 the single-page static old cover and approved research figure both carry same clarification; book never contains the old cover, and approved figure carries the clarification. Old cover still unapproved. 057 and 074 source cited in unchanged original evidence paragraph.",
+  "notes": {
+    "动物_1/004": "以图中的管状海绵为例，水从体壁的小孔进入，从较大的出水口流出。",
+    "动物_2/057": "原研究图1比较荷兰所研究的果园中有无繁殖大山雀时的苹果受损情况，纵轴是被毛虫损坏的苹果所占百分比，不是毛虫密度；这些结果不能直接推广到所有果园。",
+    "地学_1/074": "图中数据来自Tuck等（2021，《Scientific Reports》11卷5523号论文）的1∶50礁岛实验室模型（按模型研究报告的尺度表达），不是南海实地测量，也不能据此认为每座岛都会长高。"
+  },
+  "sources": {
+    "动物_1/004": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+    "动物_2/057": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000202",
+    "地学_1/074": "https://www.nature.com/articles/s41598-021-85076-x"
+  },
+  "targets": {
+    "动物_1/004": [
+      [
+        "cover-color-0003.webp",
+        "figcaption",
+        true
+      ],
+      [
+        "review-animal1-004-asconoid-83b62188aa40.png",
+        "figcaption",
+        false
+      ]
+    ],
+    "动物_2/057": [
+      [
+        "review-057-orchard-fig1-0197.webp",
+        "strong",
+        false
+      ]
+    ],
+    "地学_1/074": [
+      [
+        "review-earth1-074-reef-island-data-0862.webp",
+        "strong",
+        false
+      ]
+    ]
+  },
+  "registry_sha256": "493437769289f3dbe51c75dc1009e62ef029a7c246ef33baea5de81c45b23c88",
+  "coverage_delta": 0,
+  "new_image_count": 0
+}

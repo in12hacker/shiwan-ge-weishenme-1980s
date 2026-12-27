@@ -1,0 +1,77 @@
+[
+  {
+    "stable_id": "动物_1/004",
+    "previous_frozen_status": "pending-next-approved-increment",
+    "status": "verified_live_additive_science_note_9_http_exact"
+  },
+  {
+    "stable_id": "动物_2/001",
+    "previous_frozen_status": "pending-next-approved-increment",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "动物_2/057",
+    "previous_frozen_status": "pending-additive-clarification",
+    "status": "verified_live_additive_science_note_9_http_exact"
+  },
+  {
+    "stable_id": "动物_2/116",
+    "previous_frozen_status": "pending-additive-clarification",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "化学_1/037",
+    "previous_frozen_status": "conditional if old modern guide does not already clarify, verify before additive correction",
+    "status": "conditional_not_checked"
+  },
+  {
+    "stable_id": "医学_1/126",
+    "previous_frozen_status": "pending-additive-only",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "地学_1/071",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "地学_1/074",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "verified_live_additive_science_note_9_http_exact"
+  },
+  {
+    "stable_id": "地学_1/098",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "植物_2/137",
+    "previous_frozen_status": "verified_live_additive_species_correction_old_figure_preserved",
+    "status": "already_verified_live_not_revised"
+  },
+  {
+    "stable_id": "植物_2/037",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "植物_2/110",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "气象_1/028",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "气象_1/031",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  },
+  {
+    "stable_id": "物理_1/111",
+    "previous_frozen_status": "pending_no_publication_evidence_not_claimed",
+    "status": "pending_unchanged_not_reviewed_in_this_release"
+  }
+]
