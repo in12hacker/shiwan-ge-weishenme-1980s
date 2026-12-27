@@ -1,0 +1,50 @@
+{
+  "reviewer": "reader_safe_batch independent direct report",
+  "key": "动物_2/047",
+  "verdict": "PASS",
+  "scope": "four exact static/single/book/dynamic/print reading candidate paths; reverse insertion preserves original bytes; prior approved objects unchanged, unregistered new figures rejected, original PDFs 14 and 2 age pools unchanged; actual original JPEG and 390, CC BY2 and 2 independent science sources verified; no hardware voice test claimed.",
+  "candidate_delta_sha256": "12dea59953fa3c146c2a9a8525de0ced101bb3977cea9d9037275f1449cc8fdc",
+  "public_http_verification": {
+    "workflow_id": 52049959185,
+    "workflow_conclusion": "success",
+    "http_200_count": 4,
+    "expected_exact_sha_count": 4,
+    "paths": [
+      {
+        "path": "电子版/export/动物_2/047.html",
+        "sha256": "529703c6d06294f444e4067ddb8c5039bb4469436ad6c50bf06ae55bb3009eb6",
+        "git_blob": "8f06f09d12ce051fc8f396fd97629631dc6f625c",
+        "size": 27394,
+        "previous_sha256": "26cf087ed8614a811adefeb75dde1ff022eae7e90fa537242f88256bd6292b76",
+        "previous_git_blob": "81b345ef3420e7e040d6bf6c7a4d4151a42f5aea"
+      },
+      {
+        "path": "电子版/export/books/动物_2.html",
+        "sha256": "0e9bed4d5dadc136c257d6bd6a971c9bfb06c1a6e48ec2819b0c8833132761aa",
+        "git_blob": "cded1ebe26140caf14798dd630a9fa467471c1a4",
+        "size": 3450614,
+        "previous_sha256": "ef082ec3d4a9eb98d9eafab3bf458c2614d413aa324beba48a16785d9465dfff",
+        "previous_git_blob": "4f86ec41c2cc0dae553fa42e0ae6f4c3aa7d8fa9"
+      },
+      {
+        "path": "电子版/assets/kids-answer.js",
+        "sha256": "950f526bbdc9c8a366a7c63543e811e7307ab09c19ae2bdb847acb9fa73b8f00",
+        "git_blob": "b7daada2f70ae49904633bd365d2ec7017dc9e06",
+        "size": 144068,
+        "previous_sha256": "a7a4aa186c28fd889ecf68943fd24300851fcd27ac4d3d111ab1910a9be87b6e",
+        "previous_git_blob": "255368454c97199481e69844556179b9f2f2bfbc"
+      },
+      {
+        "path": "电子版/assets/supplement-figures/review-animal2-047-cuckoo-host-db6a86b285ef.jpg",
+        "sha256": "db6a86b285efcd00f500c23f4e670c750953856daf37cc36746cb3e2f8f23d7c",
+        "git_blob": "3199689bb1d394b760f03be384f02a9f598328f5",
+        "size": 4219879,
+        "previous_sha256": null,
+        "previous_git_blob": null
+      }
+    ]
+  },
+  "master_ref": "67a3f9fb191290ae98832bd9d3d9e465611b4ea0",
+  "pages_ref": "9a227fb408b28c0f10f7876de3729a3e1fea2404",
+  "coverage_increment": 0
+}

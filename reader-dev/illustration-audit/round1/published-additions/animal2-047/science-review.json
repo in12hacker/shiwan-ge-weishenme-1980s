@@ -1,0 +1,24 @@
+{
+  "key": "动物_2/047",
+  "reviewer": "illustration_science, actual independent direct report",
+  "native_sha256": "db6a86b285efcd00f500c23f4e670c750953856daf37cc36746cb3e2f8f23d7c",
+  "mobile_sha256": "6a49f3d12e8760cc62098d797a1ee1ac3c4278a86faf1a1ffc65187de1baf28f",
+  "native_size": [
+    3167,
+    2083
+  ],
+  "mobile_size": [
+    390,
+    257
+  ],
+  "science_accuracy": "PASS",
+  "explanatory_power": "PASS",
+  "publication_quality": "PASS",
+  "mobile_readability": "PASS",
+  "source_license": "Paul Balfe CC BY2.0, independently verified",
+  "note": "左乌鸦衔食、右鹃幼鸟张口，原生及390均实开；真实自然巢寄生育幼，非普通杜鹃同种，不冒认吞下或同窝连续记录。",
+  "coverage_increment": 0,
+  "existing_images_preserved": true,
+  "reader_pending": true,
+  "published": false
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "key": "动物_2/047",
+    "volume": "动物_2",
+    "id": 47,
+    "title": "杜鹃不筑巢、不育雏，它怎样繁殖后代？",
+    "author": null,
+    "metadata_status": "public stable title verified; no original wording changes",
+    "path": "paul-balfe-cuckoo-host-original.jpg",
+    "sha256": "db6a86b285efcd00f500c23f4e670c750953856daf37cc36746cb3e2f8f23d7c",
+    "width": 3167,
+    "height": 2083,
+    "mobile_path": "paul-balfe-cuckoo-host-390.png",
+    "mobile_sha256": "6a49f3d12e8760cc62098d797a1ee1ac3c4278a86faf1a1ffc65187de1baf28f",
+    "mobile_width": 390,
+    "mobile_height": 257,
+    "role": "science-main-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent four-gate PASS, reader pending, not published",
+    "source": "https://australian.museum/learn/animals/birds/channel-billed-cuckoo/",
+    "source_label": "Australian Museum: Channel-billed Cuckoo natural brood parasitism",
+    "sources_additional": [
+      {
+        "url": "https://afo.birdlife.org.au/afo/index.php/afo/article/download/502/486",
+        "label": "BirdLife Australia published field observations of host rearing"
+      }
+    ],
+    "caption": "澳大利亚野外真实记录：托雷斯乌鸦衔食，沟嘴鹃幼鸟张嘴求食。沟嘴鹃是一种巢寄生鸟，幼鸟由异种寄主育雏。照片中的沟嘴鹃并不是原书所举普通杜鹃的同一种；照片只记录当时求食一刻，与前面的馆藏鸟蛋并非同窝的连续记录。",
+    "alt": "真实野外照片：托雷斯乌鸦在树枝左侧衔着食物，右侧沟嘴鹃幼鸟张嘴求食。",
+    "technique": "自然现场摄影；使用Commons当前原件完整字节，不重绘或插值；独立390等比缩小。",
+    "media_attribution": [
+      {
+        "path": "paul-balfe-cuckoo-host-original.jpg",
+        "creator": "Paul Balfe",
+        "author": "Paul Balfe",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Torresian_Crow_surrogate_mother_about_to_feed_Juvenile_Channel-billed_Cuckoo_-_Flickr_-_PaulBalfe.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Torresian_Crow_surrogate_mother_about_to_feed_Juvenile_Channel-billed_Cuckoo_-_Flickr_-_PaulBalfe.jpg",
+        "width": 3167,
+        "height": 2083,
+        "sha256": "db6a86b285efcd00f500c23f4e670c750953856daf37cc36746cb3e2f8f23d7c",
+        "transformations": "Commons现有作者照片衍生单幅裁件，2018现场原照片，2021年Commons衍生裁件；本项目不再裁剪或改绘，另390按比例。"
+      }
+    ],
+    "byte_size": 4219879
+  }
+]

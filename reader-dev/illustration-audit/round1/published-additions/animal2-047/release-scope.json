@@ -1,0 +1,15 @@
+{
+  "key": "动物_2/047",
+  "base_master": "1f26680ebc5f8e6985797dbb2a423640bd1551cd",
+  "base_pages": "c601048a62c7e5b2e1700a517e896d61a6c0a8b1",
+  "only_paths": [
+    "电子版/export/动物_2/047.html",
+    "电子版/export/books/动物_2.html",
+    "电子版/assets/kids-answer.js",
+    "电子版/assets/supplement-figures/review-animal2-047-cuckoo-host-db6a86b285ef.jpg"
+  ],
+  "old_figure_removal": 0,
+  "old_html_reverses_exact": true,
+  "coverage_increment": 0,
+  "scope": "append one independently SCI-passed publisher quality original natural photograph; preserve all original images/text and safety configuration; reader pending, no publication"
+}
