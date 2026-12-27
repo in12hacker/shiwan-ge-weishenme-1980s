@@ -1,0 +1,72 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-026-foucault-0933.webp",
+    "native_size": [
+      2048,
+      1536
+    ],
+    "sha256": "1a205fe7c594efb4424f567010d4a93f244801bf0e2473cb11bbd7d68c70d01f",
+    "mobile": ".review-stage/round6/existing-390-ordinary-zero-pool-verified/review-astr1-026-foucault-0933-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "39bff42d86a81b8176a28fe4370e5ab82aa57ad7d57f6804a1191d5235d882b0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-031-moon-illusion-concept-0938.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "188a4a5ea3d35f526d06d1d9159043ac5e59da7d98b69d30c3fdded1c5a2aaa5",
+    "mobile": ".review-stage/round6/existing-390-ordinary-zero-pool-verified/review-astr1-031-moon-illusion-concept-0938-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "1638a4cbe4ddaa6c3042d60ade6ec12c9ce9602b385eee73b1d7bfa3955fcb70"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-087-venus-phases-geometry-0994.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "fab4a3155f22f7495818f4f2e37a1f91fbf3e46f401b696ed87a3375e832495b",
+    "mobile": ".review-stage/round6/existing-390-ordinary-zero-pool-verified/review-astr1-087-venus-phases-geometry-0994-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "108a9c6fecb3f070a3e344b6f23401bcf6bb6ba92c61d4f703e6330b5725b613"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/astro1-087-venus-original.webp",
+    "native_size": [
+      955,
+      470
+    ],
+    "sha256": "a0170be5527f349fd8b2c1548a1aabb20b7fe2bfcd936176696a591424e2d1d9",
+    "mobile": ".review-stage/round6/existing-390-ordinary-zero-pool-verified/astro1-087-venus-original-390.png",
+    "mobile_size": [
+      390,
+      192
+    ],
+    "mobile_sha256": "4198e1d1716d6a845fa1ad257bda3c689b45ae842f08eec01becd049274fd4c4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-math1-002-zero-temperature-place-value-1045.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "ee311f9311938473966ef582643f882c02fe0011a7448d2982149fedd14611e9",
+    "mobile": ".review-stage/round6/existing-390-ordinary-zero-pool-verified/review-math1-002-zero-temperature-place-value-1045-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "882bd785eaecf91ce7e01b69d7cdb89c171428c2924722e850f75c4156836eed"
+  }
+]

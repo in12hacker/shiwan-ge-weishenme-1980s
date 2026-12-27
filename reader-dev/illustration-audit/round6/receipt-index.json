@@ -1,0 +1,74 @@
+[
+  {
+    "group": "existing-390-astr1-024-043",
+    "path": "existing-390-astr1-024-043/old-review-images.json",
+    "asset_records": 17,
+    "sha256": "0a155717afff3441ed836091ec82113847f9fb8880d3735370d61a7a343de96b"
+  },
+  {
+    "group": "existing-390-astr1-044-063",
+    "path": "existing-390-astr1-044-063/old-review-images.json",
+    "asset_records": 19,
+    "sha256": "c6a6dc80217de43b7bb00bdea7e0dc7dee9fa62cc18a3ab2706ab8b93ccdcef0"
+  },
+  {
+    "group": "existing-390-astr1-064-083",
+    "path": "existing-390-astr1-064-083/old-review-images.json",
+    "asset_records": 22,
+    "sha256": "ce2d79598db585ffc54fded2c5263e09bf91cef8f115d3798ab31c9b940ced6c"
+  },
+  {
+    "group": "existing-390-astr1-084-103",
+    "path": "existing-390-astr1-084-103/old-review-images.json",
+    "asset_records": 23,
+    "sha256": "d470e995ac0cc33495c8bcf96f60463de054f6420f3103ea348a6968b7ea0157"
+  },
+  {
+    "group": "existing-390-astr1-104-123-recovered",
+    "path": "existing-390-astr1-104-123-recovered/old-review-images.json",
+    "asset_records": 18,
+    "sha256": "511cc0e4fdc9150a566d2dd1d818d8720e53dfd3ae1d65fd0560913d28517869"
+  },
+  {
+    "group": "existing-390-astr1-124-136-math1-first",
+    "path": "existing-390-astr1-124-136-math1-first/old-review-images.json",
+    "asset_records": 7,
+    "sha256": "bf9935e98a3c1386258aa1cdc76894e72137630fd9826aabdf653a7cfc3803e5"
+  },
+  {
+    "group": "existing-390-isolated-explicit",
+    "path": "existing-390-isolated-explicit/old-review-images.json",
+    "asset_records": 21,
+    "sha256": "183989bd2b69d4922d30f2f8b62edf45033a4bf1779692ea045db2b7c7207332"
+  },
+  {
+    "group": "existing-390-math1-001-020",
+    "path": "existing-390-math1-001-020/old-review-images.json",
+    "asset_records": 20,
+    "sha256": "4a82dfe5aaa041d62217f3adddc7ec96947373957d58528911bdeffd46099c89"
+  },
+  {
+    "group": "existing-390-math1-021-040",
+    "path": "existing-390-math1-021-040/old-review-images.json",
+    "asset_records": 20,
+    "sha256": "c0f85a22604ed7b31dd6c4a91a8b6d1aacacfbcef80770868a9d083357aa5036"
+  },
+  {
+    "group": "existing-390-math1-041-060",
+    "path": "existing-390-math1-041-060/old-review-images.json",
+    "asset_records": 20,
+    "sha256": "d8096352c90da2641df7a37f9703d732664ab405e42d302f16ad5fa9f4870d08"
+  },
+  {
+    "group": "existing-390-math1-061-067-recovered",
+    "path": "existing-390-math1-061-067-recovered/old-review-images.json",
+    "asset_records": 18,
+    "sha256": "5bcef28a581a33edc0c26f039f949cf0c79e562ba8c751e25d553b1cca79ad96"
+  },
+  {
+    "group": "existing-390-ordinary-zero-pool-verified",
+    "path": "existing-390-ordinary-zero-pool-verified/old-review-images.json",
+    "asset_records": 5,
+    "sha256": "77a74d86ae99650b9aead8dd074ca9c54b400c1df028cf08f2a02938b9c1c5db"
+  }
+]

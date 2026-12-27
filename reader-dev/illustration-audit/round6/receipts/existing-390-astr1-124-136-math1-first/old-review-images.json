@@ -1,0 +1,100 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-124-civil-timezone-offsets-1031.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "ec785d78df703472b9d971bcd28c6ad4ccf89212a000a0168feee5ae88b9bb9e",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-124-civil-timezone-offsets-1031-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "81dd6bedabb19fd11ccf08e4af509f53678517450d84290bd50e386b3ad87ba6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-125-sexagenary-cycle-1032.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "e70e5078dc7c71818dcd7ac63fd5061b3e39d938a784709059b190e29f607292",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-125-sexagenary-cycle-1032-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "624035b60cb3729c170e9bad2090ff956199b946c5037641039acd7d3099303f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-126-lunar-months-tropical-year-1033.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "8bcfd3004d6fa8e961bf359df3dc478929a805697ef20a762a436376c518b4c8",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-126-lunar-months-tropical-year-1033-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "1366ac81cbdbdf250eee814508b2b04a319a0b5920b79a032ae314d28d031b5e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-127-leap-day-and-leap-month-1034.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "5edac886074fb1b87c5d6527dde89649834bda060201095c06874cb8deeee3e5",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-127-leap-day-and-leap-month-1034-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "2f606d6171d9572eab00b7f824656d5a68a455a90543c6939fed48732e6767c4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-128-gregorian-month-lengths-1035.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "48ea6c545b84f04114b956c78cb2cf6db26ac91e851210b2bc1f32c91f0aefc5",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-128-gregorian-month-lengths-1035-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "7a2b8c59b2ce008663a6769ef511200d1ba99ea8e716caf5deb65fb5165c8974"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-129-solar-terms-longitude-1036.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "04528eb8fd78a1303d39c97a99283fc8417fc3dc842bdbd7a503d70813a29a29",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-129-solar-terms-longitude-1036-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "b18ddaa4f8ae9f39ec1339e40635ee6dba1345c0087eb1f093a624215e70d2a0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-130-paranal-clouds-1037.webp",
+    "native_size": [
+      3500,
+      2342
+    ],
+    "sha256": "df91c3439907d3ed2c30fc60a1005a354ef76faf5bee1e2ed52ff756a1c7eedc",
+    "mobile": ".review-stage/round6/existing-390-astr1-124-136-math1-first/review-astr1-130-paranal-clouds-1037-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "e80e5d87d7ffd3abf6873a48ff9d98ce05cfa17c24659253ce4a7f070256604b"
+  }
+]

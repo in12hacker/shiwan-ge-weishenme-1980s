@@ -1,0 +1,240 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-024-earth-orbit-data-0931.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a9803563908a332b117f4cd8342c209a1caa8b75223368a8d062171851ff9449",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-024-earth-orbit-data-0931-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "b3d4d40ad5a18d30b02ad29ca83275524c9820f6e04eafac1bdb1da076935abe"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-025-orbit-force-0932.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "d26459c035d21e9dd6628703efdf8921f44ae82c5df23928b2c611fe8b6c023e",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-025-orbit-force-0932-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "d43c96e0e52544b06d2aa8fa9d4eb5adec31236a5b982cde62800d14ef586dcf"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-027-sunrise-geometry-0934.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "01157a97efe703a7881ae7e0ff48aa8045643e5386af122638eca87ffd1849f9",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-027-sunrise-geometry-0934-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "2d954231dcf1025115145f0a3cc60680d722cb31234a814f9ddc41af31f850b1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-028-lod-2024-0935.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "7cd31327f648bf893de45a46d8b463d7acd4f5f1284afb5ee57a8ddbafd61755",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-028-lod-2024-0935-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "766331d1a613d899e47781aaeb0a1ca971ad4533cd66926ca62bdf8cbed2a5b4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-029-polar-solstices-0936.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "e690ed7b903201ca71a3015d068f19afc5a8b2f837c216b5ca4fb156f4d9d85b",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-029-polar-solstices-0936-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "ea74613bb9d4dd163002eb88b3dbcd87fe8687ffe83d757272c2f52e312c2171"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-030-red-sunset-airpath-0937.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "0f52e1a0b0b37bb7feb9b44adfacd3f1ce968964eefef260401583870d128682",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-030-red-sunset-airpath-0937-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "4c3d61ac01a2c983efec80d8cb8c7a80ad52779f42d76b900de38deba5e77c48"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-030-iss-sunset-0937.webp",
+    "native_size": [
+      1000,
+      664
+    ],
+    "sha256": "9ff531d05a1df2c28ae3dbc6dd1747f3e69885f783dcc72ca4e1789ef1a32785",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-030-iss-sunset-0937-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "252d79a3975f375d56d0c060b82249d551016dff71dd57f97f50da6135299f0e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/astro1-030-sunset-original.webp",
+    "native_size": [
+      823,
+      601
+    ],
+    "sha256": "683d0e6c2e768e38dc2d9753c037871957b5d2e9ff7366970a1a706bc52a669e",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/astro1-030-sunset-original-390.png",
+    "mobile_size": [
+      390,
+      285
+    ],
+    "mobile_sha256": "e04b5dfda1ed33c17406e57384bb789fdc14e0de9e064ae36517c8b3596ddd97"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-032-sun-refraction-0939.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "6f5d8cc95ebec679b1d112bf5df44195682922a5d7f017f4b7be2200d7638bf3",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-032-sun-refraction-0939-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "82c548d22c1dae2f70d77c1c098f9264a735dd0cc0ebff927f9cb223ffaca747"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-039-moon-locked-face-0946.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "3aae64b01bd09b2efd417d66b36b25828bca76cea8ecf8768fedbb3bff01a5fd",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-039-moon-locked-face-0946-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "7a7bd81c4850bedc649ff09bfe6926d8785405802e43ee9cbb7ed323aa6e9ce5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-040-lola-near-0947.webp",
+    "native_size": [
+      1800,
+      1800
+    ],
+    "sha256": "5763b5ca027824e0e7d29fed9c4354dfe60a2f9b8a3dcd08e523dc900efdbb75",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-040-lola-near-0947-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "cc85b998ab9a146618861cd005281e7c8340255ffa2d89e481bf06f86481958d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-040-lola-far-0947.webp",
+    "native_size": [
+      1800,
+      1800
+    ],
+    "sha256": "dd9bd9a594c99566cabbfdb8777df03b48a92c2fd0ca24d9e8aa97e7b9aa4900",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-040-lola-far-0947-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "9095b2140b8118028c577499c46530db9e89cf730071adfc69cf79a9671c3b3f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-041-tycho-topography-0948.webp",
+    "native_size": [
+      2560,
+      1440
+    ],
+    "sha256": "4b1c8019d782d68e8856d2c3d13764119658ca20f992da6efe7c2da1d933c5fb",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-041-tycho-topography-0948-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "91078cfd4692f12b95ff7d5a1f219351fad8deb3892eb31d7e0b81f94912b5db"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-041-before-after-0948.webp",
+    "native_size": [
+      1100,
+      545
+    ],
+    "sha256": "cc28b05a971d1bc9d85c727ee5c0f2d08cee26ea19197394b3ef5b75f8f94d9d",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-041-before-after-0948-390.png",
+    "mobile_size": [
+      390,
+      193
+    ],
+    "mobile_sha256": "065359bc8bba3ac78a83478cf3a62845ac9a0855c7f9b592351d4c26483bf6ce"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-042-day-moon-geometry-0949.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "b22a064877a64b85ef8315ffd85a180c3747b9699be5bb9e2e425a6bc0b2103f",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-042-day-moon-geometry-0949-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "f23f3a940a370904133a4f05c7d6a856a6c0726656f2e63696b4bc1937f4c7ce"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-042-daylight-moon-0949.webp",
+    "native_size": [
+      3024,
+      4032
+    ],
+    "sha256": "fe9eda2bd584a1dab16ce5750b0c88cc9c5988e6a6b4831d074a94d073baeec7",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-042-daylight-moon-0949-390.png",
+    "mobile_size": [
+      390,
+      520
+    ],
+    "mobile_sha256": "6388354e1e04350c319edb9ef63f178e9ec7dfe8b9e84a36db85913404b92abf"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-043-moonrise-calendar-0950.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "d51a3150154ffc9caf1159a77fec4d4557a125fad09cdd3703a29d7f7a75d7ac",
+    "mobile": ".review-stage/round6/existing-390-astr1-024-043/review-astr1-043-moonrise-calendar-0950-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "db87cf2ea6ff987cd5e06d48ac4779f2516f59e0b8c5bd0295b595f2f379d330"
+  }
+]

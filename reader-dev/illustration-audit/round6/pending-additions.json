@@ -1,0 +1,332 @@
+[
+  {
+    "key": "天文_1/026",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实静态傅科摆欠自然旋转机制"
+  },
+  {
+    "key": "天文_1/028",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "日长变化数据已保，欠自然月潮与大气海洋角动量交换"
+  },
+  {
+    "key": "天文_1/031",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "同直径月亮缺真实视觉错觉景象"
+  },
+  {
+    "key": "天文_1/032",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然上/下缘折射，补太阳高度与颜色差异，不观日"
+  },
+  {
+    "key": "天文_1/039",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "同步状态和自然潮汐锁定原因"
+  },
+  {
+    "key": "天文_1/043",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "月公转相对地球自转造成每日迟异"
+  },
+  {
+    "key": "天文_1/045",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然观察视角"
+  },
+  {
+    "key": "天文_1/046",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然尘埃性质而非灰点"
+  },
+  {
+    "key": "天文_1/049",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然照明的连续第三状态"
+  },
+  {
+    "key": "天文_1/050",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "视直径与亮度关系"
+  },
+  {
+    "key": "天文_1/052",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "旧圆示意缺自然太阳层次真实专业图，独签新NASA图待线上"
+  },
+  {
+    "key": "天文_1/053",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "太阳内部能量的普通机制"
+  },
+  {
+    "key": "天文_1/057",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实日/月食与阴影几何，不观日"
+  },
+  {
+    "key": "天文_1/058",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "多年月食日食次数统计"
+  },
+  {
+    "key": "天文_1/059",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "天象自然周期原因"
+  },
+  {
+    "key": "天文_1/062",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "日食月食科学价值对照"
+  },
+  {
+    "key": "天文_1/063",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实掩星观测"
+  },
+  {
+    "key": "天文_1/065",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "地火相对运动视角"
+  },
+  {
+    "key": "天文_1/066",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "共同盘面形成"
+  },
+  {
+    "key": "天文_1/068",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "木星反射与恒星自身可见光"
+  },
+  {
+    "key": "天文_1/072",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实云成分自然形成"
+  },
+  {
+    "key": "天文_1/082",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "实际发现证据及不同依据"
+  },
+  {
+    "key": "天文_1/083",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "已发现天体和假说证据区分"
+  },
+  {
+    "key": "天文_1/087",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实金星相位/薄暗缘关系，保历史参考"
+  },
+  {
+    "key": "天文_1/091",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然稀薄彗尾和真实证据"
+  },
+  {
+    "key": "天文_1/092",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "流星空气相互作用发光一般原理"
+  },
+  {
+    "key": "天文_1/093",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然前后相对粒子通量"
+  },
+  {
+    "key": "天文_1/095",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "多流星共同辐射点证据"
+  },
+  {
+    "key": "天文_1/102",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "星色与温度自然关系"
+  },
+  {
+    "key": "天文_1/103",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "同星背景真实比较"
+  },
+  {
+    "key": "天文_1/107",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实白矮星性质"
+  },
+  {
+    "key": "天文_1/111",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "新星亮度的正常变化和光回波区别"
+  },
+  {
+    "key": "天文_1/112",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然投影观测"
+  },
+  {
+    "key": "天文_1/113",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "多类观测科学证据"
+  },
+  {
+    "key": "天文_1/119",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通原子频率稳定概念"
+  },
+  {
+    "key": "天文_1/120",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "轴倾和光照的自然昼夜关系"
+  },
+  {
+    "key": "天文_1/122",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然地球日期和时间"
+  },
+  {
+    "key": "天文_1/123",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "地球自转相对运动的自然概念"
+  },
+  {
+    "key": "天文_1/124",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "约定与地方经度"
+  },
+  {
+    "key": "天文_1/128",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "月份天数的历法历史"
+  },
+  {
+    "key": "数学_1/001",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实历史数字印记"
+  },
+  {
+    "key": "数学_1/005",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实钟面与角度"
+  },
+  {
+    "key": "数学_1/011",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "误差范围可视"
+  },
+  {
+    "key": "数学_1/017",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "清楚有序集合"
+  },
+  {
+    "key": "数学_1/020",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实鸽巢场景"
+  },
+  {
+    "key": "数学_1/022",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更清晰数学视觉证据"
+  },
+  {
+    "key": "数学_1/023",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更清晰数学视觉证据"
+  },
+  {
+    "key": "数学_1/024",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更清晰数学视觉证据"
+  },
+  {
+    "key": "数学_1/026",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "更清晰数学视觉证据"
+  },
+  {
+    "key": "数学_1/032",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "小数点按位对齐及抵消"
+  },
+  {
+    "key": "数学_1/033",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "规则的直观可视解释"
+  },
+  {
+    "key": "数学_1/038",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "二进制唯一性及全部数字分布"
+  },
+  {
+    "key": "数学_1/041",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "日期历轮"
+  },
+  {
+    "key": "数学_1/043",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "逐位排算布局"
+  },
+  {
+    "key": "数学_1/045",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "三叉或筛选矩阵"
+  },
+  {
+    "key": "数学_1/048",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "完整逻辑关系"
+  },
+  {
+    "key": "数学_1/049",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "三叉或筛选矩阵"
+  },
+  {
+    "key": "数学_1/052",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "实际豆子分组"
+  },
+  {
+    "key": "数学_1/057",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "公式关系的直观视觉"
+  },
+  {
+    "key": "数学_1/058",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "公式关系的直观视觉"
+  },
+  {
+    "key": "数学_1/059",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "棋盘增长"
+  },
+  {
+    "key": "数学_1/060",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "两类递推示意"
+  },
+  {
+    "key": "数学_1/063",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实九连环结构与数学关联"
+  },
+  {
+    "key": "数学_1/067",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实三维莫比斯带"
+  },
+  {
+    "key": "数学_1/128",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "阶梯配对"
+  },
+  {
+    "key": "数学_1/129",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "面积分割"
+  }
+]

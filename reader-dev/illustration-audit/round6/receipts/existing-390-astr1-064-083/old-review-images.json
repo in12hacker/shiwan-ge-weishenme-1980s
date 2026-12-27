@@ -1,0 +1,310 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-064-eight-planets-0971.webp",
+    "native_size": [
+      1600,
+      1600
+    ],
+    "sha256": "6feb1fb273c02078178eb46d07201e65048c500461994d2b78e77c584c211f63",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-064-eight-planets-0971-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "b45d41f5763c7292f57ad9c2d01bcd03c75040232c8d4570b9973549fa0fa0fe"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-065-mars-apparent-retrograde-0972.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4bf021d7c0cd42d5bd7bc2b1c44aab47d6608476b936b84184f28a9c23b04fbf",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-065-mars-apparent-retrograde-0972-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "f1434cfa04f93c1906078c4248165cfaf5cd8d1719696c6a10bb3dd52e3d51c4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-066-planet-orbit-inclination-0973.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "d94bb4227d8b5c9615a1a68648e51961e6d13affb29ea0578864af02c717483d",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-066-planet-orbit-inclination-0973-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "afb8023822f3ecdc6302158fb441a30004f4cc059363538e1a23b8f3bc0e2caa"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-068-jupiter-two-wavelengths-0975.webp",
+    "native_size": [
+      2870,
+      1545
+    ],
+    "sha256": "fc286312ab45539fd17871ed8d5f2f22f4c76affbcefe72e5339718aebd29674",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-068-jupiter-two-wavelengths-0975-390.png",
+    "mobile_size": [
+      390,
+      210
+    ],
+    "mobile_sha256": "21dbadb0719d174b7d19434b5468f5a2a7857c3aed2cfcc7543e28c1ee3eb548"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-069-atmospheric-scintillation-0976.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "d8370c5773e8db25573488b85bf03840fbe911638381c6fc32167801c5f66302",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-069-atmospheric-scintillation-0976-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "1b0f3ee88e64b8edab980f167bc7f6536b212b987cc270a2506705bd824cf8b2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-070-mercury-0977.webp",
+    "native_size": [
+      1920,
+      1080
+    ],
+    "sha256": "6fb0696c2a583d93e111bf0fca4efb9a025d574a7a6599facbf32acc4d037648",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-070-mercury-0977-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "7795a9ef3bb795ce2882077d5e7dbcaaeff967649527855cb238218c55215e5e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-071-mercury-ice-0978.webp",
+    "native_size": [
+      4000,
+      2179
+    ],
+    "sha256": "d5cd54da22d06eb3cddc27c4535a3d00357e73cf86570e1f0bcfeffea324db89",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-071-mercury-ice-0978-390.png",
+    "mobile_size": [
+      390,
+      212
+    ],
+    "mobile_sha256": "cebfe9d251123d756dfde7c0c8d01414cf72ebfc375defe94a504de54c505258"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-072-venus-clouds-0979.webp",
+    "native_size": [
+      2245,
+      1096
+    ],
+    "sha256": "820deebf09fbfd18e0081c6c06c0eed63b0fc87333bba23aabd4073c217dcc27",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-072-venus-clouds-0979-390.png",
+    "mobile_size": [
+      390,
+      190
+    ],
+    "mobile_sha256": "6a6a8b6f9fb955e9f607ed2e8eb13dcc9fff5347b182a420ddefa1256cb0eb1e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-073-venus-ishtar-0980.webp",
+    "native_size": [
+      2560,
+      1440
+    ],
+    "sha256": "729c27a10b290b9703deb2c4eeb9db4dc9cf5733d4893c52bf1a3d6e0e8e9597",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-073-venus-ishtar-0980-390.png",
+    "mobile_size": [
+      390,
+      219
+    ],
+    "mobile_sha256": "69edc323f967f7fd97eb65fab3a2090cd6e663beda2426a004fc6e5704a715e6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-074-inner-planets-maximum-elongation-0981.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "8d49a71542bc40246bbe09d07bdc60a1bf91858aa6fb6e38716076d3b3121589",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-074-inner-planets-maximum-elongation-0981-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "479884c44ac60e38ad499c85ba7905d638a102f653f5aac3b43154a38df55e38"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-076-phobos-0983.webp",
+    "native_size": [
+      3374,
+      3300
+    ],
+    "sha256": "87f41eda16f6e5baa38fc3aa67272fb88cd4a3d28f0abdd98d12d68b1a9dea9d",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-076-phobos-0983-390.png",
+    "mobile_size": [
+      390,
+      381
+    ],
+    "mobile_sha256": "18d90273d2a78f09a2b81494b96853742374fb830f20d7e097d81202a93a8ef5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-076-deimos-0983.webp",
+    "native_size": [
+      1505,
+      772
+    ],
+    "sha256": "b0b906a9252cf7bfcc5a32008da4fe1989c07fe10589a2a35bb63d9659c11cb4",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-076-deimos-0983-390.png",
+    "mobile_size": [
+      390,
+      200
+    ],
+    "mobile_sha256": "b4c5b0a26bba30fcc72f505264123e251b702180b4cb6dd8deaed152e50b2389"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-077-mars-synodic-period-0984.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "9d7fddd021e83757180f3c2e45ac9979c0ea968288ac7f2abfe676815a54d954",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-077-mars-synodic-period-0984-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "d39c92f2cbfa9f6893a30e6eefd73625176b2adc81d18bef239ffb597752593d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-078-galilean-moon-periods-0985.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "f0a42c121ee445f7ebfa560eada545e7a6ea9fe71dc24bcb08020da1517b2dac",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-078-galilean-moon-periods-0985-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "520372d87f8785ca93e978c280ebd4551ce532488f6dabf6aaee6fe491ffd151"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-078-galilean-moons-0985.webp",
+    "native_size": [
+      1870,
+      635
+    ],
+    "sha256": "a18bd46327cab517a18643adc3d05368e66d4b56e7af86a0cfe323d8b6a6a90d",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-078-galilean-moons-0985-390.png",
+    "mobile_size": [
+      390,
+      132
+    ],
+    "mobile_sha256": "64b59f9e1411a6814ed788e57f070f85c43e024acba54d35edc54a51992c275d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-079-jupiter-rings-0986.webp",
+    "native_size": [
+      3283,
+      2829
+    ],
+    "sha256": "40e6be4b5af48d20d70215d2ad6910b1105fe935b68f49e7240f00e5a0b32f88",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-079-jupiter-rings-0986-390.png",
+    "mobile_size": [
+      390,
+      336
+    ],
+    "mobile_sha256": "76a8d8bb535d9eb1e6df82d54c19c1aa61f98b956088fb4889153458dc09a0e7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-080-saturn-ring-projection-0987.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "8ae85cd0bddb2a28d009d19330b3cd4eff65cc357b009528b316782f6b45a5d2",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-080-saturn-ring-projection-0987-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "da56aa847e6e46cf50c9ac2506554db0424bec94bdf1d9d4a0112fb438495822"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-080-saturn-rings-edge-0987.webp",
+    "native_size": [
+      600,
+      750
+    ],
+    "sha256": "1b861f922bcd3a6b6640898676069be3e24e71b1ffcb1c4a40537c35adbe4540",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-080-saturn-rings-edge-0987-390.png",
+    "mobile_size": [
+      390,
+      488
+    ],
+    "mobile_sha256": "e2b2c9110bcddb765c00e82e8d80e1a47303bcc2c063fd17e9bc85c02a268efd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-081-saturn-cassini-0988.webp",
+    "native_size": [
+      4096,
+      1593
+    ],
+    "sha256": "db3b818f1c7c3e9cef98f856ec535bb4e00a922e2b833f5409fc5b5879e7c156",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-081-saturn-cassini-0988-390.png",
+    "mobile_size": [
+      390,
+      152
+    ],
+    "mobile_sha256": "3675c78fd3783320cdfe5cf1385b4b9e1e7aa28bc3e81fde960239d742640542"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-081-enceladus-ring-0988.webp",
+    "native_size": [
+      558,
+      646
+    ],
+    "sha256": "46beef4f4c44e7e075c344b043dcfd4d30c77e6b17b68725435bb8c8b16f6258",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-081-enceladus-ring-0988-390.png",
+    "mobile_size": [
+      390,
+      452
+    ],
+    "mobile_sha256": "41a32cf827ecc29ffe3cc6d9cd010c69ea65ead4dc9a58f992ce022597a0fa07"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-082-moving-object-star-field-0989.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "f1582e87ab2a8cec19f0ed13e0b102c7224c8a7a1e5c0a734514df42189faaf4",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-082-moving-object-star-field-0989-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "9aa7df1297f4662e41b835ba82aa51985894c61c21a63abb84ac42fefa11074b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-083-confirmed-planets-and-hypothesis-0990.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "37217566b778984896fa766b491682c758d03c6c85b93cb3797e3ca23e9bd049",
+    "mobile": ".review-stage/round6/existing-390-astr1-064-083/review-astr1-083-confirmed-planets-and-hypothesis-0990-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "0035435351344db02971d66203a6008ddb82c1300fff9e0eccb67914fae005d8"
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-037-hubble-orbit-0944.webp",
+    "native_size": [
+      4096,
+      2714
+    ],
+    "sha256": "3d6b2c9fbb4adbf723e58332592fadc507532b1fcd3e42ddf009dd189289bed2",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-037-hubble-orbit-0944-390.png",
+    "mobile_size": [
+      390,
+      258
+    ],
+    "mobile_sha256": "b095409191201617845115c53ef290c006f4c5f57f9c74d572f7c4e54ea44be5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-038-svs-geoid-0945.webp",
+    "native_size": [
+      2160,
+      2160
+    ],
+    "sha256": "1c8f91a0f941304de229aa586052d9e61508b9d8d86ae7adcb88984504caee7b",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-038-svs-geoid-0945-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "880253d8c759fd5d0699c0511762d87720beda43dc899dbb551058d55c883dda"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-051-diviner-0958.webp",
+    "native_size": [
+      3600,
+      2400
+    ],
+    "sha256": "37319c76a6357e89501eae83d35e0452e065556891356612d923a56d59b0a790",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-051-diviner-0958-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "3c9c17c8071737c78cb798ca78dab3058a6a4d0ddbff47b6035838d97befdc53"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-051-moon-thermal-radiation-0958.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "c1026778b4cfd6b6b1b88cd3c4c76537ab164e2bde68e6fddb965c2d964958b6",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-051-moon-thermal-radiation-0958-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "6832cdc86cccad7beecc4e6e689322f411e2c94347dcb980afbdac7561f1aee6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-054-thermal-spectrum-temperature-0961.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "641ce1f2f74930137ff883cd654dfe4e7d7c44732b410e229ee2908abaf3b135",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-054-thermal-spectrum-temperature-0961-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "722f3289592cfedef4efd11451eba8048445e056572278d9b54b78a1317543b9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-055-sdo-prominence-0962.webp",
+    "native_size": [
+      1350,
+      1100
+    ],
+    "sha256": "760391adfebca7be2315c7d5e90405338c216671b531f1995498179d5c1f438a",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-055-sdo-prominence-0962-390.png",
+    "mobile_size": [
+      390,
+      318
+    ],
+    "mobile_sha256": "71a83fa321ba8628746a2dcf380ed17e04b206cf00b1febd9d7a1322157c9b8f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-055-sdo-sunspot-0962.webp",
+    "native_size": [
+      1280,
+      1024
+    ],
+    "sha256": "ecc1f9e9581f5006c79c0257ff24c4588c35b713d7d11a9deccc713c92ca4ae3",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-055-sdo-sunspot-0962-390.png",
+    "mobile_size": [
+      390,
+      312
+    ],
+    "mobile_sha256": "cc3e991f087bd3efe9e0fa1e0cbe2292d61c0ab1921f85065ce3277575527719"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-056-inouye-sunspot-0963.webp",
+    "native_size": [
+      1971,
+      1971
+    ],
+    "sha256": "4f53f2357005e7740b4a2855f9b462e52fe6448e725e08d8fba5905a73d329e1",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-056-inouye-sunspot-0963-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "4fdd49699164002e04f8fabe31a93b1e69753b97c2848c682959f244f7a645df"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-067-jupiter-venus-moon-0974.webp",
+    "native_size": [
+      3632,
+      2432
+    ],
+    "sha256": "3e7ecf49af5f2ce4b75edc48f79c49ce552b3ca73648890899b5a7cd85a09f5b",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-067-jupiter-venus-moon-0974-390.png",
+    "mobile_size": [
+      390,
+      261
+    ],
+    "mobile_sha256": "9e340c15192662d21ff109421927ee54b3ef38d661a48df0446138863e6e90fd"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-075-mars-jezero-0982.webp",
+    "native_size": [
+      1865,
+      1495
+    ],
+    "sha256": "119a111772e8f3cb6e7264cda6333330e773e8fe6033ca09141fdedd68cf2f1d",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-075-mars-jezero-0982-390.png",
+    "mobile_size": [
+      390,
+      313
+    ],
+    "mobile_sha256": "0ffef1c2097dd932059f1bc3be8a0893aac9f7faa4c92c18d44f35418e8090f7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-075-mars-lakebed-0982.webp",
+    "native_size": [
+      1588,
+      1160
+    ],
+    "sha256": "600fa7d151d11b12e6d8d19779295215dc1e5b5d730c59cf8eaf921b72432b04",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-075-mars-lakebed-0982-390.png",
+    "mobile_size": [
+      390,
+      285
+    ],
+    "mobile_sha256": "920a6b6bfda7b99c4f47e4cf1122390a2c47557c853d7ef3eac54960aeb07cd1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-096-hoba-1003.webp",
+    "native_size": [
+      3477,
+      2474
+    ],
+    "sha256": "6ba9176784427e3f85623b7af9123f70797154e56428faa5f3a5584eb4592f5e",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-096-hoba-1003-390.png",
+    "mobile_size": [
+      390,
+      277
+    ],
+    "mobile_sha256": "14764d05e64b2f0ec6e94419a87ba5933858237bcbd641b7a48cc75b76b64109"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-106-southern-ring-1013.webp",
+    "native_size": [
+      4096,
+      1902
+    ],
+    "sha256": "4b510e18204e9b65c3e3eeee0f076c91153cccb4a5c679ac3802d062fabcfc9c",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-106-southern-ring-1013-390.png",
+    "mobile_size": [
+      390,
+      181
+    ],
+    "mobile_sha256": "a58bac0d96a14d46bccb22e43b59130c528930698a3e5b01afb1f57e1798f652"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-115-cosmic-ray-air-shower-1022.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "5eac0c7a799a469fc0294f33dab2cc613bc844ced842c3fd35ded2cd63b2a036",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-115-cosmic-ray-air-shower-1022-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "b1d2709e63a9c3bab7696442ddfa88a3f7d0c067390d9a662f1cd2846abf4c8b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-131-dome-1038.webp",
+    "native_size": [
+      2876,
+      1912
+    ],
+    "sha256": "4d2b3a46951d1264c9e94659b3348e3dd6949645ca56abb47ec46ea5d105007b",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-131-dome-1038-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "fff5bbbc16dff284ef53b462e15bba407428c6ff45c41fc99af8f766ffb444c1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-132-vlt-mirror-1039.webp",
+    "native_size": [
+      2624,
+      3936
+    ],
+    "sha256": "5a38e887d9e5d379f116d75738831bb5540605d96d2b704a33855518459c0c6d",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-132-vlt-mirror-1039-390.png",
+    "mobile_size": [
+      390,
+      585
+    ],
+    "mobile_sha256": "730048137745009af3e3236116171ff9d04deae90c498f81aab6e27181452b48"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-133-roman-hubble-1040.webp",
+    "native_size": [
+      4000,
+      2640
+    ],
+    "sha256": "c05ab47a7408cdd00a46689ad05fcaa1175c32662fef20ffc2f2556fa09d9bd3",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-133-roman-hubble-1040-390.png",
+    "mobile_size": [
+      390,
+      257
+    ],
+    "mobile_sha256": "7245b1cbe8f42156468b08bf3694c68515159bb64540748a98f0f2f2262c0fac"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-134-sn2025pht-1041.webp",
+    "native_size": [
+      4096,
+      3437
+    ],
+    "sha256": "70ea9cdd1f811c285458872cf5bbdc3f3e3bcf487b4b16075ef9f0af1a491cdb",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-134-sn2025pht-1041-390.png",
+    "mobile_size": [
+      390,
+      327
+    ],
+    "mobile_sha256": "91eafb4b957c532de27c6b215f8fb576aa1bd5247db30ac05fdda4b27c5f3094"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-135-alma-1042.webp",
+    "native_size": [
+      4096,
+      2731
+    ],
+    "sha256": "6706eff2d6e9f689edd142d504651c82263b314267bf76812ec1235cb7f14406",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-135-alma-1042-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "4388c75d860fc066714fef2e61f19b8fb7c5420cc9fcba710f8d7602f05dad60"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-136-alma-30dor-1043.webp",
+    "native_size": [
+      4000,
+      3155
+    ],
+    "sha256": "ae9b539e4ce746ca3ccf0743776c73999bfd9d486f61b7e0aa993508ea61bb40",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-136-alma-30dor-1043-390.png",
+    "mobile_size": [
+      390,
+      308
+    ],
+    "mobile_sha256": "6c205a7736c6cd13d9a85a6c2bb0eb793ad15248c4d92ad4e67dd948b74d517a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-136-atmospheric-windows-1043.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "e55321eede469870f290e060a08162c1e3242ea12d0283880bc1aa49c1520c8d",
+    "mobile": ".review-stage/round6/existing-390-isolated-explicit/review-astr1-136-atmospheric-windows-1043-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "05f5309597f0ef42304dff28f84324acf06b875676f5e8450661dcf638d01da0"
+  }
+]

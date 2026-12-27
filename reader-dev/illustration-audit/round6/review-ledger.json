@@ -1,0 +1,981 @@
+{
+  "round": 6,
+  "baseline_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "scope": "普通天文、抽象数学及孤立现代图；零年龄池四篇已实际确认普通公开；不扩大年龄或保护。",
+  "rows": [
+    {
+      "key": "天文_1/024",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/025",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/026",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实静态傅科摆欠自然旋转机制"
+    },
+    {
+      "key": "天文_1/027",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/028",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "日长变化数据已保，欠自然月潮与大气海洋角动量交换"
+    },
+    {
+      "key": "天文_1/029",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/030",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/031",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "同直径月亮缺真实视觉错觉景象"
+    },
+    {
+      "key": "天文_1/032",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然上/下缘折射，补太阳高度与颜色差异，不观日"
+    },
+    {
+      "key": "天文_1/033",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/034",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/035",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/036",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/037",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/038",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/039",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "同步状态和自然潮汐锁定原因"
+    },
+    {
+      "key": "天文_1/040",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/041",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/042",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/043",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "月公转相对地球自转造成每日迟异"
+    },
+    {
+      "key": "天文_1/044",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/045",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然观察视角"
+    },
+    {
+      "key": "天文_1/046",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然尘埃性质而非灰点"
+    },
+    {
+      "key": "天文_1/047",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/048",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/049",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然照明的连续第三状态"
+    },
+    {
+      "key": "天文_1/050",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "视直径与亮度关系"
+    },
+    {
+      "key": "天文_1/051",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/052",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧圆示意缺自然太阳层次真实专业图，独签新NASA图待线上"
+    },
+    {
+      "key": "天文_1/053",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "太阳内部能量的普通机制"
+    },
+    {
+      "key": "天文_1/054",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/055",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/056",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/057",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实日/月食与阴影几何，不观日"
+    },
+    {
+      "key": "天文_1/058",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "多年月食日食次数统计"
+    },
+    {
+      "key": "天文_1/059",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "天象自然周期原因"
+    },
+    {
+      "key": "天文_1/060",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/061",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/062",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "日食月食科学价值对照"
+    },
+    {
+      "key": "天文_1/063",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实掩星观测"
+    },
+    {
+      "key": "天文_1/064",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/065",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "地火相对运动视角"
+    },
+    {
+      "key": "天文_1/066",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "共同盘面形成"
+    },
+    {
+      "key": "天文_1/067",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/068",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "木星反射与恒星自身可见光"
+    },
+    {
+      "key": "天文_1/069",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/070",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/071",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/072",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实云成分自然形成"
+    },
+    {
+      "key": "天文_1/073",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/074",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/075",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/076",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/077",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/078",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/079",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/080",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/081",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/082",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "实际发现证据及不同依据"
+    },
+    {
+      "key": "天文_1/083",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "已发现天体和假说证据区分"
+    },
+    {
+      "key": "天文_1/084",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/085",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/086",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/087",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实金星相位/薄暗缘关系，保历史参考"
+    },
+    {
+      "key": "天文_1/088",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/089",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/090",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/091",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然稀薄彗尾和真实证据"
+    },
+    {
+      "key": "天文_1/092",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "流星空气相互作用发光一般原理"
+    },
+    {
+      "key": "天文_1/093",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然前后相对粒子通量"
+    },
+    {
+      "key": "天文_1/094",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/095",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "多流星共同辐射点证据"
+    },
+    {
+      "key": "天文_1/096",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/097",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/098",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/099",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/100",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/101",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/102",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "星色与温度自然关系"
+    },
+    {
+      "key": "天文_1/103",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "同星背景真实比较"
+    },
+    {
+      "key": "天文_1/104",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/105",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/106",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/107",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实白矮星性质"
+    },
+    {
+      "key": "天文_1/108",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/109",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/110",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/111",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "新星亮度的正常变化和光回波区别"
+    },
+    {
+      "key": "天文_1/112",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然投影观测"
+    },
+    {
+      "key": "天文_1/113",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "多类观测科学证据"
+    },
+    {
+      "key": "天文_1/114",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/115",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/116",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/117",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/118",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "天文_1/119",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通原子频率稳定概念"
+    },
+    {
+      "key": "天文_1/120",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "轴倾和光照的自然昼夜关系"
+    },
+    {
+      "key": "天文_1/121",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/122",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然地球日期和时间"
+    },
+    {
+      "key": "天文_1/123",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "地球自转相对运动的自然概念"
+    },
+    {
+      "key": "天文_1/124",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "约定与地方经度"
+    },
+    {
+      "key": "天文_1/125",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/126",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/127",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/128",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "月份天数的历法历史"
+    },
+    {
+      "key": "天文_1/129",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/130",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "天文_1/131",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/132",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/133",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/134",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/135",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/136",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI逐实际原生/390只验明确孤立现现代图，不读或评价相对应旧技术整页。"
+    },
+    {
+      "key": "天文_1/137",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/001",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实历史数字印记"
+    },
+    {
+      "key": "数学_1/002",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/003",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/004",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/005",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实钟面与角度"
+    },
+    {
+      "key": "数学_1/006",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/007",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/008",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/009",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/010",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/011",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "误差范围可视"
+    },
+    {
+      "key": "数学_1/012",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/013",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/014",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/015",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/016",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/017",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "清楚有序集合"
+    },
+    {
+      "key": "数学_1/018",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/019",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/020",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实鸽巢场景"
+    },
+    {
+      "key": "数学_1/021",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/022",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更清晰数学视觉证据"
+    },
+    {
+      "key": "数学_1/023",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更清晰数学视觉证据"
+    },
+    {
+      "key": "数学_1/024",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更清晰数学视觉证据"
+    },
+    {
+      "key": "数学_1/025",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/026",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "更清晰数学视觉证据"
+    },
+    {
+      "key": "数学_1/027",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/028",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/029",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/030",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/031",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/032",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "小数点按位对齐及抵消"
+    },
+    {
+      "key": "数学_1/033",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "规则的直观可视解释"
+    },
+    {
+      "key": "数学_1/034",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/035",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/036",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/037",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/038",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "二进制唯一性及全部数字分布"
+    },
+    {
+      "key": "数学_1/039",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/040",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/041",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "日期历轮"
+    },
+    {
+      "key": "数学_1/042",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/043",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "逐位排算布局"
+    },
+    {
+      "key": "数学_1/044",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/045",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "三叉或筛选矩阵"
+    },
+    {
+      "key": "数学_1/046",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/047",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/048",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "完整逻辑关系"
+    },
+    {
+      "key": "数学_1/049",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "三叉或筛选矩阵"
+    },
+    {
+      "key": "数学_1/050",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/051",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/052",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "实际豆子分组"
+    },
+    {
+      "key": "数学_1/053",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/054",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/055",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/056",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/057",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "公式关系的直观视觉"
+    },
+    {
+      "key": "数学_1/058",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "公式关系的直观视觉"
+    },
+    {
+      "key": "数学_1/059",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "棋盘增长"
+    },
+    {
+      "key": "数学_1/060",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "两类递推示意"
+    },
+    {
+      "key": "数学_1/061",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/062",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/063",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实九连环结构与数学关联"
+    },
+    {
+      "key": "数学_1/064",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/065",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/066",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/067",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实三维莫比斯带"
+    },
+    {
+      "key": "数学_1/120",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/125",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/126",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/127",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未建立该题普通审图范围，仅元数据；不宣称自动保护。"
+    },
+    {
+      "key": "数学_1/128",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "阶梯配对"
+    },
+    {
+      "key": "数学_1/129",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "面积分割"
+    },
+    {
+      "key": "数学_1/130",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/131",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/132",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/133",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    },
+    {
+      "key": "数学_1/134",
+      "verdict": "PASS",
+      "reason": "固定SCI实开普通现图原生和390，科学解释充分，所有既有图保留。"
+    }
+  ],
+  "counts": {
+    "PASS": 99,
+    "NEEDS_ADDITION": 66,
+    "METADATA_ONLY_UNVERIFIED": 10,
+    "PARTIAL_SINGLE_IMAGE_ONLY": 17
+  },
+  "asset_counts": {
+    "full_pages": 189,
+    "isolated": 21,
+    "total": 210
+  },
+  "new_figures_at_snapshot": "017/052双独签、实际Git refs已更新，尚未完成独立线上验，不计已发布。017来自R5;052是R6改进项。",
+  "coverage_increment": 0,
+  "existing_assets_deleted": 0
+}

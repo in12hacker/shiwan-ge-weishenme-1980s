@@ -1,0 +1,268 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-044-moon-phase-geometry-0951.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "63f6a2f62e902e2ee7bbced83e0fdb3f610a4ae0e5e6f680a00dc3d951f04e72",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-044-moon-phase-geometry-0951-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "76b7841b0714d97ad2d3accd09e5a9d58400085155f5bcab3f0187f34b3c0cc0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/moon.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "e8d3a99ad0ccd9c3143ef3df83fed37879d0d04b63e542b7734a99a0771029b5",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/moon-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "2a6f7ee64892637e19c65fafbc01b2f6d3c1bad907bd370b9524f45d06841039"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-045-near-far-parallax-0952.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "3f44ffc3ad2764887004c9dd3a94cdd8608c2904771158a6587d415cf9150ec7",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-045-near-far-parallax-0952-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "8778a42901f75eeeee281a61aa99f1130318e2db3fb2edd86e006506aceefa16"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-046-earth-moon-lagrange-dust-0953.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "a1aa096faeca4ca0b03a993c9bce687bc0193633e57a77065bd2915a77ffbd9e",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-046-earth-moon-lagrange-dust-0953-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "81ba1915b207909906948d3a68e6067d3299ed0e2034b2d2c20c6d8ade89cf9f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-047-apollo-footprint-0954.webp",
+    "native_size": [
+      3918,
+      4096
+    ],
+    "sha256": "8e2edf521479e8dedd1c7f5ddbe001552f9def033e347d7e158b759a13752eb1",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-047-apollo-footprint-0954-390.png",
+    "mobile_size": [
+      390,
+      408
+    ],
+    "mobile_sha256": "7e59b31a0cb11de3c466b6d2f473c56f5cab29f28a40ed3a26fc497a77dfb5ed"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-048-gravity-height-comparison-0955.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "f78460012fac73d1c0f7a4d65a11c462da456c5d3022566366fac7eac33a613a",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-048-gravity-height-comparison-0955-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "f82f71e71d0858a4a2a01d85297cbb67d4b40944682ef549f85a3b8172afeb9b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-049-lunar-day-geometry-0956.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "9a30b912cdb7641ca9dfeab869f0cfba5660010f94bd9ef69574e79408fcfd3f",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-049-lunar-day-geometry-0956-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "20752e095f07587e83648b8fedbae3d5f3db0a58baf2f14ceaf74c861a132bac"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-050-full-moon-angular-size-0957.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "79d8c46fff414d98a7d469fb50f0d0fdcfe23f8db117830422024f4513a226aa",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-050-full-moon-angular-size-0957-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "1eefa0eac264b6ab66f3d12bb1717808da442be7e850e989d0573ec84a48891c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-052-solar-atmosphere-0959.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "28ad72bb88ec955b0d1fee110eaa75c39ef87187286b3a6dfd86f2c1a2c40603",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-052-solar-atmosphere-0959-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "10bed385566548a8cbfb2e3bf3dc962162b4da7a650dd815759f55d42118b3fc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-052-sdo-photosphere-0959.webp",
+    "native_size": [
+      4096,
+      4096
+    ],
+    "sha256": "ffaf830972c006e6e580abf6ca55e5e7c47ef6bc130c5b9b8de3303eb55507dc",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-052-sdo-photosphere-0959-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "643cd4de5f61ba2a70744483e9878e3dcd3814b684815e3cb8d7473e17f4070b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-053-solar-energy-layers-0960.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4c4f7e1d1fe5416b159d245e45ea2e2fb148c845207fe53d21231e77672ed0fd",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-053-solar-energy-layers-0960-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "309e5c9449aa1a87c639dd1487a629a19433ff05e17e7f065e5d9f6b1ab9ae9f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-057-solar-lunar-eclipse-geometry-0964.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4360ceaa07dce57e9acae5d616dc3eca1c66ef4b7efd2f3dd3ca51a5a88890bc",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-057-solar-lunar-eclipse-geometry-0964-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "543b414d02c6bf4beaeed2479a4fcf12186803e7211a6bf7dc2790180ceae79c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-058-eclipse-count-2020-0965.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "f57af6ed31969f190cab4bbb1508cc3109b598c4bd485e587d616382db4ac694",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-058-eclipse-count-2020-0965-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "30dbfb88812d0a89305ad4402de63e6dd25229a59827af391d4c4dcbb61d33b8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-059-saros-145-history-0966.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "1a9f0bc535c9fb6c02e30c260d7e2aa6e60cadf198083404996177f910422e48",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-059-saros-145-history-0966-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "3f910d9d91925e55f369d644010367656be32581c08a9b4827e4ac5b90e202b4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-060-red-moon-earth-atmosphere-0967.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "4b7738d33d90e5d45a5560beea4b56346314e7813906c90773c21b559e060047",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-060-red-moon-earth-atmosphere-0967-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "822edb042017002845a2426c511b82e7fc309e0390fad9ba3fd40aacd03532b9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-060-lunar-eclipse-0967.webp",
+    "native_size": [
+      4096,
+      3072
+    ],
+    "sha256": "7ba3a7977c27e1895888f3a38a6cfe213c589f39800c32aa8dfa084501bc3100",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-060-lunar-eclipse-0967-390.png",
+    "mobile_size": [
+      390,
+      292
+    ],
+    "mobile_sha256": "b49f8a92f23dbf64b0c545ef843579711f3c6af71fcf3506643d5cb6528172e2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-062-eclipse-corona-concept-0969.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "ca240eb1fdd191b57a69bc6baec6bd1cbd3e90a16edb0084b8d33778c37a0529",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-062-eclipse-corona-concept-0969-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "571ee5686cd16e9e6f634898fd899ee4e61404f5564e1cecd13099f4141b759b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-062-total-eclipse-0969.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "5de3120494c581e1d81c405d43b21aedd4eee838dda4caa4f1013a795644fdea",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-062-total-eclipse-0969-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "631e86e79b525dc0fa7e2a9679787dffabb3c0d99d6bf29189398765e2836352"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-astr1-063-stellar-occultation-0970.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "86a1a585c24dd11e63f3cb6c3197a92618fc8711dccb42cb3e939e19c859f72e",
+    "mobile": ".review-stage/round6/existing-390-astr1-044-063/review-astr1-063-stellar-occultation-0970-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "33ac1df0b2319742bb6779e68e621aa4b31d24928462a45cac6a63b93513af1b"
+  }
+]
