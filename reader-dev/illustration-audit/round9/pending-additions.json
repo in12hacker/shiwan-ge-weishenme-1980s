@@ -1,0 +1,272 @@
+[
+  {
+    "key": "气象_1/021",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然大气层结构需真实或专业科学图"
+  },
+  {
+    "key": "气象_1/025",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通地球天气机制结构"
+  },
+  {
+    "key": "气象_1/028",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实已有数据标签负号与轴重叠，1月−2.8℃，另追加澄清"
+  },
+  {
+    "key": "气象_1/035",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通自然条件真实证据"
+  },
+  {
+    "key": "气象_1/037",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然天气空间示意"
+  },
+  {
+    "key": "气象_1/040",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真研究时刻可保，云层与科学机制需补"
+  },
+  {
+    "key": "气象_1/041",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实云及自然机制"
+  },
+  {
+    "key": "气象_1/048",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实云及自然机制"
+  },
+  {
+    "key": "气象_1/055",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "砧云增长和消散自然形态"
+  },
+  {
+    "key": "气象_1/056",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "夜间云雨关系真实对应"
+  },
+  {
+    "key": "气象_1/057",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实雨滴形貌和形变"
+  },
+  {
+    "key": "气象_1/069",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实汗滴普通物理"
+  },
+  {
+    "key": "气象_1/074",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "冻害自然组织对照"
+  },
+  {
+    "key": "气象_1/076",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实雾与成因"
+  },
+  {
+    "key": "气象_1/079",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实霰/雪晶形态更清楚"
+  },
+  {
+    "key": "气象_1/080",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "积雪自然隔热"
+  },
+  {
+    "key": "气象_1/081",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "融化自然过程"
+  },
+  {
+    "key": "气象_1/082",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "雨夹雪自然相态"
+  },
+  {
+    "key": "气象_1/084",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "春雪照片非冻害证"
+  },
+  {
+    "key": "气象_1/086",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实雾凇和结构"
+  },
+  {
+    "key": "气象_1/087",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然晴天昼夜热平衡"
+  },
+  {
+    "key": "气象_1/088",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实锋面自然例证"
+  },
+  {
+    "key": "气象_1/094",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通冬季天气真实证据"
+  },
+  {
+    "key": "气象_1/098",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然风场真实科学图"
+  },
+  {
+    "key": "气象_1/099",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然风场真实科学图"
+  },
+  {
+    "key": "气象_1/101",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然风场真实科学图"
+  },
+  {
+    "key": "气象_1/102",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然风场真实科学图"
+  },
+  {
+    "key": "气象_1/104",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实气团和云"
+  },
+  {
+    "key": "气象_1/105",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实气团和云"
+  },
+  {
+    "key": "气象_1/106",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实气团和云"
+  },
+  {
+    "key": "气象_1/107",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实气团和云"
+  },
+  {
+    "key": "气象_1/110",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实气候数据曲线"
+  },
+  {
+    "key": "气象_1/122",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然云图机制"
+  },
+  {
+    "key": "气象_1/123",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然天气证据"
+  },
+  {
+    "key": "气象_1/125",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然天气证据"
+  },
+  {
+    "key": "气象_1/126",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然天气证据"
+  },
+  {
+    "key": "气象_1/127",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然天气证据"
+  },
+  {
+    "key": "气象_1/128",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实自然周期观测"
+  },
+  {
+    "key": "气象_1/129",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "一般气压自然科学视觉"
+  },
+  {
+    "key": "气象_1/138",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实云及自然机制"
+  },
+  {
+    "key": "物理_1/001",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通抽象关系需出版级解释"
+  },
+  {
+    "key": "物理_1/003",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通抽象关系需出版级解释"
+  },
+  {
+    "key": "物理_1/007",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通抽象关系需出版级解释"
+  },
+  {
+    "key": "物理_1/009",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通抽象关系需出版级解释"
+  },
+  {
+    "key": "物理_1/010",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通抽象关系需出版级解释"
+  },
+  {
+    "key": "物理_1/016",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通抽象关系需出版级解释"
+  },
+  {
+    "key": "物理_1/030",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真尾迹仅间接阻力类比"
+  },
+  {
+    "key": "物理_1/031",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真实静态照片与一般浮力原理"
+  },
+  {
+    "key": "物理_1/037",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通液柱关系"
+  },
+  {
+    "key": "物理_1/056",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通自然结构与受力"
+  },
+  {
+    "key": "物理_1/058",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "同异沉降普通物性比较"
+  },
+  {
+    "key": "物理_1/060",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通自然物理结构"
+  },
+  {
+    "key": "物理_1/061",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通材料受力概念"
+  },
+  {
+    "key": "物理_1/067",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通材料应力，不补工程方案"
+  }
+]

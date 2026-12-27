@@ -1,0 +1,15 @@
+{
+  "status": "public_verified",
+  "master": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+  "gh_pages": "f49a2ccf2425b617b4d37d5dc3b70238503b869f",
+  "workflow_id": "52062906870",
+  "workflow_status": "completed success",
+  "reader_independent": "10/10 real HTTP200 and exact frozen SHA, three direct original JPG links and r8-f token; 137 correction adjacent to preserved original, exact dynamic mount and print tested in frozen code",
+  "delta_sha256": "9d2217b63a154d36c9b5111cc802b72527f8d227f3f4805ecfe05fd57c0ad5be",
+  "new_images": 3,
+  "main_quality_additions": 1,
+  "auxiliary_quality_additions": 2,
+  "new_covered_articles": 0,
+  "existing_assets_removed": 0,
+  "reproduced_all_ten_exact": true
+}

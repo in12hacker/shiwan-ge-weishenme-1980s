@@ -1,0 +1,105 @@
+[
+  {
+    "key": "物理_1/072",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通界面科学关系需更高质图"
+  },
+  {
+    "key": "物理_1/088",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "两时刻波图需真实或专业解释"
+  },
+  {
+    "key": "物理_1/096",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通现图基础，需要更详尽自然机制"
+  },
+  {
+    "key": "物理_1/108",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "仅实际检查到旧纸多普勒图，未有现代科学主图，不计现代覆盖",
+    "visual_scope": "existing_historical_paper_reference_only_not_modern_main"
+  },
+  {
+    "key": "物理_1/109",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "无现代图，原黑白参照未取；普通声学温度与折射机制待真实高质量图",
+    "visual_scope": "no_current_modern_image; no_actual_visual"
+  },
+  {
+    "key": "物理_1/111",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "旧两铃非同一时间，待普通科学澄清波速/距离/衰减，保旧"
+  },
+  {
+    "key": "物理_1/112",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "无现代图，实际未视觉；普通题待可靠现代图",
+    "visual_scope": "no_current_modern_image; no_actual_visual"
+  },
+  {
+    "key": "物理_1/115",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "基础普通图待高质解释"
+  },
+  {
+    "key": "物理_1/117",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "基础普通图待高质解释"
+  },
+  {
+    "key": "物理_1/121",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "自然分子相互作用需真实或出版级图"
+  },
+  {
+    "key": "物理_1/122",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通物性机制待高质图"
+  },
+  {
+    "key": "物理_1/123",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通物性机制待高质图"
+  },
+  {
+    "key": "物理_2/002",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真车窗非结构证据，普通热量转移需更高质图"
+  },
+  {
+    "key": "物理_2/016",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "粒子液汽相变基础，待更精准自然科学"
+  },
+  {
+    "key": "物理_2/026",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "冻豆腐一般组织孔隙真实证据"
+  },
+  {
+    "key": "物理_2/028",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "真冻品图并非白雾证，需真实自然凝结"
+  },
+  {
+    "key": "物理_2/040",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "色散普通三角光路需出版级真实证据，不观日"
+  },
+  {
+    "key": "物理_2/047",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通色光关系图太基础"
+  },
+  {
+    "key": "物理_2/051",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "黑板普通自然反射光路需真或出版图"
+  },
+  {
+    "key": "物理_2/074",
+    "verdict": "NEEDS_ADDITION",
+    "reason": "普通静电电荷示意过于基础"
+  }
+]

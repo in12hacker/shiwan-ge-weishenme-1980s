@@ -1,0 +1,26 @@
+{
+  "keys": [
+    "植物_2/099",
+    "植物_2/137"
+  ],
+  "base_master": "89ee83664002b4f9ffdf12022c11b81f0c27843e",
+  "base_pages": "d6176ac2d1ca74f3bd7345daa67fb63a75861af7",
+  "only_paths": [
+    "电子版/assets/supplement-figures/review-plant2-099-jackfruit-cauliflory-real-b887a2065123.jpg",
+    "电子版/export/植物_2/099.html",
+    "电子版/assets/supplement-figures/review-plant2-137-pinus-bungeana-needles-ddc435b1b0b7.jpg",
+    "电子版/assets/supplement-figures/review-plant2-137-pinus-albicaulis-needles-852267372971.jpg",
+    "电子版/export/植物_2/137.html",
+    "电子版/export/books/植物_2.html",
+    "电子版/assets/kids-answer.js",
+    "index.html",
+    "电子版/index.html",
+    "电子版/data/manifest.js"
+  ],
+  "old_figure_removal": 0,
+  "old_html_reverses_exact": true,
+  "coverage_increment": 0,
+  "scope": "one real natural cauliflory photograph plus two botanical species corrective auxiliary photos; unchanged existing images, captions, body, ages, safety, TTS. 137 original mistaken species label preserved but explicitly corrected adjacent to it. Existing mountain-adaptation explanation remains a gap. Two registry entries expanded by three images total, synchronized three version tokens. Direct original JPG links. Reader pending.",
+  "version_from": "reader-figure-r7-20261227-e",
+  "version_to": "reader-figure-r8-20261227-f"
+}

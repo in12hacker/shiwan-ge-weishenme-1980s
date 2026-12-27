@@ -1,0 +1,31 @@
+{
+  "reviewer": "illustration_science",
+  "verdict": "SCI actual native/390 and final exact source/caption PASS; 099 main and 137 two auxiliary corrective additions, 137 adaptation explanation gap remains",
+  "rows": [
+    {
+      "key": "植物_2/099",
+      "native_sha256": "b887a2065123145119bc433fc05e225cf61db663fe84b68cc8e5cc27854abd19",
+      "mobile_sha256": "64842bc90aae712d438fd8048624cf719e56c855fc7dacd084216928824b3635",
+      "role": "science-main-addition",
+      "verdict": "PASS"
+    },
+    {
+      "key": "植物_2/137",
+      "native_sha256": "ddc435b1b0b7333dbd24ff7704adb9298bdb32ff229f363757444754ff447a55",
+      "mobile_sha256": "46fa5d30da0e8e3c244a470646cc14a708d5b7e0c2b45b58697c5d59e2c8e4b5",
+      "role": "science-auxiliary-addition",
+      "verdict": "PASS"
+    },
+    {
+      "key": "植物_2/137",
+      "native_sha256": "8522673729715dc028c40ce1677001b2efd1042e462e5a6161feb9fe71d1c641",
+      "mobile_sha256": "586141fa9fb2c79da9de679d830241c2fc23a6ee652498dcd465e7f79705321a",
+      "role": "science-auxiliary-addition",
+      "verdict": "PASS"
+    }
+  ],
+  "science_final_manifest_sha256_before_status_only": "ca5bc275d85be89c50faa2b78e9348b6c55c29c379a5954cb2fbf46722d69fb8",
+  "manifest_sha256_status_only": "6ada26cd2b6a4b6a1391310e801ce199b81c3806960e361ca7c49cb80ce16d79",
+  "scope": "only review state updated, unmodified pixels/captions/sources and ten frozen release paths",
+  "reader_delta_independent_PASS": "9d2217b63a154d36c9b5111cc802b72527f8d227f3f4805ecfe05fd57c0ad5be"
+}

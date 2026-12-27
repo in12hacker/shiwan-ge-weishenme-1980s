@@ -1,0 +1,86 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-physics1-069-733529486fcd.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "0e6343e16b84d9162fc0305be187a4f14bead588b3f3c829d1e7813ba1a219df",
+    "mobile": ".review-stage/round10/existing-390-physics1-069-089/review-physics1-069-733529486fcd-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "7268b07b01736540a3813fb33c6d9e88db096169d33fb6d1b88de57a16a44ad2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-physics1-070-66d317c3a716.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "27fbf3183a5bc31b454e8699e7e87fda43f35d0017fe3dfaca28ce8b712234b6",
+    "mobile": ".review-stage/round10/existing-390-physics1-069-089/review-physics1-070-66d317c3a716-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "8a15bcad8cd72165474d09c7c0f0586376e8961d9cbf22f5fc98d6dccb10b744"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-physics1-072-355e1833853a.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "17fb265217eeb3faed5d6632b77666818202093e8cd353b6d93f9745234bdfc3",
+    "mobile": ".review-stage/round10/existing-390-physics1-069-089/review-physics1-072-355e1833853a-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "caa88786608e1515f127940ec177eba3f1937ccc21e32664bd0c80a98e4ec88f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-physics1-073-3b1e742fc1bb.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "65f5f04cdf0340220b220e2c13d0f41abf833f2af66810bb8a82d2d549787e79",
+    "mobile": ".review-stage/round10/existing-390-physics1-069-089/review-physics1-073-3b1e742fc1bb-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "84afdbfc6d3f62379df1fa46f2bddd684f1075d358333ee01f9005d811109606"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-physics1-087-5585f14e2ba7.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "f343b8b680398b879251b81eff17e1b12ca7f5245de2e1e741b51db2bd1988cb",
+    "mobile": ".review-stage/round10/existing-390-physics1-069-089/review-physics1-087-5585f14e2ba7-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "79ba1b7ed188edec889589ffd7607eb6b5adf63b79d0c6d6ba26f5df07017ac1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-physics1-088-5d0467ab3d79.webp",
+    "native_size": [
+      1600,
+      1120
+    ],
+    "sha256": "79b201a5ffa73abc6993f756782b45d7458959b7f2ce8778aae146f8b553b618",
+    "mobile": ".review-stage/round10/existing-390-physics1-069-089/review-physics1-088-5d0467ab3d79-390.png",
+    "mobile_size": [
+      390,
+      273
+    ],
+    "mobile_sha256": "814e42cee8e248657de9b82db2ec31293f81ceafc1ae262ed5c403c9f76a5a6c"
+  }
+]

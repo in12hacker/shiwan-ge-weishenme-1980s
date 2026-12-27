@@ -1,0 +1,109 @@
+[
+  {
+    "key": "动物_1/004",
+    "science_reviewer": "independently requested",
+    "text": "以这幅简单管状海绵为例，水由体壁许多小孔进入，经过中央腔，最后从顶端较大的出水口流出。不同海绵的水道结构可以不同。",
+    "source": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+    "status": "pending-next-approved-increment",
+    "old_text_preserved": true,
+    "round": 1,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "动物_2/001",
+    "science_reviewer": "independently requested",
+    "text": "第一幅是化石骨骼形态的比较示意图，不是五件标本实拍。",
+    "status": "pending-next-approved-increment",
+    "old_text_preserved": true,
+    "round": 1,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "动物_2/057",
+    "science_reviewer": "independently requested",
+    "text": "图1横轴比较有、无繁殖大山雀的果园样区，纵轴是毛虫造成损伤的苹果比例（误差线为标准误），并非毛虫密度。实心实线为有机果园，空心虚线为综合管理果园；是该研究的比较，不代表普遍固定效果。",
+    "source": "https://doi.org/10.1371/journal.pone.0000202",
+    "status": "pending-additive-clarification",
+    "old_text_preserved": true,
+    "round": 2,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "动物_2/116",
+    "text": "鲸呼出的暖湿空气遇冷可凝结成小水滴，也可能夹带呼吸孔周围的海水。",
+    "status": "pending-additive-clarification",
+    "old_text_preserved": true,
+    "round": 2,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "化学_1/037",
+    "text": "圆球和粒子数是示意，不按真实比例和数量；蔗糖分子在水里分散，不是分解消失。",
+    "status": "conditional if old modern guide does not already clarify, verify before additive correction",
+    "old_text_preserved": true,
+    "round": 2,
+    "final_status": "conditional_verify_existing_modern_guide_before_additive"
+  },
+  {
+    "key": "医学_1/126",
+    "text": "这里是每位受试者两天总能量摄入的组均值，不是平均每日。",
+    "status": "pending-additive-only",
+    "old_text_preserved": true,
+    "round": 4,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "地学_1/071",
+    "note": "旧图地形变化非简单涨落，需只追加澄清。",
+    "round": 5,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "地学_1/074",
+    "note": "Tuck 2021 Scientific Reports 11,5523，旧图文章号5770误；模型非南海实测，只追加澄清。",
+    "round": 5,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "地学_1/098",
+    "note": "生成擦痕是一般示意，并非当地实证，研究有争议。",
+    "round": 5,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "植物_2/137",
+    "note": "中文白皮松Pinus bungeana三针，北美Pinus albicaulis五针；原页左景未确认同树种。应只追加科学纠正并保原图。",
+    "round": 8,
+    "final_status": "verified_live_additive_species_correction_old_figure_preserved"
+  },
+  {
+    "key": "植物_2/037",
+    "note": "旧太阳时语句不清，只追加普通自然光水养分竞争。",
+    "round": 8,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "植物_2/110",
+    "note": "原鳞片引线压字和落内层，追加外纸质/内肉质结构澄清。",
+    "round": 8,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "气象_1/028",
+    "note": "同口径1月−2.8℃，旧图负号重叠，请只追加澄清。",
+    "round": 9,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "气象_1/031",
+    "note": "两真实地区景观照片分别2016年1月18日、2017年8月7日，早于2023记录；非记录气象站和记录时刻。保旧图，需明确中文澄清。",
+    "round": 9,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  },
+  {
+    "key": "物理_1/111",
+    "note": "旧两铃图没有同一时间条件，若能合法添加高质说明，应明确比较同时间波速；不能从图判断距离或衰减。",
+    "round": 10,
+    "final_status": "pending_no_publication_evidence_not_claimed"
+  }
+]

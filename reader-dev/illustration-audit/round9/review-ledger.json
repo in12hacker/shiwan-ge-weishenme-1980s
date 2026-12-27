@@ -1,0 +1,990 @@
+{
+  "round": 9,
+  "baseline_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "scope": "普通气象物理全页和独立指定当前现代图；不扩观日、旧技术或风险；年龄池不是保护证明。",
+  "rows": [
+    {
+      "key": "气象_1/021",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然大气层结构需真实或专业科学图"
+    },
+    {
+      "key": "气象_1/022",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/023",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/024",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/025",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通地球天气机制结构"
+    },
+    {
+      "key": "气象_1/026",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/027",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/028",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实已有数据标签负号与轴重叠，1月−2.8℃，另追加澄清"
+    },
+    {
+      "key": "气象_1/029",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/030",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/031",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/032",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/033",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/034",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/035",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通自然条件真实证据"
+    },
+    {
+      "key": "气象_1/036",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/037",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然天气空间示意"
+    },
+    {
+      "key": "气象_1/038",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/039",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/040",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真研究时刻可保，云层与科学机制需补"
+    },
+    {
+      "key": "气象_1/041",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实云及自然机制"
+    },
+    {
+      "key": "气象_1/042",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/043",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/044",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/045",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/046",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/047",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/048",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实云及自然机制"
+    },
+    {
+      "key": "气象_1/049",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/050",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/051",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/052",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/053",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/054",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/055",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "砧云增长和消散自然形态"
+    },
+    {
+      "key": "气象_1/056",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "夜间云雨关系真实对应"
+    },
+    {
+      "key": "气象_1/057",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实雨滴形貌和形变"
+    },
+    {
+      "key": "气象_1/058",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/059",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/060",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/061",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/062",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/063",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/064",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/065",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/066",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/067",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/068",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/069",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实汗滴普通物理"
+    },
+    {
+      "key": "气象_1/070",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/071",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/072",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/073",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/074",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "冻害自然组织对照"
+    },
+    {
+      "key": "气象_1/075",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/076",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实雾与成因"
+    },
+    {
+      "key": "气象_1/077",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/078",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/079",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实霰/雪晶形态更清楚"
+    },
+    {
+      "key": "气象_1/080",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "积雪自然隔热"
+    },
+    {
+      "key": "气象_1/081",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "融化自然过程"
+    },
+    {
+      "key": "气象_1/082",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "雨夹雪自然相态"
+    },
+    {
+      "key": "气象_1/083",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/084",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "春雪照片非冻害证"
+    },
+    {
+      "key": "气象_1/085",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/086",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实雾凇和结构"
+    },
+    {
+      "key": "气象_1/087",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然晴天昼夜热平衡"
+    },
+    {
+      "key": "气象_1/088",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实锋面自然例证"
+    },
+    {
+      "key": "气象_1/089",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/090",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/091",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/092",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/093",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/094",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通冬季天气真实证据"
+    },
+    {
+      "key": "气象_1/095",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/096",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/097",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/098",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然风场真实科学图"
+    },
+    {
+      "key": "气象_1/099",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然风场真实科学图"
+    },
+    {
+      "key": "气象_1/100",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/101",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然风场真实科学图"
+    },
+    {
+      "key": "气象_1/102",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然风场真实科学图"
+    },
+    {
+      "key": "气象_1/103",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/104",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实气团和云"
+    },
+    {
+      "key": "气象_1/105",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实气团和云"
+    },
+    {
+      "key": "气象_1/106",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实气团和云"
+    },
+    {
+      "key": "气象_1/107",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实气团和云"
+    },
+    {
+      "key": "气象_1/108",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/109",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/110",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实气候数据曲线"
+    },
+    {
+      "key": "气象_1/111",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/112",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/113",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/114",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/115",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/116",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/117",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/118",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/119",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/120",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/121",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/122",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然云图机制"
+    },
+    {
+      "key": "气象_1/123",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然天气证据"
+    },
+    {
+      "key": "气象_1/124",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/125",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然天气证据"
+    },
+    {
+      "key": "气象_1/126",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然天气证据"
+    },
+    {
+      "key": "气象_1/127",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然天气证据"
+    },
+    {
+      "key": "气象_1/128",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实自然周期观测"
+    },
+    {
+      "key": "气象_1/129",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "一般气压自然科学视觉"
+    },
+    {
+      "key": "气象_1/130",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/131",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/132",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "气象_1/133",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "气象_1/134",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "气象_1/135",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "气象_1/136",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "气象_1/137",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "气象_1/138",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实云及自然机制"
+    },
+    {
+      "key": "气象_1/139",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/140",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/141",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "气象_1/142",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "气象_1/143",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/001",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通抽象关系需出版级解释"
+    },
+    {
+      "key": "物理_1/002",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/003",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通抽象关系需出版级解释"
+    },
+    {
+      "key": "物理_1/004",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/005",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/006",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/007",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通抽象关系需出版级解释"
+    },
+    {
+      "key": "物理_1/008",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/009",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通抽象关系需出版级解释"
+    },
+    {
+      "key": "物理_1/010",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通抽象关系需出版级解释"
+    },
+    {
+      "key": "物理_1/011",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/012",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/013",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/014",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/015",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/016",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通抽象关系需出版级解释"
+    },
+    {
+      "key": "物理_1/017",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/018",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/019",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/020",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/021",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/022",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/023",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/024",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/025",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/026",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/027",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/028",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/029",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/030",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真尾迹仅间接阻力类比"
+    },
+    {
+      "key": "物理_1/031",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实静态照片与一般浮力原理"
+    },
+    {
+      "key": "物理_1/032",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/033",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/034",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/035",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/036",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/037",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通液柱关系"
+    },
+    {
+      "key": "物理_1/038",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/039",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/040",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/041",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/042",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/043",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/044",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/045",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "物理_1/046",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/047",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/048",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/049",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/050",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/051",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/052",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/053",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/054",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "物理_1/055",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/056",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通自然结构与受力"
+    },
+    {
+      "key": "物理_1/057",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/058",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "同异沉降普通物性比较"
+    },
+    {
+      "key": "物理_1/059",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图充分；不评价整页。"
+    },
+    {
+      "key": "物理_1/060",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通自然物理结构"
+    },
+    {
+      "key": "物理_1/061",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通材料受力概念"
+    },
+    {
+      "key": "物理_1/062",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/063",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/064",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/065",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际双尺指定孤立现代图质量待补，不能据此拓展旧风险内容。"
+    },
+    {
+      "key": "物理_1/066",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    },
+    {
+      "key": "物理_1/067",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通材料应力，不补工程方案"
+    },
+    {
+      "key": "物理_1/068",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未确认适宜普通现图或此前明确风险不扩，仅元数据，不宣称自动保护。"
+    },
+    {
+      "key": "物理_1/128",
+      "verdict": "PASS",
+      "reason": "固定SCI实际逐现图原生390终验，普通科学关系及解释力通过，保旧全部图。"
+    }
+  ],
+  "counts": {
+    "NEEDS_ADDITION": 54,
+    "PASS": 73,
+    "PARTIAL_SINGLE_IMAGE_ONLY": 57,
+    "METADATA_ONLY_UNVERIFIED": 8
+  },
+  "asset_counts": {
+    "full_pages": 132,
+    "isolated": 57,
+    "total": 189
+  },
+  "coverage_increment": 0,
+  "existing_assets_deleted": 0,
+  "clarifications_pending": [
+    {
+      "key": "气象_1/028",
+      "note": "同口径1月−2.8℃，旧图负号重叠，请只追加澄清。"
+    },
+    {
+      "key": "气象_1/031",
+      "note": "两真实地区景观照片分别2016年1月18日、2017年8月7日，早于2023记录；非记录气象站和记录时刻。保旧图，需明确中文澄清。"
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "baseline_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "stable_id_verification": {
+    "source": "Actual Git export directory metadata only, exactly DDD.html single articles across all fourteen volumes",
+    "actual": 1918,
+    "ledger_unique": 1918,
+    "missing": 0,
+    "duplicate": 0,
+    "extra": 0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "unique_stable_rows": 192,
+      "counts": {
+        "NEEDS_ADDITION": 78,
+        "PASS": 78,
+        "METADATA_ONLY_UNVERIFIED": 36
+      },
+      "native_390_asset_records": 368,
+      "receipt_count": 11,
+      "ledger_sha256": "da455b22c360c86f0aead3bf5f42001f301645769cdbc58f0f639d4693d9a3e7",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-022-040/old-review-images.json",
+          "sha256": "0ae81f905710b4bb08670d3fec778d293bf8b8f551f9cf8bcab12b668ac45492",
+          "asset_records": 40
+        },
+        {
+          "round_relative_path": "existing-390-041-060/old-review-images.json",
+          "sha256": "889dd846511080f7a0b872b7865679d5800860f239e4f13777b3decee353e48d",
+          "asset_records": 40
+        },
+        {
+          "round_relative_path": "existing-390-011-020/old-review-images.json",
+          "sha256": "98e0840ed563df786a040ac401914dc1384eaf4bd22ef13bf94ce521f6c06630",
+          "asset_records": 19
+        },
+        {
+          "round_relative_path": "existing-390-081-100/old-review-images.json",
+          "sha256": "2b7942fcf17093b10a606f3bc139bb3e4582acb1d64b821cddad5e166864109f",
+          "asset_records": 32
+        },
+        {
+          "round_relative_path": "existing-390-animal2-033-047/old-review-images.json",
+          "sha256": "4b8417fdc7f080de611d9f7a1dc3529d9e082fd32ba4b153cbdc396519570d0e",
+          "asset_records": 38
+        },
+        {
+          "round_relative_path": "existing-390-061-080/old-review-images.json",
+          "sha256": "ca17bddcb3a9acafd31e6e231ef0fc8118d2ed860cabeac1394a301a8034ab71",
+          "asset_records": 48
+        },
+        {
+          "round_relative_path": "existing-390-101-120/old-review-images.json",
+          "sha256": "fb22b48a972fcf0f42dbda66129c3e411f6c7c11c467d936e216eb1f76667745",
+          "asset_records": 46
+        },
+        {
+          "round_relative_path": "existing-390-animal2-017-032/old-review-images.json",
+          "sha256": "5c5055609991ff1bf5d894020a419cf746c11627c9abda42f9444611c5c11b4c",
+          "asset_records": 28
+        },
+        {
+          "round_relative_path": "existing-390-121-141/old-review-images.json",
+          "sha256": "d1f03b69428b889746ff6f4193ea11a72bfaf88a30a436d41742c9a0ac4ab963",
+          "asset_records": 30
+        },
+        {
+          "round_relative_path": "existing-390-animal2-001-016/old-review-images.json",
+          "sha256": "222ae520458dbe4b29a439c1a8735754a4cbea6081ff1ec433ab3c27c1cd112f",
+          "asset_records": 32
+        },
+        {
+          "round_relative_path": "existing-390/old-review-images.json",
+          "sha256": "881bc3b429aab3ae22119018e7750b630cda9ab14b4bccbda5e6c53e5bdf5cd5",
+          "asset_records": 15
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "unique_stable_rows": 192,
+      "counts": {
+        "PASS": 43,
+        "NEEDS_ADDITION": 42,
+        "METADATA_ONLY_UNVERIFIED": 103,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 4
+      },
+      "native_390_asset_records": 163,
+      "receipt_count": 11,
+      "ledger_sha256": "0494153605d9dd7850742bb0d731339bfab4112ebeb436947e1bd05c750248fb",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-animal2-088-107/old-review-images.json",
+          "sha256": "85a91137fcb8a111a88ceac8a33d21eb6a0df58ae764b11863ddc310d86dcb54",
+          "asset_records": 26
+        },
+        {
+          "round_relative_path": "existing-390-animal2-048-067/old-review-images.json",
+          "sha256": "524677c4b13096b44be82cb5cba3f68e8e80816da17c21f13386ceb52aaacbb6",
+          "asset_records": 22
+        },
+        {
+          "round_relative_path": "existing-390-animal2-068-087-recovered/old-review-images.json",
+          "sha256": "f2cc02b6055b7760b1f41554cb4c2eab554cfcbee2f15ad419d72b1ea56c46e4",
+          "asset_records": 25
+        },
+        {
+          "round_relative_path": "existing-390-chem1-005-024/old-review-images.json",
+          "sha256": "11e663a9ce86da47f0a046f812663bd5f419d9b85bdcb844c2571568747b6f5d",
+          "asset_records": 7
+        },
+        {
+          "round_relative_path": "existing-390-animal2-108-127/old-review-images.json",
+          "sha256": "206535fc3856597299becbb2bf0f158baec77ef229f7c861d1a763102fbb1ef6",
+          "asset_records": 22
+        },
+        {
+          "round_relative_path": "existing-390-chem1-065-084/old-review-images.json",
+          "sha256": "09ef6a39df77d1ed43a949e9cb8a76bbbb0cb816a5f235340ca64fd274d87e65",
+          "asset_records": 13
+        },
+        {
+          "round_relative_path": "existing-390-chem1-085-094/old-review-images.json",
+          "sha256": "79be602beb5d08360419ac28e1181bbaa5518dfb7b11055cc6a8350421be45e6",
+          "asset_records": 6
+        },
+        {
+          "round_relative_path": "existing-390-chem1-025-044/old-review-images.json",
+          "sha256": "653d93937ec880115adf89ddfd22e9a12a064d5b6497a5b09d716370f7fbce2d",
+          "asset_records": 5
+        },
+        {
+          "round_relative_path": "existing-390-chem1-isolated-038-061-067-068/old-review-images.json",
+          "sha256": "e4af1d2544f916ed622cfbab882dcaffaa3296a88cda62006500909609db757b",
+          "asset_records": 4
+        },
+        {
+          "round_relative_path": "existing-390-chem1-045-064/old-review-images.json",
+          "sha256": "038b251a8fedb2776bad632beebfa518aff5e79417abc5f6ebf86cc01a5b71f4",
+          "asset_records": 11
+        },
+        {
+          "round_relative_path": "existing-390-animal2-128-141-chem1-001-003/old-review-images.json",
+          "sha256": "28813562e704402269694dd1831cf5f8264569e2a5991ad62b3ed3dad9d1014d",
+          "asset_records": 22
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "unique_stable_rows": 191,
+      "counts": {
+        "PARTIAL_SINGLE_IMAGE_ONLY": 2,
+        "NEEDS_ADDITION": 30,
+        "METADATA_ONLY_UNVERIFIED": 145,
+        "PASS": 14
+      },
+      "native_390_asset_records": 71,
+      "receipt_count": 10,
+      "ledger_sha256": "74cd015a9a97743715e995083b3e844234d37957b409631f8c5f1bc9302fd922",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-chem1-isolated-095-116/old-review-images.json",
+          "sha256": "19d4bd770c73f2040a61a54851e12743d03df2efd8563d5255e2baec9a67b93a",
+          "asset_records": 3
+        },
+        {
+          "round_relative_path": "existing-390-chem1-095-114/old-review-images.json",
+          "sha256": "baa674995fccc029690dd0f1002915bbedbb3cc179a924e27614e9b66e6a96c9",
+          "asset_records": 6
+        },
+        {
+          "round_relative_path": "existing-390-chem2-040-059/old-review-images.json",
+          "sha256": "aca997ecfe88bfce90b7933b8ad8f8f1e8f048194967415ea07656683a97228f",
+          "asset_records": 5
+        },
+        {
+          "round_relative_path": "existing-390-chem2-099-118/old-review-images.json",
+          "sha256": "5f5e97f0bbed933cce0148231f815d87c741eaea655f58bfe4c59df3a5f7f811",
+          "asset_records": 6
+        },
+        {
+          "round_relative_path": "existing-390-chem2-060-079/old-review-images.json",
+          "sha256": "c58f21191d270d9c9cbdea5d70e6003ddfb1f32a18649e6ab6e1d47d19c07f49",
+          "asset_records": 4
+        },
+        {
+          "round_relative_path": "existing-390-med1-001-017-recovered/old-review-images.json",
+          "sha256": "b5b61bafd78dcf1b3347efaf81a4fb0a678b9c2e8b8632418b2fa95055c2fc78",
+          "asset_records": 15
+        },
+        {
+          "round_relative_path": "existing-390-chem2-080-098-recovered/old-review-images.json",
+          "sha256": "626848f2d1c1147a65b986e2b7723b8c732db4e9795ab0c8cec4f53fc2078e8e",
+          "asset_records": 10
+        },
+        {
+          "round_relative_path": "existing-390-chem2-020-039/old-review-images.json",
+          "sha256": "86109fda4181e81b66186eaa5abd407a48df19de8a903e8ad3c6605f6d2e121e",
+          "asset_records": 4
+        },
+        {
+          "round_relative_path": "existing-390-chem2-001-019/old-review-images.json",
+          "sha256": "17fba5eaaa9dc0a3ef98277d6b8e0a66fbb0d9db958c31307e14bae23a054a5e",
+          "asset_records": 9
+        },
+        {
+          "round_relative_path": "existing-390-med1-018-028/old-review-images.json",
+          "sha256": "0c18e65408be50acd7bf2d5a695c5de3c22950dde44dbb84dfc80dd6c24ee461",
+          "asset_records": 9
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "unique_stable_rows": 192,
+      "counts": {
+        "METADATA_ONLY_UNVERIFIED": 139,
+        "NEEDS_ADDITION": 30,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 13,
+        "PASS": 10
+      },
+      "native_390_asset_records": 68,
+      "receipt_count": 8,
+      "ledger_sha256": "92e4fd861a3633522fb5bb0758c9c1164b2e726c5e7125a047e8fabe481e9260",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-med1-029-046-recovered/old-review-images.json",
+          "sha256": "bcd2e760af92eb0038b6afe2d49f062771c4191e434c8104374e5d65be21ecc4",
+          "asset_records": 13
+        },
+        {
+          "round_relative_path": "existing-390-med-isolated-explicit/old-review-images.json",
+          "sha256": "a026383284e1f9f810654497b077d2d513a518af221615cd481b4426b71c2e3f",
+          "asset_records": 14
+        },
+        {
+          "round_relative_path": "existing-390-med2-050-068/old-review-images.json",
+          "sha256": "d2e2c85c12ec8a8a3b279e0c28ae27b2d61cb733e7acf09dda07a4ba8569ecc2",
+          "asset_records": 1
+        },
+        {
+          "round_relative_path": "existing-390-med1-105-124/old-review-images.json",
+          "sha256": "5ed206d39173e37509dd1d29a7cec9c669b2d7fd6fb8d7ab830250fd216d104f",
+          "asset_records": 2
+        },
+        {
+          "round_relative_path": "existing-390-med1-066-084-recovered/old-review-images.json",
+          "sha256": "54bb889e8d2c582a55cb8612d0ba6ec6c10ddc505e359365e87f4b27888a7bab",
+          "asset_records": 13
+        },
+        {
+          "round_relative_path": "existing-390-med1-047-065/old-review-images.json",
+          "sha256": "6b00d15fc55e559d101d0a7d4b61c6dc292f8c79bcb2bbccf961b015b329d07b",
+          "asset_records": 5
+        },
+        {
+          "round_relative_path": "existing-390-med1-125-132/old-review-images.json",
+          "sha256": "73d29c5cc94aad4a114c85df93d5085a2cedb1a4a1fa53f4e416948056188a75",
+          "asset_records": 3
+        },
+        {
+          "round_relative_path": "existing-390-med1-085-104/old-review-images.json",
+          "sha256": "cf61477ed6d7a23112ec3dcafd3a36a0a86a728e2a47efb014801e5c0151823e",
+          "asset_records": 17
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "unique_stable_rows": 192,
+      "counts": {
+        "METADATA_ONLY_UNVERIFIED": 56,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 16,
+        "PASS": 68,
+        "NEEDS_ADDITION": 52
+      },
+      "native_390_asset_records": 184,
+      "receipt_count": 10,
+      "ledger_sha256": "caa0a554a7e844c0532f5c21853777b7c785cfbe4f54c6c37bc8ef27fc9b88c0",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-earth1-052-070-recovered/old-review-images.json",
+          "sha256": "8ce60ba9299f856a5cf45eb9f45494f3d412ec11a7054bdfbe38223d56aefca6",
+          "asset_records": 27
+        },
+        {
+          "round_relative_path": "existing-390-earth1-037-051-recovered/old-review-images.json",
+          "sha256": "eb96198f28ba754080b1d20acc576ffab3cc72eec7369d4523c6dd90beffdcc2",
+          "asset_records": 29
+        },
+        {
+          "round_relative_path": "existing-390-earth1-017-036/old-review-images.json",
+          "sha256": "9ab648939fa7eca68b5187cd8235276d6b0a988d43ffc8f00f7b7f3c6cfaecee",
+          "asset_records": 26
+        },
+        {
+          "round_relative_path": "existing-390-earth1-091-110/old-review-images.json",
+          "sha256": "04e56ee0009ff29b42c6a38affd166769d4b149fccab7c9985a67505120ea362",
+          "asset_records": 22
+        },
+        {
+          "round_relative_path": "existing-390-isolated-explicit/old-review-images.json",
+          "sha256": "c2511e5a8e5a323032ae33e9be77d9e7b22a857d262e5943358b2f268b0ca6f8",
+          "asset_records": 18
+        },
+        {
+          "round_relative_path": "existing-390-astr1-012-023/old-review-images.json",
+          "sha256": "85c251a4f527fd96e4e13917a2fffdbdef0900cda7525c875e674a297fe31fe0",
+          "asset_records": 10
+        },
+        {
+          "round_relative_path": "existing-390-earth1-111-119-astr1-001-011/old-review-images.json",
+          "sha256": "bc9e5619d4f7ba66b24b6adfd3fe02a2d451b4f7c70c4c35365321539ccc10e1",
+          "asset_records": 17
+        },
+        {
+          "round_relative_path": "existing-390-earth1-071-090/old-review-images.json",
+          "sha256": "1dbf946109d10b62ebf154be5cf8ab7d3ea98a9d900f829032593c79f6f3ed35",
+          "asset_records": 13
+        },
+        {
+          "round_relative_path": "existing-390-ordinary-zero-pool-verified/old-review-images.json",
+          "sha256": "64f39d8a5d359f4ad8db1d0e8f35df3470036502f66da7d4a1a5e99a2f6d9b3c",
+          "asset_records": 8
+        },
+        {
+          "round_relative_path": "existing-390-earth1-001-016/old-review-images.json",
+          "sha256": "20110a5e53f2690213d2f35c07fca9a769c310ebce230a8920047911c2fe802d",
+          "asset_records": 14
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "unique_stable_rows": 192,
+      "counts": {
+        "PASS": 99,
+        "NEEDS_ADDITION": 66,
+        "METADATA_ONLY_UNVERIFIED": 10,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 17
+      },
+      "native_390_asset_records": 210,
+      "receipt_count": 12,
+      "ledger_sha256": "b007694112aa8d8776e3e4a54382f2fec1bf5f7f4fddc17ad88885ca4cb88679",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-astr1-124-136-math1-first/old-review-images.json",
+          "sha256": "bf9935e98a3c1386258aa1cdc76894e72137630fd9826aabdf653a7cfc3803e5",
+          "asset_records": 7
+        },
+        {
+          "round_relative_path": "existing-390-astr1-104-123-recovered/old-review-images.json",
+          "sha256": "511cc0e4fdc9150a566d2dd1d818d8720e53dfd3ae1d65fd0560913d28517869",
+          "asset_records": 18
+        },
+        {
+          "round_relative_path": "existing-390-astr1-084-103/old-review-images.json",
+          "sha256": "d470e995ac0cc33495c8bcf96f60463de054f6420f3103ea348a6968b7ea0157",
+          "asset_records": 23
+        },
+        {
+          "round_relative_path": "existing-390-math1-061-067-recovered/old-review-images.json",
+          "sha256": "5bcef28a581a33edc0c26f039f949cf0c79e562ba8c751e25d553b1cca79ad96",
+          "asset_records": 18
+        },
+        {
+          "round_relative_path": "existing-390-math1-041-060/old-review-images.json",
+          "sha256": "d8096352c90da2641df7a37f9703d732664ab405e42d302f16ad5fa9f4870d08",
+          "asset_records": 20
+        },
+        {
+          "round_relative_path": "existing-390-astr1-044-063/old-review-images.json",
+          "sha256": "c6a6dc80217de43b7bb00bdea7e0dc7dee9fa62cc18a3ab2706ab8b93ccdcef0",
+          "asset_records": 19
+        },
+        {
+          "round_relative_path": "existing-390-isolated-explicit/old-review-images.json",
+          "sha256": "183989bd2b69d4922d30f2f8b62edf45033a4bf1779692ea045db2b7c7207332",
+          "asset_records": 21
+        },
+        {
+          "round_relative_path": "existing-390-math1-001-020/old-review-images.json",
+          "sha256": "4a82dfe5aaa041d62217f3adddc7ec96947373957d58528911bdeffd46099c89",
+          "asset_records": 20
+        },
+        {
+          "round_relative_path": "existing-390-astr1-064-083/old-review-images.json",
+          "sha256": "ce2d79598db585ffc54fded2c5263e09bf91cef8f115d3798ab31c9b940ced6c",
+          "asset_records": 22
+        },
+        {
+          "round_relative_path": "existing-390-astr1-024-043/old-review-images.json",
+          "sha256": "0a155717afff3441ed836091ec82113847f9fb8880d3735370d61a7a343de96b",
+          "asset_records": 17
+        },
+        {
+          "round_relative_path": "existing-390-math1-021-040/old-review-images.json",
+          "sha256": "c0f85a22604ed7b31dd6c4a91a8b6d1aacacfbcef80770868a9d083357aa5036",
+          "asset_records": 20
+        },
+        {
+          "round_relative_path": "existing-390-ordinary-zero-pool-verified/old-review-images.json",
+          "sha256": "77a74d86ae99650b9aead8dd074ca9c54b400c1df028cf08f2a02938b9c1c5db",
+          "asset_records": 5
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "unique_stable_rows": 192,
+      "counts": {
+        "PASS": 90,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 16,
+        "NEEDS_ADDITION": 64,
+        "METADATA_ONLY_UNVERIFIED": 22
+      },
+      "native_390_asset_records": 194,
+      "receipt_count": 11,
+      "ledger_sha256": "7a1c9f6dbdc392cea406a4dd5aab43e42a2b0b82b06f6867dd8d80134efc7144",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-plant1-041-060/old-review-images.json",
+          "sha256": "3cc53496065ad57b5b434fd42e8e5ca7192911903e0f1c35875e27cecd756e8b",
+          "asset_records": 17
+        },
+        {
+          "round_relative_path": "existing-390-isolated-explicit/old-review-images.json",
+          "sha256": "90dc7e08afdab0816a43c472bfe302a79cfd8711dd69519abfb288e775dc5b31",
+          "asset_records": 16
+        },
+        {
+          "round_relative_path": "existing-390-plant1-recovered-explicit/old-review-images.json",
+          "sha256": "e474fcbd72d6808c8b8f85475dbb12ad22246d16db97ea878c55d6d2a045e46d",
+          "asset_records": 9
+        },
+        {
+          "round_relative_path": "existing-390-plant1-101-119/old-review-images.json",
+          "sha256": "28c58fa52e8adb6261614c6fc416c9c0cd3da3d099bf6ce0f0af8899aeaf8dce",
+          "asset_records": 16
+        },
+        {
+          "round_relative_path": "existing-390-plant1-021-040/old-review-images.json",
+          "sha256": "0805101251911805adc8b43adc98cc599148d43e2133093dd1c5f4d2cb5b01d7",
+          "asset_records": 29
+        },
+        {
+          "round_relative_path": "existing-390-math1-088-107/old-review-images.json",
+          "sha256": "9b0485bf943a900cebd8650d87140cb96585581f5d77bcd3b1ffb8f7233dd3a9",
+          "asset_records": 15
+        },
+        {
+          "round_relative_path": "existing-390-plant1-081-100/old-review-images.json",
+          "sha256": "5741e37abe24ebfd965a258de667ff851ffa3f107b8fdd291853b906ef8bc111",
+          "asset_records": 8
+        },
+        {
+          "round_relative_path": "existing-390-plant1-061-080/old-review-images.json",
+          "sha256": "3213eb6c381fdc85691ad65d5a05c077b120e2d3ef9559260b06312acf62acd7",
+          "asset_records": 22
+        },
+        {
+          "round_relative_path": "existing-390-math1-068-087-recovered/old-review-images.json",
+          "sha256": "0b0894b86e24abf81b646cc765a33dc06d3ca465c5ac36cdb12f7d49c45cd66c",
+          "asset_records": 21
+        },
+        {
+          "round_relative_path": "existing-390-math1-108-119-recovered/old-review-images.json",
+          "sha256": "ce06472da35aa55f12ed16ed1b966e9b9956b0c300c65522a278a4906d688662",
+          "asset_records": 14
+        },
+        {
+          "round_relative_path": "existing-390-plant1-001-020/old-review-images.json",
+          "sha256": "6640c2873993be850903a8b214c05f8db9fdb066c6ac93115bb52f3b23ce8ed3",
+          "asset_records": 27
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "unique_stable_rows": 191,
+      "counts": {
+        "PARTIAL_SINGLE_IMAGE_ONLY": 24,
+        "PASS": 25,
+        "NEEDS_ADDITION": 73,
+        "METADATA_ONLY_UNVERIFIED": 69
+      },
+      "native_390_asset_records": 126,
+      "receipt_count": 10,
+      "ledger_sha256": "2d8a52112ac1d531c7b16300d7114b98f86fb78c0575ab83ddcb14d35938718f",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-plant2-061-080/old-review-images.json",
+          "sha256": "3cc6275aaa1b599c225fc0f1c42319bfe12004638a886be34be7cc69429a5ba8",
+          "asset_records": 7
+        },
+        {
+          "round_relative_path": "existing-390-isolated-explicit/old-review-images.json",
+          "sha256": "ec822f9c7487454cff4911a8a47bfbae0c2bda036818215edae75709991df05b",
+          "asset_records": 24
+        },
+        {
+          "round_relative_path": "existing-390-plant2-001-020/old-review-images.json",
+          "sha256": "cc35c55b9ed9becc5abff4171f5bfc2861071e382883c591974f75481e41ca54",
+          "asset_records": 8
+        },
+        {
+          "round_relative_path": "existing-390-plant2-041-060/old-review-images.json",
+          "sha256": "56e13b56b04fb2af62629c046b985ada801d6f29aad9094f523135cde8ec936e",
+          "asset_records": 6
+        },
+        {
+          "round_relative_path": "existing-390-plant2-101-120/old-review-images.json",
+          "sha256": "dfa708e6ff6b769b59af363f46e825a7c7728f0a55ca59f730af9d670c5e6271",
+          "asset_records": 14
+        },
+        {
+          "round_relative_path": "existing-390-plant2-021-040/old-review-images.json",
+          "sha256": "86eac11ee94aa15f479ca4f31a06619fe7818cf50590b6f59df1220786d54938",
+          "asset_records": 17
+        },
+        {
+          "round_relative_path": "existing-390-plant2-081-100/old-review-images.json",
+          "sha256": "3051210a5ed086e8b9ca94fbc7e7da7ee06bf132e71ed5c99cd2748061ba411e",
+          "asset_records": 12
+        },
+        {
+          "round_relative_path": "existing-390-plant1-120-137/old-review-images.json",
+          "sha256": "9ddcb124df11a64da7576b517e67295ba9e12ee6c6ce61f40e09f7435e3279c1",
+          "asset_records": 9
+        },
+        {
+          "round_relative_path": "existing-390-weather1-001-020/old-review-images.json",
+          "sha256": "8b10329d7539f9f8cf5a7fcc67e0c43909724011d8b90365180747129337af07",
+          "asset_records": 18
+        },
+        {
+          "round_relative_path": "existing-390-plant2-121-153/old-review-images.json",
+          "sha256": "71c42edd7565190492f5f8db1d43871685d28dd56d99bb1d66013a5e9da279ff",
+          "asset_records": 11
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "unique_stable_rows": 192,
+      "counts": {
+        "NEEDS_ADDITION": 54,
+        "PASS": 73,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 57,
+        "METADATA_ONLY_UNVERIFIED": 8
+      },
+      "native_390_asset_records": 189,
+      "receipt_count": 12,
+      "ledger_sha256": "927aa5649f504c77526c1a5edd4a72ce3cd9ee3fe986c2ba00564b68ee7c473c",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-weather1-054-063/old-review-images.json",
+          "sha256": "57782cb0f36dc269676222b8f4dc2ed0e0e4cfcc04cf89fd0addae0d555d0e1b",
+          "asset_records": 10
+        },
+        {
+          "round_relative_path": "existing-390-physics1-025-044/old-review-images.json",
+          "sha256": "a9bb3e7d058afadc7e7ea9b4deacb27569da513ff1d502c1b752c2f7dce60b81",
+          "asset_records": 7
+        },
+        {
+          "round_relative_path": "existing-390-weather1-039-052-recovered/old-review-images.json",
+          "sha256": "786cff272e66d6f83716fad71b08e205383348740e0c52b8e535fe5d52e3128e",
+          "asset_records": 16
+        },
+        {
+          "round_relative_path": "existing-390-weather1-094-111/old-review-images.json",
+          "sha256": "7aeaa75e647553ca0206951643755bb69b880f2fc96b1c3fd8e2fdaa69837006",
+          "asset_records": 19
+        },
+        {
+          "round_relative_path": "existing-390-weather1-084-091-recovered/old-review-images.json",
+          "sha256": "e9bceb532425fe2370b7864b1e24b540e2af47e88c33c3e0f0657540ba90e7b8",
+          "asset_records": 10
+        },
+        {
+          "round_relative_path": "existing-390-physics1-001-024/old-review-images.json",
+          "sha256": "b5607ecb5d9c9bd8b0d676b201f88727633b756515cf20230ff1c823975db342",
+          "asset_records": 15
+        },
+        {
+          "round_relative_path": "existing-390-isolated-physics1/old-review-images.json",
+          "sha256": "4056cb4ed961addb59bd58a61875864b776308d4e43474cd4f02eddde1691314",
+          "asset_records": 34
+        },
+        {
+          "round_relative_path": "existing-390-isolated-weather/old-review-images.json",
+          "sha256": "232c480e6756fd319299da566f8f8aadf8b6150bed73ece17fc6f75c7d1cde85",
+          "asset_records": 23
+        },
+        {
+          "round_relative_path": "existing-390-weather1-021-037/old-review-images.json",
+          "sha256": "e95e7ee57690cfa44a516733647640a2bf051fd39a360ac53930812ee6f96ed6",
+          "asset_records": 18
+        },
+        {
+          "round_relative_path": "existing-390-weather1-121-129-recovered/old-review-images.json",
+          "sha256": "081ebf9d692a797fec46edd7c4e1c61e41e133778ae218c208b77462f2949076",
+          "asset_records": 10
+        },
+        {
+          "round_relative_path": "existing-390-physics1-045-068-recovered/old-review-images.json",
+          "sha256": "fba4b914bb7dd48750714433b1ddbbcfa2be0eed3e254cf9879dd7520d7fb391",
+          "asset_records": 12
+        },
+        {
+          "round_relative_path": "existing-390-weather1-068-082/old-review-images.json",
+          "sha256": "8437adbf8ca4f1a2cdbe026c5f36e1ef55d1597e532c4443bd2cefd065910a2e",
+          "asset_records": 15
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "unique_stable_rows": 192,
+      "counts": {
+        "PASS": 30,
+        "PARTIAL_SINGLE_IMAGE_ONLY": 65,
+        "NEEDS_ADDITION": 20,
+        "METADATA_ONLY_UNVERIFIED": 77
+      },
+      "native_390_asset_records": 113,
+      "receipt_count": 8,
+      "ledger_sha256": "9af8ac6d723e643f4ef271ac1625a25b973b5480a802d4143a428159fc12b96b",
+      "receipt_index": [
+        {
+          "round_relative_path": "existing-390-physics2-023-042-recovered/old-review-images.json",
+          "sha256": "16785afab45386baa904606fe6b0fe465ea9e9b3e13f2d5289a0c4f8348c4566",
+          "asset_records": 8
+        },
+        {
+          "round_relative_path": "existing-390-physics1-111-127-recovered/old-review-images.json",
+          "sha256": "dbb5f23f9a0de3e4042dfa1c266a8e9afd0cc00ecbfe73a941b34eb39c42b69a",
+          "asset_records": 12
+        },
+        {
+          "round_relative_path": "existing-390-physics1-069-089/old-review-images.json",
+          "sha256": "fc0e8c55739eefd147d3eb4c2b8012b6a9986a14af5102f59f26da1cee594a38",
+          "asset_records": 6
+        },
+        {
+          "round_relative_path": "existing-390-isolated-physics1/old-review-images.json",
+          "sha256": "02322951242d0f579649e652d3e0e4101f10a044face2c6a6535055205470291",
+          "asset_records": 16
+        },
+        {
+          "round_relative_path": "existing-390-physics1-092-109/old-review-images.json",
+          "sha256": "df191ea243c903ff9f5ae055cebacb582d1905d51d0e7d54b0b36709179cfa9e",
+          "asset_records": 9
+        },
+        {
+          "round_relative_path": "existing-390-isolated-physics2/old-review-images.json",
+          "sha256": "38ffb70bb39ea9326be7b51283e2edec34deaabba87a3bc8cf7f3f0e74418347",
+          "asset_records": 49
+        },
+        {
+          "round_relative_path": "existing-390-physics2-043-074/old-review-images.json",
+          "sha256": "29e4cb6bae388c75b2c344c00531c115e557a0fb1bc881dc12c8bd64e19e7381",
+          "asset_records": 9
+        },
+        {
+          "round_relative_path": "existing-390-physics2-001-022/old-review-images.json",
+          "sha256": "f8ee11109557527fb2ad1f947afdc466449fbf2ec38b2732252e228fcadff3eb",
+          "asset_records": 4
+        }
+      ]
+    }
+  ],
+  "ordinary_whole_page_classified": 1039,
+  "ordinary_whole_page_counts": {
+    "adequate_baseline": 530,
+    "needs_addition_baseline": 509
+  },
+  "ordinary_without_current_modern_image_unseen": [
+    "物理_1/109",
+    "物理_1/112"
+  ],
+  "ordinary_only_historical_reference_explicit": [
+    "物理_1/108"
+  ],
+  "scope_note": "1039 ordinary whole-page classifications include two explicitly nonvisual missing-modern-image items; not all 1039 were actual modern-visual examinations. 214 isolated modern figure partial reviews do not certify the entire page. 665 metadata-only are not proved protected. Historical paper references included in 1686 existing visual asset count but do not count new science-main coverage.",
+  "isolated_modern_partial": 214,
+  "metadata_only_unverified": 665,
+  "metadata_subreasons_exact_where_supported": {
+    "mixed_or_unknown_reason_not_individually_proven; no automatic protection claim": 653,
+    "recovered_id_only_metadata_pending": 2,
+    "explicit_no_ordinary_age_pool_not_proof_of_protection": 8,
+    "previous_explicit_stop_do_not_retry": 1,
+    "previous_reader_verified_public_safe_view_not_eligible_for_normal_4_end_publication; not newly examined": 1
+  },
+  "earlier_ambiguous_protected_unverified_source_label_count": 284,
+  "metadata_caution": "No new broad protected-view sweep; legacy reason mixes unknown, pool and historical technical boundaries. Only individually evidenced subreason above asserted, not total actual protected count. Medical2/060 earlier actual reader from earlier work, not a new audit.",
+  "actual_native_and_390_asset_records": 1686,
+  "actual_unique_asset_paths": 1686,
+  "actual_unique_asset_sha256": 1686,
+  "actual_preview_receipts": 103,
+  "baseline_need_post_addition_states": {
+    "no_new_online_quality_addition": 497,
+    "main_quality_addition_live_independent_not_full_regrade": 10,
+    "auxiliary_quality_addition_live_main_gap_not_demonstrated_resolved": 2
+  },
+  "ordinary_baseline_no_main_quality_addition_demonstrated": 499,
+  "quality_additions_public_verified": 13,
+  "main_quality_additions_public_verified": 10,
+  "auxiliary_quality_additions_public_verified": 3,
+  "distinct_article_ids_receiving_addition": 12,
+  "full_page_regrade_not_claimed": true,
+  "imagegen_candidate_generated_but_persistence_rejected_and_not_retried": 1,
+  "imagegen_new_images_published": 0,
+  "published_source_type": "All 13 additions genuine licensed scientific/institutional images; no script-drawn fill or claimed generated publication.",
+  "coverage_science_main_unchanged": {
+    "covered": 1736,
+    "total": 1918,
+    "percent": 90.51,
+    "increment": 0,
+    "note": "Existing prior verified coverage baseline, not recomputed as a full modern-figure pass from these classification counts."
+  },
+  "existing_images_deleted": 0,
+  "original_text_or_age_or_protection_changes": 0,
+  "caption_clarifications": {
+    "actual_137_correction_live": 1,
+    "pending_no_online_evidence": 13,
+    "conditional": 1
+  },
+  "latest_master": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+  "latest_pages": "f49a2ccf2425b617b4d37d5dc3b70238503b869f",
+  "latest_workflow": 52062906870,
+  "public_verified_release_batches": [
+    {
+      "release": "release-004",
+      "master": "1f26680ebc5f8e6985797dbb2a423640bd1551cd",
+      "pages": "c601048a62c7e5b2e1700a517e896d61a6c0a8b1",
+      "workflow": 52045868966,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 4,
+      "delta_sha256": "2ec2b6df9c8c11ac3bf442b90adf08d15e9ec121ded8318370abcde3875749b1",
+      "new_images": 1
+    },
+    {
+      "release": "release-animal2-047",
+      "master": "67a3f9fb191290ae98832bd9d3d9e465611b4ea0",
+      "pages": "9a227fb408b28c0f10f7876de3729a3e1fea2404",
+      "workflow": 52049959185,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 4,
+      "delta_sha256": "12dea59953fa3c146c2a9a8525de0ced101bb3977cea9d9037275f1449cc8fdc",
+      "new_images": 1
+    },
+    {
+      "release": "release-animal2-055",
+      "master": "16703959db7ff232f94ec55e2509b0f570ae9065",
+      "pages": "fb5306c30dfc39840a1c91645d067df857cb2d21",
+      "workflow": 52050830809,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 4,
+      "delta_sha256": "e8ece984aafee7b77f0fc873feb1860f72fceef9bdfd989c66876c145478df48",
+      "new_images": 1
+    },
+    {
+      "release": "release-animal2-114",
+      "master": "c547f0495693e7f2ee4ab5f1f9c4afc5fb1c38fe",
+      "pages": "48b717b252676ac500ca36161841718ad70c5aea",
+      "workflow": 52052202143,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 4,
+      "delta_sha256": "e24997f06fc7321d6888ead3379c509f8176539d3e98d18b72c48c39aa9a8a5a",
+      "new_images": 1
+    },
+    {
+      "release": "release-chem2-097",
+      "master": "fbe1f7b3fe31a85f96154aeddfbe40c1c1cc0386",
+      "pages": "7651a7327aa8a1ee5e531a4acb74709de6c5a26a",
+      "workflow": 52056090902,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 7,
+      "delta_sha256": "e71a12824410d4b18c22d49f7821b841da689a4f10c2f43d1566c138168a49e8",
+      "new_images": 1
+    },
+    {
+      "release": "release-med1-083",
+      "master": "1514c52eefdb55ec56f22a865f5f0c9477e8bcf3",
+      "pages": "015bdc0fc98d3af0243b0374e8eb90084565c1f9",
+      "workflow": 52057184273,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 7,
+      "delta_sha256": "0a653c06cbbedea8b3c7b0b95edb35c32e6b3434ec1f5f264989dc863b3aa7c9",
+      "new_images": 1
+    },
+    {
+      "release": "release-astr1-017-052",
+      "master": "4436f28806e644d9adc8219e7508cd2f056c8925",
+      "pages": "af7fcdf7883cc88efc87150e9976f0d615ccf100",
+      "workflow": 52058926566,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 9,
+      "delta_sha256": "3c559eb85f94178dffaf3ed2bdbcb83b4cfb2e0e05ca58ab7a30e81147f6ba8c",
+      "new_images": 2
+    },
+    {
+      "release": "release-plant1-002-020",
+      "master": "89ee83664002b4f9ffdf12022c11b81f0c27843e",
+      "pages": "d6176ac2d1ca74f3bd7345daa67fb63a75861af7",
+      "workflow": 52061146904,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 9,
+      "delta_sha256": "a48dfe4054de433078fd513cb4c13f440b00fa8ede9c5eb72519959565f84ed2",
+      "new_images": 2
+    },
+    {
+      "release": "release-plant2-099-137",
+      "master": "aadb4a316a6e005a8848afbdbee20d0d828a5756",
+      "pages": "f49a2ccf2425b617b4d37d5dc3b70238503b869f",
+      "workflow": 52062906870,
+      "workflow_conclusion": "success",
+      "reader_independent_http_exact_count": 10,
+      "delta_sha256": "9d2217b63a154d36c9b5111cc802b72527f8d227f3f4805ecfe05fd57c0ad5be",
+      "new_images": 3
+    }
+  ]
+}

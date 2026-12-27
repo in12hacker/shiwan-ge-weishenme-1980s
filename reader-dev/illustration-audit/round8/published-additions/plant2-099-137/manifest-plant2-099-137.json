@@ -1,0 +1,114 @@
+[
+  {
+    "key": "植物_2/099",
+    "volume": "植物_2",
+    "id": 99,
+    "title": "为什么波罗蜜长在树干上？",
+    "path": "review-plant2-099-jackfruit-cauliflory-real-b887a2065123.jpg",
+    "sha256": "b887a2065123145119bc433fc05e225cf61db663fe84b68cc8e5cc27854abd19",
+    "width": 1536,
+    "height": 2048,
+    "mobile_path": "review-plant2-099-jackfruit-cauliflory-real-b887a2065123-390.png",
+    "mobile_sha256": "64842bc90aae712d438fd8048624cf719e56c855fc7dacd084216928824b3635",
+    "mobile_width": 390,
+    "mobile_height": 520,
+    "role": "science-main-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent actual native and 390 and final exact metadata PASS; reader ten paths independent PASS; frozen for publication, not yet live",
+    "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=282749",
+    "additional_science_sources": [],
+    "caption": "这是菠萝蜜树（Artocarpus heterophyllus）的真实照片。果实沿粗枝和树干的短柄生长，这种开花结果位置称老茎生花／茎生果。照片仅记录果实的位置，非连续生长记录；不依据图判断成熟程度，不包含采摘或食用建议。",
+    "alt": "真实菠萝蜜树，粗壮树干和大枝上通过短柄直接长有多个大型果实。",
+    "technique": "真实静态自然照片，原JPEG不裁、不改绘、不上采样，390等比缩小。",
+    "media_attribution": [
+      {
+        "path": "review-plant2-099-jackfruit-cauliflory-real-b887a2065123.jpg",
+        "creator": "Henrique Pinto, 2005",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JackfruitTree.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/JackfruitTree.jpg",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "b887a2065123145119bc433fc05e225cf61db663fe84b68cc8e5cc27854abd19",
+        "transformations": "真实原JPEG字节完全保留，仅另390参考等比缩小，同许可。"
+      }
+    ]
+  },
+  {
+    "key": "植物_2/137",
+    "volume": "植物_2",
+    "id": 137,
+    "title": "为什么山上松树特别多？",
+    "path": "review-plant2-137-pinus-bungeana-needles-ddc435b1b0b7.jpg",
+    "sha256": "ddc435b1b0b7333dbd24ff7704adb9298bdb32ff229f363757444754ff447a55",
+    "width": 3264,
+    "height": 2448,
+    "mobile_path": "review-plant2-137-pinus-bungeana-needles-ddc435b1b0b7-390.png",
+    "mobile_sha256": "46fa5d30da0e8e3c244a470646cc14a708d5b7e0c2b45b58697c5d59e2c8e4b5",
+    "mobile_width": 390,
+    "mobile_height": 292,
+    "role": "science-auxiliary-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent actual native and 390 and final exact metadata PASS; reader ten paths independent PASS; frozen for publication, not yet live",
+    "source": "https://efloras.org/florataxon.aspx?flora_id=3&taxon_id=200005327",
+    "additional_science_sources": [
+      "https://research.fs.usda.gov/feis/species-reviews/pinalb"
+    ],
+    "caption": "科学名称澄清：旧图将“五针一束”称作白皮松，不够准确。中国植物志所称白皮松（Pinus bungeana）通常三针一束；北美的 whitebark pine（Pinus albicaulis）通常五针一束，是不同物种。原景观图仅显示山地松类环境，未确认同一物种。新照片是自然针叶外观，针束交叠处不用于逐根精确计数。 这幅真实近景为中国通常称作白皮松的 Pinus bungeana（权威形态描述通常三针一束）。",
+    "alt": "白皮松 Pinus bungeana 的真实枝条近景，细长针叶在枝上成束生长，针束互有交叠。",
+    "technique": "真实静态自然照片，原JPEG不裁、不改绘、不上采样，390等比缩小。",
+    "media_attribution": [
+      {
+        "path": "review-plant2-137-pinus-bungeana-needles-ddc435b1b0b7.jpg",
+        "creator": "KENPEI, 2007-11-11",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PinusBungeana3.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/PinusBungeana3.jpg",
+        "width": 3264,
+        "height": 2448,
+        "sha256": "ddc435b1b0b7333dbd24ff7704adb9298bdb32ff229f363757444754ff447a55",
+        "transformations": "真实原JPEG字节完全保留，仅另390参考等比缩小，同许可。"
+      }
+    ]
+  },
+  {
+    "key": "植物_2/137",
+    "volume": "植物_2",
+    "id": 137,
+    "title": "为什么山上松树特别多？",
+    "path": "review-plant2-137-pinus-albicaulis-needles-852267372971.jpg",
+    "sha256": "8522673729715dc028c40ce1677001b2efd1042e462e5a6161feb9fe71d1c641",
+    "width": 2780,
+    "height": 2592,
+    "mobile_path": "review-plant2-137-pinus-albicaulis-needles-852267372971-390.png",
+    "mobile_sha256": "586141fa9fb2c79da9de679d830241c2fc23a6ee652498dcd465e7f79705321a",
+    "mobile_width": 390,
+    "mobile_height": 364,
+    "role": "science-auxiliary-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent actual native and 390 and final exact metadata PASS; reader ten paths independent PASS; frozen for publication, not yet live",
+    "source": "https://efloras.org/florataxon.aspx?flora_id=3&taxon_id=200005327",
+    "additional_science_sources": [
+      "https://research.fs.usda.gov/feis/species-reviews/pinalb"
+    ],
+    "caption": "这幅真实野外针叶近景是北美 whitebark pine（Pinus albicaulis），USFS 的物种描述为五针一束。与前图的白皮松不是同一个物种。照片中针束交叠，不能据照片逐根精确计数。不同松类的形态和山地生境有差异，不应以一种照片说明所有山上的松树。",
+    "alt": "北美 Pinus albicaulis 的真实野外针叶近景，绿色新旧针束从枝端向外伸展。",
+    "technique": "真实静态自然照片，原JPEG不裁、不改绘、不上采样，390等比缩小。",
+    "media_attribution": [
+      {
+        "path": "review-plant2-137-pinus-albicaulis-needles-852267372971.jpg",
+        "creator": "Dcrjsr, 2011-08-16",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Whitebark_pine_Pinus_albicaulis_needle_clusters.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Whitebark_pine_Pinus_albicaulis_needle_clusters.jpg",
+        "width": 2780,
+        "height": 2592,
+        "sha256": "8522673729715dc028c40ce1677001b2efd1042e462e5a6161feb9fe71d1c641",
+        "transformations": "真实原JPEG字节完全保留，仅另390参考等比缩小，同许可。"
+      }
+    ]
+  }
+]

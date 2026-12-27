@@ -1,0 +1,997 @@
+{
+  "round": 10,
+  "baseline_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "scope": "仅明确普通物理现科学图与孤立指定现代图，未核历史技术不读，不重试拒绝；年龄池非保护证明。",
+  "rows": [
+    {
+      "key": "物理_1/069",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/070",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/071",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_1/072",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通界面科学关系需更高质图"
+    },
+    {
+      "key": "物理_1/073",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/074",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/075",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_1/076",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_1/077",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/078",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/079",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/080",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/081",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/082",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/083",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/084",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/085",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/086",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/087",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/088",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "两时刻波图需真实或专业解释"
+    },
+    {
+      "key": "物理_1/089",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/090",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/091",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_1/092",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/093",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/094",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/095",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/096",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通现图基础，需要更详尽自然机制"
+    },
+    {
+      "key": "物理_1/097",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/098",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/099",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/100",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/101",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/102",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/103",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/104",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/105",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/106",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/107",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/108",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "仅实际检查到旧纸多普勒图，未有现代科学主图，不计现代覆盖",
+      "visual_scope": "existing_historical_paper_reference_only_not_modern_main"
+    },
+    {
+      "key": "物理_1/109",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "无现代图，原黑白参照未取；普通声学温度与折射机制待真实高质量图",
+      "visual_scope": "no_current_modern_image; no_actual_visual"
+    },
+    {
+      "key": "物理_1/110",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/111",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧两铃非同一时间，待普通科学澄清波速/距离/衰减，保旧"
+    },
+    {
+      "key": "物理_1/112",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "无现代图，实际未视觉；普通题待可靠现代图",
+      "visual_scope": "no_current_modern_image; no_actual_visual"
+    },
+    {
+      "key": "物理_1/113",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/114",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/115",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "基础普通图待高质解释"
+    },
+    {
+      "key": "物理_1/116",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/117",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "基础普通图待高质解释"
+    },
+    {
+      "key": "物理_1/118",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/119",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_1/120",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_1/121",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "自然分子相互作用需真实或出版级图"
+    },
+    {
+      "key": "物理_1/122",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通物性机制待高质图"
+    },
+    {
+      "key": "物理_1/123",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通物性机制待高质图"
+    },
+    {
+      "key": "物理_1/124",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/125",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/126",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_1/127",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/001",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/002",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真车窗非结构证据，普通热量转移需更高质图"
+    },
+    {
+      "key": "物理_2/003",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/004",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/005",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/006",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/007",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/008",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/009",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/010",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/011",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/012",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/013",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/014",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/015",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/016",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "粒子液汽相变基础，待更精准自然科学"
+    },
+    {
+      "key": "物理_2/017",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/018",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/019",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/020",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/021",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/022",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/023",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/024",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/025",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/026",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "冻豆腐一般组织孔隙真实证据"
+    },
+    {
+      "key": "物理_2/027",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/028",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真冻品图并非白雾证，需真实自然凝结"
+    },
+    {
+      "key": "物理_2/029",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/030",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/031",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/032",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/033",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/034",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/035",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/036",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/037",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/038",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/039",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/040",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "色散普通三角光路需出版级真实证据，不观日"
+    },
+    {
+      "key": "物理_2/041",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/042",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/043",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/044",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/045",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/046",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/047",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通色光关系图太基础"
+    },
+    {
+      "key": "物理_2/048",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/049",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/050",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/051",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "黑板普通自然反射光路需真或出版图"
+    },
+    {
+      "key": "物理_2/052",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/053",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/054",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/055",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/056",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/057",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/058",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/059",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/060",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/061",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/062",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/063",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/064",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/065",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/066",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/067",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/068",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/069",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/070",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/071",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/072",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/073",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/074",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "普通静电电荷示意过于基础"
+    },
+    {
+      "key": "物理_2/075",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/076",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/077",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/078",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/079",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/080",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/081",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/082",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/083",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/084",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/085",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/086",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/087",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/088",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/089",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/090",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/091",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/092",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/093",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/094",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/095",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/096",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/097",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/098",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/099",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/100",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/101",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/102",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/103",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/104",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/105",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/106",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/107",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/108",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/109",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/110",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/111",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/112",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/113",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/114",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/115",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立现代图本身充分，不评价整页。"
+    },
+    {
+      "key": "物理_2/116",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/117",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/118",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/119",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/120",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/121",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/122",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "固定SCI实际原生390孤立图质量待补，不扩大或重试旧风险页。"
+    },
+    {
+      "key": "物理_2/123",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/124",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/125",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/126",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/127",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/128",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/129",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/130",
+      "verdict": "PASS",
+      "reason": "固定SCI逐个原生与390实际终验，图科学关系与解释充分，原图保。"
+    },
+    {
+      "key": "物理_2/131",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/132",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    },
+    {
+      "key": "物理_2/133",
+      "verdict": "METADATA_ONLY_UNVERIFIED",
+      "reason": "未核实有普通可审现代图或已限旧风险范围，仅元数据，不自动断言受保护，不重试先前明确拒绝。"
+    }
+  ],
+  "counts": {
+    "PASS": 30,
+    "PARTIAL_SINGLE_IMAGE_ONLY": 65,
+    "NEEDS_ADDITION": 20,
+    "METADATA_ONLY_UNVERIFIED": 77
+  },
+  "asset_counts": {
+    "ordinary_page_records": 48,
+    "isolated": 65,
+    "total": 113
+  },
+  "ordinary_page_visual_count": 48,
+  "ordinary_page_missing_current_image": [
+    "物理_1/109",
+    "物理_1/112"
+  ],
+  "ordinary_page_historical_only": [
+    "物理_1/108"
+  ],
+  "coverage_increment": 0,
+  "existing_assets_deleted": 0,
+  "clarifications_pending": [
+    {
+      "key": "物理_1/111",
+      "note": "旧两铃图没有同一时间条件，若能合法添加高质说明，应明确比较同时间波速；不能从图判断距离或衰减。"
+    }
+  ]
+}

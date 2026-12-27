@@ -1,0 +1,74 @@
+[
+  {
+    "group": "existing-390-isolated-physics1",
+    "path": "existing-390-isolated-physics1/old-review-images.json",
+    "asset_records": 34,
+    "sha256": "4056cb4ed961addb59bd58a61875864b776308d4e43474cd4f02eddde1691314"
+  },
+  {
+    "group": "existing-390-isolated-weather",
+    "path": "existing-390-isolated-weather/old-review-images.json",
+    "asset_records": 23,
+    "sha256": "232c480e6756fd319299da566f8f8aadf8b6150bed73ece17fc6f75c7d1cde85"
+  },
+  {
+    "group": "existing-390-physics1-001-024",
+    "path": "existing-390-physics1-001-024/old-review-images.json",
+    "asset_records": 15,
+    "sha256": "b5607ecb5d9c9bd8b0d676b201f88727633b756515cf20230ff1c823975db342"
+  },
+  {
+    "group": "existing-390-physics1-025-044",
+    "path": "existing-390-physics1-025-044/old-review-images.json",
+    "asset_records": 7,
+    "sha256": "a9bb3e7d058afadc7e7ea9b4deacb27569da513ff1d502c1b752c2f7dce60b81"
+  },
+  {
+    "group": "existing-390-physics1-045-068-recovered",
+    "path": "existing-390-physics1-045-068-recovered/old-review-images.json",
+    "asset_records": 12,
+    "sha256": "fba4b914bb7dd48750714433b1ddbbcfa2be0eed3e254cf9879dd7520d7fb391"
+  },
+  {
+    "group": "existing-390-weather1-021-037",
+    "path": "existing-390-weather1-021-037/old-review-images.json",
+    "asset_records": 18,
+    "sha256": "e95e7ee57690cfa44a516733647640a2bf051fd39a360ac53930812ee6f96ed6"
+  },
+  {
+    "group": "existing-390-weather1-039-052-recovered",
+    "path": "existing-390-weather1-039-052-recovered/old-review-images.json",
+    "asset_records": 16,
+    "sha256": "786cff272e66d6f83716fad71b08e205383348740e0c52b8e535fe5d52e3128e"
+  },
+  {
+    "group": "existing-390-weather1-054-063",
+    "path": "existing-390-weather1-054-063/old-review-images.json",
+    "asset_records": 10,
+    "sha256": "57782cb0f36dc269676222b8f4dc2ed0e0e4cfcc04cf89fd0addae0d555d0e1b"
+  },
+  {
+    "group": "existing-390-weather1-068-082",
+    "path": "existing-390-weather1-068-082/old-review-images.json",
+    "asset_records": 15,
+    "sha256": "8437adbf8ca4f1a2cdbe026c5f36e1ef55d1597e532c4443bd2cefd065910a2e"
+  },
+  {
+    "group": "existing-390-weather1-084-091-recovered",
+    "path": "existing-390-weather1-084-091-recovered/old-review-images.json",
+    "asset_records": 10,
+    "sha256": "e9bceb532425fe2370b7864b1e24b540e2af47e88c33c3e0f0657540ba90e7b8"
+  },
+  {
+    "group": "existing-390-weather1-094-111",
+    "path": "existing-390-weather1-094-111/old-review-images.json",
+    "asset_records": 19,
+    "sha256": "7aeaa75e647553ca0206951643755bb69b880f2fc96b1c3fd8e2fdaa69837006"
+  },
+  {
+    "group": "existing-390-weather1-121-129-recovered",
+    "path": "existing-390-weather1-121-129-recovered/old-review-images.json",
+    "asset_records": 10,
+    "sha256": "081ebf9d692a797fec46edd7c4e1c61e41e133778ae218c208b77462f2949076"
+  }
+]

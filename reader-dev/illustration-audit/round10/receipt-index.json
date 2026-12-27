@@ -1,0 +1,50 @@
+[
+  {
+    "group": "existing-390-isolated-physics1",
+    "path": "existing-390-isolated-physics1/old-review-images.json",
+    "asset_records": 16,
+    "sha256": "02322951242d0f579649e652d3e0e4101f10a044face2c6a6535055205470291"
+  },
+  {
+    "group": "existing-390-isolated-physics2",
+    "path": "existing-390-isolated-physics2/old-review-images.json",
+    "asset_records": 49,
+    "sha256": "38ffb70bb39ea9326be7b51283e2edec34deaabba87a3bc8cf7f3f0e74418347"
+  },
+  {
+    "group": "existing-390-physics1-069-089",
+    "path": "existing-390-physics1-069-089/old-review-images.json",
+    "asset_records": 6,
+    "sha256": "fc0e8c55739eefd147d3eb4c2b8012b6a9986a14af5102f59f26da1cee594a38"
+  },
+  {
+    "group": "existing-390-physics1-092-109",
+    "path": "existing-390-physics1-092-109/old-review-images.json",
+    "asset_records": 9,
+    "sha256": "df191ea243c903ff9f5ae055cebacb582d1905d51d0e7d54b0b36709179cfa9e"
+  },
+  {
+    "group": "existing-390-physics1-111-127-recovered",
+    "path": "existing-390-physics1-111-127-recovered/old-review-images.json",
+    "asset_records": 12,
+    "sha256": "dbb5f23f9a0de3e4042dfa1c266a8e9afd0cc00ecbfe73a941b34eb39c42b69a"
+  },
+  {
+    "group": "existing-390-physics2-001-022",
+    "path": "existing-390-physics2-001-022/old-review-images.json",
+    "asset_records": 4,
+    "sha256": "f8ee11109557527fb2ad1f947afdc466449fbf2ec38b2732252e228fcadff3eb"
+  },
+  {
+    "group": "existing-390-physics2-023-042-recovered",
+    "path": "existing-390-physics2-023-042-recovered/old-review-images.json",
+    "asset_records": 8,
+    "sha256": "16785afab45386baa904606fe6b0fe465ea9e9b3e13f2d5289a0c4f8348c4566"
+  },
+  {
+    "group": "existing-390-physics2-043-074",
+    "path": "existing-390-physics2-043-074/old-review-images.json",
+    "asset_records": 9,
+    "sha256": "29e4cb6bae388c75b2c344c00531c115e557a0fb1bc881dc12c8bd64e19e7381"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "key": "植物_2/099",
+    "image": "review-plant2-099-jackfruit-cauliflory-real-b887a2065123.jpg",
+    "caption": "这是菠萝蜜树（Artocarpus heterophyllus）的真实照片。果实沿粗枝和树干的短柄生长，这种开花结果位置称老茎生花／茎生果。照片仅记录果实的位置，非连续生长记录；不依据图判断成熟程度，不包含采摘或食用建议。",
+    "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?cv=5&isprofile=0&lo=1&taxonid=282749",
+    "scope": "仅追加普通自然图释，保所有旧图与正文；137山地适应缺口仍待补。"
+  },
+  {
+    "key": "植物_2/137",
+    "image": "review-plant2-137-pinus-bungeana-needles-ddc435b1b0b7.jpg",
+    "caption": "科学名称澄清：旧图将“五针一束”称作白皮松，不够准确。中国植物志所称白皮松（Pinus bungeana）通常三针一束；北美的 whitebark pine（Pinus albicaulis）通常五针一束，是不同物种。原景观图仅显示山地松类环境，未确认同一物种。新照片是自然针叶外观，针束交叠处不用于逐根精确计数。 这幅真实近景为中国通常称作白皮松的 Pinus bungeana（权威形态描述通常三针一束）。",
+    "source": "https://efloras.org/florataxon.aspx?flora_id=3&taxon_id=200005327",
+    "scope": "仅追加普通自然图释，保所有旧图与正文；137山地适应缺口仍待补。"
+  },
+  {
+    "key": "植物_2/137",
+    "image": "review-plant2-137-pinus-albicaulis-needles-852267372971.jpg",
+    "caption": "这幅真实野外针叶近景是北美 whitebark pine（Pinus albicaulis），USFS 的物种描述为五针一束。与前图的白皮松不是同一个物种。照片中针束交叠，不能据照片逐根精确计数。不同松类的形态和山地生境有差异，不应以一种照片说明所有山上的松树。",
+    "source": "https://efloras.org/florataxon.aspx?flora_id=3&taxon_id=200005327",
+    "scope": "仅追加普通自然图释，保所有旧图与正文；137山地适应缺口仍待补。"
+  }
+]
