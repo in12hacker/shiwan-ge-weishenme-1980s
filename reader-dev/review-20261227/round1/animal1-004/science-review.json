@@ -1,0 +1,31 @@
+{
+  "batch": "review-round1-004",
+  "key": "动物_1/004",
+  "reviewer": "illustration_science; direct independent final sign-off",
+  "verdict": "PASS",
+  "original_image_sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+  "mobile_sha256": "a2183615bf6f0f73f2a2a9c7b47b046dc935353a998c077e0ab74a50a6c9de37",
+  "manifest_sha256": "16fda36a0e53f39a164bdd9cf2f56858b53e9c600983e67db93e06ab13f30ee1",
+  "guide_sha256": "78b287815a71ba8b64a81e317ddac47a56b410be90268fa8a1c37dfa389a37c7",
+  "native_size": [
+    1068,
+    1232
+  ],
+  "mobile_size": [
+    390,
+    450
+  ],
+  "four_gates": {
+    "scientific_accuracy": "PASS",
+    "explanatory_power": "PASS",
+    "publication_quality": "PASS",
+    "mobile_390": "PASS"
+  },
+  "source_license": "CC BY 4.0",
+  "source": "https://doi.org/10.1128/mBio.00135-16",
+  "review_note": "Independent reviewer actually opened the unchanged published scientific illustration native 1068×1232 and actual 390px file, verified licensing, flow, choanocytes, central cavity, arrows, complete labels and new translated caption; precise final hashes signed. This is existing published scientific illustration, not ImageGen. All prior figures retained.",
+  "additional_image_count": 1,
+  "article_coverage_increment": 0,
+  "reader_review": "pending",
+  "public_release": "pending"
+}

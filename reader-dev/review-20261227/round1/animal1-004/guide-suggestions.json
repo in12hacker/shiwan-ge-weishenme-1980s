@@ -1,0 +1,19 @@
+[
+  {
+    "key": "动物_1/004",
+    "volume": "动物_1",
+    "id": 4,
+    "title": "为什么说海绵动物是原始的多细胞动物？",
+    "source": "https://journals.asm.org/doi/10.1128/mBio.00135-16",
+    "source_label": "Webster NS, Thomas T. 2016, The sponge hologenome, mBio Fig.1",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+        "label": "OpenStax Biology 2e 海绵体制与领细胞"
+      }
+    ],
+    "child": "海绵不是一团没有生活的棉花，它的身体由许多细胞组成。水可以穿过小孔进入身体，有些细胞带着像小鞭子一样的结构，能推动水流，还能抓住水里的微小食物。不同细胞一起工作，让海绵能够生活。",
+    "guide": "Webster与Thomas（2016）发表的科学图节选，展示一种简化单沟型海绵。Ostia 是入水孔，Water flow 表示水流；Choanocyte 是领细胞，鞭毛使水流动并帮助捕获食物微粒；Spongocoel 是中央腔，Osculum 是顶端出水孔。绿点表示外界微生物，红点表示体内共生微生物，仅是示意而非实测数量。此图不代表所有海绵的水道构造或支撑成分。",
+    "modern": "海绵是现生动物演化树中早期分化的支系之一，不是低等级或其他现生动物的祖先。海绵身体具有多种细胞，领细胞的鞭毛驱动水流，领部帮助截留微小食物，其他细胞在体内承担支持和转运等功能。不同类海绵水道构造有很大差异。这里只补充普通自然结构与细胞协作，不改变历史文章。"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "key": "动物_1/004",
+    "volume": "动物_1",
+    "id": 4,
+    "title": "为什么说海绵动物是原始的多细胞动物？",
+    "author": null,
+    "metadata_status": "stable title verified on existing public title only; no historic edits",
+    "path": "webster2016-asconoid-original.png",
+    "sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+    "width": 1068,
+    "height": 1232,
+    "mobile_path": "animal1-004-asconoid-published-390.png",
+    "mobile_sha256": "a2183615bf6f0f73f2a2a9c7b47b046dc935353a998c077e0ab74a50a6c9de37",
+    "mobile_width": 390,
+    "mobile_height": 450,
+    "role": "science-addition-candidate",
+    "coverage_counted": false,
+    "review_state": "SCI-and-reader-independent-candidate-PASS, source archived, public candidate committed; verify live separately",
+    "source": "https://journals.asm.org/doi/10.1128/mBio.00135-16",
+    "source_label": "Webster NS, Thomas T. 2016, The sponge hologenome, mBio Fig.1",
+    "sources_additional": [
+      {
+        "url": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+        "label": "OpenStax Biology 2e 海绵体制与领细胞"
+      }
+    ],
+    "caption": "Webster与Thomas（2016）发表的科学图节选，展示一种简化单沟型海绵。Ostia 是入水孔，Water flow 表示水流；Choanocyte 是领细胞，鞭毛使水流动并帮助捕获食物微粒；Spongocoel 是中央腔，Osculum 是顶端出水孔。绿点表示外界微生物，红点表示体内共生微生物，仅是示意而非实测数量。此图不代表所有海绵的水道构造或支撑成分。",
+    "alt": "发表科学结构示意：海绵体壁小孔、内壁领细胞、中央水腔和顶部开口相通，黑箭表明水从外入内并从顶端排出。",
+    "technique": "原始开放科研示意图，原PNG字节完全相同，非ImageGen/非真实照片；390按比例缩小。",
+    "media_attribution": [
+      {
+        "path": "webster2016-asconoid-original.png",
+        "filename": "webster2016-asconoid-original.png",
+        "creator": "Nicole S. Webster; Torsten Thomas",
+        "author": "Webster NS (figure credited by Wikimedia); Webster and Thomas (publication)",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Asconoid_Sponge_body_plan.png",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Asconoid_Sponge_body_plan.png",
+        "publication": "10.1128/mBio.00135-16",
+        "width": 1068,
+        "height": 1232,
+        "sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+        "transformations": "完整原PNG保留无任何改绘或增缩；独立390等比缩小。",
+        "license_note": "原论文 © Crown copyright 2016，CC BY 4.0；原研究图1A，完整原图未改。"
+      }
+    ]
+  }
+]

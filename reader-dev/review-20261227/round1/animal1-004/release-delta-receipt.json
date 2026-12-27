@@ -1,0 +1,34 @@
+[
+  {
+    "path": "电子版/export/动物_1/004.html",
+    "previous_sha256": "f491be4b816533525883be12bc305d1246bd56662308c720bb82be460b659b08",
+    "previous_git_blob": "4facb2e8873e7ef1495575f9205e4e290f551695",
+    "sha256": "7e5f9394f1e6104720175182d5ac11dd6908bc7e9900013aa20520d2f2ccdb7b",
+    "git_blob": "43263391e80717922fda46204a333b328cbbb7ce",
+    "bytes": 60407
+  },
+  {
+    "path": "电子版/export/books/动物_1.html",
+    "previous_sha256": "3f99bb3bc3e1b6f83c5ea63569d3fb10c71ee36bbeae4a0bd7475259f3f7fb2d",
+    "previous_git_blob": "87d2d3bdfba8231ba624dba6e47b2ac37fb40552",
+    "sha256": "9530fb3324dfb353a18d5651724e2898979d6cff116c2c49130aa8dea68e54f6",
+    "git_blob": "9f5200d098bf19fffaa712c43a0bbad702ac23ad",
+    "bytes": 3622077
+  },
+  {
+    "path": "电子版/assets/kids-answer.js",
+    "previous_sha256": "3233fcdd2176d14db2c177eaa09ff0e1ba550d1f96193ff4f2075da736f6a7f1",
+    "previous_git_blob": "3d8511494cd6150a1044b1913bf27a9be0010ca0",
+    "sha256": "a7a4aa186c28fd889ecf68943fd24300851fcd27ac4d3d111ab1910a9be87b6e",
+    "git_blob": "255368454c97199481e69844556179b9f2f2bfbc",
+    "bytes": 144018
+  },
+  {
+    "path": "电子版/assets/supplement-figures/review-animal1-004-asconoid-83b62188aa40.png",
+    "previous_sha256": null,
+    "previous_git_blob": null,
+    "sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+    "git_blob": "48dcd81f3aadf19ee130fba937c05a594bfc6009",
+    "bytes": 306748
+  }
+]

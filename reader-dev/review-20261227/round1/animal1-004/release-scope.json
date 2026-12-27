@@ -1,0 +1,13 @@
+{
+  "base_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "base_tree": "81500d474e6856771a3451822534852c302949ad",
+  "exact_paths": 4,
+  "old_images_deleted": 0,
+  "old_figures_modified": 0,
+  "additional_image_count": 1,
+  "article_coverage_increment": 0,
+  "independent_science_sha256": "a4678b746bc5dc81881fe4ad268683b10f41c121e197fa9f6f3de84636f0b374",
+  "new_figure_sha256": "3a324e857705db84e0aacbf598019f5974721d45978d42196bf34f33f625e396",
+  "new_figure_byte_len": 1428,
+  "candidate_status": "reader-independent-review-pending"
+}

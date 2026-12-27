@@ -1,0 +1,17 @@
+{
+  "scope": "Only the accepted new 004 source and dual review; previous images and historical text not included or removed.",
+  "source_original_sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+  "published_image_candidate_sha256": "83b62188aa400c08ad0969946d188be1f8311865d40ee5f802de7a6c6d1b9876",
+  "mobile_sha256": "a2183615bf6f0f73f2a2a9c7b47b046dc935353a998c077e0ab74a50a6c9de37",
+  "original_manifest_sha256": "16fda36a0e53f39a164bdd9cf2f56858b53e9c600983e67db93e06ab13f30ee1",
+  "normalized_manifest_sha256": "9597b627edef1f73a6dfc12e090d93e9e92453726f4c7ce8c8b7761f4d593571",
+  "science_review_sha256": "a4678b746bc5dc81881fe4ad268683b10f41c121e197fa9f6f3de84636f0b374",
+  "reader_review_sha256": "dd5b698259f6c30ea3226b5cf4be8b0bdbf1c71f1f6ee2505d424bc418cb26a6",
+  "release_receipt_sha256": "2ec2b6df9c8c11ac3bf442b90adf08d15e9ec121ded8318370abcde3875749b1",
+  "master_ref": "1f26680ebc5f8e6985797dbb2a423640bd1551cd",
+  "pages_ref": "c601048a62c7e5b2e1700a517e896d61a6c0a8b1",
+  "public_workflow_id": 52045868966,
+  "public_state": "workflow completed SUCCESS, independent reviewer verified all four public HTTP 200 bodies SHA-256 exactly equal the frozen candidate",
+  "new_additional_images": 1,
+  "article_coverage_increment": 0
+}
