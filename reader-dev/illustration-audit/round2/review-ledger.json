@@ -1,0 +1,1082 @@
+{
+  "round": 2,
+  "baseline_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987",
+  "round1_audit_dev": "8b711dcb9c390aaeea3663bdf0e6954f24daee47",
+  "scope": "固定独立SCI对普通公开现图双尺寸复验；零池仅metadata，不增加保护内容。",
+  "rows": [
+    {
+      "key": "动物_2/048",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/049",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/050",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现真鸟照片爪遮，需真实足趾分布/尾羽支撑。"
+    },
+    {
+      "key": "动物_2/051",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/052",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/053",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/054",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现仅巢，缺家燕自然空中觅食及生态保护的证据。"
+    },
+    {
+      "key": "动物_2/055",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现喙外观缺自然球果食物与可冬繁殖关系。"
+    },
+    {
+      "key": "动物_2/056",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/057",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/058",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现羽绒羽好图保，需鸟腿自然逆流换热，避免旧骨髓泛化。"
+    },
+    {
+      "key": "动物_2/059",
+      "verdict": "PASS",
+      "reason": "独立SCI真原生与390已看，现图全保。"
+    },
+    {
+      "key": "动物_2/060",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/061",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "需家鸭不同群体自然抱窝生理，现两不同种不为直接证据，不扩饲养方法。"
+    },
+    {
+      "key": "动物_2/062",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/063",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/064",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/065",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/066",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/067",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "零普通年龄池，暂只元数据待审，未读保护内容。"
+    },
+    {
+      "key": "动物_2/068",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/069",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/070",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/071",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "鸭嘴兽真图与蛋模型保，缺单孔类与胎生兽共同祖先。"
+    },
+    {
+      "key": "动物_2/072",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "白兔外观保，缺虹膜自然色素差异。"
+    },
+    {
+      "key": "动物_2/073",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/074",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/075",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/076",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/077",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/078",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/079",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/080",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真喘气照片保，缺蒸发带走热量自然机制。"
+    },
+    {
+      "key": "动物_2/081",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "狗鼻触空白目标欠表演线索与数量感区别解释。"
+    },
+    {
+      "key": "动物_2/082",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/083",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/084",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/085",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/086",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/087",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真浸水行为照保，缺水域自然散热；非饲养管理。"
+    },
+    {
+      "key": "动物_2/143",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "动物_2/144",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "只有成品轮廓，欠蛋壳膜差异和形状自然机制，非普遍定论。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "动物_2/088",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "骡外观保，缺普通染色体配对不易机制，非育种操作。"
+    },
+    {
+      "key": "动物_2/089",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/090",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/091",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "奔跑画缺直接可核自然陆地短跑速度证据。"
+    },
+    {
+      "key": "动物_2/092",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/093",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/094",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/095",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/096",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/097",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/098",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/099",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/100",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/101",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/102",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "地下生活和掘土爪保，缺视觉与光环境关系，不声称日光致死。"
+    },
+    {
+      "key": "动物_2/103",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真袋鼠与美洲负鼠仅证有袋类存在，需实际袋鼠分布地图或地理史。"
+    },
+    {
+      "key": "动物_2/104",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/105",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/106",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "早期蝙蝠化石及翼保，缺鼠类与翼手类独立共同祖先分支。"
+    },
+    {
+      "key": "动物_2/107",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护或零年龄池元数据，未读旧技术内容。"
+    },
+    {
+      "key": "动物_2/108",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/109",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/110",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/111",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/112",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真竹林熊猫保，缺真实分布和保育证据。"
+    },
+    {
+      "key": "动物_2/113",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/114",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "Rodhocetus真骨盆保，缺古鲸演化与现存哺乳特征的对照。"
+    },
+    {
+      "key": "动物_2/115",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真蓝鲸母幼无自然体量比较，需真实证据。"
+    },
+    {
+      "key": "动物_2/116",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/117",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/118",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真抹香鲸姿态保，缺一般深潜氧储自然机制，不称记录冠军。"
+    },
+    {
+      "key": "动物_2/119",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "尾鳍姿态保，缺流线体形与推进自然关系。"
+    },
+    {
+      "key": "动物_2/120",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/121",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/122",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/123",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/124",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/125",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/126",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/127",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/128",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/129",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/130",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真长颈鹿取食说明功能，缺颈椎演化证据，非伸脖遗传。"
+    },
+    {
+      "key": "动物_2/131",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/132",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/133",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "雪地照片保，缺高海拔普通自然结构适应。"
+    },
+    {
+      "key": "动物_2/134",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/135",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/136",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真泥覆皮肤保，欠自然屏障及热量关系。"
+    },
+    {
+      "key": "动物_2/137",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/138",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "动物_2/139",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "生成鼓腮不清，需真实颊囊一般结构储食。"
+    },
+    {
+      "key": "动物_2/140",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/141",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "动物_2/145",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "化学_1/001",
+      "verdict": "PASS",
+      "reason": "独立SCI实开原生及390，既有图保。"
+    },
+    {
+      "key": "化学_1/002",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "水分子/矿石现图保，缺元素及物质组成关系。"
+    },
+    {
+      "key": "化学_1/003",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "历史周期表和小色块保，缺真实可读性质与预测对照。"
+    },
+    {
+      "key": "化学_1/004",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/136",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧质子三夸克球非整个标准模型，须基本与复合粒子的普通概念，不涉装置。",
+      "restored_stable_id": true
+    },
+    {
+      "key": "化学_1/005",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/006",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/007",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/008",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/009",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/010",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "旧雨景夸张颗粒与水滴，缺可靠空气微粒雨洗科学证据，不雷电/制法。"
+    },
+    {
+      "key": "化学_1/011",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/012",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "电子层点数对但现画过简，需专业自然物性解释，不涉器具。"
+    },
+    {
+      "key": "化学_1/013",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/014",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/015",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/016",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/017",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/018",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真壶垢静物保，缺溶解矿物与固体沉积自然机制，非清理/加热方法。"
+    },
+    {
+      "key": "化学_1/019",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/020",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/021",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/022",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/023",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/024",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "仅保护/技术待审元数据，未读旧技术。"
+    },
+    {
+      "key": "化学_1/025",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "现漂亮瓶及气泡只现象，缺液中溶解气体与压力改变普通机制，无开瓶、配制。"
+    },
+    {
+      "key": "化学_1/026",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/027",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/028",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/029",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/030",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/031",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/032",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/033",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/034",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/035",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/036",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/037",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/038",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅单图真实溶氧温度数据视觉合格；不读旧页，不当全篇PASS。"
+    },
+    {
+      "key": "化学_1/039",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/040",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/041",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/042",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/043",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/044",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/045",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/046",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/047",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "精美水桥可见，缺盐吸湿与水汽相互作用一般原因。"
+    },
+    {
+      "key": "化学_1/048",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "成品蛋白网保，缺一般分散至凝聚概念，不复制作。"
+    },
+    {
+      "key": "化学_1/049",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真铜石墨保，缺物性对照与例外，不能按颜色区分。"
+    },
+    {
+      "key": "化学_1/050",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/051",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/052",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/053",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/054",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真锈板保，缺自然水氧腐蚀一般关系。"
+    },
+    {
+      "key": "化学_1/055",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/056",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/057",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/058",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/059",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/060",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/061",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅单独FCC间隙概念图，基础信息可读但过简；不读旧页，不当全篇PASS。"
+    },
+    {
+      "key": "化学_1/062",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/063",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/064",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/065",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/066",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真胶卷包装保，缺普通感光材料变化，非冲洗。"
+    },
+    {
+      "key": "化学_1/067",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅独立真实既成黑白胶片外观；不能解释形成；不读旧技术，也非全篇PASS。"
+    },
+    {
+      "key": "化学_1/068",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅独立真实既成彩色胶片外观；不能解释形成；不读旧技术，也非全篇PASS。"
+    },
+    {
+      "key": "化学_1/069",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/070",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真馆藏金色装饰保，需明确金箔/非金色装饰物证据，不造作。"
+    },
+    {
+      "key": "化学_1/071",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/072",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/073",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/074",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/075",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/076",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/077",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "漂亮新旧灯泡保，缺普通物质迁移沉积，非电路或技术。"
+    },
+    {
+      "key": "化学_1/078",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/079",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/080",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/081",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/082",
+      "verdict": "PASS",
+      "reason": "独立SCI实际原生与390均看，保原图。"
+    },
+    {
+      "key": "化学_1/083",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/084",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/085",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/086",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真锡颗粒静物保，缺一般同素异形结构与变脆原因，不做诱发实验。"
+    },
+    {
+      "key": "化学_1/087",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/088",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/089",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/090",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真实文书和渐深照片保，非所有蓝黑字迹统一颜色过程，缺自然色变机制。"
+    },
+    {
+      "key": "化学_1/091",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/092",
+      "verdict": "NEEDS_ADDITION",
+      "reason": "真墨锭/书法保，缺碳黑颗粒和普通稳定性。"
+    },
+    {
+      "key": "化学_1/093",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    },
+    {
+      "key": "化学_1/094",
+      "verdict": "PROTECTED_UNVERIFIED",
+      "reason": "保护、零池或未明确技术旧内容仅元数据，未读。"
+    }
+  ],
+  "old_images_deleted": 0,
+  "new_images_published": 1,
+  "old_preview_receipts": {
+    "animal2-048-067": {
+      "path": "existing-390-animal2-048-067/old-review-images.json",
+      "sha256": "524677c4b13096b44be82cb5cba3f68e8e80816da17c21f13386ceb52aaacbb6"
+    },
+    "animal2-068-087-recovered": {
+      "path": "existing-390-animal2-068-087-recovered/old-review-images.json",
+      "sha256": "f2cc02b6055b7760b1f41554cb4c2eab554cfcbee2f15ad419d72b1ea56c46e4"
+    },
+    "animal2-088-107": {
+      "path": "existing-390-animal2-088-107/old-review-images.json",
+      "sha256": "85a91137fcb8a111a88ceac8a33d21eb6a0df58ae764b11863ddc310d86dcb54"
+    },
+    "animal2-108-127": {
+      "path": "existing-390-animal2-108-127/old-review-images.json",
+      "sha256": "206535fc3856597299becbb2bf0f158baec77ef229f7c861d1a763102fbb1ef6"
+    },
+    "animal2-128-141-chem1-001-003": {
+      "path": "existing-390-animal2-128-141-chem1-001-003/old-review-images.json",
+      "sha256": "28813562e704402269694dd1831cf5f8264569e2a5991ad62b3ed3dad9d1014d"
+    },
+    "chem1-005-024": {
+      "path": "existing-390-chem1-005-024/old-review-images.json",
+      "sha256": "11e663a9ce86da47f0a046f812663bd5f419d9b85bdcb844c2571568747b6f5d"
+    },
+    "chem1-025-044": {
+      "path": "existing-390-chem1-025-044/old-review-images.json",
+      "sha256": "653d93937ec880115adf89ddfd22e9a12a064d5b6497a5b09d716370f7fbce2d"
+    },
+    "chem1-045-064": {
+      "path": "existing-390-chem1-045-064/old-review-images.json",
+      "sha256": "038b251a8fedb2776bad632beebfa518aff5e79417abc5f6ebf86cc01a5b71f4"
+    },
+    "chem1-065-084": {
+      "path": "existing-390-chem1-065-084/old-review-images.json",
+      "sha256": "09ef6a39df77d1ed43a949e9cb8a76bbbb0cb816a5f235340ca64fd274d87e65"
+    },
+    "chem1-085-094": {
+      "path": "existing-390-chem1-085-094/old-review-images.json",
+      "sha256": "79be602beb5d08360419ac28e1181bbaa5518dfb7b11055cc6a8350421be45e6"
+    },
+    "chem1-isolated-038-061-067-068": {
+      "path": "existing-390-chem1-isolated-038-061-067-068/old-review-images.json",
+      "sha256": "e4af1d2544f916ed622cfbab882dcaffaa3296a88cda62006500909609db757b",
+      "single_image_only": true
+    }
+  },
+  "caption_clarifications_pending": [
+    {
+      "key": "动物_2/057",
+      "science_reviewer": "independently requested",
+      "text": "图1横轴比较有、无繁殖大山雀的果园样区，纵轴是毛虫造成损伤的苹果比例（误差线为标准误），并非毛虫密度。实心实线为有机果园，空心虚线为综合管理果园；是该研究的比较，不代表普遍固定效果。",
+      "source": "https://doi.org/10.1371/journal.pone.0000202",
+      "status": "pending-additive-clarification",
+      "old_text_preserved": true
+    },
+    {
+      "key": "动物_2/116",
+      "text": "鲸呼出的暖湿空气遇冷可凝结成小水滴，也可能夹带呼吸孔周围的海水。",
+      "status": "pending-additive-clarification",
+      "old_text_preserved": true
+    },
+    {
+      "key": "化学_1/037",
+      "text": "圆球和粒子数是示意，不按真实比例和数量；蔗糖分子在水里分散，不是分解消失。",
+      "status": "conditional if old modern guide does not already clarify, verify before additive correction",
+      "old_text_preserved": true
+    }
+  ],
+  "summary": {
+    "stable_ids": 192,
+    "full_visual_reviewed_ids": 85,
+    "old_sufficient": 43,
+    "baseline_needs_addition": 42,
+    "partial_single_image_reviewed_ids": 4,
+    "metadata_only": 103,
+    "actual_existing_asset_records": 163,
+    "published_additions": 1,
+    "remaining_additions": 41,
+    "candidate_science_pass_reader_pending": 1,
+    "old_images_deleted": 0,
+    "article_coverage_increment": 0
+  },
+  "round_final_science_report": "固定SCI实际85普通全篇图片原生与390；43旧充分、42基线待加；另4仅独立指定现代图PARTIAL，并非整篇通过；103纯保护/技术元数据未看图。055已实际双签与Pages全四SHA验证，114仅SCI独签待reader发布。",
+  "published_additions": [
+    {
+      "key": "动物_2/055",
+      "source_image_sha256": "e962fe83af604066aa134d9b74b7d0125652843405f14d8c628e398f56f7f40c",
+      "science_review": "PASS",
+      "reader": "PASS",
+      "publication": "verified-live",
+      "master": "16703959db7ff232f94ec55e2509b0f570ae9065",
+      "pages": "fb5306c30dfc39840a1c91645d067df857cb2d21",
+      "workflow": 52050830809,
+      "http_200_exact_count": 4,
+      "coverage_increment": 0
+    }
+  ],
+  "pending_science_candidates": [
+    {
+      "key": "动物_2/114",
+      "native_sha256": "732f783782b19b7b7e0f95478072c2816a8e5d7af393aa8af8bf5926441c40f2",
+      "science_review": "PASS",
+      "reader": "pending",
+      "publication": "not-live",
+      "coverage_increment": 0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "key": "动物_2/055",
+    "volume": "动物_2",
+    "id": 55,
+    "title": "松林里的交嘴雀为什么在严冬繁殖？",
+    "author": null,
+    "metadata_status": "public stable title verified; no original wording changes",
+    "path": "s-rae-crossbill-spruce-cones-original.jpg",
+    "sha256": "e962fe83af604066aa134d9b74b7d0125652843405f14d8c628e398f56f7f40c",
+    "width": 2248,
+    "height": 1876,
+    "mobile_path": "s-rae-crossbill-spruce-cones-390.png",
+    "mobile_sha256": "baee8e83787a3b6c46a641ec5c65f8f40817ec64c33eff70714b6feab85fec50",
+    "mobile_width": 390,
+    "mobile_height": 325,
+    "role": "science-main-addition",
+    "coverage_counted": false,
+    "review_state": "SCI independent four-gate PASS, reader pending, not published",
+    "source": "https://www.bto.org/learn/about-birds/birdfacts/common-crossbill",
+    "source_label": "British Trust for Ornithology: Common Crossbill, food availability and breeding",
+    "sources_additional": [
+      {
+        "url": "https://www.allaboutbirds.org/guide/red_crossbill/lifehistory",
+        "label": "Cornell Lab of Ornithology: Red Crossbill life history"
+      }
+    ],
+    "caption": "2012年4月苏格兰的真实野外记录：交嘴雀停在结有许多欧洲云杉球果的枝上。球果中的种子是它们的重要食物；当食物充足时，它们也可能在冬季繁殖。照片只记录同一环境的鸟与球果，不证明正在采食或冬天育雏。",
+    "alt": "真实野外照片：交嘴雀在欧洲云杉枝叶中央，周围可见许多大型球果。",
+    "technique": "自然现场摄影；使用Commons当前原件完整字节，不重绘或插值；独立390等比缩小。",
+    "media_attribution": [
+      {
+        "path": "s-rae-crossbill-spruce-cones-original.jpg",
+        "creator": "S. Rae",
+        "author": "S. Rae",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Common_Crossbill_on_Norway_Spruce,_Newbyth_Wood,_East_Lothian_1.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Common_Crossbill_on_Norway_Spruce%2C_Newbyth_Wood%2C_East_Lothian_1.jpg",
+        "width": 2248,
+        "height": 1876,
+        "sha256": "e962fe83af604066aa134d9b74b7d0125652843405f14d8c628e398f56f7f40c",
+        "sha1": "e250f0eb2ee7f4e7b1ecd7f6a543d6184a07fbc3",
+        "transformations": "2012-04-18苏格兰现场真实原照，本项目不裁剪或改绘，仅另输出390px等比缩小。"
+      }
+    ]
+  }
+]

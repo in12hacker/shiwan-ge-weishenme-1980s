@@ -1,0 +1,98 @@
+{
+  "receipts": [
+    {
+      "path": "receipts/existing-390-animal2-048-067/old-review-images.json",
+      "sha256": "524677c4b13096b44be82cb5cba3f68e8e80816da17c21f13386ceb52aaacbb6",
+      "records": 22,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-068-087-recovered/old-review-images.json",
+      "sha256": "f2cc02b6055b7760b1f41554cb4c2eab554cfcbee2f15ad419d72b1ea56c46e4",
+      "records": 25,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-088-107/old-review-images.json",
+      "sha256": "85a91137fcb8a111a88ceac8a33d21eb6a0df58ae764b11863ddc310d86dcb54",
+      "records": 26,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-108-127/old-review-images.json",
+      "sha256": "206535fc3856597299becbb2bf0f158baec77ef229f7c861d1a763102fbb1ef6",
+      "records": 22,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-animal2-128-141-chem1-001-003/old-review-images.json",
+      "sha256": "28813562e704402269694dd1831cf5f8264569e2a5991ad62b3ed3dad9d1014d",
+      "records": 22,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-chem1-005-024/old-review-images.json",
+      "sha256": "11e663a9ce86da47f0a046f812663bd5f419d9b85bdcb844c2571568747b6f5d",
+      "records": 7,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-chem1-025-044/old-review-images.json",
+      "sha256": "653d93937ec880115adf89ddfd22e9a12a064d5b6497a5b09d716370f7fbce2d",
+      "records": 5,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-chem1-045-064/old-review-images.json",
+      "sha256": "038b251a8fedb2776bad632beebfa518aff5e79417abc5f6ebf86cc01a5b71f4",
+      "records": 11,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-chem1-065-084/old-review-images.json",
+      "sha256": "09ef6a39df77d1ed43a949e9cb8a76bbbb0cb816a5f235340ca64fd274d87e65",
+      "records": 13,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-chem1-085-094/old-review-images.json",
+      "sha256": "79be602beb5d08360419ac28e1181bbaa5518dfb7b11055cc6a8350421be45e6",
+      "records": 6,
+      "native_and_mobile_actual": true,
+      "single_image_only": false,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    },
+    {
+      "path": "receipts/existing-390-chem1-isolated-038-061-067-068/old-review-images.json",
+      "sha256": "e4af1d2544f916ed622cfbab882dcaffaa3296a88cda62006500909609db757b",
+      "records": 4,
+      "native_and_mobile_actual": true,
+      "single_image_only": true,
+      "original_source_commit": "afda83edbfa557b3f4856448f68762c4f5953987"
+    }
+  ],
+  "records": 163,
+  "distinct_original_paths": 163,
+  "original_width_below_390": 9,
+  "full_page_asset_records": 159,
+  "isolated_only_asset_records": 4,
+  "hash_validation": "Actual file sizes, native and 390 source SHA and dimensions double checked; source image bytes not duplicated."
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-109-generated-0249.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "ee6fdb867dc4ec398061bfb1e02ffc21d0b5983858c0764ffa22d919f2c36dbf",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-109-generated-0249-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "d317ad8ff5daf25e1383c3975b5af079372ce6b8ee427e325317fb3375ff0bcb"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-109-beaver-black-river-0249.webp",
+    "native_size": [
+      1422,
+      1067
+    ],
+    "sha256": "d26cd90309ac480c9b99ed7c6924e7b2add97ee3ed54615004d7b73ec4407dff",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-109-beaver-black-river-0249-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "55cae77ba8e7e3d17b5e0b3cef08758229febe43afc1a896a37b67ec728a4d7e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-112-panda-si-open-0252.webp",
+    "native_size": [
+      3000,
+      2000
+    ],
+    "sha256": "b64d4423c32ab3ddfc72eb15c76dcf651f2ca6430a308252e526ee5b2e26e97d",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-112-panda-si-open-0252-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "31014f3fafcc9b1c9e9e07b78163bfdb3f4094a734eca7325c1d33bcf25a4f5f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-114-rodhocetus-0254.webp",
+    "native_size": [
+      2013,
+      2267
+    ],
+    "sha256": "314ca6c8d13f388097a15ed466e9afbc8f1ee7a2306370082e08883675a3a8bb",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-114-rodhocetus-0254-390.png",
+    "mobile_size": [
+      390,
+      439
+    ],
+    "mobile_sha256": "1d35c6f092ddd8ce423ec0eff82af9eebf7f1f1b87f56510682e3e6f1aa42473"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-115-generated-v2-0255.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a4b96abc43e4bfaba4e7399d3be2d7508261ffbfcf2849686ef7cc5cefe75773",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-115-generated-v2-0255-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "05bf39edbc29ef79e62a78587c6345ca603503e0cc758dda7c5c0683adcaf827"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-115-blue-whale-noaa-0255.webp",
+    "native_size": [
+      750,
+      500
+    ],
+    "sha256": "de42c3ad34f0d46d7ce07d87b9589d80b5740f9679eaee821372e0a4a765f3d0",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-115-blue-whale-noaa-0255-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8169216dc5f953de13635092e333ac6002b886267abe1947786eecbe3447a0c0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0256.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "f911241d3d7e57c5a0130c1a69cb61fd9dbe7738a456c8ae497aabdb1bbae79d",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/cover-color-0256-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "817c11c50e77cadf0d2a3d66b9a2d38e1e14acd6b37eecdd7ebe57552581b187"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-116-humpback-spout-0256.webp",
+    "native_size": [
+      4096,
+      2731
+    ],
+    "sha256": "5198e0f1c9bac00c5b33b556c104f6e0fd147193f876cba54e030f3124b95ad4",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-116-humpback-spout-0256-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "c4ad858941b823e948a4485a67ff59fef78edd0550a286cb11aed77ae82dda0d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-116-humpback-blowholes-0256.webp",
+    "native_size": [
+      2617,
+      1786
+    ],
+    "sha256": "f77c2c9fed5c6d7422dd3f659cdf6571f638520bcad3cee3439e714ebb3da2d9",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-116-humpback-blowholes-0256-390.png",
+    "mobile_size": [
+      390,
+      266
+    ],
+    "mobile_sha256": "a7a877bec7806f41451ec615ab25c31b596a2764424f7df98eaf54412982a608"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-117-noaa-baleen-feeding-0257.webp",
+    "native_size": [
+      4096,
+      2720
+    ],
+    "sha256": "d7807058269a254ca6bc325bae92a343f5a5b8325b0de940fc5895377e3046fc",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-117-noaa-baleen-feeding-0257-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "4c2e7bd2ca5047f20aa65ff9b23314b6d03b06f2cbc6a0e0d56e317e3cbe9311"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-117-blue-whale-baleen-0257.webp",
+    "native_size": [
+      4000,
+      3000
+    ],
+    "sha256": "852adb9aa3a02c07bd904377229f05a2e46195ff560c5ecf40fb482167b1135d",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-117-blue-whale-baleen-0257-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "9afecaa513336359119b7394b1f29f6db941c575463f7d118a402d48de47a662"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0257.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "6f4d567a6c8410cf896d3b2052779a9ff24bb2fbd854c7c0c49916f0277b20a4",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/cover-color-0257-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "4e6c4fff49a1ed3e6222372a0d0dfc67433332f029481f21a35009ca82743f97"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-118-generated-0258.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c1c52c811fcf966e7241bee18cc7ab1a5fa77d55d3a9917710d645f5a231da29",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-118-generated-0258-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1fe63de237d88ed5d2c986ffd53b46fe7a5895f23ce0047135de8b4707ba8c51"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-119-generated-0259.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "4e134158ed4bd19955401b0df2073df62e5b91d2a7fc48e0f883e8d83f1031a8",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-119-generated-0259-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "faf01ad5b240e81d6d8d9e4a32ba30eae2a0ebeffe2cfe6d1016e72f7931e2af"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-121-ifremer-0261.webp",
+    "native_size": [
+      4000,
+      3000
+    ],
+    "sha256": "b721c48e21e1750e9d1919976cf76ae70850246b2d342bfe6e2c7244e5c5e843",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-121-ifremer-0261-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "0bf9e1e26cfd11c15d1c310a59a08ed8a4260a742c5ab76df96bb5a67005fdd7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-121-dugong-family-0261.webp",
+    "native_size": [
+      1687,
+      3000
+    ],
+    "sha256": "9c1a09ef646056a0e1ae7861a49f764252581dcb9e10544b76fde3492fd91741",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-121-dugong-family-0261-390.png",
+    "mobile_size": [
+      390,
+      694
+    ],
+    "mobile_sha256": "d1e7e4ce666f0006e57e17672ea1049e950c5467e8ec3553e1419cfb39cdda29"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-124-hippo-water-parent-0264.webp",
+    "native_size": [
+      2497,
+      2497
+    ],
+    "sha256": "ef1d5b2a7beae21b84df133848cba9466925598815b3169ff042dc0add383eac",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-124-hippo-water-parent-0264-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "f721f8e3bdfc7a40cb4ea338c90f16142c71497d7231a08876a333166bb90e17"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-fine-0264.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "010ddca7fcb09719c0a57825d24cb40c288c593685d89f48a325fdb986f5ae88",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/cover-fine-0264-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "7df3ec7e3119f9ed7bd296bd0a59fc993c617e570f158c1a995efd6fba2feaa0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-125-camel-head-0265.webp",
+    "native_size": [
+      3907,
+      2603
+    ],
+    "sha256": "5bcf5dab3840692cf2cd1886d5c5255a761ce252c9358d03a088acbe450e9088",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-125-camel-head-0265-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "942bf33ca8ac8106070338e6212e5b89c079df7f65b634da6a1f373865179380"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-color-0265.webp",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "sha256": "ac6831e8957ce1c27791de40a7ed95e59c2bf08920329cf5f9759940df6a5491",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/cover-color-0265-390.png",
+    "mobile_size": [
+      390,
+      390
+    ],
+    "mobile_sha256": "2ec475f10a984dc1ca465e7f88dd853883a96b305ae995ce3b62cd843994d033"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-126-generated-0266.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "20487ff83bad79945de041dcb603d6b685e7c6540b829495a60177f76a8ed5eb",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/review-126-generated-0266-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "84df2a7035a85c4ebdcfc15a9b784c1893cd12bd54d07f82fab480ce4c3d23b7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-126-sika.webp",
+    "native_size": [
+      1536,
+      768
+    ],
+    "sha256": "a109880d1ff6312a3948cacc02c570a1626fbc1b97a3a3cbbdb89769d232f49e",
+    "mobile": ".review-stage/round2/existing-390-animal2-108-127/animal2-126-sika-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "37a7b449037a3d011d46e31258ecb561d4830189ea37093f68b22ebcca49f0c8"
+  }
+]

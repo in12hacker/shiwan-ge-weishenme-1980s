@@ -1,0 +1,100 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem010-generated-v2-0291.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "1838c7aa8093ffa7b0af1535a72a34309d5f4c7011fb8b099eb651d6edf7d9e8",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/review-chem010-generated-v2-0291-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "36f5aa95f9c9437128069bb8417a194d9a473869891eecdfc7e15331acee60dc"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem010-generated-0291.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "b6eb4b89aa662164c3c6b7520af113ba99993157594a1c2710e0a1cfb6953992",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/review-chem010-generated-0291-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "1818d944f8d07f7ab39926fa777b94657fac8cadb557b15dfe0df73786b3449e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem012-filled-shells-0293.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "4c382f0d929487d3fbe2cc51e47ab5f86ca1af41e3e76b833ac6642568c222dc",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/review-chem012-filled-shells-0293-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "02ffa52b113edbc06aa491bf57bd6d7f8ec8b972183d418380113c7d11e30bb0"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0293.webp",
+    "native_size": [
+      404,
+      405
+    ],
+    "sha256": "636757f3b8c3bda259978045692e007d474b916ebce44afc4e7c25bc8a82ebdf",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/cover-first-0293-390.png",
+    "mobile_size": [
+      390,
+      391
+    ],
+    "mobile_sha256": "e8aeb8e97fb25637085045c641d5c31e592c53b60798c52638fdcbbb47c722a4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem018-kettle-0299.webp",
+    "native_size": [
+      2048,
+      1536
+    ],
+    "sha256": "1be1d0f76d8b69e7abfb367f90f6889d26a7fe994908cb7074319f89609ef0ee",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/review-chem018-kettle-0299-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "cd27d038cbac180e6869784fb5e8414907682d2969956a427776a4323f24b262"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem018-minerals-0299.webp",
+    "native_size": [
+      2160,
+      2560
+    ],
+    "sha256": "7ce96d18e5747fdd75858eeabcc03361f2eb99a101dd9f69fbde56a65a11e90c",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/review-chem018-minerals-0299-390.png",
+    "mobile_size": [
+      390,
+      462
+    ],
+    "mobile_sha256": "09c7ea90250842a1d61f6f66df78547c02aa3017d83ccc052a267e7264cb6d8e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0299.webp",
+    "native_size": [
+      405,
+      402
+    ],
+    "sha256": "2c43d6b6485e91040824d0badcf67f0fb18346797a732e53edbd2b0380f1dede",
+    "mobile": ".review-stage/round2/existing-390-chem1-005-024/cover-first-0299-390.png",
+    "mobile_size": [
+      390,
+      387
+    ],
+    "mobile_sha256": "80921ee2f10861a7f8a9aebfc77f381f0dd6f7d089180ba850c262e78fcc0109"
+  }
+]

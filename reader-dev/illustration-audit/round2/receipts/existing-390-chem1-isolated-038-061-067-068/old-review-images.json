@@ -1,0 +1,58 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem038-dissolved-oxygen-data-0319.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "f5424122b84d9305650389a8f563ff944c40cdd72e7c382fd78089c3b42c3dc1",
+    "mobile": ".review-stage/round2/existing-390-chem1-isolated-038-061-067-068/review-chem038-dissolved-oxygen-data-0319-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "a3ec8df298a882b679f2a764d3d7f464854013efb69999493cf7e8ad721592d1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem061-fcc-interstitial-0342.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "4f6533a766a8e9e0aa779c7b1a1cefa8517c63e6648192a49c0579323d5cac7c",
+    "mobile": ".review-stage/round2/existing-390-chem1-isolated-038-061-067-068/review-chem061-fcc-interstitial-0342-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "6e92229af6dd8b64f90e787d6e8c6d28782350c664df57dcc2563acbc9834d1a"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem067-bw-film-0348.webp",
+    "native_size": [
+      3504,
+      2336
+    ],
+    "sha256": "9d5d75793d39f5ec42678b84e7ff9e949c50e8923506c908ebc3d91916497641",
+    "mobile": ".review-stage/round2/existing-390-chem1-isolated-038-061-067-068/review-chem067-bw-film-0348-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8383f824b90e2392655db68436d9b7a43a317a44879f5f6b962fab49419c4588"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem068-color-film-0349.webp",
+    "native_size": [
+      4096,
+      2467
+    ],
+    "sha256": "61ea2b16461c89bfe40e3daddc5ba7ceebe3c6b18830a3444a12ef0c81174dc6",
+    "mobile": ".review-stage/round2/existing-390-chem1-isolated-038-061-067-068/review-chem068-color-film-0349-390.png",
+    "mobile_size": [
+      390,
+      235
+    ],
+    "mobile_sha256": "66979bda96f1e13d5a771b9569c75506f9550c56c2101055b682600af8853c04"
+  }
+]

@@ -1,0 +1,184 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem066-wrapped-film-0347.webp",
+    "native_size": [
+      2723,
+      2304
+    ],
+    "sha256": "d1123d3f3b39b137a897fa9eeb5794679e92e7d2bbe4110503d3a54d40b2fc99",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem066-wrapped-film-0347-390.png",
+    "mobile_size": [
+      390,
+      330
+    ],
+    "mobile_sha256": "3e0142f3d11a8470df98a4d81002d5a978bf8419abef5ab5803ec095fe126bd4"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/chemistry1-066-film-original.webp",
+    "native_size": [
+      263,
+      176
+    ],
+    "sha256": "d995082e64298e99f4c02e9e37d8e55377a29203434e820bd0a922bdadd8e5ed",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/chemistry1-066-film-original-390.png",
+    "mobile_size": [
+      263,
+      176
+    ],
+    "mobile_sha256": "4ffb11fd61ade7a9ed9571058e61a9dadce53249acda7542302fb4f4d479cd90"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem070-generated-v2-0351.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "4477cdec002ed724be19ec4d01cf5715b761ccc08c371d7f886dac00825d95d5",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem070-generated-v2-0351-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "839821476000f15e66d34f487d3a0b9c4f608828abdd0fd32ec8dbfd96b880e7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem070-met-gold-0351.webp",
+    "native_size": [
+      750,
+      1078
+    ],
+    "sha256": "0cb7b808a6485323f0203d3ddfa699adc8e3c1bee26b89fcc2a6f542d39c84c3",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem070-met-gold-0351-390.png",
+    "mobile_size": [
+      390,
+      561
+    ],
+    "mobile_sha256": "504af5680e3a220f9a6ab0f19d0e507849e782993cad65bc1a767dd723a09355"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0351.webp",
+    "native_size": [
+      370,
+      388
+    ],
+    "sha256": "b69d5cb42c17d00773f96e67874068f6332d985d007d945dd90727bca3744390",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/cover-first-0351-390.png",
+    "mobile_size": [
+      370,
+      388
+    ],
+    "mobile_sha256": "adc23b32845367938c0b007f5e640458fb5fd686526c3214dbab1091f74dc4c9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem072-copper-0353.webp",
+    "native_size": [
+      1744,
+      1300
+    ],
+    "sha256": "c573f692dc830c62a95002039fc22d918aab913f9bfbc959740dd2927f1f94ab",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem072-copper-0353-390.png",
+    "mobile_size": [
+      390,
+      291
+    ],
+    "mobile_sha256": "564565615ae6ce512d868e43f1a36e37e29f5cb08f9801a492f20c754e56a619"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem072-brass-compare-0353.webp",
+    "native_size": [
+      1319,
+      839
+    ],
+    "sha256": "2bec3fe3dbe9d82c3df2ae20f898e698f33306a1b502760d4fc9142ce24495f3",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem072-brass-compare-0353-390.png",
+    "mobile_size": [
+      390,
+      248
+    ],
+    "mobile_sha256": "a1c6042f40b091112dbc42cb1ac4078440272d539886295896e1f95ad2cfec56"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0358.webp",
+    "native_size": [
+      412,
+      335
+    ],
+    "sha256": "bc57a58eb4e8f55ac23fd4235210b4cb2e1b50dfbcd39e7c4e5f698e90570020",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/cover-first-0358-390.png",
+    "mobile_size": [
+      390,
+      317
+    ],
+    "mobile_sha256": "1c61b1e38ed4beaf31b763a9799e57ea27c2e6150572fea69e5569ca42ea31b1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem077-generated-0358.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "6f0a5782e898d74e553b74e054ef55d7cfa85a3486322fdbaa14be5ba1f30a10",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem077-generated-0358-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "999f243afd3588aa8bbe7cb35d6f9552f30cdd775496d101fbe45bb320d8fea5"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem078-abundance-data-0359.webp",
+    "native_size": [
+      1600,
+      1067
+    ],
+    "sha256": "f271c9196c4ec92bbefaec168e348c3eaa7f98f5227c376445018d0ec835d9ed",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem078-abundance-data-0359-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "a353550dd48f7d5492076952241adf46cdaf6e8c3c6db96078982839f469b9a6"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem078-niobium-0359.webp",
+    "native_size": [
+      1428,
+      1209
+    ],
+    "sha256": "9b530c4c93e99620fe3ff443cad4da5f1dc711e562bb8d59f0ab1f27c1fa2bc3",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem078-niobium-0359-390.png",
+    "mobile_size": [
+      390,
+      330
+    ],
+    "mobile_sha256": "a8d28dae02e1f464c0743120bf70d6fb625fd8d80196a2e26fbc9be0e9e90dad"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem082-titanium-implant-0363.webp",
+    "native_size": [
+      1620,
+      2779
+    ],
+    "sha256": "2bfe304ddcfd8fd5b0ac22fd92771d94be94beeecf43b9a6780245bc8048ad1b",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/review-chem082-titanium-implant-0363-390.png",
+    "mobile_size": [
+      390,
+      669
+    ],
+    "mobile_sha256": "5faeff52b472684f6d88c4c7940ede0e49d854633665c4c27d4e8f2f364d3562"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0363.webp",
+    "native_size": [
+      574,
+      398
+    ],
+    "sha256": "b48eb171152307bf493491d71b2a48a304a6d6d7ce82947da29cf7f2e10867ec",
+    "mobile": ".review-stage/round2/existing-390-chem1-065-084/cover-first-0363-390.png",
+    "mobile_size": [
+      390,
+      270
+    ],
+    "mobile_sha256": "9f26c62cd240bb017213b1ab031368965201d1818e61595fb76e9a0dd784cfea"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "key": "动物_2/055",
+  "scope": "Only accepted source JPEG, 390 and source/reader/SCI evidence, subsequent live verification; original body and images and safety unchanged",
+  "manifest_sha256": "9f68c8510805eee716b5be0c29d6bf9df62072026b057587de94a160230929be",
+  "science_review_sha256": "ee2c2e8f337795404849225a57014fad5b890211ccda7008ac8a9bb1191adc24",
+  "reader_review_sha256": "a42eef388f7a96435994c15f25118c894bfbf976915b6ecd4e59cb1b777e1260",
+  "delta_sha256": "e8ece984aafee7b77f0fc873feb1860f72fceef9bdfd989c66876c145478df48",
+  "source_sha256": "e962fe83af604066aa134d9b74b7d0125652843405f14d8c628e398f56f7f40c",
+  "mobile_sha256": "baee8e83787a3b6c46a641ec5c65f8f40817ec64c33eff70714b6feab85fec50",
+  "source_git_blob": "787c4632faf9873b0abab7bf2986a5c3fea1bb3a",
+  "master_ref": "16703959db7ff232f94ec55e2509b0f570ae9065",
+  "pages_ref": "fb5306c30dfc39840a1c91645d067df857cb2d21",
+  "public_workflow_id": 52050830809,
+  "public_state": "workflow completed success, independent reader four public HTTP 200 exact SHA",
+  "reproduction_actual": "all four output SHA exact",
+  "new_additional_images": 1,
+  "article_coverage_increment": 0
+}

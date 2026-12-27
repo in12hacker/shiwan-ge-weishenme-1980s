@@ -1,0 +1,86 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-chem086-allotropes-0367.webp",
+    "native_size": [
+      2752,
+      1696
+    ],
+    "sha256": "7eaa18f7a59133abd82cf01005d5aa24fe5d3dc308c62b3ffcffbc298c46caef",
+    "mobile": ".review-stage/round2/existing-390-chem1-085-094/review-chem086-allotropes-0367-390.png",
+    "mobile_size": [
+      390,
+      240
+    ],
+    "mobile_sha256": "32e3c20c4ff6e7d70064db3eff1be706005a1c87c90a2a2b96778678b8f3356d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0371.webp",
+    "native_size": [
+      496,
+      300
+    ],
+    "sha256": "0d58c2f0b8dd92048b4aaf0ab3a54a9adb31e3e560d703b04ec5c65cb0e8c41a",
+    "mobile": ".review-stage/round2/existing-390-chem1-085-094/cover-first-0371-390.png",
+    "mobile_size": [
+      390,
+      236
+    ],
+    "mobile_sha256": "f416fdb201ae0d99f2f8e53b5514e42bd00b385cfc82e2e081553e7a329cf1d8"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem090-magna-carta-0371.webp",
+    "native_size": [
+      2134,
+      1349
+    ],
+    "sha256": "dc9427ad3fb0a661e091267845035c2c8e64cf3a11d8ee37ee1d9a1b9528da09",
+    "mobile": ".review-stage/round2/existing-390-chem1-085-094/review-chem090-magna-carta-0371-390.png",
+    "mobile_size": [
+      390,
+      247
+    ],
+    "mobile_sha256": "9032fab2790e0735f6c66466ee0de01201a0220d85563c3d8cf3fe0e0a02b929"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem090-color-time-crop-0371.webp",
+    "native_size": [
+      773,
+      1003
+    ],
+    "sha256": "62e285f74cce4d9c8c3658ad25e401dbee5f09b987c3173c861a316bfa653ed9",
+    "mobile": ".review-stage/round2/existing-390-chem1-085-094/review-chem090-color-time-crop-0371-390.png",
+    "mobile_size": [
+      390,
+      506
+    ],
+    "mobile_sha256": "f672a0a455e066c5a734470b9d88ea49028339912f9f7886aa6901350adc9bd1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem092-smithsonian-ink-0373.webp",
+    "native_size": [
+      3242,
+      4096
+    ],
+    "sha256": "63cecfca3e2c8abf9f2ec400960cd102f02316f24f808f3f48df5c816d7032e3",
+    "mobile": ".review-stage/round2/existing-390-chem1-085-094/review-chem092-smithsonian-ink-0373-390.png",
+    "mobile_size": [
+      390,
+      493
+    ],
+    "mobile_sha256": "2c11f4dfd5fcb3581b243c9f966a8521c564cc333de20abae48fb3e14a1fc39e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-chem092-met-scroll-0373.webp",
+    "native_size": [
+      459,
+      1200
+    ],
+    "sha256": "3acf0ea2ea286379da09efe71a92457805267f13562f51b2f7cc55de49975bec",
+    "mobile": ".review-stage/round2/existing-390-chem1-085-094/review-chem092-met-scroll-0373-390.png",
+    "mobile_size": [
+      390,
+      1020
+    ],
+    "mobile_sha256": "d64c7393185b6298358af09e830ea12278003a8f401ecb9d8281ec173eef9153"
+  }
+]

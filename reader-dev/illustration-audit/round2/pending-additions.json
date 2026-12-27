@@ -1,0 +1,359 @@
+{
+  "pending_count": 41,
+  "entries": [
+    {
+      "key": "动物_2/050",
+      "reason": "现真鸟照片爪遮，需真实足趾分布/尾羽支撑。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/054",
+      "reason": "现仅巢，缺家燕自然空中觅食及生态保护的证据。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/058",
+      "reason": "现羽绒羽好图保，需鸟腿自然逆流换热，避免旧骨髓泛化。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/061",
+      "reason": "需家鸭不同群体自然抱窝生理，现两不同种不为直接证据，不扩饲养方法。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/071",
+      "reason": "鸭嘴兽真图与蛋模型保，缺单孔类与胎生兽共同祖先。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/072",
+      "reason": "白兔外观保，缺虹膜自然色素差异。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/080",
+      "reason": "真喘气照片保，缺蒸发带走热量自然机制。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/081",
+      "reason": "狗鼻触空白目标欠表演线索与数量感区别解释。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/087",
+      "reason": "真浸水行为照保，缺水域自然散热；非饲养管理。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/144",
+      "reason": "只有成品轮廓，欠蛋壳膜差异和形状自然机制，非普遍定论。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/088",
+      "reason": "骡外观保，缺普通染色体配对不易机制，非育种操作。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/091",
+      "reason": "奔跑画缺直接可核自然陆地短跑速度证据。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/102",
+      "reason": "地下生活和掘土爪保，缺视觉与光环境关系，不声称日光致死。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/103",
+      "reason": "真袋鼠与美洲负鼠仅证有袋类存在，需实际袋鼠分布地图或地理史。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/106",
+      "reason": "早期蝙蝠化石及翼保，缺鼠类与翼手类独立共同祖先分支。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/112",
+      "reason": "真竹林熊猫保，缺真实分布和保育证据。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/114",
+      "reason": "Rodhocetus真骨盆保，缺古鲸演化与现存哺乳特征的对照。",
+      "state": "SCI_PASS_READER_PENDING_NOT_LIVE"
+    },
+    {
+      "key": "动物_2/115",
+      "reason": "真蓝鲸母幼无自然体量比较，需真实证据。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/118",
+      "reason": "真抹香鲸姿态保，缺一般深潜氧储自然机制，不称记录冠军。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/119",
+      "reason": "尾鳍姿态保，缺流线体形与推进自然关系。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/130",
+      "reason": "真长颈鹿取食说明功能，缺颈椎演化证据，非伸脖遗传。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/133",
+      "reason": "雪地照片保，缺高海拔普通自然结构适应。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/136",
+      "reason": "真泥覆皮肤保，欠自然屏障及热量关系。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "动物_2/139",
+      "reason": "生成鼓腮不清，需真实颊囊一般结构储食。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/002",
+      "reason": "水分子/矿石现图保，缺元素及物质组成关系。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/003",
+      "reason": "历史周期表和小色块保，缺真实可读性质与预测对照。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/136",
+      "reason": "旧质子三夸克球非整个标准模型，须基本与复合粒子的普通概念，不涉装置。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/010",
+      "reason": "旧雨景夸张颗粒与水滴，缺可靠空气微粒雨洗科学证据，不雷电/制法。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/012",
+      "reason": "电子层点数对但现画过简，需专业自然物性解释，不涉器具。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/018",
+      "reason": "真壶垢静物保，缺溶解矿物与固体沉积自然机制，非清理/加热方法。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/025",
+      "reason": "现漂亮瓶及气泡只现象，缺液中溶解气体与压力改变普通机制，无开瓶、配制。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/047",
+      "reason": "精美水桥可见，缺盐吸湿与水汽相互作用一般原因。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/048",
+      "reason": "成品蛋白网保，缺一般分散至凝聚概念，不复制作。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/049",
+      "reason": "真铜石墨保，缺物性对照与例外，不能按颜色区分。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/054",
+      "reason": "真锈板保，缺自然水氧腐蚀一般关系。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/066",
+      "reason": "真胶卷包装保，缺普通感光材料变化，非冲洗。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/070",
+      "reason": "真馆藏金色装饰保，需明确金箔/非金色装饰物证据，不造作。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/077",
+      "reason": "漂亮新旧灯泡保，缺普通物质迁移沉积，非电路或技术。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/086",
+      "reason": "真锡颗粒静物保，缺一般同素异形结构与变脆原因，不做诱发实验。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/090",
+      "reason": "真实文书和渐深照片保，非所有蓝黑字迹统一颜色过程，缺自然色变机制。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    },
+    {
+      "key": "化学_1/092",
+      "reason": "真墨锭/书法保，缺碳黑颗粒和普通稳定性。",
+      "state": "NEEDS_ADDITION_NOT_DELIVERED"
+    }
+  ],
+  "partial_only": [
+    {
+      "key": "化学_1/038",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅单图真实溶氧温度数据视觉合格；不读旧页，不当全篇PASS。"
+    },
+    {
+      "key": "化学_1/061",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅单独FCC间隙概念图，基础信息可读但过简；不读旧页，不当全篇PASS。"
+    },
+    {
+      "key": "化学_1/067",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅独立真实既成黑白胶片外观；不能解释形成；不读旧技术，也非全篇PASS。"
+    },
+    {
+      "key": "化学_1/068",
+      "verdict": "PARTIAL_SINGLE_IMAGE_ONLY",
+      "reason": "仅独立真实既成彩色胶片外观；不能解释形成；不读旧技术，也非全篇PASS。"
+    }
+  ],
+  "metadata_only": [
+    "动物_2/052",
+    "动物_2/060",
+    "动物_2/062",
+    "动物_2/063",
+    "动物_2/064",
+    "动物_2/065",
+    "动物_2/066",
+    "动物_2/067",
+    "动物_2/068",
+    "动物_2/069",
+    "动物_2/070",
+    "动物_2/073",
+    "动物_2/074",
+    "动物_2/077",
+    "动物_2/082",
+    "动物_2/083",
+    "动物_2/143",
+    "动物_2/089",
+    "动物_2/094",
+    "动物_2/095",
+    "动物_2/099",
+    "动物_2/101",
+    "动物_2/104",
+    "动物_2/105",
+    "动物_2/107",
+    "动物_2/108",
+    "动物_2/110",
+    "动物_2/111",
+    "动物_2/113",
+    "动物_2/120",
+    "动物_2/122",
+    "动物_2/123",
+    "动物_2/127",
+    "动物_2/128",
+    "动物_2/132",
+    "动物_2/134",
+    "动物_2/135",
+    "动物_2/138",
+    "化学_1/004",
+    "化学_1/005",
+    "化学_1/006",
+    "化学_1/007",
+    "化学_1/008",
+    "化学_1/009",
+    "化学_1/011",
+    "化学_1/013",
+    "化学_1/014",
+    "化学_1/015",
+    "化学_1/016",
+    "化学_1/017",
+    "化学_1/019",
+    "化学_1/020",
+    "化学_1/021",
+    "化学_1/022",
+    "化学_1/023",
+    "化学_1/024",
+    "化学_1/027",
+    "化学_1/028",
+    "化学_1/029",
+    "化学_1/030",
+    "化学_1/031",
+    "化学_1/032",
+    "化学_1/033",
+    "化学_1/034",
+    "化学_1/035",
+    "化学_1/036",
+    "化学_1/039",
+    "化学_1/040",
+    "化学_1/041",
+    "化学_1/042",
+    "化学_1/043",
+    "化学_1/044",
+    "化学_1/045",
+    "化学_1/050",
+    "化学_1/051",
+    "化学_1/052",
+    "化学_1/055",
+    "化学_1/057",
+    "化学_1/058",
+    "化学_1/059",
+    "化学_1/060",
+    "化学_1/062",
+    "化学_1/063",
+    "化学_1/064",
+    "化学_1/065",
+    "化学_1/069",
+    "化学_1/071",
+    "化学_1/073",
+    "化学_1/074",
+    "化学_1/075",
+    "化学_1/076",
+    "化学_1/079",
+    "化学_1/080",
+    "化学_1/081",
+    "化学_1/083",
+    "化学_1/084",
+    "化学_1/085",
+    "化学_1/087",
+    "化学_1/088",
+    "化学_1/089",
+    "化学_1/091",
+    "化学_1/093",
+    "化学_1/094"
+  ],
+  "caption_clarifications_pending": [
+    {
+      "key": "动物_2/057",
+      "science_reviewer": "independently requested",
+      "text": "图1横轴比较有、无繁殖大山雀的果园样区，纵轴是毛虫造成损伤的苹果比例（误差线为标准误），并非毛虫密度。实心实线为有机果园，空心虚线为综合管理果园；是该研究的比较，不代表普遍固定效果。",
+      "source": "https://doi.org/10.1371/journal.pone.0000202",
+      "status": "pending-additive-clarification",
+      "old_text_preserved": true
+    },
+    {
+      "key": "动物_2/116",
+      "text": "鲸呼出的暖湿空气遇冷可凝结成小水滴，也可能夹带呼吸孔周围的海水。",
+      "status": "pending-additive-clarification",
+      "old_text_preserved": true
+    },
+    {
+      "key": "化学_1/037",
+      "text": "圆球和粒子数是示意，不按真实比例和数量；蔗糖分子在水里分散，不是分解消失。",
+      "status": "conditional if old modern guide does not already clarify, verify before additive correction",
+      "old_text_preserved": true
+    }
+  ]
+}

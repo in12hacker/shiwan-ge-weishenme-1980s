@@ -1,0 +1,24 @@
+{
+  "key": "动物_2/055",
+  "reviewer": "illustration_science, actual independent direct report",
+  "native_sha256": "e962fe83af604066aa134d9b74b7d0125652843405f14d8c628e398f56f7f40c",
+  "mobile_sha256": "baee8e83787a3b6c46a641ec5c65f8f40817ec64c33eff70714b6feab85fec50",
+  "native_size": [
+    2248,
+    1876
+  ],
+  "mobile_size": [
+    390,
+    325
+  ],
+  "science_accuracy": "PASS",
+  "explanatory_power": "PASS",
+  "publication_quality": "PASS",
+  "mobile_readability": "PASS",
+  "source_license": "S. Rae CC BY2.0, independently verified with Wikimedia native SHA1",
+  "note": "真实野外摄影，鸟与云杉球果皆在390可辨；既有鸟喙图及本图共同补食物供应说明；四月照片不是冬季繁殖或实际采食证据，独立BTO/Cornell支持自然繁殖时间关系。",
+  "coverage_increment": 0,
+  "existing_images_preserved": true,
+  "reader_pending": true,
+  "published": false
+}

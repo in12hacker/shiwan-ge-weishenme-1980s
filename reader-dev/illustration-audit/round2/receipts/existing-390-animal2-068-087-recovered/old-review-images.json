@@ -1,0 +1,352 @@
+[
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-animal2-144-generated.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "682ec367bcc2b29b516b3b3f5e46b93c411bba657c532c853d1fb287e0284e25",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-recovered-animal2-144-generated-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "8b77d7adcee8971fa3205f7996e6452c90975c97ed15dbfc555c9ab4ef83c146"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-recovered-animal2-144-three-eggs.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "deee240a61d12928d2dc79f82f91e8481682653d15465ea4bc792df9fd7f73cf",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-recovered-animal2-144-three-eggs-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "2d377b03a9b6f19e5130ee9c85d213725094af00b27f0f738e317876938a1a71"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-071-platypus-photo-0211.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "b5c1348b15d1dbca07707d7d4e62f641e4cc9a15fae0519cd3439f04412be0e8",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-071-platypus-photo-0211-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "f8253f1ca6989a22d4ceb7e557da28f57cf191248cbd9ba9033f03dafe3699e9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-071-platypus-muse-model-0211.webp",
+    "native_size": [
+      1579,
+      1467
+    ],
+    "sha256": "d3e4165ef3578b90261d2aa0f2cb078b1a0f5c9f6e2f078c431a24192261fd14",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-071-platypus-muse-model-0211-390.png",
+    "mobile_size": [
+      390,
+      362
+    ],
+    "mobile_sha256": "6e7d8544c79a21bc21af3ed25e309bb3974876af0c5817b12bf19ab6c564b868"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-072-white-rabbit-0212.webp",
+    "native_size": [
+      1920,
+      1280
+    ],
+    "sha256": "f3f5e60afa56bd29530e3b046158173c7e3552e0694298515b015c675e54bf73",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-072-white-rabbit-0212-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "494476fdd60cd8e37d7c6dc832d32ea01c5b69e79fe1fa8d4e394297f1f802b2"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-072-white-rabbit-detail-0212.webp",
+    "native_size": [
+      1320,
+      1065
+    ],
+    "sha256": "2dd6bf708f1e8e07f1a7efd994fab6ea664bd55c85930186e29cbf640e7fb75b",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-072-white-rabbit-detail-0212-390.png",
+    "mobile_size": [
+      390,
+      315
+    ],
+    "mobile_sha256": "48c32a1b951948556fb08d47fe033dbe49373777dffc80b97576a95cd6f2bd84"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0212.webp",
+    "native_size": [
+      369,
+      364
+    ],
+    "sha256": "105620be98786da4a335c493cbca01b7e071c183af8521ed00b8ae5982843295",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/cover-first-0212-390.png",
+    "mobile_size": [
+      369,
+      364
+    ],
+    "mobile_sha256": "60aec0ef0f3a103a02f79a91893fca58ba1abaa55313830618b5fdb645bc306e"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-075-generated-0215.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "fe4e35937248dd7e7dada6798c65247ae634cef8342648f2be7d2cf6dc85ce73",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-075-generated-0215-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "fd5adb461dddbe5222f5fc78d90b65dd15667b7672d94474c05fec6f4996a903"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-075-cat-whiskers-0215.webp",
+    "native_size": [
+      1920,
+      1276
+    ],
+    "sha256": "337b697cfdf685c6e0826b829ac87d90b31fd7ead0d3d43b988e8b68f2491561",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-075-cat-whiskers-0215-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "ffd0ea6f616205fd1b88a1e0050d640f273ef85f5abd0b63ad3760ebf8392848"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0215.webp",
+    "native_size": [
+      362,
+      352
+    ],
+    "sha256": "342cc4d2d1affd655a73e8cd43d0270c39db664fe1324291d873a10028df4c34",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/cover-first-0215-390.png",
+    "mobile_size": [
+      362,
+      352
+    ],
+    "mobile_sha256": "1b457cd91dacf0c523471fbf47fb3528e51ac5e3e1db0aec93db5c2da13db05c"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-076-generated-0216.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "26089fb6627973692e5df03048aef150c2b74c35733c3544fab5b30c0beb4add",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-076-generated-0216-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "54fe7c9f2cb8f85de6f2127541535722e32bb14d62ac2f5969beed058c31a4c9"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-076-cat-eye-photo-0216.webp",
+    "native_size": [
+      700,
+      1400
+    ],
+    "sha256": "f6677c37e253e6b491c4c6bb9efb3bbb988391044994cfb8f801071dc3450095",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-076-cat-eye-photo-0216-390.png",
+    "mobile_size": [
+      390,
+      780
+    ],
+    "mobile_sha256": "467cf2e98dab928434e54e866c8d2a6ffe3b27aef434e894248796fae83b2c95"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/animal2-076-cat-pupils.webp",
+    "native_size": [
+      1536,
+      768
+    ],
+    "sha256": "cf5091a9d2004fcbe5c353e9fc79fa17c8d454ac40594e6beb572e76e35edb7f",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/animal2-076-cat-pupils-390.png",
+    "mobile_size": [
+      390,
+      195
+    ],
+    "mobile_sha256": "36a23270b75213c1554f0056ae4b2e7b88797bc39d917ba9131408fe0ef174ef"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-078-generated-v2-0218.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "cdc200b8d10f066ab7f5fdac986fa4f35003b27853d4066e18a2aeec89a6951f",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-078-generated-v2-0218-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "232c30e40533943ef593b87a738cbdb9f134da100a1fdd968e1c630efabf7e15"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/cover-first-0218.webp",
+    "native_size": [
+      369,
+      372
+    ],
+    "sha256": "27bb3531ab329f7fe3ca23e91119aaeb79965a94a219c52e5002aee1e68ac875",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/cover-first-0218-390.png",
+    "mobile_size": [
+      369,
+      372
+    ],
+    "mobile_sha256": "7b26584c9400a2c8558582fdd0aef1ecb40e6116bd8e0347d79836acf2d901c7"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-079-golden-sniff-0219.webp",
+    "native_size": [
+      1920,
+      1440
+    ],
+    "sha256": "3f5ba71648475d76eb9605c5c54481afea7fb7605d00b5dc14931cbcd2583c50",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-079-golden-sniff-0219-390.png",
+    "mobile_size": [
+      390,
+      293
+    ],
+    "mobile_sha256": "b5f3074ba9033f880c6ea23e153bd8bf3a6657dc7e323f22de0db125f36143ef"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-079-olfaction-fig1-0219.webp",
+    "native_size": [
+      1334,
+      1570
+    ],
+    "sha256": "fa4a15f76d62a8feb99d9fa8c1e39784d9152e26351832ed809f7e3a369e04a1",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-079-olfaction-fig1-0219-390.png",
+    "mobile_size": [
+      390,
+      459
+    ],
+    "mobile_sha256": "21cf25456aa83580bfe6c8eb825b879603339f1ebd6cf17de9e8bce707f265b1"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-080-panting-dog-0220.webp",
+    "native_size": [
+      1920,
+      1275
+    ],
+    "sha256": "4e8d9a7ecf19a0aa557bee3f5ae4e56bdad8b1e1d101fbed650802ff1ec53488",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-080-panting-dog-0220-390.png",
+    "mobile_size": [
+      390,
+      259
+    ],
+    "mobile_sha256": "4209a0ce22560bd0c6b9ce98d1ef99a2211b0b119e007e202e29b79609dd3208"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-081-generated-0221.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "c097e0a7385822c8202fc9c9e1aed9e26cdd0abacca34eff3995257c6a4a65ae",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-081-generated-0221-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "7b51cec224639d30c269d30837dde84d3c622524c2a9f6b2875dd713a0ddbafb"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-084-generated-0224.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "a4555c1f2194ed16f0131e1d9938280b9df2528e893188bcf04e318fd1b56daa",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-084-generated-0224-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "65f6681485b96dccdb51e2a78efae19a0d49657c543be806d8d8ad940a8d4235"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-085-generated-0225.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "01405ea2f56c4e0447807207036b89d31614764fa6834667361c5d34a68ece49",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-085-generated-0225-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "2fd7f484ca4f2d1f793ed160c838004cc859e901aaf91b31ed0b34710699a46f"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-085-openstax-fig34-8-0225.webp",
+    "native_size": [
+      1117,
+      779
+    ],
+    "sha256": "7fa1ddd12892f02df31b9dac96974fa17ffc5e5e9c4a44f6c9d18fc5ec31524c",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-085-openstax-fig34-8-0225-390.png",
+    "mobile_size": [
+      390,
+      272
+    ],
+    "mobile_sha256": "b8c8f9bd66867e4f9e30935a1dc3fe5a70ade8763676ef14e842151d4a5aad7b"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-086-generated-0226.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "eb25ce3909df5a7aaa8b1234cdd05d64713ecb931ec009212e4cfb45bd0ef25f",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-086-generated-0226-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "860c7e868e2549dace85f8bfe50aa9097e2f72c1cb0fc97411bee381dc96e53d"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-087-generated-0227.webp",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "sha256": "91c9c90d41addf41403d2f0ce92c799f510063c6e961bdb9f849184e66e66018",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-087-generated-0227-390.png",
+    "mobile_size": [
+      390,
+      260
+    ],
+    "mobile_sha256": "5c78001d3f4b93086a8f81a6427e8256f134c856b71c254262c2d6ba2c65a443"
+  },
+  {
+    "original": "电子版/assets/supplement-figures/review-087-fig3-image-000-0227.webp",
+    "native_size": [
+      1625,
+      868
+    ],
+    "sha256": "edfb30b5c7a26ba8812abaa552dce495ac459e5cdd180562b6002c3ccec572d1",
+    "mobile": ".review-stage/round2/existing-390-animal2-068-087-recovered/review-087-fig3-image-000-0227-390.png",
+    "mobile_size": [
+      390,
+      208
+    ],
+    "mobile_sha256": "8ca02159080a17a82fedc82bfc33192c31978115d4caf2d649b67e61a82929bc"
+  }
+]
