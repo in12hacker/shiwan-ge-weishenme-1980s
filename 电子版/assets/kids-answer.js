@@ -64,7 +64,7 @@
               if (pic.origin !== allowed.origin || !pic.pathname.startsWith(allowed.pathname) ||
                   !/^[A-Za-z0-9._-]+$/.test(pic.pathname.slice(allowed.pathname.length)) || pic.search || pic.hash) return [];
               const approved = approvedFigures[volume+'/'+String(number).padStart(3,'0')] || []; const file=pic.pathname.slice(allowed.pathname.length); const preserved=page.querySelector('[data-public-historical-view],[data-public-history-notice]') && (previouslyApprovedSafetyFigures[volume+'/'+String(number).padStart(3,'0')]||[]).includes(file); const archiveAux1673 = {"物理_1/083":["review-physics1-083-safety-aux-72077effc91b.webp","physics083-archive-safe-reading-only",1],"物理_1/084":["review-physics1-084-safety-aux-06c18bf59594.webp","physics084-archive-safe-reading-only",1],"物理_1/086":["review-physics1-086-safety-aux-f4232732a143.webp","physics086-archive-safe-reading-only",1]}[volume+'/'+String(number).padStart(3,'0')];
-              if (archiveAux1673 && archivePage) {
+              if (archiveAux1673 && (archivePage || (volume==='物理_1' && [84,86].includes(number)))) {
                 const [asset,mark,anchor]=archiveAux1673;
                 if (file!==asset || fig.getAttribute('data-safety-aux')!==mark || Number(fig.getAttribute('data-after-paragraph'))!==anchor || images.length!==1 || figures.filter(x=>x.getAttribute('data-safety-aux')===mark).length!==1) return [];
                 const alt=img.getAttribute('alt')||'', cap=fig.querySelector('figcaption')?.textContent.trim()||alt;
@@ -92,7 +92,7 @@
                 const alt=img.getAttribute('alt')||'', cap=fig.querySelector('figcaption')?.textContent.trim()||alt;
                 return [{src:pic.href,alt,width:Number(img.getAttribute('width'))||0,height:Number(img.getAttribute('height'))||0,caption:cap,captionParts:captionParts(img,fig,cap,url,pic,images.length),after:2,safeAux045:true}];
               }
-              const safeAux132 = archive132 && archivePage && file==='review-weather1-132-safety-aux-f960b2fe61b7.webp' && fig.getAttribute('data-safety-aux')==='weather132-civil-safety-only' && Number(fig.getAttribute('data-after-paragraph'))===1 && images.length===1; if (archive132 || archivePage) { if (!safeAux132) return []; } else if (!approved.includes(file) && !preserved) return [];
+              const safeAux132 = archive132 && file==='review-weather1-132-safety-aux-f960b2fe61b7.webp' && fig.getAttribute('data-safety-aux')==='weather132-civil-safety-only' && Number(fig.getAttribute('data-after-paragraph'))===1 && images.length===1 && figures.filter(x=>x.getAttribute('data-safety-aux')==='weather132-civil-safety-only').length===1; if (archive132 || archivePage) { if (!safeAux132) return []; } else if (!approved.includes(file) && !preserved) return [];
               const alt = img.getAttribute('alt') || '';
               const cap = images.length>1 ? (img.closest('.swhy-evidence-piece')?.querySelector('strong')?.textContent.trim() || alt) :
                 (fig.querySelector('figcaption')?.textContent.trim() || alt);
