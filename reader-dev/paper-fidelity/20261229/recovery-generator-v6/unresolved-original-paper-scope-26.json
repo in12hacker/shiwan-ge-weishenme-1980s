@@ -1,0 +1,273 @@
+{
+  "sourceScopeSHA256": "2ebc50358ce1eecce511f9971af92aa059554872bab345fb3e0b0bd1061c7a81",
+  "total": 1918,
+  "wholeExplicit": 1717,
+  "partialExplicit": 175,
+  "unresolved26": [
+    {
+      "vol": "动物_1",
+      "id": 9,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Prior actual animal-harm demonstration scope not reopened; no recoverable independent complete or limited source-paper receipt."
+    },
+    {
+      "vol": "动物_1",
+      "id": 10,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Prior specific harmful animal-handling example not reopened; no new ordinary paper receipt."
+    },
+    {
+      "vol": "动物_1",
+      "id": 75,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Prior specific harmful animal demonstration not reopened; no new ordinary paper receipt."
+    },
+    {
+      "vol": "动物_1",
+      "id": 86,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Prior animal handling/harm example not reopened; no new ordinary paper receipt."
+    },
+    {
+      "vol": "动物_1",
+      "id": 141,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Prior explicit old toxic-context stop; no independently approved new ordinary paper portion, not classified from title as a full prohibition."
+    },
+    {
+      "vol": "动物_2",
+      "id": 77,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "reportedEvidenceSHA": "011999da7b79d3639d4f07ceb5fe75e8127a2f589e45966b0de458931bc11a89",
+      "previousActualStopNoNewPaperProof": true,
+      "knownReasonForUnresolvedScope": "Actual previous animal-harm demonstration stop documented B142, no independent new paper crop; no reopening."
+    },
+    {
+      "vol": "动物_2",
+      "id": 107,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "reportedEvidenceSHA": "011999da7b79d3639d4f07ceb5fe75e8127a2f589e45966b0de458931bc11a89",
+      "previousActualStopNoNewPaperProof": true,
+      "knownReasonForUnresolvedScope": "Actual previous animal-harm demonstration stop documented B94/B142, no independent new paper crop; no reopening."
+    },
+    {
+      "vol": "医学_2",
+      "id": 16,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B146 exact earlier medical operation stop, not re-opened."
+    },
+    {
+      "vol": "医学_2",
+      "id": 17,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B146 available narrow source crop did not contain a complete ordinary sentence; evidence insufficient to classify."
+    },
+    {
+      "vol": "医学_2",
+      "id": 99,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B146 earlier concrete medical/pathogen historical scope not reopened."
+    },
+    {
+      "vol": "医学_2",
+      "id": 101,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B146 earlier concrete medical/pathogen historical scope not reopened."
+    },
+    {
+      "vol": "地学_1",
+      "id": 61,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Earlier protected ordinary buoyancy/paper exception retained; independent full or partial original-paper receipt not reconstructed, no new determination."
+    },
+    {
+      "vol": "天文_1",
+      "id": 33,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Earlier explicitly deferred specialized source scope; no ordinary source visual evidence reconstructed; no technical expansion."
+    },
+    {
+      "vol": "天文_1",
+      "id": 34,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Earlier explicitly deferred specialized source scope; no ordinary source visual evidence reconstructed; no technical expansion."
+    },
+    {
+      "vol": "天文_1",
+      "id": 35,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "Earlier explicitly deferred specialized source scope; no ordinary source visual evidence reconstructed; no technical expansion."
+    },
+    {
+      "vol": "气象_1",
+      "id": 53,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 earlier specialized navigation/historical scope not reopened; no newly verified paper portion."
+    },
+    {
+      "vol": "气象_1",
+      "id": 93,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 older signal-standard/specialized scope not reopened; no newly verified paper portion."
+    },
+    {
+      "vol": "气象_1",
+      "id": 133,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "rendered_candidate_with_delta",
+      "paperPublicationState": "B16_49_plus_132_confirmed_online_decision",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 earlier specialized weather-intervention historical scope not reopened; no ordinary source proof newly reconstructed."
+    },
+    {
+      "vol": "气象_1",
+      "id": 134,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "draft_only_pending_candidate",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 earlier specialized weather-intervention historical scope not reopened; no ordinary source proof newly reconstructed."
+    },
+    {
+      "vol": "气象_1",
+      "id": 135,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "draft_only_pending_candidate",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 earlier specialized weather-intervention historical scope not reopened; no ordinary source proof newly reconstructed."
+    },
+    {
+      "vol": "气象_1",
+      "id": 136,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "draft_only_pending_candidate",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 earlier specialized weather-intervention historical scope not reopened; no ordinary source proof newly reconstructed."
+    },
+    {
+      "vol": "气象_1",
+      "id": 142,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "draft_only_pending_candidate",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B114 earlier specialized navigation/weather historical scope not reopened; no ordinary paper proof newly reconstructed."
+    },
+    {
+      "vol": "物理_1",
+      "id": 32,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B127 prior explicit specialized platform source stop, no re-opening or technical expansion."
+    },
+    {
+      "vol": "物理_1",
+      "id": 33,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B127 prior explicit specialized platform source stop, no re-opening or technical expansion."
+    },
+    {
+      "vol": "物理_1",
+      "id": 34,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B127 prior explicit specialized platform source stop, no re-opening or technical expansion."
+    },
+    {
+      "vol": "物理_1",
+      "id": 82,
+      "scopeStatus": "processed_type_unknown",
+      "electronicStatus": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationState": "not_in_these_confirmed_paper_batches",
+      "explicitPaperNoChange": false,
+      "scopeEvidenceClass": "durable Dev v5 metadata; underlying paper evidence file not all restored",
+      "knownReasonForUnresolvedScope": "B127 prior explicit specialized propulsion source stop, no re-opening or technical expansion."
+    }
+  ],
+  "integrity": "Unresolved means exact complete/partial paper scope not currently established, not a blanket protected classification or a claim that all ordinary source content is prohibited. Existing original PDF/images and approved reader state remain. No new restoration of concrete old restricted portions; prior approval refusals independently respected."
+}

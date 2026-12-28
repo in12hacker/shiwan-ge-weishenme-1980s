@@ -1,0 +1,19 @@
+{
+  "state": "actual independent candidate PASS",
+  "paths": 57,
+  "articleIDs": 39,
+  "priorApprovedRevisions": 29,
+  "netNew": 10,
+  "originalParagraphs": 219,
+  "originalPinyin": 21496,
+  "anchoredModernCorrections": 30,
+  "greenSafetyTails": 13,
+  "originalFigures": 89,
+  "approvedDynamicPrintFigures": 34,
+  "legacyProhibitionsUntouched": 69,
+  "rareRuby": "original character 䖳 sea-jelly sense zhà, exact static and production ruby; existing other syllables preserved",
+  "existingAnchor": "animal2/133 old single exact correction moved from old after7 to actual after2 with full original card content and record SHA, original body unchanged",
+  "titles": 4,
+  "nativeApproval": "57/57 exact",
+  "deltaSHA256": "69d2a423191c01fc8f48ac9ba289d23ea29d33596a5ef4872e1f567fbe4eda7f"
+}

@@ -1,0 +1,797 @@
+{
+  "scope": "All remaining 16 candidate IDs addressed: 14 newly whole-paper title-to-signature, 2 prior partial holds not re-opened or counted. Six exact OCR/title candidates; eight no further difference. 076 additional separately evidenced layout correction pending dedicated renderer.",
+  "evidenceOrigin": "Direct original PDF visual comparison to exact approved Git data. No production or remote changes.",
+  "sourcePDFs": {
+    "物理_2": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4"
+  },
+  "master": "785ca47229b416080734481506ba190873df27bd",
+  "dataModels": {
+    "物理_2": {
+      "sha256": "7f90df0eccd8ecd2e09d5152071c082272f7fe5012af2cb95990863ce62de88a",
+      "gitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2"
+    }
+  },
+  "v19MetadataSHA256": "736c79d8a599e27b0ebb6e36a9b826f5f9426fe4b1e4a505c25f8d276592a36d",
+  "uniquePrintPages": 31,
+  "reviewedOriginalParagraphs": 84,
+  "afterOriginalParagraphs": 84,
+  "scopeComposition": {
+    "unknownExistingRenderedWithNewIndependentPaperEvidence": 12,
+    "unknownDraftOnlyWithNewIndependentPaperEvidence": 2
+  },
+  "records": [
+    {
+      "vol": "物理_2",
+      "id": 15,
+      "stableID": "物理_2/015",
+      "title": "刚烧开的水，是底下的热呢，还是上面的热？",
+      "author": "孙熙民",
+      "paperPrint": [
+        21,
+        22
+      ],
+      "physicalPDFPages": [
+        35,
+        36
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "93c955a15a64c4bb5712a7e711bfc7b88a2fe677ed34637fd30c5cb750d17388",
+      "currentBodySHA256": "673744c3d3f953743a9ff9f2ec2009f05672705bf77df3653afb9c9a9c6768ef",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 21,
+          "pdfPageOneBased": 35,
+          "renderSHA256": "e4722dbd9dd061f26979269235c4f4f5aa190e7cd3ebf867e5c1a70ed8a621cc"
+        },
+        {
+          "printPage": 22,
+          "pdfPageOneBased": 36,
+          "renderSHA256": "a21eef4e53f8eb258457b4d61fce79cba78d78123dcc5ac846760cbe913aee72"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Existing modern heat/safety correction preserved; OCR only missing characters of ordinary liquid-density explanation.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "一部分液体密度小",
+          "new": "一部分液体的密度小",
+          "paperPrint": 22,
+          "py": "yí bù fen yè tǐ de mì dù xiǎo"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "它比另一部分",
+          "new": "它就比另一部分",
+          "paperPrint": 22,
+          "py": "tā jiù bǐ lìng yí bù fen"
+        }
+      ],
+      "verifiedAfterBodySHA256": "372955990230927c6a82d4034279a3fc71daab8301d9f3b6528a21670fef04ab",
+      "verifiedAfterPinyinSHA256": "2f8c04e93831adf2301b15929cd956fed5c7f3c68b1e18473008692f1953ee64",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 20,
+      "stableID": "物理_2/020",
+      "title": "火焰为什么总是向上？",
+      "author": "俞乐",
+      "paperPrint": [
+        28,
+        30
+      ],
+      "physicalPDFPages": [
+        42,
+        43,
+        44
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "b30b3a35e6a67b10f8a80512ce409dcefc5c0c3c0afd975b55708b937709132e",
+      "currentBodySHA256": "08d8f7a6f3b813801e7d2efce2360cd698f5554ffcf7c8584d0e271daf547a34",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 28,
+          "pdfPageOneBased": 42,
+          "renderSHA256": "138c56d05dbf8d21ef6c70b110d0f1fca8200eb352e3a332249099940dfd73c4"
+        },
+        {
+          "printPage": 29,
+          "pdfPageOneBased": 43,
+          "renderSHA256": "ebfbf4c4253b6b9259b05e84c0ac28bd2c128b8de31ee30efafdecb712dd3a98"
+        },
+        {
+          "printPage": 30,
+          "pdfPageOneBased": 44,
+          "renderSHA256": "b1b1596e6e0a524cb0c05e566e495321f863a71b765ab1a6e83980c8bdbb22b6"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Complete ordinary historical original checked; existing text and modern notes retained.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 21,
+      "stableID": "物理_2/021",
+      "title": "走马灯为什么会转？",
+      "author": "张世经",
+      "paperPrint": [
+        30,
+        31
+      ],
+      "physicalPDFPages": [
+        44,
+        45
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "839bebdacedff5941c7cd71772ba65c9404946b97f10a227f0fa2ae46adae676",
+      "currentBodySHA256": "61c2be808c4ccc6c643c7bd48fe1287c516c757785d6596d17eaa5e34b306a8c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 30,
+          "pdfPageOneBased": 44,
+          "renderSHA256": "b1b1596e6e0a524cb0c05e566e495321f863a71b765ab1a6e83980c8bdbb22b6"
+        },
+        {
+          "printPage": 31,
+          "pdfPageOneBased": 45,
+          "renderSHA256": "e2e1fcfca92f41eb3184b77f9cd0f2bee826e05cb7faa4cb5adae0adf5472c23"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Complete ordinary historical original checked; existing text and modern notes retained.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 69,
+      "stableID": "物理_2/069",
+      "title": "激光为什么是一种特殊光？",
+      "author": "王荣祯",
+      "paperPrint": [
+        108,
+        111
+      ],
+      "physicalPDFPages": [
+        122,
+        123,
+        124,
+        125
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paragraphCountAfter": 11,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "b969745181b9c40476845db7f62aefe5732cd45a986ea77ea22edace1700268e",
+      "currentBodySHA256": "a2ed6a4656ac08b37e98556d04211055bc15cc22e7e6943150c521f899f05eb6",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 108,
+          "pdfPageOneBased": 122,
+          "renderSHA256": "b170421a6873bf9734b311e53d2b7bf2d873a6f7df20ce29ae171f085a31442a"
+        },
+        {
+          "printPage": 109,
+          "pdfPageOneBased": 123,
+          "renderSHA256": "91249b622ddc3e72e3f9f444120ec26dd05074b4b8f61b598e2dd8407385a4c8"
+        },
+        {
+          "printPage": 110,
+          "pdfPageOneBased": 124,
+          "renderSHA256": "8abe98181479ffb22642861264a40a1d7f44e3e5bcdca03cbc5d7f86c4a16106"
+        },
+        {
+          "printPage": 111,
+          "pdfPageOneBased": 125,
+          "renderSHA256": "e692780d16767f75823abc98684f0e25871842506ef60632fabff6ff0332d75f"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Full original optical principles and historical facts visually checked; existing historical comparative values unchanged, no expanded technical description.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 70,
+      "stableID": "物理_2/070",
+      "title": "为什么说激光比太阳光亮？",
+      "author": "李海沧",
+      "paperPrint": [
+        111,
+        113
+      ],
+      "physicalPDFPages": [
+        125,
+        126,
+        127
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "2a59d306b84925115ad5a3abce98bb87a04ccbad12eab8c5bef2bb5a0abed088",
+      "currentBodySHA256": "4b48bab7f6a6a7dccb57c70b3866a7e5a92c9886377ef7a62452c800d5473016",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 111,
+          "pdfPageOneBased": 125,
+          "renderSHA256": "e692780d16767f75823abc98684f0e25871842506ef60632fabff6ff0332d75f"
+        },
+        {
+          "printPage": 112,
+          "pdfPageOneBased": 126,
+          "renderSHA256": "6ddb9e71d792d59d027651b88caf2c6c6788e2d689b0808b595cf3d3d4eb6e1a"
+        },
+        {
+          "printPage": 113,
+          "pdfPageOneBased": 127,
+          "renderSHA256": "98208983149b0bf85838938b9d03013222a39092d9ab603e5787dbc9a054b30a"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Original optical comparison and generic historical applications checked; exact correction only ordinary missing 的, no weapon-specific text added.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "蜡烛光亮度一半",
+          "new": "蜡烛光亮度的一半",
+          "paperPrint": 112,
+          "py": "là zhú guāng liàng dù de yí bàn"
+        }
+      ],
+      "verifiedAfterBodySHA256": "525545375d1209fd388b91d1c6d8a0679abef8a3d08a83d53fdc03d42034a14f",
+      "verifiedAfterPinyinSHA256": "82d449443fcddc8bb7dec72fef359b807c5c2f61803363801785ec2cab40d291",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 71,
+      "stableID": "物理_2/071",
+      "title": "为什么激光能射到月球上去？",
+      "author": "李海沧",
+      "paperPrint": [
+        113,
+        114
+      ],
+      "physicalPDFPages": [
+        127,
+        128
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "62b701be75b7f66f733c3c7149da993251882cec8e23e174341005d17dcd5e0b",
+      "currentBodySHA256": "b03c4540be049ff008100c11fe2fafe59f8e2c395ffc7ac085d86dc9fa592ff2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 113,
+          "pdfPageOneBased": 127,
+          "renderSHA256": "98208983149b0bf85838938b9d03013222a39092d9ab603e5787dbc9a054b30a"
+        },
+        {
+          "printPage": 114,
+          "pdfPageOneBased": 128,
+          "renderSHA256": "2337f5c7232c42d492578cac3f07e6b908d1a9493a4d5fdeac108f0ec22e2b43"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Civilian lunar optical explanation and broad historical applications checked; exact corrections only grammatical missing characters; no guidance or new performance data.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "最早“使者”",
+          "new": "最早的“使者”",
+          "paperPrint": 113,
+          "py": "zuì zǎo de shǐ zhě"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "更重要的，",
+          "new": "更重要的是，",
+          "paperPrint": 114,
+          "py": "gèng zhòng yào de shì"
+        }
+      ],
+      "verifiedAfterBodySHA256": "5c4d6778b275bbacde6c52bdc76ecb0d5bcc662c1e8a6d2f28c453e528477035",
+      "verifiedAfterPinyinSHA256": "8515dab4111ce19ba4f8cc28a279480b0d8178c0e53a68fcdcacb13b3469e2b1",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 72,
+      "stableID": "物理_2/072",
+      "title": "为什么可以把激光当作精密的“尺”来用？",
+      "author": "李海沧",
+      "paperPrint": [
+        115,
+        116
+      ],
+      "physicalPDFPages": [
+        129,
+        130
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c0178b6fea44a92e9d763783718b58336b57b22851e2b7eaf0ce91c07eb61b87",
+      "currentBodySHA256": "4898ab8babd2718d28bdc5b6f60b6aac933580013505dbef1380860d1509a660",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 115,
+          "pdfPageOneBased": 129,
+          "renderSHA256": "667a0969e82d9a7db1a822ba5292681ee55d0e65de130f67b9502906bb2e535b"
+        },
+        {
+          "printPage": 116,
+          "pdfPageOneBased": 130,
+          "renderSHA256": "0c6cc58bbd9fe44b0817ece525749cbf08d88b6755c40e40b3b0f7b149d43982"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Complete ordinary historical original checked; existing text and modern notes retained.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 76,
+      "stableID": "物理_2/076",
+      "title": "为什么要在较高房屋上安装避雷针？",
+      "author": "山边石",
+      "paperPrint": [
+        126,
+        127
+      ],
+      "physicalPDFPages": [
+        140,
+        141
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "fb3651bb537e313ef2a0f2429eefaab66e91a5de72240b863628d0fd20cb5cda",
+      "currentBodySHA256": "2cbc1e8a3da8466a511c9aeda4a721fac265baa59b64471e31e2629df35044ea",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 126,
+          "pdfPageOneBased": 140,
+          "renderSHA256": "6b62d0c3eb591a1cb404cde8a3a6760b51a13764b63eec1de8210ce9747c611f"
+        },
+        {
+          "printPage": 127,
+          "pdfPageOneBased": 141,
+          "renderSHA256": "ee969b59de40ae5c51662375e3b272035d484d3703973cd4d1cc50f3f312bb88"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Paper p127 has no break between old p4 and p5; separate dedicated layout evidence because existing correction card after p4 must remain directly below new combined paragraph. Body/title candidate separate.",
+      "exactChanges": [
+        {
+          "kind": "title",
+          "old": "为什么要在较高房屋上安装避雷针？",
+          "new": "为什么要在较高的房屋上安装避雷针？",
+          "paperPrint": 126
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "顶端是尖的积聚",
+          "new": "顶端是尖的，积聚",
+          "paperPrint": 127
+        }
+      ],
+      "verifiedAfterBodySHA256": "9f07053f88d25d515609c327bb10e37e6d23890ed0709dcbc123f1f99ca125f6",
+      "verifiedAfterPinyinSHA256": "e6eaa9f06f26a3bbfeb50b0ef2e1e3c47503f29dc3bca831d6f3d821f3fe5f17",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "pendingPaperLayout": {
+        "vol": "物理_2",
+        "id": 76,
+        "stageOnly": true,
+        "layoutPendingDedicatedRenderer": true,
+        "baseArticleGuardAfterBodySHA256": "9476a63b2a222337a538c7da0e61b980797f867f4414fb8e3bb780a5b19f8bb7",
+        "baseParagraph4SHA256": "af1caad1fb1c78bc217479c0dbee8aa32fd0d853dc260d91b0263e1290fa07e4",
+        "baseParagraph5SHA256": "cce709a3444155d311ff932a11aa6ef0d6840047b25963de87b7e103f5746053",
+        "changes": [
+          {
+            "kind": "merge",
+            "p": 4,
+            "next": 5,
+            "paperPrint": 127
+          }
+        ],
+        "paperPrint": 127,
+        "paragraphMap": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 4,
+          "6": 5
+        },
+        "priorCorrectionAnchor": 4,
+        "proposedCorrectionAnchor": 4,
+        "exactCorrectionRecordSHA256": "16a9aa8ce830002fb897a8e658a84dbe6e0a428d30b64291f5f4cb6ee8e9cd54",
+        "oldExpectedParagraphs": 6,
+        "newExpectedParagraphs": 5,
+        "expectedBodySHA256": "5c778adcb2ff7bac5293a74a5eda39c1bc5afcf856a602cc5bfcd7fee37a764f",
+        "expectedPinyinSHA256": "8aea08d8f004cdce302289be9e79ca6b1dd0276994f15256b8990881a6d06339",
+        "paperEvidenceCropSHA256": "e10281dff55e4f4ad6a6da0065a508efc1c0642f076005cf0c576af1d66dc539",
+        "figureRule": "Preserve original figure bytes/order; remap only old anchors 5->4 and 6->5 if present. Existing raw correction card must follow combined p4, and not be deleted or duplicated. Standard generator intentionally blocks layout with paperCorrections, so dedicated exact renderer/reader checks are necessary. Post body/title change only."
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 83,
+      "stableID": "物理_2/083",
+      "title": "鸟儿停在电线上为什么不会触电？",
+      "author": "山边石",
+      "paperPrint": [
+        137,
+        138
+      ],
+      "physicalPDFPages": [
+        151,
+        152
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8d10da163b62b0716069e02487f9ae7baff95d7013a51e1691351d483176c248",
+      "currentBodySHA256": "53892f08d30181f6b816881ffd50a373c4584fa7d44e9babc73564c022e72af5",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 137,
+          "pdfPageOneBased": 151,
+          "renderSHA256": "52840b0abfde279d17a1eacad3beefeebe961b0eb370cd4be6e5ce19f33c517a"
+        },
+        {
+          "printPage": 138,
+          "pdfPageOneBased": 152,
+          "renderSHA256": "7e3a08eb83930cfc557fd420d938f88bc96364ada8e14d10e81bde69b832c282"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Existing historical text and distinct present-day electricity safety warning preserved, no expansion or addition of unsafe practices.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 84,
+      "stableID": "物理_2/084",
+      "title": "保险丝为什么能保险？",
+      "author": "吴麟初",
+      "paperPrint": [
+        138,
+        139
+      ],
+      "physicalPDFPages": [
+        152,
+        153
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "cda0ba944a9936880e9339584a3b75ef10c3135933217d0346e3543d085c604d",
+      "currentBodySHA256": "16f4a5c7a893db1c5fb29ff69f09efb874a3549a43b032a8acf1daca78e6da9f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 138,
+          "pdfPageOneBased": 152,
+          "renderSHA256": "7e3a08eb83930cfc557fd420d938f88bc96364ada8e14d10e81bde69b832c282"
+        },
+        {
+          "printPage": 139,
+          "pdfPageOneBased": 153,
+          "renderSHA256": "454ec08cfbcecf1d2f9a42ede7300198ed32bafa318a78a6e1226977746c4a54"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Original phonetic bracket already represented as Ruby; two exact ordinary text fixes only.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "代替它吗？",
+          "new": "代替它呢？",
+          "paperPrint": 139,
+          "py": "dài tì tā ne"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "保险丝直径有大有小",
+          "new": "保险丝的直径有大有小",
+          "paperPrint": 139,
+          "py": "bǎo xiǎn sī de zhí jìng yǒu dà yǒu xiǎo"
+        }
+      ],
+      "verifiedAfterBodySHA256": "8f681b9a12f71588d05a27e670a42e20511319e04c89042ecc5ddcba5021a74b",
+      "verifiedAfterPinyinSHA256": "191871c4de7b07070d7994b91dd34cd13a75ed0ccf1b259c1ced00e0c523aba2",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 86,
+      "stableID": "物理_2/086",
+      "title": "为什么有的荧光灯可以不用镇流器和启动器？",
+      "author": "林哲夫",
+      "paperPrint": [
+        141,
+        143
+      ],
+      "physicalPDFPages": [
+        155,
+        156,
+        157
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "3acbca060a12883f391ec92d710606b562430f4fb787b90d67842a90367e5c48",
+      "currentBodySHA256": "03a8ef7a22779ee007b075c69cf7688979a7505d979bfc7e6f6af46b1a4b9b17",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 141,
+          "pdfPageOneBased": 155,
+          "renderSHA256": "9cb97e306add36dfc3878370c5fc2197f3310f42c4c9618c5124c23aacd00e51"
+        },
+        {
+          "printPage": 142,
+          "pdfPageOneBased": 156,
+          "renderSHA256": "e65b2e5a126b0528d6ff8935fbe75d4d22a765d96044e086e818f4b3e33b00c2"
+        },
+        {
+          "printPage": 143,
+          "pdfPageOneBased": 157,
+          "renderSHA256": "a221786587767c2cae298e897fc87969ff4ad1762c047aa79702e79e6e16686a"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Historical general lamp explanation and separate safety note retained; only missing grammatical character, no new design or parameter.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "220伏市电",
+          "new": "220伏的市电",
+          "paperPrint": 143,
+          "py": "fú de shì diàn"
+        }
+      ],
+      "verifiedAfterBodySHA256": "6c999ca427773af3a4a76486a5a32e6c37382092515f96bc440dfb2a36e8d962",
+      "verifiedAfterPinyinSHA256": "0b87628b91af31eef40d8a3aa1743ce4ada23549536d66a58df5ab22e438e498",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 87,
+      "stableID": "物理_2/087",
+      "title": "为什么高压水银荧光灯是慢慢亮起来的？",
+      "author": "蔡祖泉",
+      "paperPrint": [
+        143,
+        146
+      ],
+      "physicalPDFPages": [
+        157,
+        158,
+        159,
+        160
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "1bc8dc4337fd9214041ae662f2273123e4dd8470fa26f80f6f63324e1b0fbc4d",
+      "currentBodySHA256": "20be138a3cd2ed019d39b951df0ec38e325b652aa941d7513ee52d31e0e895b4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 143,
+          "pdfPageOneBased": 157,
+          "renderSHA256": "a221786587767c2cae298e897fc87969ff4ad1762c047aa79702e79e6e16686a"
+        },
+        {
+          "printPage": 144,
+          "pdfPageOneBased": 158,
+          "renderSHA256": "14b929d411b728c28f76b88ea44ff297ee07020decf1db04a8dc292583582777"
+        },
+        {
+          "printPage": 145,
+          "pdfPageOneBased": 159,
+          "renderSHA256": "4c97a541e4daa5dcf73dcca6c90e393585076a8b110a55ceca771e74380c26ef"
+        },
+        {
+          "printPage": 146,
+          "pdfPageOneBased": 160,
+          "renderSHA256": "cde56a13abcb6b57e694903f20e252c1e25f62c0cfff23ca3d800d189842f842"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Ordinary historical lamp explanation and separate safety warning kept; no expanded technical content.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 131,
+      "stableID": "物理_2/131",
+      "title": "激光怎样用来治病？",
+      "author": "刘炳荣",
+      "paperPrint": [
+        119,
+        120
+      ],
+      "physicalPDFPages": [
+        133,
+        134
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c62d347c478272b024ac0ccf1e9bd29a929cea7505c78768a89fd9d1eb311138",
+      "currentBodySHA256": "0ada7c2f4046fcab620eb8c8880a845bc7d4850115ad40ed56bbfdb3a1ab124c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 119,
+          "pdfPageOneBased": 133,
+          "renderSHA256": "e14835f16b24f1f73fed68713ff95ce96c3ad47727a539b55a9f33ff4f3ff71c"
+        },
+        {
+          "printPage": 120,
+          "pdfPageOneBased": 134,
+          "renderSHA256": "b88054671f09b720be665f1d2487005d13a72b6e4d59a3b27789b8d36af6c788"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Original medical laser-history article whole checked; modern risk note retained. No new medical procedure or weapon-specific text.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 132,
+      "stableID": "物理_2/132",
+      "title": "为什么在黑暗中也能摄像和照相？",
+      "author": "李海沧",
+      "paperPrint": [
+        121,
+        123
+      ],
+      "physicalPDFPages": [
+        135,
+        136,
+        137
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "510ddfd1e02867f6c9525eaef3ff263d1a4f15385e5da42e875af55b5b5cb27f",
+      "currentBodySHA256": "c0574fecf21681e816ed86fd6514197c461f9236d03a56a5f101c16af75b1e66",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 121,
+          "pdfPageOneBased": 135,
+          "renderSHA256": "c55ada1c7114d2ebe34e2db0255a6b434b42461ddfa11b3109e50503e06e3aca"
+        },
+        {
+          "printPage": 122,
+          "pdfPageOneBased": 136,
+          "renderSHA256": "64bccdd5bfa430ce094bd75544bc06d9817cac78ff815c0f30edeb692f40d7d1"
+        },
+        {
+          "printPage": 123,
+          "pdfPageOneBased": 137,
+          "renderSHA256": "a3bde139107f369112e5355ed67694ee92201e0eeb9cd3191f80fb60c0b47fc9"
+        }
+      ],
+      "figureAuditScope": "Printed title-to-signature original text and paragraph order; current original image/media and modern layer unchanged.",
+      "notes": "Original infrared-imaging principles and generic historical applications match; no new operating details, no newly reconstructed text.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    }
+  ]
+}

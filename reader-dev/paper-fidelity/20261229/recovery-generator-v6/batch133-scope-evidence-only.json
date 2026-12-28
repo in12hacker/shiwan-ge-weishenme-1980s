@@ -1,0 +1,645 @@
+{
+  "schema": "B133-independent-paper-scope",
+  "baseline_ref": "785ca47229b416080734481506ba190873df27bd",
+  "source_data_blobs": {
+    "医学_1": "9ac4201f85f47ea88ec0c0d5f11a526e0d0c5cbe",
+    "医学_2": "59cfa8d27ca90a730c3993feb27263e26a30a3bf"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v19-B127-metadata.json",
+  "scope_ledger_sha256": "660a23a550f6912b8326a47df602e36dc2a69d93862e641edde7413fa5d78b9e",
+  "unique_ids": 20,
+  "whole": 15,
+  "partial": 5,
+  "paper_evidence_records": 45,
+  "visual_reviewed_records": 44,
+  "distinct_visual_reviewed_paper_images": 40,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_2",
+      "id": 3,
+      "stableId": "医学_2/003",
+      "title": "为什么有的近视眼叫做“假性近视”？",
+      "printed_range": [
+        4,
+        5
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-003-printed-004.png",
+          "sha256": "ec15d2970c33ad29ed8d93463728b49b81c2cf3226467cbb66c47a5c58ed616f",
+          "pdf_page": 18,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-003-printed-005.png",
+          "sha256": "4af5208fc06643a92a38840f24bfe44bd01358b5cab59f14c09ec7f36e611836",
+          "pdf_page": 19,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 9,
+      "stableId": "医学_2/009",
+      "title": "为什么有的儿童眼睛会斜视？",
+      "printed_range": [
+        15,
+        16
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-009-printed-015.png",
+          "sha256": "bc78d123bb2bf9f66a3ac39a966b181c6c1c59c22e8ffd15e117f86df13d88fd",
+          "pdf_page": 29,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-009-printed-016.png",
+          "sha256": "28553d95bba9a429a1ff79397318a39d6bc424009dabdc9a06dc34ffd1cd79f6",
+          "pdf_page": 30,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 13,
+      "stableId": "医学_2/013",
+      "title": "为什么眼皮会浮肿？",
+      "printed_range": [
+        21,
+        22
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-013-printed-021.png",
+          "sha256": "4c9649fd4eefbfe3af1a90327c285d8790d21c12589ef0bdd15d35e56637994a",
+          "pdf_page": 35,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-013-printed-022.png",
+          "sha256": "d20745559f65dd2044f88e8bcfbc6184f42cacc55c89e6aeae19b28f9d6d632e",
+          "pdf_page": 36,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 18,
+      "stableId": "医学_2/018",
+      "title": "为什么黑眼珠会生星？",
+      "printed_range": [
+        28,
+        29
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-018-printed-028.png",
+          "sha256": "d6f259f470d81a1840fc573d3fd39fa963203ef8b4f4fdb9db89f379a171cf01",
+          "pdf_page": 42,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-018-printed-029.png",
+          "sha256": "d9fc475f8009691271a1e726060c65c22114eebf1aaeeeecb55911d0db85ce43",
+          "pdf_page": 43,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 19,
+      "stableId": "医学_2/019",
+      "title": "“偷针眼”是怎样引起的？",
+      "printed_range": [
+        29,
+        30
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-019-printed-029.png",
+          "sha256": "d9fc475f8009691271a1e726060c65c22114eebf1aaeeeecb55911d0db85ce43",
+          "pdf_page": 43,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-019-printed-030.png",
+          "sha256": "5c4a5400063f3ff7aacd70b96576ce93e17b09c2b0fa0cbfcd628a3927c8ce3c",
+          "pdf_page": 44,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 29,
+      "stableId": "医学_2/029",
+      "title": "为什么有的人鼻子容易出血？",
+      "printed_range": [
+        42,
+        43
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-029-printed-042.png",
+          "sha256": "eb071cf6a7117360e358ab4036bb2463f73253a49e15f488dab09f3d02a15f16",
+          "pdf_page": 56,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-029-printed-043.png",
+          "sha256": "88e054034812dd1e8dd9ef0f9b4dd767994bc99292d59b36a9b8e56e2f032893",
+          "pdf_page": 57,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 37,
+      "stableId": "医学_2/037",
+      "title": "为什么生花斑牙的人不容易生蛀牙？",
+      "printed_range": [
+        58,
+        60
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-037-printed-058.png",
+          "sha256": "79a70c64b43dbe0c166e8156e29b49a41127b81e2ced14f2090b46f8d3de137a",
+          "pdf_page": 72,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-037-printed-059.png",
+          "sha256": "5bd510f80fbb48ba091ca3a6ec6ed2dbc25d504f1318f3b1ee0898383a43cd80",
+          "pdf_page": 73,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-037-printed-060.png",
+          "sha256": "2ea51176e3ee893044d29432acd055715e4f22c67700d128eb28fb4b1d2986f2",
+          "pdf_page": 74,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 43,
+      "stableId": "医学_2/043",
+      "title": "为什么用牙签剔牙不好？",
+      "printed_range": [
+        68,
+        69
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-043-printed-068.png",
+          "sha256": "de022b782f66272b4fca7b4d84ccc703b4306e9f944f16881a9c5f8a5d01b794",
+          "pdf_page": 82,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-043-printed-069.png",
+          "sha256": "fd585b581beb9ae5a79babd633cc26bfbe41a450e2f5674bbc7fbff0fd1a8ca1",
+          "pdf_page": 83,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        }
+      ],
+      "partialReason": "原纸印68及69上普通牙周原理核过；印69后部已有最小明确不宜的旧尖锐器具自行医疗指引，不重建或新增；全题不入候。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 45,
+      "stableId": "医学_2/045",
+      "title": "为什么有的婴儿会生“奶癣”？",
+      "printed_range": [
+        71,
+        73
+      ],
+      "data_author": "史镇洪",
+      "paper_author_reading": "史镇洪",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-045-printed-071.png",
+          "sha256": "1c75db1aa581e0c3ce52ae995305c2e6f334f5dfde1f93b00fea6bddc0cb45f1",
+          "pdf_page": 85,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-045-printed-072.png",
+          "sha256": "59fa7a0b40396e22cb952facec8ef8f3b11f5e54dfccbb9d5904f48b65488654",
+          "pdf_page": 86,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-045-printed-073.png",
+          "sha256": "64f5e7f7d2629e3f4f78f0d8a956cea2bef9493de80512fe192e8ab721ca6b03",
+          "pdf_page": 87,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        }
+      ],
+      "partialReason": "印71–73普通婴儿皮肤机制读核；既有已上线部分明确省略的旧饮食禁忌与历史免疫处置不重开、不重建，非全题候。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 46,
+      "stableId": "医学_2/046",
+      "title": "为什么有的儿童夏天会生痱子？",
+      "printed_range": [
+        73,
+        74
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-046-printed-073.png",
+          "sha256": "64f5e7f7d2629e3f4f78f0d8a956cea2bef9493de80512fe192e8ab721ca6b03",
+          "pdf_page": 87,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-046-printed-074.png",
+          "sha256": "0a7503cc5f2c0e29e951001e255704b1077d267522b3fd10b9148ebac62c3d17",
+          "pdf_page": 88,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 47,
+      "stableId": "医学_2/047",
+      "title": "为什么有的儿童夏天容易生疖子和脓疱病？",
+      "printed_range": [
+        75,
+        76
+      ],
+      "data_author": "蒋君遐",
+      "paper_author_reading": "蒋君遐",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-047-printed-075.png",
+          "sha256": "45dd94fb8d8fae19cade7cb5c14956fac65ede4d50035f70a07a68694938fdbc",
+          "pdf_page": 89,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-047-printed-076.png",
+          "sha256": "2a9d88f36f4b27a57c595e89298301d19c813cdecd2b3c32ce68e58e2238d9a2",
+          "pdf_page": 90,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 48,
+      "stableId": "医学_2/048",
+      "title": "为什么有的儿童冬天脸上有一片片白斑？",
+      "printed_range": [
+        76,
+        77
+      ],
+      "data_author": "孙克锦",
+      "paper_author_reading": "孙克锦",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-048-printed-076.png",
+          "sha256": "2a9d88f36f4b27a57c595e89298301d19c813cdecd2b3c32ce68e58e2238d9a2",
+          "pdf_page": 90,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-048-printed-077.png",
+          "sha256": "7f0d2d7add7b73ee1ad0dde7b6f8e87de2e8ff5985ed07230861af2d6659b191",
+          "pdf_page": 91,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        }
+      ],
+      "partialReason": "印76–77普通皮肤色素与白斑机制核过；末有已明确省略的历史自行外用药，不恢复、不转录，全题不入候。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 60,
+      "stableId": "医学_2/060",
+      "title": "为什么有些人有狐臭？",
+      "printed_range": [
+        96,
+        97
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-060-printed-096.png",
+          "sha256": "7b7a6c9a013c061fdda02e9eb90eec164d434fcf57ceff072424c5ec038c3956",
+          "pdf_page": 110,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-060-printed-097.png",
+          "sha256": "d7476a9031d067453e8703e635badf9e1f241f501681dec8fdd675511b772544",
+          "pdf_page": 111,
+          "visual_reviewed": false,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        }
+      ],
+      "partialReason": "仅印96普通汗腺机制起首；印97含既有历史医疗细节未打开，既往保护不重开、全题不入候。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 64,
+      "stableId": "医学_2/064",
+      "title": "为什么能用头发诊断疾病？",
+      "printed_range": [
+        103,
+        105
+      ],
+      "data_author": "吴顺德",
+      "paper_author_reading": "吴顺德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-064-printed-103.png",
+          "sha256": "dc16d57e7902a4d1636a445e9ec98bf54e61a54fff02f72e58dbfb5dbda0e97e",
+          "pdf_page": 117,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-064-printed-104.png",
+          "sha256": "0d39583e10920ec9576ed85329451460a81cf1e27f582a5842f679701c6ce765",
+          "pdf_page": 118,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-064-printed-105.png",
+          "sha256": "607c77ee82c75c29c4928cc1b6029b92cee00af34ddf5d3bb35b0a3a08bded7b",
+          "pdf_page": 119,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 73,
+      "stableId": "医学_2/073",
+      "title": "为什么打噎时不宜喝水？",
+      "printed_range": [
+        118,
+        120
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-073-printed-118.png",
+          "sha256": "4ecd10808291b3d22e8bc0e2cc0bedf4f724540f33d22b0d89cb3b3a1d52c551",
+          "pdf_page": 132,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-073-printed-119.png",
+          "sha256": "46dc6255f3894e2b415540cc85d49ff69cf2cf9767483425d8a8aa6d8d39d220",
+          "pdf_page": 133,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-073-printed-120.png",
+          "sha256": "8cf2384eaef474caab68bf815288a469b0ed0bc3728a36db28296544cde02d5c",
+          "pdf_page": 134,
+          "visual_reviewed": true
+        }
+      ],
+      "ordinary_unresolved_glyph": "印119两处拟声重复字符，旧电子“嗽，啾”与原纸形近但具体字形未可靠判定；首处局部观察证据仍不明确，暂不猜改。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 74,
+      "stableId": "医学_2/074",
+      "title": "为什么冬天容易得感冒？",
+      "printed_range": [
+        120,
+        121
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-074-printed-120.png",
+          "sha256": "8cf2384eaef474caab68bf815288a469b0ed0bc3728a36db28296544cde02d5c",
+          "pdf_page": 134,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-074-printed-121.png",
+          "sha256": "7d6dc506aa66c2adf9611c6eee8662440381a0f99d6220aa2dfaaf0727dc4a2d",
+          "pdf_page": 135,
+          "visual_reviewed": true,
+          "scope": "only selected ordinary portion; old restricted material not transcribed or newly published"
+        }
+      ],
+      "partialReason": "印120及121普通感染机制已核；印121明确旧冷水锻炼方案段不重建、不扩大，原有部分版与科学注保留。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 108,
+      "stableId": "医学_2/108",
+      "title": "为什么中医把脉可以诊断疾病？",
+      "printed_range": [
+        176,
+        177
+      ],
+      "data_author": "钟毅",
+      "paper_author_reading": "钟毅",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-108-printed-176.png",
+          "sha256": "0fe377648e2eac454b3d7c891f76229826ac247065899800999244436b81682f",
+          "pdf_page": 190,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-108-printed-177.png",
+          "sha256": "3eb3a5bdd5b4a1529512b053dd1e10f416c0fbb662de2a81ec5c3d7dbd0c2f5b",
+          "pdf_page": 191,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 117,
+      "stableId": "医学_2/117",
+      "title": "为什么骨折后会长好？",
+      "printed_range": [
+        197,
+        199
+      ],
+      "data_author": "陆宸照",
+      "paper_author_reading": "陆宸照",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-117-printed-197.png",
+          "sha256": "3ed4214d8975ab4e9323ee1fbc6a6c468e588bbce8fc0ce1f983690825cdffa9",
+          "pdf_page": 211,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-117-printed-198.png",
+          "sha256": "e79c79a0254800fcf21330442871afc53530466c9d54e7f0561aab6eccb71024",
+          "pdf_page": 212,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-117-printed-199.png",
+          "sha256": "f2aef86cc949e46b8ab447b576918d816273dad97ab8898c7c245ebbd6354d76",
+          "pdf_page": 213,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 120,
+      "stableId": "医学_2/120",
+      "title": "肌肉可以搬家吗？",
+      "printed_range": [
+        205,
+        206
+      ],
+      "data_author": "陶锦淳",
+      "paper_author_reading": "陶锦淳",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-120-printed-205.png",
+          "sha256": "bd8827ee7a3bababcda1c4b79298bf491168b789e0495e575f6ce9b6691c8e13",
+          "pdf_page": 219,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-120-printed-206.png",
+          "sha256": "833ec5ceb59a4883c9a1c4ec4d1eb76dda968d126901839ec0a80efdbd4962b4",
+          "pdf_page": 220,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 128,
+      "stableId": "医学_2/128",
+      "title": "为什么有些病要生热疮？",
+      "printed_range": [
+        91,
+        92
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": "秦立模",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-128-printed-091.png",
+          "sha256": "144a30ee79d57f3b3737ca601bb9bacfb76dc3bea2df14d0ec60b0445698d2e7",
+          "pdf_page": 105,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-128-printed-092.png",
+          "sha256": "2f0343bb28a571a9dc2cd6031bf2b8abcc1a8e80d08e6cff3a4432a1fba02bfa",
+          "pdf_page": 106,
+          "visual_reviewed": true
+        }
+      ]
+    }
+  ],
+  "supplemental_detail_evidence": [
+    {
+      "path": "full-paper-evidence/med2-073-onomatopoeia-top-detail.png",
+      "sha256": "2e02fba2550085ed1bdad45ca74bd3ab8275056b1f1e5c3d9732e7f0007b7418",
+      "visual_reviewed": true,
+      "purpose": "073拟声字符局部辨认，仍不确定，不作为新增整页"
+    }
+  ]
+}

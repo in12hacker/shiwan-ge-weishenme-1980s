@@ -1,0 +1,15 @@
+# Paper fidelity minimal generator (recovery6)
+
+39 independently evidenced ordinary article corrections B107–116, including 29 previous approved true revisions and 10 net new. 57 path receipts independently verified and native approval exact. Existing 69 refused IDs stay untouched. Ordinary rare original CJK Extension-A glyph 䖳 p1 sea-jelly sense zhà independently verified official dictionary; exact old 91 phonetics retained, one missing ruby inserted, original unconfirmed antique wording not changed. Animal2/133 existing modern card raw text/source preserved, exact old and current original paragraph hashes target after2 rather than after7. Four exact original paper titles cross all endpoints. Current code also contains narrow source-card replacement and unchanged-original-target layout remap for future independently evidenced candidates; not used in the B107–116 freeze. Twelve unit tests passed, original TTS and access negative controls remain.
+
+Reproduce locally against exact approved checkout 785ca47229b416080734481506ba190873df27bd:
+
+```sh
+python paper_fidelity_minimal.py --repo /path/to/checkout --scope scope-guard-v15.json --decisions accepted-decisions.json --out /path/to/empty-candidate --base-ref 785ca47229b416080734481506ba190873df27bd --previous-version reader-paper-recovered5-20261229-c4 --version reader-paper-recovered6-20261229-c5 --allow-extb --allow-revisions 动物_2/070 动物_2/089 动物_2/110 动物_2/142 动物_2/133 动物_1/034 动物_1/053 动物_1/056 动物_1/054 医学_1/035 医学_1/048 医学_1/053 医学_2/002 医学_2/022 医学_2/033 物理_2/001 物理_2/003 物理_2/009 物理_2/017 物理_2/027 物理_2/055 物理_2/064 医学_1/067 医学_1/071 医学_1/073 医学_1/085 医学_2/063 医学_2/106 气象_1/095 气象_1/120 气象_1/129 物理_2/016 物理_2/022 物理_2/033 物理_2/050 物理_2/051 物理_2/094 物理_2/098 --strict
+python native_exact_patches.py /path/to/empty-candidate
+SWHY_REPO_ROOT=/path/to/checkout PYTHONPATH=. python -m unittest discover -s . -p 'test_*.py' -v
+```
+
+Code and metadata only, never automatic publication; independent reader and normal native approval still required.
+
+Additional B118–127 exact candidate package: 48 independently accepted stable articles, 44 previously approved revisions +4 new, 64 exact normal native approvals, frozen native commits not advanced until preceding actual deployment. Reproduce from exact 53ea300a604789bced3f58d0f4989f26cc040cf5 using `scope-guard-v17.json` and `accepted-B118-127-decisions.json`, previous version reader-paper-recovered6-20261229-c5, version reader-paper-recovered7-20261229-c6, the explicit revision allowlist in the decisions. Source-only card repairs and existing original correction anchor shifts have dedicated exact record/raw card/original paper guards. Current generator also has a single fixed authorized ordinary partial correction (animal2/127) and exact merged original paragraph card proof; neither used in the B118–127 freeze. Never restore previous refused scope. Actual production mirror remains last independently verified online version until official workflow and browser evidence complete.

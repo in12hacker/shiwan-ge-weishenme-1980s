@@ -1,0 +1,83 @@
+{
+  "scope": "All 8 remaining unknown IDs classified by actual scope. Only 083 fully independently compared, no change. Five new partial ordinary evidence; two prior actual-harm stops not reopened, not newly evidenced. 127 one narrow ordinary OCR candidate.",
+  "evidenceOrigin": "Direct original animal PDF ordinary-scope visual comparisons, prior stops left untouched. Approved Git source byte match; no production / remote / image change.",
+  "sourcePDFs": {
+    "动物_2": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e"
+  },
+  "master": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+  "dataModels": {
+    "动物_2": {
+      "sha256": "cb0a1ed16b103f594e7135c306f3d2659191d0289ec310a2e86f5cf4fef4867a",
+      "gitBlob": "428e06668deb99ed78081584fca5dfafba341465"
+    }
+  },
+  "v21MetadataSHA256": "5c93d0954041c9e8a06bf5a537fcd464c598a829e166b3559156e6c24b597537",
+  "uniquePrintPages": 2,
+  "reviewedOriginalParagraphs": 4,
+  "afterOriginalParagraphs": 4,
+  "scopeComposition": {
+    "wholeNoChange": 1,
+    "partialNewPaperEvidence": 5,
+    "priorStopWithoutNewPaperEvidence": 2
+  },
+  "records": [
+    {
+      "vol": "动物_2",
+      "id": 83,
+      "stableID": "动物_2/083",
+      "title": "牛和羊为什么在春天特别容易生气胀病？",
+      "author": "唐宗堃",
+      "currentArticleSHA256": "62ceebe5552417bbee8db1e375415c293d4795f54ca32b6a9550559b281abd32",
+      "currentBodySHA256": "aafcd4f6e04eafc20785283fd615a04998e26af46b2214c84ee5d303784b9549",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPrint": [
+        135,
+        136
+      ],
+      "physicalPDFPages": [
+        149,
+        150
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperPageEvidence": [
+        {
+          "printPage": 135,
+          "pdfPageOneBased": 149,
+          "renderSHA256": "7822da92c811eabd36d4218e61407aa2765981f3620f7f3ad7e3f2eefb649743"
+        },
+        {
+          "printPage": 136,
+          "pdfPageOneBased": 150,
+          "renderSHA256": "42f792a072130b0fc471db672fa52b4d28f30a20ffe773f99639885e2dd32c91"
+        }
+      ],
+      "reviewedCropEvidence": [
+        {
+          "printedPage": 135,
+          "pdfPageOneBased": 149,
+          "cropFile": "head-135.png",
+          "sha256": "90a38348da6142ead0f8c3e168986c9569d42c53eb50c5ab55cdd97d40fb3b93"
+        },
+        {
+          "printedPage": 135,
+          "pdfPageOneBased": 149,
+          "cropFile": "crop-135.png",
+          "sha256": "7cb1f5a583872b00c0ab3175bdbbd57c781a50f5a43ff963e05b8e16565ee1f2"
+        },
+        {
+          "printedPage": 136,
+          "pdfPageOneBased": 150,
+          "cropFile": "crop-136.png",
+          "sha256": "d0b6ffc75105e53e2792663babae2be4a31592e71017aab687318b5d1a2fe595"
+        }
+      ],
+      "priorElectronicCandidateNoFurtherDifference": true,
+      "notes": "The four ordinary historical paragraphs, including general husbandry and symptoms, and author name 唐宗堃 all actually match the printed text. No treatment procedure present; existing present-day safety card retained. No new text or figure."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "path": "index.html",
+    "before_blob": "2687b902a4f0d1f7f12ed69025f11d8b713ccc4b",
+    "after_blob": "cfa8950e64e781f8960a95abdfbaed7d443e0102",
+    "before_sha256": "a830c288315a95f16ff12ff987d51295fda1c9a19d630e476ea85b9b8bb0cef5",
+    "after_sha256": "ee9dc30345af2c93557a238efa0d275dd4239a25be2113da82e7fb1a18dd858f",
+    "before_bytes": 10887,
+    "after_bytes": 10887
+  },
+  {
+    "path": "电子版/data/manifest.js",
+    "before_blob": "fc297f510b29ba58d120eeb45f5a4866233a5084",
+    "after_blob": "8bcafdccd985dd8a945c7cde685b0506e40124d1",
+    "before_sha256": "b608c429c0caa4e189f017bcb08d01733de2395663331fff32f76fdc32e19623",
+    "after_sha256": "569f7241cd404b4538a7bca00d39ce6788bb296ac66cb2f29cc811d649c8c397",
+    "before_bytes": 2562,
+    "after_bytes": 2562
+  },
+  {
+    "path": "电子版/data/search.js",
+    "before_blob": "5357f801ee49777823736796390d371e28d077c9",
+    "after_blob": "a7068f76bf5910f3d0c3f2f6604a8aeda3b509e0",
+    "before_sha256": "9346e3e6a4aeba9f1fb5990ff165e44832620eb468e1f7fbaef969ccb985495b",
+    "after_sha256": "70726462a19f4cac8a982c5a87f522d943e49723635edb47d5362320460da84e",
+    "before_bytes": 4419177,
+    "after_bytes": 4419180
+  },
+  {
+    "path": "电子版/data/vols/动物_2.js",
+    "before_blob": "428e06668deb99ed78081584fca5dfafba341465",
+    "after_blob": "50a4b23f3505c1cdae86e9af1d09e566ddf8add5",
+    "before_sha256": "cb0a1ed16b103f594e7135c306f3d2659191d0289ec310a2e86f5cf4fef4867a",
+    "after_sha256": "3cb3f0badea38d85061ce8ef22302ee29927b8d642e97ff7ba8fbb24e857d26c",
+    "before_bytes": 924774,
+    "after_bytes": 924783
+  },
+  {
+    "path": "电子版/export/books/动物_2.html",
+    "before_blob": "746e6273d03ecf6f273f8703d00482b03cfaee71",
+    "after_blob": "ef70dd15d84bde868a09f03829ed5c8248c37c0a",
+    "before_sha256": "77531b12f567e3156b3b783a8218c8e7de07a03b4eeb534b698ece6420f8a5a6",
+    "after_sha256": "426ee5aea87257c240ae7a7e04ac15d905cc1b6afba6d0ece3e88351822dc9e2",
+    "before_bytes": 3479500,
+    "after_bytes": 3479535
+  },
+  {
+    "path": "电子版/export/动物_2/127.html",
+    "before_blob": "65071a0be8623fb7ff6abbbf796d948750e46e3b",
+    "after_blob": "b80e8274b3992137e7a112a080a34b42396d86cd",
+    "before_sha256": "4ec73b698a5615181116c6e6c3d3a1dcd2fdb3d0d4072e86ed9858f45827d7ba",
+    "after_sha256": "357e9812a3305957b3f5dbe53833fce2d94680f282a7262165bd349755ad0c64",
+    "before_bytes": 28433,
+    "after_bytes": 28468
+  },
+  {
+    "path": "电子版/index.html",
+    "before_blob": "0c4355821cb97db407fd2152db3d64e8d5e2ef95",
+    "after_blob": "22a637047c95c12d38d853accf51a81a39c5890d",
+    "before_sha256": "44ee6d1c8f80240ea029c83008e3c84ea39e0ab4f6b3c58aa0f4197839f44521",
+    "after_sha256": "f7370a79d471c5fa4448d23d08aece8835455cce9ef99fba431a0a3bc4e0fe89",
+    "before_bytes": 4852,
+    "after_bytes": 4852
+  }
+]

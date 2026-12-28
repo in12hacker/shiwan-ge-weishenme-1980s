@@ -1,0 +1,214 @@
+{
+  "schema": "B148-independent-paper-scope",
+  "baseline_ref": "3e0119377d7cb948bdad84585e1bc5c1146685b6",
+  "source_data_blobs": {
+    "医学_1": "9f87757b7afa70d71a41e3b1668c63de5b79d6ea",
+    "医学_2": "20a8b48705a680576e989d1ddce335f89deddd35"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v22-B143-metadata.json",
+  "scope_ledger_sha256": "f06aafc0438578690ea27bb204990e02374d1cbbe8b5bcc5598da81588a5326b",
+  "unique_ids": 5,
+  "whole": 0,
+  "partial": 5,
+  "paper_evidence_records": 7,
+  "visual_reviewed_records": 7,
+  "distinct_visual_reviewed_paper_images": 7,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 57,
+      "stableId": "医学_1/057",
+      "title": "洗冷水澡为什么也是锻炼身体？",
+      "printed_range": [
+        97,
+        98
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "partial-paper-evidence/医学_1-057-printed-097-ordinary-only.png",
+          "sha256": "6509f93c2926dfba06a0b02c0072faaf089fa52940f17da1610b6d97f895bbd2",
+          "printed_page": 97,
+          "pdf_page": 111,
+          "normalized_crop": [
+            0.07,
+            0.43,
+            0.94,
+            0.79
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        }
+      ],
+      "partial_reason": "印97题首至前三段普通皮肤清洁与生理段已核。印98旧冷水锻炼具体安排没有重读，全文及署名不宣称复核。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 62,
+      "stableId": "医学_1/062",
+      "title": "为什么青年人脸上常生出一粒粒小疙瘩？",
+      "printed_range": [
+        105,
+        106
+      ],
+      "data_author": "孙克锦",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "partial-paper-evidence/医学_1-062-printed-105-ordinary-only.png",
+          "sha256": "6fa71c8a3d115c857c6acbe99aa0b53398bfbc19e702c81e3204ed8485c24f8d",
+          "printed_page": 105,
+          "pdf_page": 119,
+          "normalized_crop": [
+            0.07,
+            0.13,
+            0.94,
+            0.75
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        }
+      ],
+      "partial_reason": "印105题首、青春期皮脂分泌与毛囊角化普通机制已目视。此前直接纸证消息曾核印106前三普通句，原裁未恢复；本轮不重开旧处方段，不把旧文字记录计为新目视证据。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 49,
+      "stableId": "医学_2/049",
+      "title": "为什么冬天有些人的耳朵和手会生冻疮？",
+      "printed_range": [
+        78,
+        79
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "partial-paper-evidence/医学_2-049-printed-078-ordinary-only.png",
+          "sha256": "47683d152cf60f9d0786d17996f4c2ccf66b34ecd389b1119ea6157e5abbe959",
+          "printed_page": 78,
+          "pdf_page": 92,
+          "normalized_crop": [
+            0.07,
+            0.13,
+            0.94,
+            0.66
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        }
+      ],
+      "partial_reason": "印78题首至普通受冷与血液循环段已目视，截断随后的历史体质断言；旧具体处置印79未重开。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 76,
+      "stableId": "医学_2/076",
+      "title": "为什么热天容易中暑？",
+      "printed_range": [
+        123,
+        125
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "partial-paper-evidence/医学_2-076-printed-123-ordinary-only.png",
+          "sha256": "00848516949a8988327f8fe4199115cb75b2ff72432e0c4498f9be00e6cddc8c",
+          "printed_page": 123,
+          "pdf_page": 137,
+          "normalized_crop": [
+            0.07,
+            0.62,
+            0.94,
+            0.74
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        },
+        {
+          "path": "partial-paper-evidence/医学_2-076-printed-124-ordinary-only.png",
+          "sha256": "72ba432f2b1da50be944d38e7337034f164b7272ad37376feac18644ca1818b3",
+          "printed_page": 124,
+          "pdf_page": 138,
+          "normalized_crop": [
+            0.07,
+            0.22,
+            0.94,
+            0.6
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        }
+      ],
+      "partial_reason": "印123题首、印124普通热产生与散热机制独立裁件已目视，旧中暑处置尾及印125未重开。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 103,
+      "stableId": "医学_2/103",
+      "title": "为什么服药时最好不要喝茶？",
+      "printed_range": [
+        165,
+        167
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "partial-paper-evidence/医学_2-103-printed-165-ordinary-only.png",
+          "sha256": "13d4521dcd77e9a9f34780da1950cf5726e63ed21d01bce62a84824a48774eee",
+          "printed_page": 165,
+          "pdf_page": 179,
+          "normalized_crop": [
+            0.07,
+            0.66,
+            0.94,
+            0.88
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        },
+        {
+          "path": "partial-paper-evidence/医学_2-103-printed-166-ordinary-only.png",
+          "sha256": "18c935122a19f8fba37b76271b21fb4aa4e7af46b947ccd2e4cc38dcebf7ce97",
+          "printed_page": 166,
+          "pdf_page": 180,
+          "normalized_crop": [
+            0.07,
+            0.1,
+            0.94,
+            0.255
+          ],
+          "visual_reviewed": true,
+          "scope": "普通题首或既已一般科学原理，非全页"
+        }
+      ],
+      "partial_reason": "印165题首至印166普通吸收及服药相互作用历史解释前段已目视，明确截开其后旧实验与用药指引，印167未重开。"
+    }
+  ],
+  "supplemental_detail_evidence": []
+}

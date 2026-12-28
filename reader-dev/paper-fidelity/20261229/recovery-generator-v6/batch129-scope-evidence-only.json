@@ -1,0 +1,1126 @@
+{
+  "scope": "20 newly independently verified whole paper articles (10 body OCR candidates, 1 separate author-only pending second-reader check, 9 no further differences). No production, remote, or old media changes.",
+  "evidenceOrigin": "Direct original PDF visual title-to-signature comparison against exact approved Git article model, no new operation or historical text reconstruction beyond small ordinary OCR differences.",
+  "sourcePDFs": {
+    "物理_2": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4"
+  },
+  "master": "785ca47229b416080734481506ba190873df27bd",
+  "dataModels": {
+    "物理_2": {
+      "sha256": "7f90df0eccd8ecd2e09d5152071c082272f7fe5012af2cb95990863ce62de88a",
+      "gitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2"
+    }
+  },
+  "v18MetadataSHA256": "dbe99ec9e2b11dc256888e1af9e5540c0b3e0ef4a7fb3a0859c94b3152549ea6",
+  "uniquePrintPages": 42,
+  "reviewedOriginalParagraphs": 110,
+  "afterOriginalParagraphs": 110,
+  "scopeComposition": {
+    "unknownExistingRenderedWithNewIndependentPaperEvidence": 19,
+    "unknownDraftOnlyWithNewIndependentPaperEvidence": 1
+  },
+  "records": [
+    {
+      "vol": "物理_2",
+      "id": 57,
+      "stableID": "物理_2/057",
+      "title": "为什么探照灯的灯光是平行地照射出去？",
+      "author": "赵易林",
+      "paperPrint": [
+        87,
+        88
+      ],
+      "physicalPDFPages": [
+        101,
+        102
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "6d645a719499100e930a99434fec9facb5fc56165afae3a2e175595f5300eb92",
+      "currentBodySHA256": "95ae31a4c42a872f152e0e5cfedfff7ef4f679c1bd1e9a0a6b50237c9ff5727c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 87,
+          "pdfPageOneBased": 101,
+          "renderSHA256": "0c44e0334bb316d7d03ed8c186a8e55e5f0d498a938034bd6340f3b5b55851d5"
+        },
+        {
+          "printPage": 88,
+          "pdfPageOneBased": 102,
+          "renderSHA256": "224276b8da2742bd65a9442e531c0833ee859d9bd50385c958c23e9dac959a38"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Prior draft-only; direct original page confirms one dropped numeral in ordinary description. Other paragraphs already correspond to paper; topic material unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "结成团",
+          "new": "结成一团",
+          "paperPrint": 87,
+          "py": "jié chéng yì tuán"
+        }
+      ],
+      "verifiedAfterBodySHA256": "dac2c5c0f971c60fb8ff57c5dc60ee8c0df1789f75cac11058c05145a5c4a0cf",
+      "verifiedAfterPinyinSHA256": "b5894141dc3d5c5e5e7fd5c730e83663aba3767e5c664ffc91c5ea2603d8697d",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 62,
+      "stableID": "物理_2/062",
+      "title": "X射线为什么能透过人体？",
+      "author": "贾冰如",
+      "paperPrint": [
+        96,
+        97
+      ],
+      "physicalPDFPages": [
+        110,
+        111
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "f8b462cbbc96a8979b7d69a6f016bc0fe0fcafbdcd4ad72b2f7f6c0cf3a36a90",
+      "currentBodySHA256": "73bcb360931f8b4ab8a2adb04dbd57a9009882a480c8db4c6c03a808818200ff",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 96,
+          "pdfPageOneBased": 110,
+          "renderSHA256": "1be42290e197d9c69781869fef3c7cbe806a26e49d6a7ee5e451313936783f8b"
+        },
+        {
+          "printPage": 97,
+          "pdfPageOneBased": 111,
+          "renderSHA256": "aec1d226583a472871c80648ae7a42b292fe96ac5bd5750a4e5db91d91c05658"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Paper p96 two full stops and p97 missing 的. Existing contemporary diagnostic caveats retained.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "产生了荧光、大家",
+          "new": "产生了荧光。大家",
+          "paperPrint": 96
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "使它发出荧光的、由于",
+          "new": "使它发出荧光的。由于",
+          "paperPrint": 96
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "由较轻原子组成物质",
+          "new": "由较轻原子组成的物质",
+          "paperPrint": 97,
+          "py": "yóu jiào qīng yuán zǐ zǔ chéng de wù zhì"
+        }
+      ],
+      "verifiedAfterBodySHA256": "718d78f17cf43559e958bc8d6cfa525813f358e455dc69c20d3b79ee13c90be2",
+      "verifiedAfterPinyinSHA256": "794b2758275d5a09bd37e763074081ce92ed0a4c661a1f2c374f938d07eaaa55",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 73,
+      "stableID": "物理_2/073",
+      "title": "为什么一个图书馆的书可以放进一小块玻璃里去？",
+      "author": "李海沧",
+      "paperPrint": [
+        117,
+        118
+      ],
+      "physicalPDFPages": [
+        131,
+        132
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "5d5f8b39f8f2fb1ea49518d044c3de64b10275e1bb73afb5ef09744ef5c5629a",
+      "currentBodySHA256": "157dcbfb524fc26ff4314c24447164f0a8dc4c4a82ce259972822fff067c2133",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 117,
+          "pdfPageOneBased": 131,
+          "renderSHA256": "1b3fb759103e9e1364310663ddd3618b440e08cc896aa3ec25a6f5cd0902c308"
+        },
+        {
+          "printPage": 118,
+          "pdfPageOneBased": 132,
+          "renderSHA256": "9be39d6a44891da7dcba98bf3d21a7d4cb58031b00e4bf11b594a7954405a34f"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 79,
+      "stableID": "物理_2/079",
+      "title": "温差为什么能发电？",
+      "author": "刘家松",
+      "paperPrint": [
+        130,
+        132
+      ],
+      "physicalPDFPages": [
+        144,
+        145,
+        146
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "01ddda18056754639992e540fec2a194658c3d5c1ac182e8fd911d80c057627d",
+      "currentBodySHA256": "38bac9ad9df2ab54a46a0083d636ee264d0207577f27f05e2d2c612eb052d7a0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 130,
+          "pdfPageOneBased": 144,
+          "renderSHA256": "082402be3f5055281f147f7110c4cb7cbaf5eb0f69bd21053dc50687d40df409"
+        },
+        {
+          "printPage": 131,
+          "pdfPageOneBased": 145,
+          "renderSHA256": "43ba64404b6c592ed127311ebdec88f918d3f7a472ec67e6b762395f6542d1ab"
+        },
+        {
+          "printPage": 132,
+          "pdfPageOneBased": 146,
+          "renderSHA256": "6d46cb0ec1d3520e1ca0e055b507389a7a7f1325598fce9842be05328a1e5502"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Printed lowercase p (not OCR uppercase P) in five occurrences, including original comma after p型的. Historical wording retained, not a modern rewrite.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "P型的；它里面",
+          "new": "p型的，它里面",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "n型或P型的",
+          "new": "n型或p型的",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "用P型和n型",
+          "new": "用p型和n型",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "P型半导体的空穴",
+          "new": "p型半导体的空穴",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "因而P型与n型",
+          "new": "因而p型与n型",
+          "paperPrint": 132
+        }
+      ],
+      "verifiedAfterBodySHA256": "4fe9bb42590770188b0ca0697416085a1344a16cf2e4c4c6f8624e0f90a49be8",
+      "verifiedAfterPinyinSHA256": "5f9bd25076d5ee13d5722ff5381233b61472933650096088fd70555068eee122",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 81,
+      "stableID": "物理_2/081",
+      "title": "发电厂的电为什么老用不完？",
+      "author": "俞乐",
+      "paperPrint": [
+        134,
+        135
+      ],
+      "physicalPDFPages": [
+        148,
+        149
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "ad910af024ace611d63b825abcd0dfb14d7c205dcc3e0ccff4c5d7eb0bd66167",
+      "currentBodySHA256": "e83adba852ebc839170aa498e140586c4541a23c4c5feee902cca1ecdfbd109d",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 134,
+          "pdfPageOneBased": 148,
+          "renderSHA256": "399b46b17cd6f28c0b3117841483548334575dd263369da9951f0cff6462c786"
+        },
+        {
+          "printPage": 135,
+          "pdfPageOneBased": 149,
+          "renderSHA256": "b4cf2dca17eac9f82b044e006055fc607913db384f5199eb10783e5bf1351bbf"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 89,
+      "stableID": "物理_2/089",
+      "title": "为什么碘钨灯的体积小，亮度高，寿命长？",
+      "author": "林瑞五",
+      "paperPrint": [
+        148,
+        150
+      ],
+      "physicalPDFPages": [
+        162,
+        163,
+        164
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "f51b59f377061409c8b06818eebedd4b59292746d6d59a0c64d5e50f0c19b6ce",
+      "currentBodySHA256": "c195754f46b98c9106a742d8db1d596b3244d88934a5aec90fcf5f50590eaa5f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 148,
+          "pdfPageOneBased": 162,
+          "renderSHA256": "5dfd960e72055d2f5cbd029a300abdaf38341a0a72d24018f52234a82a0e9c91"
+        },
+        {
+          "printPage": 149,
+          "pdfPageOneBased": 163,
+          "renderSHA256": "38c7c71058da8cc0b71d94a2b6db5f8361ab831797f7df932e95de2b1235a13d"
+        },
+        {
+          "printPage": 150,
+          "pdfPageOneBased": 164,
+          "renderSHA256": "b3c1c9f6e04843a873dec6a01ffa78aba776ea0df3e92d99779d2e88430932cd"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "一只1000瓦碘钨灯",
+          "new": "一只1000瓦的碘钨灯",
+          "paperPrint": 148,
+          "py": "yì zhī wǎ de diǎn wū dēng"
+        }
+      ],
+      "verifiedAfterBodySHA256": "3d5625c8f737af5ea62f53f47ddc24fe7df811bdcb2abc3bb0c245508d4b662d",
+      "verifiedAfterPinyinSHA256": "640f2ebf8a7004316f706b86b9f8e4cde36be428ab5fc2273e0dd55dbc0d2d87",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 92,
+      "stableID": "物理_2/092",
+      "title": "无轨电车上为什么要有两根辫子？",
+      "author": "张世经",
+      "paperPrint": [
+        153,
+        154
+      ],
+      "physicalPDFPages": [
+        167,
+        168
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "4d4562eefdfc875d0e73b98fc19cd9776a317b374efa1b8ebd3e43f2975d602a",
+      "currentBodySHA256": "f049806a197a750feb4ac6921bcb991b8df9674f690aa0754d7827870ae4cc88",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 153,
+          "pdfPageOneBased": 167,
+          "renderSHA256": "1c0179aad3201a73cd90756f7dac670e028ea918846b12eee037e21e4e7f8f47"
+        },
+        {
+          "printPage": 154,
+          "pdfPageOneBased": 168,
+          "renderSHA256": "0b0e0ceaaa0d55288fd897977b5b24d217ebe576856bd1b87100a6188a3a9226"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "使这只电动机",
+          "new": "使这具电动机",
+          "paperPrint": 153,
+          "py": "shǐ zhè jù diàn dòng jī"
+        }
+      ],
+      "verifiedAfterBodySHA256": "0fbdfd594aad37fac09a4b74560f81bbd6758eb711eb4668e12fad7529548fc1",
+      "verifiedAfterPinyinSHA256": "bf6b71c46ecd2accc63b7b9662a08a5bab60e23345cfddd8193e6d93ee56c118",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 93,
+      "stableID": "物理_2/093",
+      "title": "电车的拖履和架空输电线间，为什么会发出绿色的火花？",
+      "author": "应书填",
+      "paperPrint": [
+        154,
+        155
+      ],
+      "physicalPDFPages": [
+        168,
+        169
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "b69c20bfa0984c9354e3c698534da497cc184251fbe717dbd72a7391a91fde6f",
+      "currentBodySHA256": "239fc29bf83950513676759bff063f5e712506430852f86fab51b22b5d6df360",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 154,
+          "pdfPageOneBased": 168,
+          "renderSHA256": "0b0e0ceaaa0d55288fd897977b5b24d217ebe576856bd1b87100a6188a3a9226"
+        },
+        {
+          "printPage": 155,
+          "pdfPageOneBased": 169,
+          "renderSHA256": "3ba2f34a4731fc3955387fc0db606260d4cd3e2c1813fdefe33e3fafced144a4"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Printed historical flame-color assertions are retained without changing scientific claims; existing safety and modern note not replaced.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 95,
+      "stableID": "物理_2/095",
+      "title": "烧红的磁铁为什么吸不住铁钉？",
+      "author": "周舟",
+      "paperPrint": [
+        157,
+        159
+      ],
+      "physicalPDFPages": [
+        171,
+        172,
+        173
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "60d4d045dfa432c1be42d41fd3580ffd31395cd46939802e31092e9c9165f961",
+      "currentBodySHA256": "fcecf2bc7348df62621c4662dc4de9d69fdba6d79d15161cd6601d88617c0958",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 157,
+          "pdfPageOneBased": 171,
+          "renderSHA256": "2955ad287e272a0d1f39685d9a9675b642db66a828cf884fc51122943eadaf43"
+        },
+        {
+          "printPage": 158,
+          "pdfPageOneBased": 172,
+          "renderSHA256": "95a4f6a6ccd6ee3105548a627a73dae39abb8ad0ff8378caa339c257eecfba40"
+        },
+        {
+          "printPage": 159,
+          "pdfPageOneBased": 173,
+          "renderSHA256": "b4333b81400353b06f244c05bdc95cb637d2a439a0d519e4311f02706a6b7a1d"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Original signature p159 same printed type as p56 author in B123. Proposed 周扃 only; independent second reader needed before author change. Body and pinyin unchanged. Original historical text and existing safety notes preserved.",
+      "exactChanges": [
+        {
+          "kind": "author",
+          "old": "周舟",
+          "new": "周扃",
+          "paperPrint": 159
+        }
+      ],
+      "verifiedAfterBodySHA256": "fcecf2bc7348df62621c4662dc4de9d69fdba6d79d15161cd6601d88617c0958",
+      "verifiedAfterPinyinSHA256": "65fdd8e529848914cad267c8564de65f264236a34acdeb6c3b3897aed7295806",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      },
+      "correctedPaperAuthor": "周扃",
+      "authorCropSHA256": "f3d7a42aeb3a36bf89c37959eab4dffc2fcb1f307c14611b6a08f842ac3c66b4",
+      "authorConfirmationStatus": "awaiting independent second signature check",
+      "crossReferenceB123AuthorCropSHA256": "4928f0624505dc57119357f889fdf8bc8da8e9399e0f348242983046bbfe27f9"
+    },
+    {
+      "vol": "物理_2",
+      "id": 96,
+      "stableID": "物理_2/096",
+      "title": "为什么收音机能选择电台？",
+      "author": "贾冰如",
+      "paperPrint": [
+        159,
+        160
+      ],
+      "physicalPDFPages": [
+        173,
+        174
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "36229532a614d125a763865c15ec8f5b108ee48062a9e5660d21bcbe3739bb5b",
+      "currentBodySHA256": "d2a2ef3cd0ea8855517ec45a02ca4676ac36f5b522569a99eb2e13adfe51b18a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 159,
+          "pdfPageOneBased": 173,
+          "renderSHA256": "b4333b81400353b06f244c05bdc95cb637d2a439a0d519e4311f02706a6b7a1d"
+        },
+        {
+          "printPage": 160,
+          "pdfPageOneBased": 174,
+          "renderSHA256": "d0ca49c42139fe3931b4c1eeee77fc5bb05865d446a7752b4bd8488e2fbf097e"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 99,
+      "stableID": "物理_2/099",
+      "title": "为什么收音机内小型电子管的顶部，都涂有一层银灰色的薄膜？",
+      "author": "贡光禹",
+      "paperPrint": [
+        164,
+        165
+      ],
+      "physicalPDFPages": [
+        178,
+        179
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "20029098985cf1dbd0e565da7259a4df772852146d7d77bb9450ba141c8993cf",
+      "currentBodySHA256": "d27c48d8ad8d48348ac073df9265e009741c89984324ab59849a4fe54fc9d57b",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 164,
+          "pdfPageOneBased": 178,
+          "renderSHA256": "d611ff045d58c1bfa52f27af3fad9703a8074c2051444c335a4aebedc95ed355"
+        },
+        {
+          "printPage": 165,
+          "pdfPageOneBased": 179,
+          "renderSHA256": "b10a0440396bba5608948497d77c429b4591ab2bef1998ddb6d710d9f474fbce"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 100,
+      "stableID": "物理_2/100",
+      "title": "为什么用磁性天线的收音机有方向性？",
+      "author": "朱鸿鹏",
+      "paperPrint": [
+        165,
+        167
+      ],
+      "physicalPDFPages": [
+        179,
+        180,
+        181
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8c3ed601d27ccfdd0b7c718d942b44ae7d64c23f5d65b61db33b274685b3a354",
+      "currentBodySHA256": "e8d5c431e3558aeb052b1b69e2d58dab13be39c6d4befc50898c5200b787eaaf",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 165,
+          "pdfPageOneBased": 179,
+          "renderSHA256": "b10a0440396bba5608948497d77c429b4591ab2bef1998ddb6d710d9f474fbce"
+        },
+        {
+          "printPage": 166,
+          "pdfPageOneBased": 180,
+          "renderSHA256": "5e51c78095931157b252dc1c51c64729d36841633e57342e8835721e9f94a686"
+        },
+        {
+          "printPage": 167,
+          "pdfPageOneBased": 181,
+          "renderSHA256": "a95af509da00ba056cfaf724a90251a753e0184503d16ed3367e1cc9cccc04dd"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "The historical expression 这两种天线 is in the printed text, not an OCR error.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 102,
+      "stableID": "物理_2/102",
+      "title": "什么是半导体？",
+      "author": "陆栋",
+      "paperPrint": [
+        168,
+        170
+      ],
+      "physicalPDFPages": [
+        182,
+        183,
+        184
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "8dbd8a7a3b3cfddbf9828ae0bf2914f8c1e04aa2cbfb21492167609d7f403ec7",
+      "currentBodySHA256": "513169166697a5f45f733be6964f89e2de25e0b721ed0abca3f9d172b9e499d5",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 168,
+          "pdfPageOneBased": 182,
+          "renderSHA256": "2a0c755e8452b0b53ee6232fe1df4446330dda65a467dfc49464f47593a391b3"
+        },
+        {
+          "printPage": 169,
+          "pdfPageOneBased": 183,
+          "renderSHA256": "a0bf9a1abf76c860a38833f848648bbd2934374beee6d80b2e302543455eddb7"
+        },
+        {
+          "printPage": 170,
+          "pdfPageOneBased": 184,
+          "renderSHA256": "5c60a69e63082dd54bfa890bd65c5adffd9bab6cb97d7f1548dfee437b7bb7f7"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "导电性能，半导体种种",
+          "new": "导电性能。半导体种种",
+          "paperPrint": 170
+        }
+      ],
+      "verifiedAfterBodySHA256": "4d52af47e7ed2c6a0e59168812b838ab0eb994a58d7857e855fe334363309297",
+      "verifiedAfterPinyinSHA256": "59460a31b96d8ce9242c31d44cfb7c8d663df849789e9bebb1ca0f8a5743f3eb",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 103,
+      "stableID": "物理_2/103",
+      "title": "为什么半导体不能完全代替电子管？",
+      "author": "刘家松",
+      "paperPrint": [
+        170,
+        172
+      ],
+      "physicalPDFPages": [
+        184,
+        185,
+        186
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "8cf0dbc6c37fa35d323e489553d13293bb290ca6dc3d1a749ffba179fad9730c",
+      "currentBodySHA256": "3824b918dfc68b57f62acf73adc0c27a63b4cd97da832ba2828ed5bc5eb81b74",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 170,
+          "pdfPageOneBased": 184,
+          "renderSHA256": "5c60a69e63082dd54bfa890bd65c5adffd9bab6cb97d7f1548dfee437b7bb7f7"
+        },
+        {
+          "printPage": 171,
+          "pdfPageOneBased": 185,
+          "renderSHA256": "b5385a29d1116c7d5380b732d19362db839e572d198c3fc5beb959928c846913"
+        },
+        {
+          "printPage": 172,
+          "pdfPageOneBased": 186,
+          "renderSHA256": "b6e6f5de86425279451bdc36a426f0bf251b06bb09dc712a163096470856c390"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "用它装成收音机，通电后立刻能",
+          "new": "用它装的收音机，通电后立刻能",
+          "paperPrint": 170,
+          "py": "yòng tā zhuāng de shōu yīn jī tōng diàn hòu lì kè néng"
+        }
+      ],
+      "verifiedAfterBodySHA256": "379f0b4c10694a3efaac6cb41912891e20b6b46fa36b2f04ead01cb58c3e3bda",
+      "verifiedAfterPinyinSHA256": "7371191145bf50a990799acd0a1b40cfd7316144d847452a77e786cdff0847da",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 104,
+      "stableID": "物理_2/104",
+      "title": "为什么半导体收音机电源开关一开就响，电子管收音机要等一会才响？",
+      "author": "曹富津",
+      "paperPrint": [
+        172,
+        173
+      ],
+      "physicalPDFPages": [
+        186,
+        187
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "d1f404295b55e06b110700bfeb9aaa1e872d3aacfdf9c546a3294e240eff325f",
+      "currentBodySHA256": "6e971893fdda7472fe3364ffd7e5e00e25fa0b3639711e446daedb28deb1b817",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 172,
+          "pdfPageOneBased": 186,
+          "renderSHA256": "b6e6f5de86425279451bdc36a426f0bf251b06bb09dc712a163096470856c390"
+        },
+        {
+          "printPage": 173,
+          "pdfPageOneBased": 187,
+          "renderSHA256": "3a3973727eb3a8a6cbfc8f5e64bcb08cd23917f4c3af388cb582d4473b515bfd"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Existing safety note about not opening devices is retained; change is only the paper-attested preposition 先得.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "先把收音机的电源插头",
+          "new": "先得把收音机的电源插头",
+          "paperPrint": 172,
+          "py": "xiān děi bǎ shōu yīn jī de diàn yuán chā tóu"
+        }
+      ],
+      "verifiedAfterBodySHA256": "8e9af58b0261ce0cf91a9ef3a35654acac47abf40975b71a0dcb1da237632d07",
+      "verifiedAfterPinyinSHA256": "89c1973a94b5d4259dc1391e23ad48365b9c8fb960cff53ad65c9cef0c43a482",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 105,
+      "stableID": "物理_2/105",
+      "title": "为什么一般收音机收不到电视广播的声音？",
+      "author": "陈嘉榴",
+      "paperPrint": [
+        173,
+        175
+      ],
+      "physicalPDFPages": [
+        187,
+        188,
+        189
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "33da1fb822a29f3a4c92bea8eb218ab4d378bc0dba8b912cb9f53f2e884740a8",
+      "currentBodySHA256": "4e1b30f27b86e71baefe0593bc03c8bef687016a8257481d86f3fdbb92b9cf73",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 173,
+          "pdfPageOneBased": 187,
+          "renderSHA256": "3a3973727eb3a8a6cbfc8f5e64bcb08cd23917f4c3af388cb582d4473b515bfd"
+        },
+        {
+          "printPage": 174,
+          "pdfPageOneBased": 188,
+          "renderSHA256": "940a79df441bdbcd1b95fe6ef2dda3a9af0c0c9c893dff98521c2ef4c781d418"
+        },
+        {
+          "printPage": 175,
+          "pdfPageOneBased": 189,
+          "renderSHA256": "ba63fd23050c4731352a5f5716d62da81bbcb5656f9d136921da803738e08f73"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "收不到电视广播声。",
+          "new": "收不到电视广播的声音。",
+          "paperPrint": 174,
+          "py": "shōu bú dào diàn shì guǎng bō de shēng yīn"
+        }
+      ],
+      "verifiedAfterBodySHA256": "473aecab3df1f0e3508fd7c396477d4cda9dfa288c6e4dc0be8cd8e83a25437f",
+      "verifiedAfterPinyinSHA256": "98c6872a09d7b0ef4b41ec945c26cfbd497a8fdaa27f1d8bcd528f422c35651c",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 106,
+      "stableID": "物理_2/106",
+      "title": "为什么用通信卫星转播电视效果好？",
+      "author": "陈嘉榴",
+      "paperPrint": [
+        175,
+        177
+      ],
+      "physicalPDFPages": [
+        189,
+        190,
+        191
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d0a81f56529d83b2694c33c2c9c1eab3299889c95b86938c526aa5c808d006f1",
+      "currentBodySHA256": "596a25f4756ebdaa3377044eab5440031bfeae4ce80dee14ee501ee21373d355",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 175,
+          "pdfPageOneBased": 189,
+          "renderSHA256": "ba63fd23050c4731352a5f5716d62da81bbcb5656f9d136921da803738e08f73"
+        },
+        {
+          "printPage": 176,
+          "pdfPageOneBased": 190,
+          "renderSHA256": "f4411128e75904cd96f908f5df75443826f8fe817dff0f06c046fa4454bd953d"
+        },
+        {
+          "printPage": 177,
+          "pdfPageOneBased": 191,
+          "renderSHA256": "c68eebd4fd9226c75867f15ec1798a21c8fe731411c56e10b9ba2edc6bbf9a57"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 107,
+      "stableID": "物理_2/107",
+      "title": "电视台怎样播出各式各样的节目？",
+      "author": "吴安甫",
+      "paperPrint": [
+        178,
+        180
+      ],
+      "physicalPDFPages": [
+        192,
+        193,
+        194
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "e72e9447e9c7faa5b7cb89d3d5756e23485a80a83ac4d42226bd7443c78f6d17",
+      "currentBodySHA256": "8e77326532965aaa29ebd68c7b132b291e56f1ad48b173d024fa1ec890d6067a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 178,
+          "pdfPageOneBased": 192,
+          "renderSHA256": "0359efbde22879d4af44cf991d7114611fe15043f095b60b3bfc391b6c3a678d"
+        },
+        {
+          "printPage": 179,
+          "pdfPageOneBased": 193,
+          "renderSHA256": "b9d2a1ad1ed4505e16c5a8e0f76d7d361dc9a98bfbd410ef465c787214e70a6e"
+        },
+        {
+          "printPage": 180,
+          "pdfPageOneBased": 194,
+          "renderSHA256": "1092591e53ac41a31ea86198a5620e4a9cdc76e6be6c558addaa285899777f98"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Paper p179 printed 排演哩 (one character after 演); crop verifies, not 处理.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "几十里外地方",
+          "new": "几十里外的地方",
+          "paperPrint": 178,
+          "py": "jǐ shí lǐ wài de dì fang"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "排演处理。",
+          "new": "排演哩。",
+          "paperPrint": 179,
+          "py": "pái yǎn li"
+        }
+      ],
+      "verifiedAfterBodySHA256": "ccfb078572ef11dd6e95b30e33047cceda65983418fd92261f7b90700179e033",
+      "verifiedAfterPinyinSHA256": "f082bf52fe118229265fd07821688a5475bcb23a5b9a87061d6d24b56331948e",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 109,
+      "stableID": "物理_2/109",
+      "title": "为什么电视屏幕上有时候会出现重迭的影子？",
+      "author": "陈嘉榴",
+      "paperPrint": [
+        181,
+        183
+      ],
+      "physicalPDFPages": [
+        195,
+        196,
+        197
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "2cf98f7b63f3d9fb3e7acc43851a06468e575e81639967715ae2566530c1fd53",
+      "currentBodySHA256": "7d03baa35149cfbaa7c43a014f50adc88fee6075b35d1f4982a537074ec58ee0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 181,
+          "pdfPageOneBased": 195,
+          "renderSHA256": "940ea900a8403c27c12ac678fe41c6d58dacec182576e3bc0862234d424a33b5"
+        },
+        {
+          "printPage": 182,
+          "pdfPageOneBased": 196,
+          "renderSHA256": "cfe171e90e6f4d86042ae1c0c4dd6a2378bd4487a7931bae68a768b2999900b0"
+        },
+        {
+          "printPage": 183,
+          "pdfPageOneBased": 197,
+          "renderSHA256": "a1fecd468cbc8d07e6ed6cfdebdcfb1c6a63f709bdc80f328451a85a19f5d22c"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Complete ordinary historical original checked. Existing article text and contemporary annotations retained; no expanded demonstrations or new procedure.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 110,
+      "stableID": "物理_2/110",
+      "title": "为什么电视屏幕上有时会出现滚动的黑条？",
+      "author": "陈嘉榴",
+      "paperPrint": [
+        183,
+        184
+      ],
+      "physicalPDFPages": [
+        197,
+        198
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "7f08968e2cf009f4d26fbed24bb28ff57f42e1df119b521539adecb432ffb662",
+      "currentBodySHA256": "08b6a8422812849f2aac761f7c42c20d4a49fad7381b78285b4d675fb246e2e8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 183,
+          "pdfPageOneBased": 197,
+          "renderSHA256": "a1fecd468cbc8d07e6ed6cfdebdcfb1c6a63f709bdc80f328451a85a19f5d22c"
+        },
+        {
+          "printPage": 184,
+          "pdfPageOneBased": 198,
+          "renderSHA256": "ef7cce06d54ae6eadd41ecf09f72b6f70cc3a6947132c881cf4595a6652698e1"
+        }
+      ],
+      "figureAuditScope": "Printed article title-to-signature and body/paragraph order; no asset insertion, removal or reassignment. All source and modern notes left intact.",
+      "notes": "Original paper itself says 50个完整的图像. Existing separate modern field/frame correction retained verbatim, no rewriting.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    }
+  ]
+}

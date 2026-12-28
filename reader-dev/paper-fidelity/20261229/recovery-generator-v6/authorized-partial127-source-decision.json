@@ -1,0 +1,40 @@
+{
+  "base": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+  "baseModels": {
+    "动物_2": {
+      "sha256": "cb0a1ed16b103f594e7135c306f3d2659191d0289ec310a2e86f5cf4fef4867a",
+      "gitBlob": "428e06668deb99ed78081584fca5dfafba341465"
+    }
+  },
+  "stageOnly": true,
+  "allow_unresolved": false,
+  "items": [
+    {
+      "vol": "动物_2",
+      "id": 127,
+      "mode": "paper-partial-ordinary-exact-OCR",
+      "scopeLimitation": "Only original paragraph2 final phrase on print210; do not reopen/rebuild any other text or protected range. Standard full-article generator intentionally disallows partial scope. Dedicated raw one-paragraph replacement only, original p3/p4 and all existing modern layers and figures byte identical, independent verify all surfaces.",
+      "author": "汪松",
+      "baseArticleGuardSHA256": "a919d370140485796216f7c47485011ce77148cf1ef3ab4a10fc34df83525bfb",
+      "originalParagraphSHA256": "ccccdcdd7becfb3c5880297a4ccffccddb91c8b2476b22fa08f656f2bfbc5dd0",
+      "originalPySHA256": "e440ea4f055ea05a5f3c2bf5ee294a5180cfbbb766b76ddb4a476f6129a7b21d",
+      "afterParagraphSHA256": "19281d4ec6c4062ebcf5051a0074145a2f9abf21b462b8c994f2fa940d0f3b4c",
+      "afterPySHA256": "8116d7e7bebaf6291e84e69bca21177b5d56a782e0b531aa89767a0d61f60e7c",
+      "verifiedAfterBodySHA256": "a7d14f946d8698653cb006dcf61492739d612ac596f8656192cd6c47e08fc17a",
+      "verifiedAfterPinyinSHA256": "8d426ae471eece428fa39490d33d364a562e3e6492b2f59154fdb8ad46bead51",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "又重新长出茸。",
+          "new": "又重新长出茸角。",
+          "paperPrint": 210,
+          "py": "yòu chóng xīn zhǎng chū róng jiǎo"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "paperCropSHA256": "be8fa20f435a2148474fd3b6a44d0d5f06223dd0fec420d7745912f8b44928e2"
+    }
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "scope": "20 new complete title-to-signature paper reviews; 12 exact candidates and 8 no further difference. Prior online electronic candidate did not establish full paper scope; one faint isolated glyph location flagged without inferred replacement. No new image, no changed modern notes, no production changes.",
+  "evidenceOrigin": "Direct original PDF visual comparison; verified approved Git data; no production or remote modifications.",
+  "sourcePDFs": {
+    "物理_2": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4"
+  },
+  "master": "785ca47229b416080734481506ba190873df27bd",
+  "dataModels": {
+    "物理_2": {
+      "sha256": "7f90df0eccd8ecd2e09d5152071c082272f7fe5012af2cb95990863ce62de88a",
+      "gitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2"
+    }
+  },
+  "v17MetadataSHA256": "0d815eace74c09da194a168c0794317e29cd28c664db789bc7d2ea6dda1ae5ac",
+  "uniquePrintPages": 49,
+  "reviewedOriginalParagraphs": 123,
+  "afterOriginalParagraphs": 122,
+  "scopeComposition": {
+    "unknownExistingRenderedWithNewIndependentPaperEvidence": 20
+  },
+  "records": [
+    {
+      "vol": "物理_2",
+      "id": 4,
+      "stableID": "物理_2/004",
+      "title": "为什么热水瓶的木塞自己会跳出来？",
+      "author": "杨谋",
+      "paperPrint": [
+        5,
+        5
+      ],
+      "physicalPDFPages": [
+        19
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "6278a70c78b5863367bbea3c4de5ee4874821be74c2131961c35a865226f0f3f",
+      "currentBodySHA256": "da5c93662845782f25fec91f0120e4e442c5ff79e384b544062932102d6ae58b",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 5,
+          "pdfPageOneBased": 19,
+          "renderSHA256": "8c2edcc1fe1d04669e7fa865721f5a6af9b66c5ac83f4beb8ddb1e5590b7263d"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "notes": "Historical original retained. No expanded demonstrations or new procedure; existing modern notes untouched.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 6,
+      "stableID": "物理_2/006",
+      "title": "为什么炒米花的体积比原来的米大得多？",
+      "author": "俞乐",
+      "paperPrint": [
+        7,
+        8
+      ],
+      "physicalPDFPages": [
+        21,
+        22
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "9f86b55efe5b85b859d9a70d46fb8354c6851b2342bda634653eda8f817f055a",
+      "currentBodySHA256": "e51895f701e02d6dc5c4aee642de7c85accf2ff499f38517d8158885bd0131c3",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 7,
+          "pdfPageOneBased": 21,
+          "renderSHA256": "04e6231f400ea9073cee1f1875fde69e18bdeb1b4f43f5b3bdca27719293b283"
+        },
+        {
+          "printPage": 8,
+          "pdfPageOneBased": 22,
+          "renderSHA256": "eb1c712afd700e94dd884cb458a165a6c868d4aa5d828d735e579fe7f4258c82"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "notes": "Historical original retained. No expanded demonstrations or new procedure; existing modern notes untouched.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 10,
+      "stableID": "物理_2/010",
+      "title": "为什么有的温度计里装酒精，有的装水银？",
+      "author": "路明",
+      "paperPrint": [
+        15,
+        16
+      ],
+      "physicalPDFPages": [
+        29,
+        30
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "9a3f103ba81159ecd117dd2f007a8127aff67b438481aff158f8fb87d57ef798",
+      "currentBodySHA256": "bc72f13d2aa8ec020a3ea11bf5878c2e07900b0cb175adcb25845ce2f3964266",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 15,
+          "pdfPageOneBased": 29,
+          "renderSHA256": "5de3f2867c724f7cbb31537012b7ca395d3fa01c13b117b4dfbb15d309cd0e32"
+        },
+        {
+          "printPage": 16,
+          "pdfPageOneBased": 30,
+          "renderSHA256": "e58561dbcda22289c199efa88a5c0cc36d648703c078c14960eeb1cec28155a0"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "notes": "Historical original retained. No expanded demonstrations or new procedure; existing modern notes untouched.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 24,
+      "stableID": "物理_2/024",
+      "title": "为什么冰总是结在水的表面？",
+      "author": "徐青山",
+      "paperPrint": [
+        34,
+        36
+      ],
+      "physicalPDFPages": [
+        48,
+        49,
+        50
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "96ad912b7658ddef980eeabb9d0a5cf2196619386a95131eb2024f915888aa05",
+      "currentBodySHA256": "bcfafcb209330dc35e59ab5e284976d7947b3caa3ad33ac962c46825124cae05",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 34,
+          "pdfPageOneBased": 48,
+          "renderSHA256": "2d03d3f4ee1e0f50a30df9023dc7ab7cf685844397f0858be4ba891304c90eac"
+        },
+        {
+          "printPage": 35,
+          "pdfPageOneBased": 49,
+          "renderSHA256": "f33aaba155ed96693f8e44d8f296493913db28a693062b899e5c8b720ba1b8e0"
+        },
+        {
+          "printPage": 36,
+          "pdfPageOneBased": 50,
+          "renderSHA256": "e6d3ea2cb948d1ad64e9b37be6e117cf5832be1741147086c4a75d903d5b7450"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "江河、湖泊",
+          "new": "江河、湖沼",
+          "paperPrint": 35,
+          "py": "jiāng hé hú zhǎo"
+        }
+      ],
+      "verifiedAfterBodySHA256": "4f19985e2dcac9ae2a7edb0aa476b35bd870d23815a2ce2cd2995b9a82fdbda6",
+      "verifiedAfterPinyinSHA256": "ab46636c3e2079d774070f15b594bec288a53ae171f30c5f4974cba981f393f1",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 38,
+      "stableID": "物理_2/038",
+      "title": "为什么超低温会改变物质的性质？",
+      "author": "周舟",
+      "paperPrint": [
+        53,
+        56
+      ],
+      "physicalPDFPages": [
+        67,
+        68,
+        69,
+        70
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "a00839cb383b8dd49947dbee838a202fa940307152d7901f380591fba85a4573",
+      "currentBodySHA256": "53e62fb818160d48aa993cd275481716b0f55328c764735758394405c1d2d0bd",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 53,
+          "pdfPageOneBased": 67,
+          "renderSHA256": "6618d1cba624df257e49a451ffaf54ba1b3a49621db2d3a12e9697ee8f19ac0c"
+        },
+        {
+          "printPage": 54,
+          "pdfPageOneBased": 68,
+          "renderSHA256": "659186414c92915db72d805fbc67cbcd03ee2fdf5d31f66cd1d906dfed832ff0"
+        },
+        {
+          "printPage": 55,
+          "pdfPageOneBased": 69,
+          "renderSHA256": "3c431a1f9a46abaa14147001607030acda01f2aee0b7276398b11e5a2f4d0271"
+        },
+        {
+          "printPage": 56,
+          "pdfPageOneBased": 70,
+          "renderSHA256": "0c483f824c639284dcc02953f069df24d72060a9b50c9de4fd05c8f64994c680"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "correctedPaperAuthor": "周扃",
+      "authorCropSHA256": "4928f0624505dc57119357f889fdf8bc8da8e9399e0f348242983046bbfe27f9",
+      "exactChanges": [
+        {
+          "kind": "author",
+          "old": "周舟",
+          "new": "周扃",
+          "paperPrint": 56
+        }
+      ],
+      "verifiedAfterBodySHA256": "53e62fb818160d48aa993cd275481716b0f55328c764735758394405c1d2d0bd",
+      "verifiedAfterPinyinSHA256": "b77cc9ed4cf93126412b8d8f992c3433c9048c7fd00b8f96547e4f856d5cf595",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 41,
+      "stableID": "物理_2/041",
+      "title": "法国国旗上的三色带，宽度为什么不一样？",
+      "author": "路明",
+      "paperPrint": [
+        60,
+        62
+      ],
+      "physicalPDFPages": [
+        74,
+        75,
+        76
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "1a8bbd7d57cac51f0236d071483ccbd575d3e7af5e13739bcd394b9f2c90ee5a",
+      "currentBodySHA256": "798f631e9851bafe582823e5f01d65add18430ab85f1c97f10a760b9b9516963",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 60,
+          "pdfPageOneBased": 74,
+          "renderSHA256": "92238ebd9c4b975109918a0c68e27c226609962aca5184b9b4be28850737c72a"
+        },
+        {
+          "printPage": 61,
+          "pdfPageOneBased": 75,
+          "renderSHA256": "32ee3386cfb74f7e43b399bbae736003f9a05d0f5de319404be2decbb855c912"
+        },
+        {
+          "printPage": 62,
+          "pdfPageOneBased": 76,
+          "renderSHA256": "b6330148e97e13817bf2739f665192c4a8128fb5ceb04f10345bb4f224c8c876"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "用这样的比例",
+          "new": "用这样比例",
+          "paperPrint": 61,
+          "py": "yòng zhè yàng bǐ lì"
+        }
+      ],
+      "verifiedAfterBodySHA256": "5e4892ded330e1439a8fb48e2ddb9a4edd0ae8b3fa66894e0cc6d836d64f65e1",
+      "verifiedAfterPinyinSHA256": "c5a6df3a876e24d6c2d8f7aaf8a08bd9b36e8a85c94ae11fd84c1cc7ec192984",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 43,
+      "stableID": "物理_2/043",
+      "title": "为什么滴在湿马路上的汽油，会形成瑰丽的五彩颜色？",
+      "author": "王燮山",
+      "paperPrint": [
+        63,
+        64
+      ],
+      "physicalPDFPages": [
+        77,
+        78
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a5fd511c8044050bbd80123390b71069db0cb3874f792102e1458bd0585d16cd",
+      "currentBodySHA256": "965e4e4ec00a792d02c40f45369b47385b22b7865dde1a07270738aa6a33f151",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 63,
+          "pdfPageOneBased": 77,
+          "renderSHA256": "e9c7dbde3d1b8380d518fac12dda2bb997b5b1b560cc5f44a6e2770ff547bbf7"
+        },
+        {
+          "printPage": 64,
+          "pdfPageOneBased": 78,
+          "renderSHA256": "2222b4748cb39f4d68d20e62ed09d01ece7ada70fad8cecd54001890cfa47ee0"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 46,
+      "stableID": "物理_2/046",
+      "title": "装满水的脸盆，斜看时为什么觉得水变浅了？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        68,
+        70
+      ],
+      "physicalPDFPages": [
+        82,
+        83,
+        84
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "8cb8a5afb6bf6d7c40e20a6c15990b7f2c95bffb39763f4fe1478316d25f3f5e",
+      "currentBodySHA256": "cd3d36479df2d787be2266ef4795f94c2904726c2318ec36a48deaf45b7ef440",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 68,
+          "pdfPageOneBased": 82,
+          "renderSHA256": "885235c8970241408f0eedf0d77ed009b6cc96073ff27bc24b03ec24d40cf349"
+        },
+        {
+          "printPage": 69,
+          "pdfPageOneBased": 83,
+          "renderSHA256": "249899a44311bfb6e46b3659d689c1acd56d49f7f90b3e1e3551f9bbf052da9c"
+        },
+        {
+          "printPage": 70,
+          "pdfPageOneBased": 84,
+          "renderSHA256": "bc6da60bc216236cb6079fdd91437f511d302c58d33ea74b9d07f0bfcd10567e"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "这股转方向的光线",
+          "new": "这股转了向的光线",
+          "paperPrint": 69,
+          "py": "zhè gǔ zhuǎn le xiàng de guāng xiàn"
+        }
+      ],
+      "verifiedAfterBodySHA256": "97e696d0e9ac6b7eebe6dfc5ff710b0587fcb1f0f052c06c58b0350a15fa66c0",
+      "verifiedAfterPinyinSHA256": "3cc9f72c576eb841cea35b0888953f971963700efad23ba82bf32950d5d15126",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "notes": "One unrelated faded glyph in printed opening warning is not clearly recoverable. Existing reading left unchanged at that spot. Confirmed ordinary optics sentence only corrected.",
+      "unresolvedGlyphLocation": {
+        "paperPrint": 68,
+        "paragraph": 1,
+        "renderSHA256": "753a54151083b80d8fe7173d13954f97832a606b4c4912bf9ae3b760d5be550b"
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 49,
+      "stableID": "物理_2/049",
+      "title": "为什么登山运动员都要戴一副黑眼镜？",
+      "author": "张秉德",
+      "paperPrint": [
+        73,
+        75
+      ],
+      "physicalPDFPages": [
+        87,
+        88,
+        89
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "371d54724a6fc874bddf0e8e318a99ccd627900c9c0682ff51b028ac174fcfdf",
+      "currentBodySHA256": "881eef0651bb8cf2f36cb9e23e3fa731539626c9ed30f26ef2aed4e42a4f73f4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 73,
+          "pdfPageOneBased": 87,
+          "renderSHA256": "fb19972f817def495aba665553d340dba078c7c8e7ae56db08c59b8b73c360d1"
+        },
+        {
+          "printPage": 74,
+          "pdfPageOneBased": 88,
+          "renderSHA256": "eca843e2593c03c8f194058624b2963657d5b0377708a6dcb2e31cb89d852bfc"
+        },
+        {
+          "printPage": 75,
+          "pdfPageOneBased": 89,
+          "renderSHA256": "4ed3af4bb6b62f01afd0f170740bea444a6404fa995df34f0411102f3c0abc48"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "高山上的太阳光的辐射",
+          "new": "高山上太阳光的辐射",
+          "paperPrint": 74,
+          "py": "gāo shān shàng tài yáng guāng de fú shè"
+        }
+      ],
+      "verifiedAfterBodySHA256": "ecd54ad0b25f675b1440c9c41d36a22ea6fdcd0aa9849e69808ebbb9e65155fe",
+      "verifiedAfterPinyinSHA256": "0e5fca447f96fdd2d0f8a41cf572e1157a6cba5045247f363f62c9ea23772ea3",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "notes": "Historical original retained. No expanded demonstrations or new procedure; existing modern notes untouched."
+    },
+    {
+      "vol": "物理_2",
+      "id": 52,
+      "stableID": "物理_2/052",
+      "title": "为什么磨砂玻璃淋湿后会透明？",
+      "author": "贾冰如",
+      "paperPrint": [
+        77,
+        79
+      ],
+      "physicalPDFPages": [
+        91,
+        92,
+        93
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "2bf30da2acff385be20de845ad4937465f6b65cd1b8f0b098b4af4ec8cdb2874",
+      "currentBodySHA256": "fbc9b0771aa8ac4c00f97473a81994164a68adcf8e20bc1da41fba46a1b922e2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 77,
+          "pdfPageOneBased": 91,
+          "renderSHA256": "76aca2dda6a2a1f46f39cacc692f4970b69529921dbdf674c51428df5d869d6c"
+        },
+        {
+          "printPage": 78,
+          "pdfPageOneBased": 92,
+          "renderSHA256": "ca02630c79f2ad15c178b637eb7b9d1da6bb11b79a96c6734526ac050bdd7df1"
+        },
+        {
+          "printPage": 79,
+          "pdfPageOneBased": 93,
+          "renderSHA256": "763f0ed682995fa653e50cb0069cc4345e03b5affbcd11a0aee34b25624880c0"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "看不清楚东西",
+          "new": "看不清东西",
+          "paperPrint": 77,
+          "py": "kàn bù qīng dōng xi"
+        }
+      ],
+      "verifiedAfterBodySHA256": "7596fa1b68de5d675be4b590e74e734206e9ac70385c721a8df2f4d89b8ca039",
+      "verifiedAfterPinyinSHA256": "bd62ba59c19bcb6b05defee9bf365153e0faea28075ce945b3d61db910423d40",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 53,
+      "stableID": "物理_2/053",
+      "title": "为什么西汉“透光镜”会产生奇异的透光现象？",
+      "author": "陈佩芬",
+      "paperPrint": [
+        79,
+        83
+      ],
+      "physicalPDFPages": [
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "bda26cd691a6070e13f906a356f815b58d31c8cc95d5f184a0ad1ccc2316739a",
+      "currentBodySHA256": "77fe6836f235f07cbd3c6756f56449c05c1977bfee594936ba19130ad543a5e7",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 79,
+          "pdfPageOneBased": 93,
+          "renderSHA256": "763f0ed682995fa653e50cb0069cc4345e03b5affbcd11a0aee34b25624880c0"
+        },
+        {
+          "printPage": 80,
+          "pdfPageOneBased": 94,
+          "renderSHA256": "766f07181260102d072799595bec4082290284a8ffb5ce9d0aabd5e453ae8a50"
+        },
+        {
+          "printPage": 81,
+          "pdfPageOneBased": 95,
+          "renderSHA256": "c80cc36fe073ff1f118b7ade195784d6971230f01844f694a37c0841cda648b7"
+        },
+        {
+          "printPage": 82,
+          "pdfPageOneBased": 96,
+          "renderSHA256": "199cd7c126b3f7fc383601ff64d9acaa102e12ebdc6774d719bc4833518cb698"
+        },
+        {
+          "printPage": 83,
+          "pdfPageOneBased": 97,
+          "renderSHA256": "06943b6a6d6dccfa2f19a666de76dfc6a8484c8a9594011a6e0e9f316c622370"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "照见影像，根据考古",
+          "new": "照见影容。根据考古",
+          "paperPrint": 79,
+          "py": "zhào jiàn yǐng róng gēn jù kǎo gǔ"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "八个字：每两个",
+          "new": "八个字。每两个",
+          "paperPrint": 79
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "的记载、可见",
+          "new": "的记载。可见",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "神秘莫测：无从解释、",
+          "new": "神秘莫测，无从解释。",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "原理及铸造方法：以后",
+          "new": "原理及铸造方法；以后",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "各种见解、主要",
+          "new": "各种见解。主要",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "科学家、都作过探讨、十九",
+          "new": "科学家，都作过探讨。十九",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "却始终没有得到解决",
+          "new": "却始终没有得到解决。",
+          "paperPrint": 81
+        },
+        {
+          "kind": "merge",
+          "p": 3,
+          "next": 4,
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "模拟试铸透光镜、经过",
+          "new": "模拟试铸透光镜。经过",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "透光镜既然能复制出来、",
+          "new": "透光镜既然能复制出来，",
+          "paperPrint": 81
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "镜体较薄、凝固",
+          "new": "镜体较薄，凝固",
+          "paperPrint": 82
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "阻碍镜边的收缩、正",
+          "new": "阻碍镜边的收缩。正",
+          "paperPrint": 82
+        },
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "重要的关键、在",
+          "new": "重要的关键。在",
+          "paperPrint": 82
+        },
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "铸工.受到",
+          "new": "铸工，受到",
+          "paperPrint": 83
+        },
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "所造成青铜镜",
+          "new": "所造成的青铜镜",
+          "paperPrint": 83,
+          "py": "suǒ zào chéng de qīng tóng jìng"
+        }
+      ],
+      "verifiedAfterBodySHA256": "6ab0503a8e5608e8a38ce1a6c4c0c6c215480f1d7aaec5f2cd964cd9c4e86444",
+      "verifiedAfterPinyinSHA256": "b4f6f258c4743e7077857b3adc1334867a02437bf7a06f552fe9068609c93179",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9
+      },
+      "notes": "Print p81 has no paragraph break before 关于…, thus exact merge original paragraphs 3+4, with explicitly evidenced punctuation. Modern content untouched; remap figure anchors through existing renderer, check prior source order.",
+      "paragraphBoundaryCropSHA256": "73f141b63c1a01bc822243a002689459c7c6130534e38746113037994421b556"
+    },
+    {
+      "vol": "物理_2",
+      "id": 58,
+      "stableID": "物理_2/058",
+      "title": "汽车的前灯，为什么要装有横竖条纹的玻璃灯罩？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        88,
+        90
+      ],
+      "physicalPDFPages": [
+        102,
+        103,
+        104
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "7b906083272f06e47dd470b036c2bbf9622dd142a0a89f3fa5fe8befcd7ebf4b",
+      "currentBodySHA256": "39a6252027411b97563963fb3ab68d8eb95b71b94af93d35ee51bff8210f8455",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 88,
+          "pdfPageOneBased": 102,
+          "renderSHA256": "224276b8da2742bd65a9442e531c0833ee859d9bd50385c958c23e9dac959a38"
+        },
+        {
+          "printPage": 89,
+          "pdfPageOneBased": 103,
+          "renderSHA256": "46c889203a9eaa8c739359a74d8e8406a99e5f33833f074f6adbce8718508df9"
+        },
+        {
+          "printPage": 90,
+          "pdfPageOneBased": 104,
+          "renderSHA256": "70767051bc19165d9e8b04e3da87ea5ebab633ca6642ea052fd0b39fd6697e4d"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "笔直、这对",
+          "new": "笔直。这对",
+          "paperPrint": 88
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "方向的作用，所以",
+          "new": "方向的作用。所以",
+          "paperPrint": 90
+        }
+      ],
+      "verifiedAfterBodySHA256": "cf04320b79ce3ef41a6e735f7de97d7419973870a099b630bcd3fdc65a2343a0",
+      "verifiedAfterPinyinSHA256": "c44def1cf7d7cf049490716a3cb5230d1e96bb334692b8390639bd58e7a5c816",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 59,
+      "stableID": "物理_2/059",
+      "title": "为什么望远镜能使我们看清远处的东西？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        90,
+        92
+      ],
+      "physicalPDFPages": [
+        104,
+        105,
+        106
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "663360636c60ad18b29c72a2ff6c1bf2550789bb028133d4a96048352ab5a920",
+      "currentBodySHA256": "508513185763d1b6d33e187c3a9cf0db5581f1d1ebe4b97d3b31263c3229e5bf",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 90,
+          "pdfPageOneBased": 104,
+          "renderSHA256": "70767051bc19165d9e8b04e3da87ea5ebab633ca6642ea052fd0b39fd6697e4d"
+        },
+        {
+          "printPage": 91,
+          "pdfPageOneBased": 105,
+          "renderSHA256": "d6a43c6d7e9c475b5b49fe162b93769684489cef7ca539861a5cf0a04d11654c"
+        },
+        {
+          "printPage": 92,
+          "pdfPageOneBased": 106,
+          "renderSHA256": "d8442fac5223a06bdaf520807118852268c00db962d0d3b5479064fbe4b9e588"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "常见有棱镜",
+          "new": "常见的有棱镜",
+          "paperPrint": 91,
+          "py": "cháng jiàn de yǒu léng jìng"
+        }
+      ],
+      "verifiedAfterBodySHA256": "82440176f31fac4e16f1a7d0f5eb5ebf6e1db1cc42fbafdb8763cdc671ee12a9",
+      "verifiedAfterPinyinSHA256": "e930851caa07fac5677fda64a534691ee9b4c501d3c68b542bb613a00f6eaac4",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 60,
+      "stableID": "物理_2/060",
+      "title": "放映幻灯时，幻灯片为什么一定要倒插？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        92,
+        93
+      ],
+      "physicalPDFPages": [
+        106,
+        107
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "1f65af6ef9c413c5c5c523d87f168d616c1642d3f384d6a71abf4a8b126dde5b",
+      "currentBodySHA256": "5c024727661b8712a75f988730445a118fc2c697c1ce6a2bed84f4a19cd18efe",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 92,
+          "pdfPageOneBased": 106,
+          "renderSHA256": "d8442fac5223a06bdaf520807118852268c00db962d0d3b5479064fbe4b9e588"
+        },
+        {
+          "printPage": 93,
+          "pdfPageOneBased": 107,
+          "renderSHA256": "59628ee320a2af96f2cd46b7b1b8bebcb723ac6877fc3f47f8dd74e064433d78"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 61,
+      "stableID": "物理_2/061",
+      "title": "为什么电灯下面的影子很清楚，日光灯下的影子却不太清楚？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        94,
+        95
+      ],
+      "physicalPDFPages": [
+        108,
+        109
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "dc2fa35cb4ca3edd202056b010b57fffd716ff78f5654a381ac92d017e4c4bea",
+      "currentBodySHA256": "e2225499bdfefdc3c75a12f0725f5766330f2c17f26bb23aff318afac5cc621f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 94,
+          "pdfPageOneBased": 108,
+          "renderSHA256": "4539feae50a2e706e2bb99ae6d01f84c357f81474c70a1fda5ea8cc54d78c0b6"
+        },
+        {
+          "printPage": 95,
+          "pdfPageOneBased": 109,
+          "renderSHA256": "51c8792050ce7aaa9913c21ae11ef72dd70c2520b7c7ad45ef40276beb8c0563"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "四周却比较灰暗：",
+          "new": "四周却比较灰暗。",
+          "paperPrint": 94
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "全都挡住了：这样",
+          "new": "全都挡住了。这样",
+          "paperPrint": 94
+        }
+      ],
+      "verifiedAfterBodySHA256": "488441f5b7029515bd766ebfc04905a73d20bbce167ba23678fada3b35d9d538",
+      "verifiedAfterPinyinSHA256": "4b29e17623a98336ae665af4c7a03adc7274dd50e16d5ffa165b82863c6092d2",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 63,
+      "stableID": "物理_2/063",
+      "title": "为什么用红光来表示危险的讯号？",
+      "author": "吴麟初",
+      "paperPrint": [
+        98,
+        99
+      ],
+      "physicalPDFPages": [
+        112,
+        113
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "31040878f5e8740767dadabe8c550de3f0fa09c2a258b54a343fa26bd9e37e71",
+      "currentBodySHA256": "b8774686775b9c9e5916a2cfdb97c069f625089fdc2db74470f91652d96e0fb8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 98,
+          "pdfPageOneBased": 112,
+          "renderSHA256": "229a2e89ea22a99225b842c403849fbfe978b5799e28c5170eb68e38c904969a"
+        },
+        {
+          "printPage": 99,
+          "pdfPageOneBased": 113,
+          "renderSHA256": "6cf5e32e3072c62876dab6815bcea55afc5c71eae40b2e59c50193b72e4638e6"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 67,
+      "stableID": "物理_2/067",
+      "title": "为什么可用光来传送声音和图像？",
+      "author": "杜嘉珍",
+      "paperPrint": [
+        104,
+        106
+      ],
+      "physicalPDFPages": [
+        118,
+        119,
+        120
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "579baa6d6c6e9d57e394352b4df3a8e2619520655155baa4e8db6b4f68c1aa12",
+      "currentBodySHA256": "95ad964977ba67d7bd76d526b0dfd67782c3e41a05cf516d448a8d9297d86637",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 104,
+          "pdfPageOneBased": 118,
+          "renderSHA256": "ce59108bc5652aa2d6c6720877157d834e9a657b322f56dea584cdcd1fe328b0"
+        },
+        {
+          "printPage": 105,
+          "pdfPageOneBased": 119,
+          "renderSHA256": "be62e76d541194190a7f6cdde7e8a8d6ebe09bc6d5b78aa5f0fed873eb9373ff"
+        },
+        {
+          "printPage": 106,
+          "pdfPageOneBased": 120,
+          "renderSHA256": "d6ba04f39b83ea4b1d97f672da0c9cc400f368f290ded52c787bb3f0c9456a2b"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 78,
+      "stableID": "物理_2/078",
+      "title": "为什么电波的速度跟光的速度一样？",
+      "author": "朱章",
+      "paperPrint": [
+        129,
+        130
+      ],
+      "physicalPDFPages": [
+        143,
+        144
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "e446ffd401db0e9badf1301bac1919cbe7f034d57259b638de29b7f73fa2cc5f",
+      "currentBodySHA256": "0b54de2f2127d94e760c42479d21f55181593233d69f927159f0d8e7f69d27ae",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 129,
+          "pdfPageOneBased": 143,
+          "renderSHA256": "03e971420044ff72cae791c129637aa2e08a4a64a91f01e096d2096dc8cae3e6"
+        },
+        {
+          "printPage": 130,
+          "pdfPageOneBased": 144,
+          "renderSHA256": "082402be3f5055281f147f7110c4cb7cbaf5eb0f69bd21053dc50687d40df409"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "广播“刚才最后一响",
+          "new": "广播“……刚才最后一响",
+          "paperPrint": 129
+        }
+      ],
+      "verifiedAfterBodySHA256": "4cfe22fbb03c759cde680d8ed2fcd4117c7dbe259cf23dcd901508740f3e4b80",
+      "verifiedAfterPinyinSHA256": "d9fefef2085e536a11bd2a527963e3883eb2ed47768e94a2719b7a8412dda85e",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 129,
+      "stableID": "物理_2/129",
+      "title": "滚热的砂锅放在潮湿的地方，为什么要爆裂？",
+      "author": "张世经",
+      "paperPrint": [
+        11,
+        11
+      ],
+      "physicalPDFPages": [
+        25
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "71db66d8b971023a33f54b3674d1544f29ecd7254743ba082017690c508e1be8",
+      "currentBodySHA256": "a52c9a8a77ccf8d731e4ef1b5e6af12937c84be3b80641a91df2018a99adc4d3",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 11,
+          "pdfPageOneBased": 25,
+          "renderSHA256": "b851c24c012f10b5663d4341cb9372bc9bff072299b8402372e051b86a5fde27"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "notes": "Historical original retained. No expanded demonstrations or new procedure; existing modern notes untouched.",
+      "priorElectronicCandidateNoFurtherDifference": true
+    },
+    {
+      "vol": "物理_2",
+      "id": 130,
+      "stableID": "物理_2/130",
+      "title": "玻璃窗上结的冰，为什么会有各种各样的花纹？",
+      "author": "湜介",
+      "paperPrint": [
+        37,
+        39
+      ],
+      "physicalPDFPages": [
+        51,
+        52,
+        53
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "99c7f872c6121de0bcfe599d15c7d1a910d8a9cec20c7f387fe587ca1124cf2b",
+      "currentBodySHA256": "bac815ed6e614649af539e12aa004f318813cbab708011e6c191f11ace382009",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 37,
+          "pdfPageOneBased": 51,
+          "renderSHA256": "ccdc53f7456e2e55d6419cc086c3176617520586c332eff31ee576318490dabc"
+        },
+        {
+          "printPage": 38,
+          "pdfPageOneBased": 52,
+          "renderSHA256": "0ea194000f0cac660d29053cf3982e4852d6620de46ed4492262712abedc4e1f"
+        },
+        {
+          "printPage": 39,
+          "pdfPageOneBased": 53,
+          "renderSHA256": "4c373a461949e0739a09b8ba609d4b2f0b54fe2596ba2855fd9a0f170cb23f39"
+        }
+      ],
+      "figureAuditScope": "Whole title to signature and printed paragraph identity, all existing images and source preserved.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "也有地方十分少",
+          "new": "也有的地方十分少",
+          "paperPrint": 39,
+          "py": "yě yǒu de dì fang shí fēn shǎo"
+        }
+      ],
+      "verifiedAfterBodySHA256": "f3ab26f99171151e0811b564a2a53ca2a797a52dc11a2a061c586c3049437ef1",
+      "verifiedAfterPinyinSHA256": "8c978553db4591303b81371d1e1688e406ea1916e47ad024d6b75502b98ddb5b",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      }
+    }
+  ]
+}

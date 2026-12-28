@@ -1,0 +1,666 @@
+{
+  "schema": "B141-independent-paper-scope",
+  "baseline_ref": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+  "source_data_blobs": {
+    "医学_2": "f90de9e541fa3f56c457ad7b7800c90b9a75680c"
+  },
+  "source_pdfs": {
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v21-B138-metadata.json",
+  "scope_ledger_sha256": "9886ee27d8c35409ef83b078eeea92aa2464994005a4ebd669d5ffc514d2b72f",
+  "unique_ids": 20,
+  "whole": 11,
+  "partial": 9,
+  "paper_evidence_records": 50,
+  "visual_reviewed_records": 40,
+  "distinct_visual_reviewed_paper_images": 37,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_2",
+      "id": 8,
+      "stableId": "医学_2/008",
+      "title": "为什么有的眼镜能戴在眼睛里？",
+      "printed_range": [
+        13,
+        15
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-008-printed-013.png",
+          "sha256": "1ae2bc0e7b5837fdc9873cec7661e39ee3c1750313892f30390e0f203b1e247a",
+          "pdf_page": 27,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-008-printed-014.png",
+          "sha256": "52f79df475f0b92e8b720640ad2efd7c50877e2568621ad6ed73116f80098a69",
+          "pdf_page": 28,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-008-printed-015.png",
+          "sha256": "bc78d123bb2bf9f66a3ac39a966b181c6c1c59c22e8ffd15e117f86df13d88fd",
+          "pdf_page": 29,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 10,
+      "stableId": "医学_2/010",
+      "title": "为什么会患沙眼？",
+      "printed_range": [
+        16,
+        18
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-010-printed-016.png",
+          "sha256": "28553d95bba9a429a1ff79397318a39d6bc424009dabdc9a06dc34ffd1cd79f6",
+          "pdf_page": 30,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-010-printed-017.png",
+          "sha256": "8d44c18423f9bf3686bbed81a986735c80aab7a7b43b4d673e154571d11d014e",
+          "pdf_page": 31,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-010-printed-018.png",
+          "sha256": "1fdf61ddf0d0e4879ad8b2be4b1ae3885a699513d697455dff19b2f9b81cda3e",
+          "pdf_page": 32,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印16–17普通病因已目视。印18旧治疗尾未复读，故范围局部，不推断整篇。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 11,
+      "stableId": "医学_2/011",
+      "title": "为什么眼睫毛会向内倒？",
+      "printed_range": [
+        18,
+        19
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-011-printed-018.png",
+          "sha256": "1fdf61ddf0d0e4879ad8b2be4b1ae3885a699513d697455dff19b2f9b81cda3e",
+          "pdf_page": 32,
+          "visual_reviewed": false,
+          "reason": "整张未开；仅经下部题首裁片实际目视"
+        },
+        {
+          "path": "full-paper-evidence/011-print018-lower-only.png",
+          "sha256": "ef50cf08e9c40ba9ba08d7ec01977b1ccca49c979e56f45643d786a877122323",
+          "pdf_page": 32,
+          "visual_reviewed": true,
+          "scope": "仅印18下方011题首完整段落，避相邻题尾"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-011-printed-019.png",
+          "sha256": "0277aaa8f9dad929e7d65dbc4992fb9b8002c09f6b380df69ef7657110bcde5d",
+          "pdf_page": 33,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 21,
+      "stableId": "医学_2/021",
+      "title": "为什么电焊工人要戴面罩？",
+      "printed_range": [
+        32,
+        33
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-021-printed-032.png",
+          "sha256": "9d11d2f7fd886775e39d5b27cac602c552add30e7031b790a53d9cc2b2c2e7d8",
+          "pdf_page": 46,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-021-printed-033.png",
+          "sha256": "a78e3dd2ada55349470c00275177a77a95cfb06dc8e7f6fe1c570ad2a1a785de",
+          "pdf_page": 47,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 23,
+      "stableId": "医学_2/023",
+      "title": "为什么挖耳是种坏习惯？",
+      "printed_range": [
+        34,
+        35
+      ],
+      "data_author": "王国忠",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-023-printed-034.png",
+          "sha256": "f121a1a44e9c3a74e4346b47e1c206e92fd470ed97d6ec3c6b2859a42f681851",
+          "pdf_page": 48,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-023-printed-035.png",
+          "sha256": "a1fa2d1f1be2a485aed336e9c67e115facc7c8e33ed293fd2a8ca1ba46836bc9",
+          "pdf_page": 49,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印34普通耳部机制已目视，印35未开旧处置段。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 26,
+      "stableId": "医学_2/026",
+      "title": "为什么事先有准备可减少强声对耳的伤害？",
+      "printed_range": [
+        38,
+        39
+      ],
+      "data_author": "吴顺德",
+      "paper_author_reading": "吴顺德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-026-printed-038.png",
+          "sha256": "c448ca22083922212a56cebfe8c320f34f938477b5b6dfc37a10d2c9de74873a",
+          "pdf_page": 52,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-026-printed-039.png",
+          "sha256": "116e70b5b6f08668a1ca4f698a3538a1dcb4195de8dbaa77243c4f2043c92167",
+          "pdf_page": 53,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 50,
+      "stableId": "医学_2/050",
+      "title": "为什么会生风疹块？",
+      "printed_range": [
+        79,
+        81
+      ],
+      "data_author": "李长恒",
+      "paper_author_reading": "李长恒",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-050-printed-079.png",
+          "sha256": "4315e8899159ce21b5fc3cbdca90098079a37d2d4dcd051aeb47d7abca334083",
+          "pdf_page": 93,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-050-printed-080.png",
+          "sha256": "ea9a0295750444d0f45fc13e93c425e1e2047e36ee43c96442098d4de39339ab",
+          "pdf_page": 94,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-050-printed-081.png",
+          "sha256": "0459c575d765647dd2f3bddfa7f0fd7bc9a1c9f0b8d78c4be392dc400ebb99b6",
+          "pdf_page": 95,
+          "visual_reviewed": true
+        }
+      ],
+      "partial_reason": "印79–81实际目视，原书旧医疗药物段不重新补回；当前正常机制和原纸段界记录，不入生产。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 58,
+      "stableId": "医学_2/058",
+      "title": "为什么热天容易生脚湿气？",
+      "printed_range": [
+        94,
+        95
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-058-printed-094.png",
+          "sha256": "8b61b3855c662d2fdbe7b516ff99c28c26cf4bf509e31ed1149263294594fff2",
+          "pdf_page": 108,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-058-printed-095.png",
+          "sha256": "08e83df97ad088c6019f9adaf9c62d9666b9e69abe1fa710c518f2fa1ec92c5b",
+          "pdf_page": 109,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印94已目视普通真菌感染原理，未查看印95旧医疗尾，题末和署名未核，不能宣称完整。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 62,
+      "stableId": "医学_2/062",
+      "title": "为什么有的人头发会突然成片脱落？",
+      "printed_range": [
+        99,
+        102
+      ],
+      "data_author": "李树莱",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-062-printed-099.png",
+          "sha256": "e4a1a9e7b974790c29e3954d574e426af0acebdd35d42b4648c65ce9f7a8a610",
+          "pdf_page": 113,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-062-printed-100.png",
+          "sha256": "6df6e2da79339f3beee2e3e102b3c59ef0db638dadd1acc39580fc40b84fa08f",
+          "pdf_page": 114,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-062-printed-101.png",
+          "sha256": "f01143eaa26a8f8d4b1e9dbf814874c08733444455478ab8696d0ca15bcfb8a3",
+          "pdf_page": 115,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-062-printed-102.png",
+          "sha256": "588316df401e764a412a02683ee4bfe281b4ab806a7223bca992dd791e3b617c",
+          "pdf_page": 116,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印99–100普通毛发生长原因已目视，印101–102旧处方段未复读。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 72,
+      "stableId": "医学_2/072",
+      "title": "为什么发烧时要多喝开水？",
+      "printed_range": [
+        117,
+        118
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-072-printed-117.png",
+          "sha256": "e64f8a5117d01b22d02e2c6826a0e3e77a46776957e8ea844852a6d0b13b4258",
+          "pdf_page": 131,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-072-printed-118.png",
+          "sha256": "4ecd10808291b3d22e8bc0e2cc0bedf4f724540f33d22b0d89cb3b3a1d52c551",
+          "pdf_page": 132,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 81,
+      "stableId": "医学_2/081",
+      "title": "为什么有些人会失眠？",
+      "printed_range": [
+        130,
+        132
+      ],
+      "data_author": "汪道新",
+      "paper_author_reading": "汪道新",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-081-printed-130.png",
+          "sha256": "0cc3289feeb0c8b09221d158a036142fdf79ffb96c6f7199d75c122c8dca14f0",
+          "pdf_page": 144,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-081-printed-131.png",
+          "sha256": "50a2ac8e9123cc29fd18d2844c1cdd93377cc7c02ded11fe3f7a9bb663d88719",
+          "pdf_page": 145,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-081-printed-132.png",
+          "sha256": "8e17b09728046a69389de77700787ddeba31edafd308c00c772aa85c9eee80d9",
+          "pdf_page": 146,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 82,
+      "stableId": "医学_2/082",
+      "title": "为什么有时小便会出现浑浊现象？",
+      "printed_range": [
+        132,
+        134
+      ],
+      "data_author": "杜敏联、史镇洪",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-082-printed-132.png",
+          "sha256": "8e17b09728046a69389de77700787ddeba31edafd308c00c772aa85c9eee80d9",
+          "pdf_page": 146,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-082-printed-133.png",
+          "sha256": "5216219b9aa739c801b3263cb45ccf4e59034af9a0e857a280d3f75840dd0cb1",
+          "pdf_page": 147,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        },
+        {
+          "path": "full-paper-evidence/医学_2-082-printed-134.png",
+          "sha256": "514dc51fc53004f40118f7d4836591ffd4cd739e2b918bb72abdfd4b3a0fcc70",
+          "pdf_page": 148,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印132题首普通生理及一般溶解现象已目视，印133–134旧诊断试验尾未复读。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 84,
+      "stableId": "医学_2/084",
+      "title": "为什么饭前便后不洗手容易得蛔虫病？",
+      "printed_range": [
+        136,
+        137
+      ],
+      "data_author": "李雅卿",
+      "paper_author_reading": "李雅卿",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-084-printed-136.png",
+          "sha256": "2b7fddcd803a2484af477e189a45f8c1d6fde3c5868cc73c9c3ecf0711f9ebea",
+          "pdf_page": 150,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-084-printed-137.png",
+          "sha256": "f8fa30b03cc82b6a5a6cc723d5fb7cc1d38335f2ad4f46423c9e0eeb079aa376",
+          "pdf_page": 151,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 85,
+      "stableId": "医学_2/085",
+      "title": "为什么得了蛔虫病会肚子痛？",
+      "printed_range": [
+        137,
+        138
+      ],
+      "data_author": "王立德",
+      "paper_author_reading": "王立德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-085-printed-137.png",
+          "sha256": "f8fa30b03cc82b6a5a6cc723d5fb7cc1d38335f2ad4f46423c9e0eeb079aa376",
+          "pdf_page": 151,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-085-printed-138.png",
+          "sha256": "3dd05f5de122c55d4b0b5c1f03866bb1e19ca2c6c56f5f3715d6345c28344735",
+          "pdf_page": 152,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 93,
+      "stableId": "医学_2/093",
+      "title": "为什么有些地方的人容易患“粗脖子”？",
+      "printed_range": [
+        149,
+        150
+      ],
+      "data_author": "徐新民",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-093-printed-149.png",
+          "sha256": "d23c79b155be23c06e5eedc134e2c4982d918b94b6a6055c820689c2fcd7dc1c",
+          "pdf_page": 163,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-093-printed-150.png",
+          "sha256": "bd974ee8841dd1ddc622231d9d53faf2fb61c3ed5f7f368d456db1fa4b6040a7",
+          "pdf_page": 164,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印149普通甲状腺和碘原理已目视，印150旧碘干预尾未复读。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 105,
+      "stableId": "医学_2/105",
+      "title": "为什么月经初潮的少女要注意经期卫生？",
+      "printed_range": [
+        169,
+        171
+      ],
+      "data_author": "乐秀珍",
+      "paper_author_reading": "乐秀珍",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-105-printed-169.png",
+          "sha256": "724470406aadb32e513ac62b1e2de3f6ed8b8dde3c581aeb9a0790d763d27bb3",
+          "pdf_page": 183,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-105-printed-170.png",
+          "sha256": "18dd9cabee7cadf82f42851eeb38e9c06379f8e774b6e3853e76ab856543fb7f",
+          "pdf_page": 184,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-105-printed-171.png",
+          "sha256": "0195ad58ab4ab242da5b031f14ab988d1bb7a33d247bf094b4b9fc1240cc94b5",
+          "pdf_page": 185,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 113,
+      "stableId": "医学_2/113",
+      "title": "为什么会生阑尾炎？",
+      "printed_range": [
+        188,
+        189
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-113-printed-188.png",
+          "sha256": "ed400d2cad70d8c400873c6800eb3af8a7054f7fe5053ee971e36773141aafba",
+          "pdf_page": 202,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-113-printed-189.png",
+          "sha256": "16b77c6950d039b010ca505cc2303ef95f7b1114ff32e548caa117c1bc84f9ef",
+          "pdf_page": 203,
+          "visual_reviewed": true
+        }
+      ],
+      "partial_reason": "印188–189原题全部页实际目视；旧自行判断及治疗段不恢复，按普通原理部分证据单列。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 115,
+      "stableId": "医学_2/115",
+      "title": "为什么会发生“落枕”？",
+      "printed_range": [
+        193,
+        194
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-115-printed-193.png",
+          "sha256": "024d7470c9f048ab4cf7d24076270179280633873146a5e526a2244f686c060b",
+          "pdf_page": 207,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-115-printed-194.png",
+          "sha256": "e5fa0248851bad4c32dfefb4fd6709283aa009b46244b0a6f9f2c714f854c6ea",
+          "pdf_page": 208,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 119,
+      "stableId": "医学_2/119",
+      "title": "小腿抽筋会伤害身体吗？",
+      "printed_range": [
+        203,
+        204
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": null,
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-119-printed-203.png",
+          "sha256": "6a13d07c9bd89455d5c9077c3c10dd9114660aaf2b8bf86a8aa6a5e7fefc88a7",
+          "pdf_page": 217,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-119-printed-204.png",
+          "sha256": "35e5ba41d86197614daeec8a16bae3b1d9cefeca91f80e31fb36c18ea02f0e92",
+          "pdf_page": 218,
+          "visual_reviewed": false,
+          "reason": "相应旧限制或未核尾不重开"
+        }
+      ],
+      "partial_reason": "印203普通肌肉机制与确已删旧动物处理段所在页目视，不复原该段；印204未复读旧具体处理尾。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 125,
+      "stableId": "医学_2/125",
+      "title": "为什么青少年容易发生脊柱弯曲？",
+      "printed_range": [
+        194,
+        196
+      ],
+      "data_author": "史镇洪",
+      "paper_author_reading": "史镇洪",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-125-printed-194.png",
+          "sha256": "e5fa0248851bad4c32dfefb4fd6709283aa009b46244b0a6f9f2c714f854c6ea",
+          "pdf_page": 208,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-125-printed-195.png",
+          "sha256": "d558d3a436cb81fea97feee69cb8f53e2020c69ce03e10c939dcbb07613e8d4f",
+          "pdf_page": 209,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-125-printed-196.png",
+          "sha256": "4b88db5cabc19f9937150014850f9d1436e599341540006ba2b9b55b1a164ea2",
+          "pdf_page": 210,
+          "visual_reviewed": true
+        }
+      ]
+    }
+  ],
+  "supplemental_detail_evidence": []
+}

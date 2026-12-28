@@ -1,0 +1,17 @@
+{
+  "lastActualOnlineUnique": 1138,
+  "lastActualMaster": "785ca47229b416080734481506ba190873df27bd",
+  "lastActualPages": "aefc8cfe7ead1c118384e4a73821ea1387279ed4",
+  "B107_116": {
+    "masterRefUpdated": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+    "pagesRefUpdated": "4286d3bfd8ff7de0a6820f61246310335be7f390",
+    "workflow": 52338773118,
+    "status": "official build checkout in_progress; actual HTTP/Chrome not yet accepted"
+  },
+  "B118_127": {
+    "frozenMasterCommit": "e298a0df8deb7e36445ccb76dfa7588abf693b28",
+    "frozenPagesCommit": "8b506f0708d590d951db37fa45efde0ec096f40e",
+    "status": "native exact approvals and commit proof passed, refs held until previous workflow actually accepted"
+  },
+  "authorizedPartial127": "isolated local candidate independently PASS, no online count, paper remains partial"
+}

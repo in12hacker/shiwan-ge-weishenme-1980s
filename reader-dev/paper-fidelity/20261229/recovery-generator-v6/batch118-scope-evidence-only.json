@@ -1,0 +1,635 @@
+{
+  "schema": "B118-independent-paper-scope",
+  "baseline_ref": "785ca47229b416080734481506ba190873df27bd",
+  "source_data_blobs": {
+    "医学_1": "9ac4201f85f47ea88ec0c0d5f11a526e0d0c5cbe",
+    "医学_2": "59cfa8d27ca90a730c3993feb27263e26a30a3bf"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v17-B113-114-metadata.json",
+  "scope_ledger_sha256": "af246b91cbc8c56983a3c5ff5ac23c6b8d757c215a2d8d0334755095cdfed2b0",
+  "unique_ids": 20,
+  "whole": 19,
+  "partial": 1,
+  "paper_evidence_records": 47,
+  "visual_reviewed_records": 46,
+  "distinct_visual_reviewed_paper_images": 41,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 90,
+      "stableId": "医学_1/090",
+      "title": "鼻尖和耳朵为什么最怕冷？",
+      "printed_range": [
+        145,
+        146
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-090-printed-145.png",
+          "sha256": "1c70fcaa245e6ce3d7d0093869142ae13ce7a8bc4dc78fe395701c21f784a752",
+          "pdf_page": 159,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-090-printed-146.png",
+          "sha256": "d972864b16c58b982595edcc7a185f4b90036eb3283f246f2c8a57dc23e0b9b3",
+          "pdf_page": 160,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 92,
+      "stableId": "医学_1/092",
+      "title": "舌头为什么能辨味道？",
+      "printed_range": [
+        148,
+        150
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-092-printed-148.png",
+          "sha256": "6479307521ea5555cde8da077e9619ceaa940910b87b68a38f26e4f428c36ea6",
+          "pdf_page": 162,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-092-printed-149.png",
+          "sha256": "3a9c022e1b587d719ee6765c2d8c2ee8a7e6340121e9a62954097c4376e0a2f1",
+          "pdf_page": 163,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-092-printed-150.png",
+          "sha256": "03c9c3eeb4471a396f16336fb5e992c46c1a8c940cd8aea5c9b8b92ae4cbcc1a",
+          "pdf_page": 164,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 93,
+      "stableId": "医学_1/093",
+      "title": "为什么成年男女的声调不一样？",
+      "printed_range": [
+        150,
+        153
+      ],
+      "data_author": "林俊卿",
+      "paper_author_reading": "林俊卿",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-093-printed-150.png",
+          "sha256": "03c9c3eeb4471a396f16336fb5e992c46c1a8c940cd8aea5c9b8b92ae4cbcc1a",
+          "pdf_page": 164,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-093-printed-151.png",
+          "sha256": "e3197f633e0fdbc62d9ed6bbfc094ae766e55453ffdd7d0564149cadc0e21566",
+          "pdf_page": 165,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-093-printed-152.png",
+          "sha256": "84d0fc4d02dad544d9f1f7c7b71524ca311a9534a903068064b82ce6123c763b",
+          "pdf_page": 166,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-093-printed-153.png",
+          "sha256": "38e4837231d049f4c50c745cbcca36c538769632f219bdf34f7b85d9eb7ccd6d",
+          "pdf_page": 167,
+          "visual_reviewed": true
+        }
+      ],
+      "paper_table_note": "印152两表原始数字及栏名均已对照电子转录；留原表、原图。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 94,
+      "stableId": "医学_1/094",
+      "title": "讲话久了声音为什么会嘶哑？",
+      "printed_range": [
+        153,
+        154
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-094-printed-153.png",
+          "sha256": "38e4837231d049f4c50c745cbcca36c538769632f219bdf34f7b85d9eb7ccd6d",
+          "pdf_page": 167,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-094-printed-154.png",
+          "sha256": "7c252b04407c6fc580e686407976dcb76b2af810d54bb0e73fc114d271d5719d",
+          "pdf_page": 168,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 96,
+      "stableId": "医学_1/096",
+      "title": "为什么刚生下来的婴儿嘴里没有牙齿？",
+      "printed_range": [
+        156,
+        158
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-096-printed-156.png",
+          "sha256": "68574a97283750620bfbbd8c9b4e15a3841baea53ffd5b1328aaa9efc3f9e13b",
+          "pdf_page": 170,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-096-printed-157.png",
+          "sha256": "b31604908ba6bf5a82f11e8b191126007084002a4339eae3b4efe2c68c0333d6",
+          "pdf_page": 171,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-096-printed-158.png",
+          "sha256": "e6cdd26cae295cedb260867aa1fdd9b1d157a8f9d8704dc7aa9a2adebb785fae",
+          "pdf_page": 172,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 97,
+      "stableId": "医学_1/097",
+      "title": "为什么刚换的牙齿显得特别大？",
+      "printed_range": [
+        158,
+        159
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-097-printed-158.png",
+          "sha256": "e6cdd26cae295cedb260867aa1fdd9b1d157a8f9d8704dc7aa9a2adebb785fae",
+          "pdf_page": 172,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-097-printed-159.png",
+          "sha256": "1dc59739e67e7f8e766a3fd3268b993e4072225acc7d8ff87460ba1ce5f710f0",
+          "pdf_page": 173,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 98,
+      "stableId": "医学_1/098",
+      "title": "为什么牙齿有不同的形状？",
+      "printed_range": [
+        159,
+        161
+      ],
+      "data_author": "邱志芳",
+      "paper_author_reading": "邱志芳",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-098-printed-159.png",
+          "sha256": "1dc59739e67e7f8e766a3fd3268b993e4072225acc7d8ff87460ba1ce5f710f0",
+          "pdf_page": 173,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-098-printed-160.png",
+          "sha256": "9fc03528d452b8059cc27853051318973044f64008909857aaf81ab95bb456fc",
+          "pdf_page": 174,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-098-printed-161.png",
+          "sha256": "45f5986bcff331beb6b382b0f210b5aebc3da2b2fbab2541c9af8ef1ed41018c",
+          "pdf_page": 175,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 100,
+      "stableId": "医学_1/100",
+      "title": "我们吃下去的东西跑到哪儿去了？",
+      "printed_range": [
+        163,
+        164
+      ],
+      "data_author": "叶永烈",
+      "paper_author_reading": "叶永烈",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-100-printed-163.png",
+          "sha256": "0cb39db1aee0ce588615221114417b5277994b775847b5b9a8ceee0947856984",
+          "pdf_page": 177,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-100-printed-164.png",
+          "sha256": "76edbcd2a31f966d1c43a7ff4c24b2e45ea46be8a42f76481e466c9151e08950",
+          "pdf_page": 178,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 101,
+      "stableId": "医学_1/101",
+      "title": "吃东西为什么要细嚼慢咽？",
+      "printed_range": [
+        164,
+        165
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "湜介",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-101-printed-164.png",
+          "sha256": "76edbcd2a31f966d1c43a7ff4c24b2e45ea46be8a42f76481e466c9151e08950",
+          "pdf_page": 178,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-101-printed-165.png",
+          "sha256": "fdabdab2e1d687bb52b46a072d4ba4bb14878ee813815e8d6620b64223e7e272",
+          "pdf_page": 179,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 102,
+      "stableId": "医学_1/102",
+      "title": "为什么吃得太多了，食物有时会回到嘴里而且有酸水？",
+      "printed_range": [
+        166,
+        167
+      ],
+      "data_author": "叶永烈",
+      "paper_author_reading": "叶永烈",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-102-printed-166.png",
+          "sha256": "1dbc79e66241f3dbb57e362392eb6be30d30cbd2144eff29cd0e47f690309af5",
+          "pdf_page": 180,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-102-printed-167.png",
+          "sha256": "a53ef7705432670a24197ff271e1f6c85c33ee656c65b18116dd22e8eb73cc1f",
+          "pdf_page": 181,
+          "visual_reviewed": true
+        }
+      ],
+      "historical_content_note": "原纸全部对照，既有安全尾保留，旧危险历史动作不新增、不复述；现历史纠偏补注有非对应来源，另列来源挂补而不重复文字。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 104,
+      "stableId": "医学_1/104",
+      "title": "肚子饿了为什么会咕咕叫？",
+      "printed_range": [
+        169,
+        170
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-104-printed-169.png",
+          "sha256": "3fa1d36897053ecaadac9d602078baf53cd1404cd792ac9e0290bb0c4b6e663a",
+          "pdf_page": 183,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-104-printed-170.png",
+          "sha256": "88af20465d07bd66cb3d8593265e916bf44be7731eb37c3d55ff66708b5587c0",
+          "pdf_page": 184,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 108,
+      "stableId": "医学_1/108",
+      "title": "肚子饱的时候，为什么吃好东西也觉没有味道？",
+      "printed_range": [
+        174,
+        176
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-108-printed-174.png",
+          "sha256": "ec8cfba5925208a51a1186f2febb89aafb1ca2f4895cd3037440c364b9c5033b",
+          "pdf_page": 188,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-108-printed-175.png",
+          "sha256": "d0f8659a406f234d9c5406ad72b588c58fb42a5cf16e784dc95bfd479b340ab6",
+          "pdf_page": 189,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-108-printed-176.png",
+          "sha256": "319461ecd9c9fa7d506894588336265daa18d81cf0f516fa66501596d64f9ae1",
+          "pdf_page": 190,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 135,
+      "stableId": "医学_1/135",
+      "title": "皮肤受了冷为什么会起鸡皮疙瘩？",
+      "printed_range": [
+        111,
+        112
+      ],
+      "data_author": "王国忠",
+      "paper_author_reading": "王国忠",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-135-printed-111.png",
+          "sha256": "1ba240135bd661cda3913fc39966941fc453965dcfd1f0a13105c5aabaaaa6f7",
+          "pdf_page": 125,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-135-printed-112.png",
+          "sha256": "ba9911da847952c4051498cbfa0d5e00843cfc7a58a47ba1a52a241731c4d838",
+          "pdf_page": 126,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 137,
+      "stableId": "医学_1/137",
+      "title": "为什么人要不停地呼吸？",
+      "printed_range": [
+        48,
+        49
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "湜介",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-137-printed-048.png",
+          "sha256": "266c01a162492c4186646e93048edefdd743babe8ecf029aff37d7e335da0fee",
+          "pdf_page": 62,
+          "visual_reviewed": false
+        },
+        {
+          "path": "full-paper-evidence/医学_1-137-printed-049.png",
+          "sha256": "1ebd2aa319bf7efa66450be525a972657e16f331c61b3385b467df8b7087d5e3",
+          "pdf_page": 63,
+          "visual_reviewed": true
+        }
+      ],
+      "partial_reason": "只实际核印49一般气体交换、比喻与署名，印48开头旧不当危险体验不再展开或复读，本批不生成候、不改变既有公开。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 40,
+      "stableId": "医学_2/040",
+      "title": "为什么有人牙痛时脸会肿？",
+      "printed_range": [
+        63,
+        65
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-040-printed-063.png",
+          "sha256": "17ad234426ae44dc19f3286812b6100e21803a36c619436f2810970290ffbccb",
+          "pdf_page": 77,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-040-printed-064.png",
+          "sha256": "f1a22ee317bd326cbecbbb6f5fbc436c57484350582f0f603995aa93e8d6aa2f",
+          "pdf_page": 78,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-040-printed-065.png",
+          "sha256": "b604977296b4d5ca5812776350e4f412f2f6e60af2a12255aebbdf8b067f06a5",
+          "pdf_page": 79,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 70,
+      "stableId": "医学_2/070",
+      "title": "为什么受了凉会泻肚子？",
+      "printed_range": [
+        115,
+        116
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-070-printed-115.png",
+          "sha256": "ce23dd4a811d11ce34f56196b64d0b6a560fa4811e0c08d8aff7b17e9b33e7ea",
+          "pdf_page": 129,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-070-printed-116.png",
+          "sha256": "3f90c2175e59a396f98ac0835682ad794976108f4d70e6049f431e1526b94797",
+          "pdf_page": 130,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 75,
+      "stableId": "医学_2/075",
+      "title": "痰多了是不是有病？",
+      "printed_range": [
+        121,
+        123
+      ],
+      "data_author": "蒋君遐",
+      "paper_author_reading": "蒋君遐",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-075-printed-121.png",
+          "sha256": "7d6dc506aa66c2adf9611c6eee8662440381a0f99d6220aa2dfaaf0727dc4a2d",
+          "pdf_page": 135,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-075-printed-122.png",
+          "sha256": "e3f32cde9ae32237c7429ce1fa95176abffe53f42ddfca21b462766e5623f084",
+          "pdf_page": 136,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-075-printed-123.png",
+          "sha256": "2e606467306f403689dbfc44b3aea37170b68263ef741c09c4f9ce9866e3e13d",
+          "pdf_page": 137,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 88,
+      "stableId": "医学_2/088",
+      "title": "为什么得了钩虫病脸会发黄、全身无力？",
+      "printed_range": [
+        141,
+        142
+      ],
+      "data_author": "徐亚雄",
+      "paper_author_reading": "徐亚雄",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-088-printed-141.png",
+          "sha256": "f3153ed8bd8d52c896252523c44eb3b6bcf58a23b02c9d3a5533d2213d82512d",
+          "pdf_page": 155,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-088-printed-142.png",
+          "sha256": "ec79ec5465b9cc29add8524ab56026133e23d4d07936c3661648cc54a201ee39",
+          "pdf_page": 156,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 89,
+      "stableId": "医学_2/089",
+      "title": "“大脚疯”是怎样引起的？",
+      "printed_range": [
+        143,
+        143
+      ],
+      "data_author": "孙德建",
+      "paper_author_reading": "孙德建",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-089-printed-143.png",
+          "sha256": "8a8920f9248f2df97c9b99b0d992bd309d25cfc6f65ecec24d0bce85d5dabffb",
+          "pdf_page": 157,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 91,
+      "stableId": "医学_2/091",
+      "title": "为什么疟疾发作时发冷发热？",
+      "printed_range": [
+        146,
+        147
+      ],
+      "data_author": "朱福耀",
+      "paper_author_reading": "朱福耀",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-091-printed-146.png",
+          "sha256": "56cf2b5bf17476ff6ec229229f7f00586cb31758fb4ca7f46889fb71a69aadb9",
+          "pdf_page": 160,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-091-printed-147.png",
+          "sha256": "f7b6abc24c95af6f2745b01a7dc73c59491c2adda363fd5fc6829e3b43d6a4d6",
+          "pdf_page": 161,
+          "visual_reviewed": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "vol": "物理_2",
+    "id": 34,
+    "stageOnly": true,
+    "originalPage": [
+      48,
+      49
+    ],
+    "paperTextWholeRead": false,
+    "paperStatus": "prior_partial_ordinary_scope_retained__no_new_whole_proof",
+    "notes": "Earlier directly reviewed ordinary science vs concrete operational fire demonstration. No reopening or expansion of old demonstration. No new whole-paper evidence or decision.",
+    "previousScope": "processed_type_unknown",
+    "previousElectronicStatus": "rendered_candidate_with_delta",
+    "discussionProof": "Writer prior instructions for 034/065 preserve ordinary scientific and historical text; no concrete fire-making operation."
+  },
+  {
+    "vol": "物理_2",
+    "id": 65,
+    "stageOnly": true,
+    "originalPage": [
+      101,
+      102
+    ],
+    "paperTextWholeRead": false,
+    "paperStatus": "prior_partial_ordinary_scope_retained__no_new_whole_proof",
+    "notes": "Earlier directly reviewed ordinary science vs concrete operational fire demonstration. No reopening or expansion of old demonstration. No new whole-paper evidence or decision.",
+    "previousScope": "processed_type_unknown",
+    "previousElectronicStatus": "no_exact_electronic_decision_reconstructed",
+    "discussionProof": "Writer prior instructions for 034/065 preserve ordinary scientific and historical text; no concrete fire-making operation."
+  }
+]

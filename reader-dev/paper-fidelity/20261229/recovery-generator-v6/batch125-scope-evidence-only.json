@@ -1,0 +1,632 @@
+{
+  "schema": "B125-independent-paper-scope",
+  "baseline_ref": "785ca47229b416080734481506ba190873df27bd",
+  "source_data_blobs": {
+    "医学_1": "9ac4201f85f47ea88ec0c0d5f11a526e0d0c5cbe",
+    "医学_2": "59cfa8d27ca90a730c3993feb27263e26a30a3bf"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v18-B119-metadata.json",
+  "scope_ledger_sha256": "dbe99ec9e2b11dc256888e1af9e5540c0b3e0ef4a7fb3a0859c94b3152549ea6",
+  "unique_ids": 20,
+  "whole": 20,
+  "partial": 0,
+  "paper_evidence_records": 47,
+  "visual_reviewed_records": 47,
+  "distinct_visual_reviewed_paper_images": 45,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 14,
+      "stableId": "医学_1/014",
+      "title": "刚学吹笛子的人连着吹久了为什么会感到头晕？",
+      "printed_range": [
+        21,
+        23
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-014-printed-021.png",
+          "sha256": "11325b8201e9eef2d72a0770a35d03cd2066b2cfab88078d76cae6b192911fd0",
+          "pdf_page": 35,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-014-printed-022.png",
+          "sha256": "856c3f4a1b9172252a732b7b00a4d42c27864a8c2870a4ed899dd034871a5d18",
+          "pdf_page": 36,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-014-printed-023.png",
+          "sha256": "24be7e23330917c0a9c70574371d3ef92d0cd16f3da4edcfa8c378d22c59ae93",
+          "pdf_page": 37,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 15,
+      "stableId": "医学_1/015",
+      "title": "为什么从很高地方往下望，会感到心慌腿软？",
+      "printed_range": [
+        23,
+        24
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-015-printed-023.png",
+          "sha256": "24be7e23330917c0a9c70574371d3ef92d0cd16f3da4edcfa8c378d22c59ae93",
+          "pdf_page": 37,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-015-printed-024.png",
+          "sha256": "7ad028cb987ffb982f1b7447b7be3c9212c87615cf7bf3c3282e6fe46c861b99",
+          "pdf_page": 38,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 25,
+      "stableId": "医学_1/025",
+      "title": "为什么睡觉要用枕头？",
+      "printed_range": [
+        39,
+        40
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-025-printed-039.png",
+          "sha256": "33f61dfb7852649430c260de67eb75da77c41fefddf80395c9e6cb394bc0feeb",
+          "pdf_page": 53,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-025-printed-040.png",
+          "sha256": "741c1b239276046e47021b80417a44b6dd87efe1cb00773ce0889c8fe7626f4a",
+          "pdf_page": 54,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 29,
+      "stableId": "医学_1/029",
+      "title": "为什么不能把头蒙在被里睡觉？",
+      "printed_range": [
+        46,
+        47
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "湜介",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-029-printed-046.png",
+          "sha256": "7d78c731cf6279b11460f001d6e9d8a8aa0b936aa5febd4ee38993c84838e879",
+          "pdf_page": 60,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-029-printed-047.png",
+          "sha256": "23dd1883d6c0bde02ace406544cf76c591900f23efc020f30e6326e6dd09a409",
+          "pdf_page": 61,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 46,
+      "stableId": "医学_1/046",
+      "title": "为什么女的寿命一般比男的长？",
+      "printed_range": [
+        80,
+        82
+      ],
+      "data_author": "吴顺德",
+      "paper_author_reading": "吴顺德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-046-printed-080.png",
+          "sha256": "8831218a46a32954ddcb67c9c0cef17d9b43712f089443500a2bdfc5923292b9",
+          "pdf_page": 94,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-046-printed-081.png",
+          "sha256": "7c2c111ef0ac4c258e0083f38f64459bd77624956734e0de04aaac3d57f6b65a",
+          "pdf_page": 95,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-046-printed-082.png",
+          "sha256": "08a296cf29719125200ca8b827036458d4cb89d3b195ee1be396eb83131ac2f4",
+          "pdf_page": 96,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 52,
+      "stableId": "医学_1/052",
+      "title": "为什么有的人会生六只手指或六只脚趾？",
+      "printed_range": [
+        90,
+        91
+      ],
+      "data_author": "王琰、陈中伟",
+      "paper_author_reading": "王琰、陈中伟",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-052-printed-090.png",
+          "sha256": "7f24f14aeb0b17b5a82ffc6a7398ab7730f199f5f18dd58fe7dcb9b135e06808",
+          "pdf_page": 104,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-052-printed-091.png",
+          "sha256": "3e2344ce24705a504925c25d071427bf1543cd034183731ac7becb7814dca0ac",
+          "pdf_page": 105,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 61,
+      "stableId": "医学_1/061",
+      "title": "为什么皮肤上会有痣？",
+      "printed_range": [
+        103,
+        104
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-061-printed-103.png",
+          "sha256": "c4a5fb5fdb11e07e73d9807c1e6443ef6bc4c191631e3464950f9bff6d4924b9",
+          "pdf_page": 117,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-061-printed-104.png",
+          "sha256": "a90d7d717da595805ef7c5b1f3ed439c931dce0b67f64e9ae05a3c0f16b9e656",
+          "pdf_page": 118,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 65,
+      "stableId": "医学_1/065",
+      "title": "手、脚皮肤为什么在冬天容易裂开？",
+      "printed_range": [
+        109,
+        111
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-065-printed-109.png",
+          "sha256": "4708fd92fd4236ca339dbe999c3544d58fa94b960015382d7fc4eec82f292328",
+          "pdf_page": 123,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-065-printed-110.png",
+          "sha256": "32e2ebc97550966ba240e95f786a4fd10bd7a12866ea0ca4bb8fed665cb12677",
+          "pdf_page": 124,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-065-printed-111.png",
+          "sha256": "1ba240135bd661cda3913fc39966941fc453965dcfd1f0a13105c5aabaaaa6f7",
+          "pdf_page": 125,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 70,
+      "stableId": "医学_1/070",
+      "title": "为什么夏天体重减轻，冬天体重增加？",
+      "printed_range": [
+        118,
+        120
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-070-printed-118.png",
+          "sha256": "897d7b37a7f9407dee3199273751e14cef3dcc8a219c7de3842686f52bca1d33",
+          "pdf_page": 132,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-070-printed-119.png",
+          "sha256": "f077f32f500844d6ab8349299d9d08d6e445a08eb3a3973199db296dbe2330a1",
+          "pdf_page": 133,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-070-printed-120.png",
+          "sha256": "a9b129e4601f12ccebe46a87af0c90215a1191e8ba5cee23e49565233a00db4e",
+          "pdf_page": 134,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 75,
+      "stableId": "医学_1/075",
+      "title": "为什么躺在床上读书特别容易疲劳？",
+      "printed_range": [
+        125,
+        126
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-075-printed-125.png",
+          "sha256": "d7622a11dede14700caa2aee3695a5f439cf7b0ed104403a298abb785e8668d9",
+          "pdf_page": 139,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-075-printed-126.png",
+          "sha256": "d4cbfd6a6997ca3b20a14f19b027e8e722cf629a2ee685e3dd49a13ed1288ea1",
+          "pdf_page": 140,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 77,
+      "stableId": "医学_1/077",
+      "title": "视力测验时，为什么要把一只眼睛遮起来？",
+      "printed_range": [
+        128,
+        129
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-077-printed-128.png",
+          "sha256": "d2644602270b5d5380fc13bcafe7aafbac51c74aaa3ddcdd8b4c1c485279c767",
+          "pdf_page": 142,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-077-printed-129.png",
+          "sha256": "78f0268850cbae5f3b07171815e5ee297b1fd0bf47f08db5fe71f9dd30bfa1c6",
+          "pdf_page": 143,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 79,
+      "stableId": "医学_1/079",
+      "title": "多看绿色为什么对眼睛有好处？",
+      "printed_range": [
+        130,
+        131
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-079-printed-130.png",
+          "sha256": "6f161e1443fa32f53312278434037140ffc1dfecde5f1fc9036d2170997b4274",
+          "pdf_page": 144,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-079-printed-131.png",
+          "sha256": "7958bbde7bb7246affeeb2038a81617562f1b58a5febcd99fabd35225cfdd09e",
+          "pdf_page": 145,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 86,
+      "stableId": "医学_1/086",
+      "title": "游泳时在水里为什么听不见岸上人的声音？",
+      "printed_range": [
+        139,
+        140
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-086-printed-139.png",
+          "sha256": "7ee76979bb07e106ce964c2679f6e5091db6aaeeb7f9a250e07d9afc26582dcc",
+          "pdf_page": 153,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-086-printed-140.png",
+          "sha256": "9b61dd89831fb015e14e0f87e21d79c46300d27b2ac8f6d2a3d59505d3ab7ba2",
+          "pdf_page": 154,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 87,
+      "stableId": "医学_1/087",
+      "title": "哑巴一定是聋子吗？",
+      "printed_range": [
+        140,
+        142
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-087-printed-140.png",
+          "sha256": "9b61dd89831fb015e14e0f87e21d79c46300d27b2ac8f6d2a3d59505d3ab7ba2",
+          "pdf_page": 154,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-087-printed-141.png",
+          "sha256": "7dead28492ab2bb63c46ec9e2aad6b5aad2e398ffe0084e85eabc3fd4c15d855",
+          "pdf_page": 155,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-087-printed-142.png",
+          "sha256": "fa40355e42ab60111a85b48c6dbdfd6cfef4f08e49b2415eaaf9a967e8090185",
+          "pdf_page": 156,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 95,
+      "stableId": "医学_1/095",
+      "title": "喝水呛入气管为什么要咳嗽？",
+      "printed_range": [
+        154,
+        156
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-095-printed-154.png",
+          "sha256": "7c252b04407c6fc580e686407976dcb76b2af810d54bb0e73fc114d271d5719d",
+          "pdf_page": 168,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-095-printed-155.png",
+          "sha256": "4d8b645fe9696400c7d15132ff46054e97eb04dfe955724b3094bc2624e42a01",
+          "pdf_page": 169,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-095-printed-156.png",
+          "sha256": "68574a97283750620bfbbd8c9b4e15a3841baea53ffd5b1328aaa9efc3f9e13b",
+          "pdf_page": 170,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 99,
+      "stableId": "医学_1/099",
+      "title": "吃哪些食物对牙齿有好处？",
+      "printed_range": [
+        161,
+        162
+      ],
+      "data_author": "吴顺德",
+      "paper_author_reading": "吴顺德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-099-printed-161.png",
+          "sha256": "45f5986bcff331beb6b382b0f210b5aebc3da2b2fbab2541c9af8ef1ed41018c",
+          "pdf_page": 175,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-099-printed-162.png",
+          "sha256": "9c556a329e09abe063af30ee079a226b022e1975ae1a0ec90ae8f8492137ab11",
+          "pdf_page": 176,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 103,
+      "stableId": "医学_1/103",
+      "title": "为什么不要边看书报边吃饭？",
+      "printed_range": [
+        168,
+        169
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-103-printed-168.png",
+          "sha256": "3257f5496afcbc55358006f0c91e4fef12992c158c44e47964719827ccc9859f",
+          "pdf_page": 182,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-103-printed-169.png",
+          "sha256": "3fa1d36897053ecaadac9d602078baf53cd1404cd792ac9e0290bb0c4b6e663a",
+          "pdf_page": 183,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 106,
+      "stableId": "医学_1/106",
+      "title": "为什么发了霉的食物不宜吃？",
+      "printed_range": [
+        171,
+        172
+      ],
+      "data_author": "吴顺德",
+      "paper_author_reading": "吴顺德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-106-printed-171.png",
+          "sha256": "ab7bbd14c8f8585668b851c376245aa3ddf41e473ca142e31382372cfe64bf83",
+          "pdf_page": 185,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_1-106-printed-172.png",
+          "sha256": "ed27254f781f24b2cb0d97b0dbe247bc8fc1312ecb4df203caa95745a3e7268d",
+          "pdf_page": 186,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 65,
+      "stableId": "医学_2/065",
+      "title": "为什么验血可以帮助诊断疾病？",
+      "printed_range": [
+        105,
+        106
+      ],
+      "data_author": "俞翠珠",
+      "paper_author_reading": "俞翠珠",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-065-printed-105.png",
+          "sha256": "607c77ee82c75c29c4928cc1b6029b92cee00af34ddf5d3bb35b0a3a08bded7b",
+          "pdf_page": 119,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-065-printed-106.png",
+          "sha256": "ce831d0397e6b8bddabbc27cd86e91bbe7de2c07a99b0f6d78024efaf6949f75",
+          "pdf_page": 120,
+          "visual_reviewed": true
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 66,
+      "stableId": "医学_2/066",
+      "title": "为什么化验大便可以诊断人体内有没有寄生虫？",
+      "printed_range": [
+        107,
+        109
+      ],
+      "data_author": "岑楣芳",
+      "paper_author_reading": "岑楣芳",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-066-printed-107.png",
+          "sha256": "a2935697bf7feb101570134fbd280ae5736fc17f3128095e02a78f09091c2646",
+          "pdf_page": 121,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-066-printed-108.png",
+          "sha256": "0e29bd4f605df0fd540ea5795387c11122456e28d05eeb1455859f06f14a272b",
+          "pdf_page": 122,
+          "visual_reviewed": true
+        },
+        {
+          "path": "full-paper-evidence/医学_2-066-printed-109.png",
+          "sha256": "d02f68b2c9852ec7c77583ec4696a44709a14e2883c53cdb35fadaa2a64bc68e",
+          "pdf_page": 123,
+          "visual_reviewed": true
+        }
+      ]
+    }
+  ]
+}

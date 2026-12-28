@@ -1,0 +1,18 @@
+{
+  "state": "actual candidate PASS and native64 all exact; no refs updated, previous workflow pending",
+  "paths": 64,
+  "articleIDs": 48,
+  "priorApprovedRevisions": 44,
+  "netNew": 4,
+  "originalParagraphs": 304,
+  "originalPinyin": 30460,
+  "anchoredModernCorrections": 40,
+  "greenSafetyTails": 26,
+  "originalFigures": 93,
+  "approvedDynamicPrintFigures": 36,
+  "originalProtectionNoStore": "medical1/106 existing no-store retained; other47 ordinary cache behavior",
+  "sourceRepairs": "3 exact previous record/card sources, article102 correct after3 links and unchanged correct after13",
+  "existingAnchorRemaps": "6 old adjacent original paragraphs byte-identical, shifted numbers after earlier layout; cards text/source unchanged",
+  "nativeReadRetry": "physics2 baseline read transient generic failure only, exact normal reread succeeded, all64 approved, no policy denial",
+  "deltaSHA256": "678af467a03ea57410e806aa261cfcd58d389b026f569b34f2f10956415a3686"
+}
