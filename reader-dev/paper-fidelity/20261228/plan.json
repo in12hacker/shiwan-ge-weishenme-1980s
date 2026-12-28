@@ -1,0 +1,84 @@
+{
+  "method": "tesseract 5 chi_sim tessdata_fast, psm3 220dpi grayscale per full original scan page. Raw OCR unreviewed, never as final article; exact paper alignment, page and article source checks, separate modern science corrections, old figures preserved; no reconstruction of known actual restricted technical passages.",
+  "model_sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730",
+  "volumes": {
+    "医学_1": 226,
+    "医学_2": 223,
+    "动物_1": 262,
+    "动物_2": 249,
+    "地学_1": 287,
+    "天文_1": 322,
+    "数学_1": 344,
+    "植物_1": 318,
+    "植物_2": 289,
+    "气象_1": 281,
+    "化学_1": 284,
+    "化学_2": 247,
+    "物理_1": 247,
+    "物理_2": 241
+  },
+  "pdf_sha256": {
+    "医学_1": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486",
+    "医学_2": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74",
+    "动物_1": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+    "动物_2": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+    "地学_1": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+    "天文_1": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+    "数学_1": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+    "植物_1": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+    "植物_2": "e6911e4ba283833ab9b78db830acfc9cda15a08645ea15e2856fe4ca28e58eeb",
+    "气象_1": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "化学_1": "b55264d7b7c71e0ca783cfac99bc4e37663914132a5343c1d044a12a8ed2fcfe",
+    "化学_2": "f92abc846f57907fee3826913d9b93a17e6720d5ed28c6bb46cddd74eea45a47",
+    "物理_1": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4",
+    "物理_2": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4"
+  },
+  "known_manual_targeted_spans": {
+    "化学_1": [
+      [
+        254,
+        259,
+        14
+      ]
+    ],
+    "化学_2": [
+      [
+        77,
+        79,
+        13
+      ]
+    ],
+    "气象_1": [
+      [
+        253,
+        255,
+        14
+      ]
+    ],
+    "物理_1": [
+      [
+        77,
+        79,
+        14
+      ],
+      [
+        159,
+        161,
+        14
+      ],
+      [
+        165,
+        168,
+        14
+      ]
+    ],
+    "物理_2": [
+      [
+        220,
+        224,
+        14
+      ]
+    ]
+  },
+  "total_pages": 3820
+}
