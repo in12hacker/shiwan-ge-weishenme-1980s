@@ -1,0 +1,21 @@
+{
+  "state": "actual independently accepted candidate; native approval and real online verification separate",
+  "paths": 48,
+  "articles": 35,
+  "oldApprovedRevisions": 33,
+  "newUniqueIDs": 2,
+  "originalParagraphs": 192,
+  "originalPinyin": 19977,
+  "originalAdjacentCorrections": 27,
+  "greenSafetyTails": 29,
+  "originalFigures": 43,
+  "approvedDynamicPrintFigures": 14,
+  "rareAuthor": "物理_2/095 original paper signature independently confirmed 周扃, only author metadata",
+  "originalPaperTypo": "医学_1/030 source exact 吸呼 plus independent spelling clarification, original p4 and all existing facts retained",
+  "exactExistingCorrectionMergedAnchor": "物理_2/076 genuine paper paragraph4+5, original correction at combined original paragraph4, same old raw marker/source",
+  "scope127": "sole specifically authorized ordinary p2 茸角/jiǎo, source crop, original and after SHA; paper remains partial; no other original or safety material modified",
+  "searchExactTargetOccurrences": "two original stable rows: medical2/009 p5 duplicate prior copies exact old offsets111/891; medical2/104 targets p4/p5 old offsets505/871; all prior non-target duplicates/spacing and order retained",
+  "TTS": "35 normal/protected routing verified, 25 ordinary no-cache, 10 prior no-store exact",
+  "rejected69": "unchanged",
+  "deltaSHA256": "84085fc908523e0feb121c2324879e75b67a7b46b5d06c5be90e0614dbb13f6a"
+}

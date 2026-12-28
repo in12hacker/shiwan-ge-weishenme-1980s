@@ -1,0 +1,75 @@
+{
+  "actualOnlineUnique": 1138,
+  "actualMaster": "785ca47229b416080734481506ba190873df27bd",
+  "actualPages": "aefc8cfe7ead1c118384e4a73821ea1387279ed4",
+  "actualVersion": "reader-paper-recovered5-20261229-c4",
+  "actualLastWorkflow": 52335442923,
+  "currentProductionRefs": {
+    "master": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+    "gh-pages": "4286d3bfd8ff7de0a6820f61246310335be7f390"
+  },
+  "pendingWorkflow": {
+    "id": 52338773118,
+    "job": 161876367587,
+    "statusAtFreeze": "build/Checkout in_progress; actual live website still exact prior c4 before hashes, no official success; logs not yet generated"
+  },
+  "pendingGroups": [
+    {
+      "version": "reader-paper-recovered6-20261229-c5",
+      "master": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+      "pages": "4286d3bfd8ff7de0a6820f61246310335be7f390",
+      "masterParent": "785ca47229b416080734481506ba190873df27bd",
+      "pagesParent": "aefc8cfe7ead1c118384e4a73821ea1387279ed4",
+      "receiptSHA256": "63e42df75971c61baf2ccb422a66d3acc14c47bdc1008507802ddf2afc470e72",
+      "stableIDs": 39,
+      "trueRevisions": 29,
+      "netNew": 10,
+      "paths": 57,
+      "nativeApproval": "all exact normal native approve",
+      "independentCandidate": "PASS",
+      "refs": "updated; actual delivery pending"
+    },
+    {
+      "version": "reader-paper-recovered7-20261229-c6",
+      "master": "e298a0df8deb7e36445ccb76dfa7588abf693b28",
+      "pages": "8b506f0708d590d951db37fa45efde0ec096f40e",
+      "masterParent": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+      "pagesParent": "4286d3bfd8ff7de0a6820f61246310335be7f390",
+      "receiptSHA256": "26d62a5ab6f98fbed1a89cd79d8c7e6f223e48bcce74aa87925637777680c1ab",
+      "stableIDs": 48,
+      "trueRevisions": 44,
+      "netNew": 4,
+      "paths": 64,
+      "nativeApproval": "all exact normal native approve",
+      "independentCandidate": "PASS",
+      "refs": "not updated, wait prior actual verified"
+    },
+    {
+      "version": "reader-paper-recovered8-20261229-c7",
+      "master": "a9e44faa360be0bd3c5f386476b36c7df8c8f165",
+      "pages": "c04712bbb26c3d131e6006d55c4bc1666336022b",
+      "masterParent": "e298a0df8deb7e36445ccb76dfa7588abf693b28",
+      "pagesParent": "8b506f0708d590d951db37fa45efde0ec096f40e",
+      "receiptSHA256": "d8555174b166b696d40902cc0a558d9279dd303ec9eed1fd8fc7a0c73fbac914",
+      "stableIDs": 35,
+      "trueRevisions": 33,
+      "netNew": 2,
+      "paths": 48,
+      "nativeApproval": "all exact normal native approve",
+      "independentCandidate": "PASS",
+      "refs": "not updated, wait prior actual verified"
+    }
+  ],
+  "totalPendingPages": 122,
+  "totalPendingUniquePaths": 146,
+  "totalNetNew": 16,
+  "projectedUniqueOnlineOnlyAfterAllActualAcceptance": 1154,
+  "instructions": [
+    "Only check actual official workflow status until terminal; no duplicate rerender, no approval bypass or reattempt of old refused scope.",
+    "If it succeeds, independent reader verifies all 57 frozen paths full HTTP SHA256+Git blob and all39 actual browser IDs, then actual unique1148.",
+    "If it fails, only use normal native rerun failed workflow job within existing authorization and verify actual result; do not regenerate or change scope.",
+    "Only after actual first39 PASS, advance next frozen refs with exact expected parent. If explicit combined deployment approved, preserve intermediate commits and fast-forward to final native commits, then exact 102 final paths and 83 actual browser identifiers; six net new, actual1154. Otherwise deploy middle48 then final35 separately.",
+    "Dev mirror should only advance production after actual live HTTP/browser signoff, preserve all prior dev-only evidence.",
+    "Paper scope 1717 whole,175 partial,26 unresolved; 229 old whole and11 restored old partial per-ID reports not re-counted as recovered raw images. Final 127 remains partial. Old69 rejected untouched."
+  ]
+}

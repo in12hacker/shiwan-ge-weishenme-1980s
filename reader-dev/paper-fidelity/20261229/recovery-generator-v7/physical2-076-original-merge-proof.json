@@ -1,0 +1,35 @@
+{
+  "vol": "物理_2",
+  "id": 76,
+  "stageOnly": true,
+  "layoutPendingDedicatedRenderer": true,
+  "baseArticleGuardAfterBodySHA256": "9476a63b2a222337a538c7da0e61b980797f867f4414fb8e3bb780a5b19f8bb7",
+  "baseParagraph4SHA256": "af1caad1fb1c78bc217479c0dbee8aa32fd0d853dc260d91b0263e1290fa07e4",
+  "baseParagraph5SHA256": "cce709a3444155d311ff932a11aa6ef0d6840047b25963de87b7e103f5746053",
+  "changes": [
+    {
+      "kind": "merge",
+      "p": 4,
+      "next": 5,
+      "paperPrint": 127
+    }
+  ],
+  "paperPrint": 127,
+  "paragraphMap": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 4,
+    "6": 5
+  },
+  "priorCorrectionAnchor": 4,
+  "proposedCorrectionAnchor": 4,
+  "exactCorrectionRecordSHA256": "16a9aa8ce830002fb897a8e658a84dbe6e0a428d30b64291f5f4cb6ee8e9cd54",
+  "oldExpectedParagraphs": 6,
+  "newExpectedParagraphs": 5,
+  "expectedBodySHA256": "5c778adcb2ff7bac5293a74a5eda39c1bc5afcf856a602cc5bfcd7fee37a764f",
+  "expectedPinyinSHA256": "8aea08d8f004cdce302289be9e79ca6b1dd0276994f15256b8990881a6d06339",
+  "paperEvidenceCropSHA256": "e10281dff55e4f4ad6a6da0065a508efc1c0642f076005cf0c576af1d66dc539",
+  "figureRule": "Preserve original figure bytes/order; remap only old anchors 5->4 and 6->5 if present. Existing raw correction card must follow combined p4, and not be deleted or duplicated. Standard generator intentionally blocks layout with paperCorrections, so dedicated exact renderer/reader checks are necessary. Post body/title change only."
+}

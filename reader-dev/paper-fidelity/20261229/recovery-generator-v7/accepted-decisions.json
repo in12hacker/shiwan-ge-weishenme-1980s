@@ -1,0 +1,930 @@
+{
+  "baseNativeApprovedObject": "e298a0df8deb7e36445ccb76dfa7588abf693b28",
+  "state": "local future candidate only; this base native approved commit is not yet a branch ref or actual deployment",
+  "sourceDecisions": [
+    {
+      "path": "recovery-audit/new-paper/batch129/decisions.json",
+      "sha256": "a14f21d41c83c61ad9cc5898ad40d74df5ae12987d9155e3d48a6871540a2dc0"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch129/decisions-author-pending.json",
+      "sha256": "7f1e86115de20b753b61c38295f350b3492f0ceb6b02de3722116491d9b4d7fe"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch138/decisions-exact-merged-anchor.json",
+      "sha256": "5290eb1dd29486cd4321ac62646064a18789558be07662228bfab4aa5fab9acd"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch142/partial-ordinary-precise-127.json",
+      "sha256": "94e15fcd6d9a44299e7087051470589722ad17933e7504383578b1026e276374"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch133/decisions.json",
+      "sha256": "9aa0211c6ad1504f28cd21048f32fde68340d71b0fe0d58b3b403f57dd57758b"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch136/decisions.json",
+      "sha256": "f10215ed5a4468abee920a398c3d6d773c8e8b1b363d352f6a4ab447e48f59ea"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch139/decisions.json",
+      "sha256": "3d345fa0d5e0e6d61dbd5412b25b6627eebeaae336741f2b598687adfdc297c9"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch141/decisions.json",
+      "sha256": "4c29f5d77876247741624bf8ff86073efdd87b725ee86fd64dd2b29f8b0e9d5c"
+    },
+    {
+      "path": "recovery-audit/new-paper/batch143/decisions.json",
+      "sha256": "15cb292cd6cf4dcbe8b55e9d8b8eecf0e385e0696b93eaafe54e0771dfa4a314"
+    }
+  ],
+  "exactPinyinAdapters": [],
+  "items": [
+    {
+      "vol": "物理_2",
+      "id": 57,
+      "mode": "paper-precise-OCR",
+      "author": "赵易林",
+      "baseArticleGuardSHA256": "6d645a719499100e930a99434fec9facb5fc56165afae3a2e175595f5300eb92",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "结成团",
+          "new": "结成一团",
+          "paperPrint": 87,
+          "py": "jié chéng yì tuán"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 62,
+      "mode": "paper-precise-OCR",
+      "author": "贾冰如",
+      "baseArticleGuardSHA256": "f8b462cbbc96a8979b7d69a6f016bc0fe0fcafbdcd4ad72b2f7f6c0cf3a36a90",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "产生了荧光、大家",
+          "new": "产生了荧光。大家",
+          "paperPrint": 96
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "使它发出荧光的、由于",
+          "new": "使它发出荧光的。由于",
+          "paperPrint": 96
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "由较轻原子组成物质",
+          "new": "由较轻原子组成的物质",
+          "paperPrint": 97,
+          "py": "yóu jiào qīng yuán zǐ zǔ chéng de wù zhì"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 79,
+      "mode": "paper-precise-OCR",
+      "author": "刘家松",
+      "baseArticleGuardSHA256": "01ddda18056754639992e540fec2a194658c3d5c1ac182e8fd911d80c057627d",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "P型的；它里面",
+          "new": "p型的，它里面",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "n型或P型的",
+          "new": "n型或p型的",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "用P型和n型",
+          "new": "用p型和n型",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "P型半导体的空穴",
+          "new": "p型半导体的空穴",
+          "paperPrint": 131
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "因而P型与n型",
+          "new": "因而p型与n型",
+          "paperPrint": 132
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 89,
+      "mode": "paper-precise-OCR",
+      "author": "林瑞五",
+      "baseArticleGuardSHA256": "f51b59f377061409c8b06818eebedd4b59292746d6d59a0c64d5e50f0c19b6ce",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "一只1000瓦碘钨灯",
+          "new": "一只1000瓦的碘钨灯",
+          "paperPrint": 148,
+          "py": "yì zhī wǎ de diǎn wū dēng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 92,
+      "mode": "paper-precise-OCR",
+      "author": "张世经",
+      "baseArticleGuardSHA256": "4d4562eefdfc875d0e73b98fc19cd9776a317b374efa1b8ebd3e43f2975d602a",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "使这只电动机",
+          "new": "使这具电动机",
+          "paperPrint": 153,
+          "py": "shǐ zhè jù diàn dòng jī"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 102,
+      "mode": "paper-precise-OCR",
+      "author": "陆栋",
+      "baseArticleGuardSHA256": "8dbd8a7a3b3cfddbf9828ae0bf2914f8c1e04aa2cbfb21492167609d7f403ec7",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "导电性能，半导体种种",
+          "new": "导电性能。半导体种种",
+          "paperPrint": 170
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 103,
+      "mode": "paper-precise-OCR",
+      "author": "刘家松",
+      "baseArticleGuardSHA256": "8cf0dbc6c37fa35d323e489553d13293bb290ca6dc3d1a749ffba179fad9730c",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "用它装成收音机，通电后立刻能",
+          "new": "用它装的收音机，通电后立刻能",
+          "paperPrint": 170,
+          "py": "yòng tā zhuāng de shōu yīn jī tōng diàn hòu lì kè néng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 104,
+      "mode": "paper-precise-OCR",
+      "author": "曹富津",
+      "baseArticleGuardSHA256": "d1f404295b55e06b110700bfeb9aaa1e872d3aacfdf9c546a3294e240eff325f",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "先把收音机的电源插头",
+          "new": "先得把收音机的电源插头",
+          "paperPrint": 172,
+          "py": "xiān děi bǎ shōu yīn jī de diàn yuán chā tóu"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 105,
+      "mode": "paper-precise-OCR",
+      "author": "陈嘉榴",
+      "baseArticleGuardSHA256": "33da1fb822a29f3a4c92bea8eb218ab4d378bc0dba8b912cb9f53f2e884740a8",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "收不到电视广播声。",
+          "new": "收不到电视广播的声音。",
+          "paperPrint": 174,
+          "py": "shōu bú dào diàn shì guǎng bō de shēng yīn"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 107,
+      "mode": "paper-precise-OCR",
+      "author": "吴安甫",
+      "baseArticleGuardSHA256": "e72e9447e9c7faa5b7cb89d3d5756e23485a80a83ac4d42226bd7443c78f6d17",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "几十里外地方",
+          "new": "几十里外的地方",
+          "paperPrint": 178,
+          "py": "jǐ shí lǐ wài de dì fang"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "排演处理。",
+          "new": "排演哩。",
+          "paperPrint": 179,
+          "py": "pái yǎn li"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 95,
+      "mode": "verified-paper-author-only",
+      "author": "周舟",
+      "baseArticleGuardSHA256": "60d4d045dfa432c1be42d41fd3580ffd31395cd46939802e31092e9c9165f961",
+      "changes": [
+        {
+          "kind": "author",
+          "old": "周舟",
+          "new": "周扃",
+          "paperPrint": 159
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 15,
+      "mode": "paper-precise-OCR",
+      "author": "孙熙民",
+      "baseArticleGuardSHA256": "93c955a15a64c4bb5712a7e711bfc7b88a2fe677ed34637fd30c5cb750d17388",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "一部分液体密度小",
+          "new": "一部分液体的密度小",
+          "paperPrint": 22,
+          "py": "yí bù fen yè tǐ de mì dù xiǎo"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "它比另一部分",
+          "new": "它就比另一部分",
+          "paperPrint": 22,
+          "py": "tā jiù bǐ lìng yí bù fen"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 70,
+      "mode": "paper-precise-OCR",
+      "author": "李海沧",
+      "baseArticleGuardSHA256": "2a59d306b84925115ad5a3abce98bb87a04ccbad12eab8c5bef2bb5a0abed088",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "蜡烛光亮度一半",
+          "new": "蜡烛光亮度的一半",
+          "paperPrint": 112,
+          "py": "là zhú guāng liàng dù de yí bàn"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 71,
+      "mode": "paper-precise-OCR",
+      "author": "李海沧",
+      "baseArticleGuardSHA256": "62b701be75b7f66f733c3c7149da993251882cec8e23e174341005d17dcd5e0b",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "最早“使者”",
+          "new": "最早的“使者”",
+          "paperPrint": 113,
+          "py": "zuì zǎo de shǐ zhě"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "更重要的，",
+          "new": "更重要的是，",
+          "paperPrint": 114,
+          "py": "gèng zhòng yào de shì"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 76,
+      "mode": "paper-precise-OCR",
+      "author": "山边石",
+      "baseArticleGuardSHA256": "fb3651bb537e313ef2a0f2429eefaab66e91a5de72240b863628d0fd20cb5cda",
+      "changes": [
+        {
+          "kind": "title",
+          "old": "为什么要在较高房屋上安装避雷针？",
+          "new": "为什么要在较高的房屋上安装避雷针？",
+          "paperPrint": 126
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "顶端是尖的积聚",
+          "new": "顶端是尖的，积聚",
+          "paperPrint": 127
+        },
+        {
+          "kind": "merge",
+          "p": 4,
+          "next": 5,
+          "paperPrint": 127
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "existingCorrectionAnchorRemaps": [
+        {
+          "index": 0,
+          "old_after": 4,
+          "new_after": 4,
+          "record_sha256": "16a9aa8ce830002fb897a8e658a84dbe6e0a428d30b64291f5f4cb6ee8e9cd54",
+          "anchor_sha256": "ecb752ceeb7554ceea5bb53a9dfa0b1a9f6e155243825d721a0244f1f0f7cc7a",
+          "static_card_sha256": "f746f5fd333e0254aa887df0cc95f61e2be9f3de88e7165bed2b98211ce2fcac",
+          "verifiedMergedTarget": {
+            "original_indices": [
+              4,
+              5
+            ],
+            "original_sha256": [
+              "ecb752ceeb7554ceea5bb53a9dfa0b1a9f6e155243825d721a0244f1f0f7cc7a",
+              "cce709a3444155d311ff932a11aa6ef0d6840047b25963de87b7e103f5746053"
+            ],
+            "new_anchor_sha256": "25ff2e15f8d8c12c43ecc11d74db8a871fa99cc992e121080dc77f7a3af082d3",
+            "whole_after_body_sha256": "5c778adcb2ff7bac5293a74a5eda39c1bc5afcf856a602cc5bfcd7fee37a764f",
+            "whole_after_pinyin_sha256": "8aea08d8f004cdce302289be9e79ca6b1dd0276994f15256b8990881a6d06339",
+            "paper_crop_sha256": "e10281dff55e4f4ad6a6da0065a508efc1c0642f076005cf0c576af1d66dc539"
+          }
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 84,
+      "mode": "paper-precise-OCR",
+      "author": "吴麟初",
+      "baseArticleGuardSHA256": "cda0ba944a9936880e9339584a3b75ef10c3135933217d0346e3543d085c604d",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "代替它吗？",
+          "new": "代替它呢？",
+          "paperPrint": 139,
+          "py": "dài tì tā ne"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "保险丝直径有大有小",
+          "new": "保险丝的直径有大有小",
+          "paperPrint": 139,
+          "py": "bǎo xiǎn sī de zhí jìng yǒu dà yǒu xiǎo"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "物理_2",
+      "id": 86,
+      "mode": "paper-precise-OCR",
+      "author": "林哲夫",
+      "baseArticleGuardSHA256": "3acbca060a12883f391ec92d710606b562430f4fb787b90d67842a90367e5c48",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "220伏市电",
+          "new": "220伏的市电",
+          "paperPrint": 143,
+          "py": "fú de shì diàn"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 127,
+      "mode": "paper-partial-ordinary-exact-OCR",
+      "scopeLimitation": "Only original paragraph2 final phrase on print210; do not reopen/rebuild any other text or protected range. Standard full-article generator intentionally disallows partial scope. Dedicated raw one-paragraph replacement only, original p3/p4 and all existing modern layers and figures byte identical, independent verify all surfaces.",
+      "author": "汪松",
+      "baseArticleGuardSHA256": "a919d370140485796216f7c47485011ce77148cf1ef3ab4a10fc34df83525bfb",
+      "originalParagraphSHA256": "ccccdcdd7becfb3c5880297a4ccffccddb91c8b2476b22fa08f656f2bfbc5dd0",
+      "originalPySHA256": "e440ea4f055ea05a5f3c2bf5ee294a5180cfbbb766b76ddb4a476f6129a7b21d",
+      "afterParagraphSHA256": "19281d4ec6c4062ebcf5051a0074145a2f9abf21b462b8c994f2fa940d0f3b4c",
+      "afterPySHA256": "8116d7e7bebaf6291e84e69bca21177b5d56a782e0b531aa89767a0d61f60e7c",
+      "verifiedAfterBodySHA256": "a7d14f946d8698653cb006dcf61492739d612ac596f8656192cd6c47e08fc17a",
+      "verifiedAfterPinyinSHA256": "8d426ae471eece428fa39490d33d364a562e3e6492b2f59154fdb8ad46bead51",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "又重新长出茸。",
+          "new": "又重新长出茸角。",
+          "paperPrint": 210,
+          "py": "yòu chóng xīn zhǎng chū róng jiǎo"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "paperCropSHA256": "be8fa20f435a2148474fd3b6a44d0d5f06223dd0fec420d7745912f8b44928e2"
+    },
+    {
+      "vol": "医学_2",
+      "id": 9,
+      "title": "为什么有的儿童眼睛会斜视？",
+      "author": "杨敬文",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "斜视眼睛",
+          "new": "斜视的眼睛",
+          "py": "xié shì de yǎn jīng"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 4,
+          "after": 4,
+          "anchor_sha256": "3cc7942ccf63e03acfb76cbaee83993f6f1de514ca2bd715aa34bde85b5a9899",
+          "title": "现代科学补注",
+          "text": "斜视的原因多样，常与眼球运动的神经肌肉协调有关，某些类型与远视等屈光状态相关，并不意味着所有斜视均由单条肌肉过强或无力造成。",
+          "sources": [
+            "https://patients.aapos.org/glossary/strabismus",
+            "https://patients.aapos.org/glossary/accommodative-esotropia"
+          ]
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        15,
+        16
+      ],
+      "searchExactTargetOccurrences": {
+        "old_row_sha256": "adfe47773739ea3ea1fc8ac5a0a5cdb7f8561091ef492dbc3a476f8522142b4b",
+        "targets": [
+          {
+            "p": 5,
+            "old_paragraph_sha256": "8231c1076b94dedfcd1f411e16efef8fde546a1916864d0829612497cba6c49c",
+            "new_paragraph_sha256": "d5ec4167da5f5ff3b6fde9efc4435ca5302a1788c3906c2185e426c85b637a23",
+            "offsets": [
+              111,
+              891
+            ]
+          }
+        ],
+        "new_indexed_body_sha256": "931d902c49577d745254970c1b2f5c82b9f4c31abce2911a86791643ae8ebd8d",
+        "reason": "Preserve actual older search ancillary bytes and exact order. For 009 identical original p5 occurs twice; both exact whole copies receive the same proved one-character correction. For 104 an unrelated p2 is duplicated but target p4 and p5 occur uniquely; only targeted punctuation paragraphs replaced. No de-duplication or index rewrite."
+      }
+    },
+    {
+      "vol": "医学_2",
+      "id": 19,
+      "title": "“偷针眼”是怎样引起的？",
+      "author": "杨敬文",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [],
+      "existingNoteAnchors": [],
+      "safetyTail": [
+        {
+          "title": "安全提醒",
+          "text": "不要自行挤压、挑破眼睑的小肿块；明显加重、影响视力或久不缓解应及时请专业人员评估。",
+          "sources": [
+            "https://www.nhs.uk/conditions/stye/"
+          ]
+        }
+      ],
+      "source_paragraph_count": 3,
+      "paper_printed_range": [
+        29,
+        30
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 37,
+      "title": "为什么生花斑牙的人不容易生蛀牙？",
+      "author": "赵明森",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 3,
+          "after": 3,
+          "anchor_sha256": "b007ccf283dc1632cb2a5e04756af74363f6549fc864e6744d01891f7f19eb08",
+          "title": "现代科学补注",
+          "text": "适量氟化物防龋的重要机制是促进牙釉质早期矿物流失的修复并增强其抗酸能力，不能把氟斑牙本身当作防龋目标。",
+          "sources": [
+            "https://www.nidcr.nih.gov/health-info/fluoride",
+            "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+          ]
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        58,
+        60
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 108,
+      "title": "为什么中医把脉可以诊断疾病？",
+      "author": "钟毅",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "幅度等等变化。来了解病情",
+          "new": "幅度等等变化，来了解病情"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        176,
+        177
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 120,
+      "title": "肌肉可以搬家吗？",
+      "author": "陶锦淳",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 1,
+          "after": 1,
+          "anchor_sha256": "5b256d8e5eb68bae7f8dab4f16e1a54405dda69d1a70dea152b8b5dfead46efa",
+          "title": "现代科学补注",
+          "text": "人体有数百块骨骼肌，具体统计数因命名和计数方式而异。肌肉除了参与关节运动，还参与维持姿势、呼吸和产生热量。",
+          "sources": [
+            "https://www.niams.nih.gov/health-topics/educational-resources/health-lesson-learning-about-muscles",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649384/"
+          ]
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        205,
+        206
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 128,
+      "title": "为什么有些病要生热疮？",
+      "author": "秦立模",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [],
+      "existingNoteAnchors": [],
+      "safetyTail": [
+        {
+          "title": "安全提醒",
+          "text": "原书记录的紫药水不是现代自行处理疱疹的建议。不要自行涂旧药；若眼部出现疼痛或视力变化，应及时求助。",
+          "sources": [
+            "https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-canadians-potential-cancer-risk-associated-gentian-violet",
+            "https://www.nhs.uk/conditions/herpes-simplex-eye-infections/"
+          ]
+        }
+      ],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        91,
+        92
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 37,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "血液总量",
+          "new": "血液总量的",
+          "py": "xuè yè zǒng liàng de"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "医学_1",
+      "id": 115,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "生物素缺乏",
+          "new": "生物素的缺乏",
+          "py": "shēng wù sù de quē fá"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "医学_1",
+      "id": 116,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "滚热开水",
+          "new": "滚热的开水",
+          "py": "gǔn rè de kāi shuǐ"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "医学_1",
+      "id": 128,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "组织细胞的需要",
+          "new": "组织细胞需要",
+          "py": "zǔ zhī xì bāo xū yào"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "医学_1",
+      "id": 47,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "而引起。",
+          "new": "而引起的。",
+          "py": "ér yǐn qǐ de"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "医学_1",
+      "id": 30,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "呼吸很浅",
+          "new": "吸呼很浅",
+          "py": "xī hū hěn qiǎn"
+        }
+      ],
+      "corrections": [
+        {
+          "after": 4,
+          "title": "原书校勘说明",
+          "text": "原书把“呼吸”印作“吸呼”，这里依原纸保留；现代常用词为“呼吸”。",
+          "sources": []
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "医学_2",
+      "id": 8,
+      "title": "为什么有的眼镜能戴在眼睛里？",
+      "author": "杨敬文",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "度高度近视眼",
+          "new": "度的高度近视眼",
+          "py": "dù de gāo dù jìn shì yǎn"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 3,
+      "paper_printed_range": [
+        13,
+        15
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 11,
+      "title": "为什么眼睫毛会向内倒？",
+      "author": "杨敬文",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "因此也必须请医生进行手术治疗",
+          "new": "因此也必须请医生进行手术治疗。"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        18,
+        19
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 72,
+      "title": "为什么发烧时要多喝开水？",
+      "author": "盛丹菁",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "after": 2,
+          "anchor_sha256": "be77536e8672f4e070217e79880a32533515e49bdfcb2af298b99bd6d042ba4e",
+          "title": "现代科学补注",
+          "text": "发热时补水有助于防止脱水，但不能把多喝水理解为冲走细菌毒素、治愈感染或必然退热。发热的原因很多；是否需要专业评估和治疗取决于实际情况，不能用喝水替代。",
+          "sources": [
+            "https://www.nhs.uk/symptoms/fever-in-children/",
+            "https://www.cdc.gov/sepsis/about/"
+          ]
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 2,
+      "paper_printed_range": [
+        117,
+        118
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 84,
+      "title": "为什么饭前便后不洗手容易得蛔虫病？",
+      "author": "李雅卿",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 3,
+          "after": 3,
+          "anchor_sha256": "d61eb213925830a6fdbf511ea5c73b9c8e3a884d3478f85a795c6362833ddd33",
+          "title": "现代科学补注",
+          "text": "蛔虫的生活史不仅在肠道中进行。幼虫孵出后会经体内循环到达肺部，再回到消化道，成虫主要寄生于小肠。原文的肠道内生长是对复杂生活史的简化。",
+          "sources": [
+            "https://www.cdc.gov/dpdx/ascariasis/index.html"
+          ]
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        136,
+        137
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 104,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "影响睡眠；这些",
+          "new": "影响睡眠；……这些"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "食物.…这些",
+          "new": "食物；……这些"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "searchExactTargetOccurrences": {
+        "old_row_sha256": "f1ba6e2e1a05fd9a1f9e71426ae111229a7a5b0243625ad1bf87ec183c25e311",
+        "targets": [
+          {
+            "p": 4,
+            "old_paragraph_sha256": "2449d1aeb34afce506592adfc31e55cec6a1f41fa1473bbe5cbeb110de1416bb",
+            "new_paragraph_sha256": "3ef11359ccfcc34f48ea4a0943f7be33b12122e344bc0060bf379306c055eb63",
+            "offsets": [
+              505
+            ]
+          },
+          {
+            "p": 5,
+            "old_paragraph_sha256": "0e3910e5c5b14e1a62e6dcd413bc6213bab910d6b4535ba62be9ad8c3dab9c96",
+            "new_paragraph_sha256": "b891c5f4751417325fd5e8ff52450fed3de4a4566e73259dbd12e1cb2d52b74f",
+            "offsets": [
+              871
+            ]
+          }
+        ],
+        "new_indexed_body_sha256": "e07602863b74d86fc9cfaf19ad9caf4279f4e14de484118def57cd9f1d9b72db",
+        "reason": "Preserve actual older search ancillary bytes and exact order. For 009 identical original p5 occurs twice; both exact whole copies receive the same proved one-character correction. For 104 an unrelated p2 is duplicated but target p4 and p5 occur uniquely; only targeted punctuation paragraphs replaced. No de-duplication or index rewrite."
+      }
+    }
+  ],
+  "exactSearchEvidencePreviousSHA256": "238517351b2b5565cf6e6ee8da1ee9ac67cea50024d04b8fff2deaa0d2715050"
+}
