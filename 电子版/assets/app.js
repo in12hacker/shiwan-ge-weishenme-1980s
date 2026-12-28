@@ -181,8 +181,26 @@
     }
     return 1;
   }
+  function paperCorrectionHtml(a, after) {
+    return (!a || a.publicSafeView || a.publicArchiveOnly ? [] : (a.paperCorrections || [])).filter(function(n){return n.after===after;}).map(function(n){
+      return paperNoteCard(n,'data-paper-correction="'+after+'"','现代科学补注');
+    }).join('');
+  }
+  function paperNoteCard(n, attr, title) {
+    var links=(n.sources||[]).filter(function(u){return /^https:\/\//.test(u);}).map(function(u,i){return '<a href="'+esc(u)+'">来源'+(i+1)+'</a>';});
+    return '<aside class="kids-answer-block" '+attr+'><h2>'+esc(n.title||title)+'</h2><p>'+esc(n.text)+'</p>'+(links.length?'<p class="src">来源：'+links.join('；')+'</p>':'')+'</aside>';
+  }
+  function paperSafetyHtml(a) {
+    if (!a || !a.paperLayoutV1 || a.publicSafeView || a.publicArchiveOnly) return '';
+    return (a.notes||[]).filter(function(n){return n.kind==='safety';}).concat(a.paperSafetyTail||[]).map(function(n){
+      return paperNoteCard(n,'data-paper-safety-tail','安全提醒');
+    }).join('');
+  }
+  function readerProgressNotes(a) {
+    return (a.notes||[]).filter(function(n){return !a.paperLayoutV1 || a.publicSafeView || a.publicArchiveOnly || n.kind!=='safety';});
+  }
   function ownNotesHtml(a) {
-    return (a.notes || []).map(function (x) {
+    return readerProgressNotes(a).map(function (x) {
       var host = (x.sources || []).map(function (u) {
         var m = /^https?:\/\/([^/]+)/.exec(u); return m ? m[1] : u;
       }).join('、');
@@ -196,12 +214,12 @@
   function progressHtml(a, v) {
     var items = (a.progress || []).map(function (cid) { return conceptMap[cid]; }).filter(Boolean);
     var sub = a.topicProgress ? null : C.subjects[(CAT[v] || {}).subject];
-    var own = (a.notes || []).length;
+    var own = readerProgressNotes(a).length;
     var total = own + items.length + ((sub && !state.kids) ? 1 : 0);
     var html = '<div class="progress-card"><div class="note-head"><span>当代科学进展 · 按主题补注</span>' +
       '<button class="prog-toggle" id="prog-toggle">' + (progressOpen ? '收起' : '展开 ' + total + ' 条补注') + '</button></div>';
     if (!progressOpen) {
-      var c = items[0], n = own ? a.notes[0] : (c && c.note);
+      var c = items[0], n = own ? readerProgressNotes(a)[0] : (c && c.note);
       html += '<div class="progress-intro">本书成书于 1980 年代，此处按本篇主题补入此后确立的科学进展。</div>' +
         (n ? '<div class="progress-item compact"><span class="yr">' + esc(n.year || '今天') + '</span>' +
           '<span class="pt">' + esc(n.title) + '</span><span class="ptext"> ' +
@@ -282,7 +300,7 @@
     var pyOn = state.py || state.kids;
     var out = '';
     a.paras.forEach(function (txt, i) {
-      out += '<p>' + rich(txt, pyOn ? a.py[i] : null) + '</p>';
+      out += '<p>' + rich(txt, pyOn ? a.py[i] : null) + '</p>' + paperCorrectionHtml(a,i+1);
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     if (!pyOn) out += rareHtml(a);
@@ -305,7 +323,8 @@
     var readChanged = readKey !== nextReadKey;
     readKey = nextReadKey;
     var safeNote = a && (a.notes || []).find(function(n){ return n.kind === 'safety' && n.speakOnly; });
-    var safeRead = !!(safeNote || (a && (a.publicArchiveOnly || a.publicSafeView)));
+    var ordinaryReviewed = !!(a && !a.publicArchiveOnly && !a.publicSafeView && window.SWHY_READ && window.SWHY_READ.reviewedOrdinary && window.SWHY_READ.reviewedOrdinary(v,a.n));
+    var safeRead = !!((safeNote && !ordinaryReviewed) || (a && (a.publicArchiveOnly || a.publicSafeView)));
     readText = safeRead ? ((safeNote && safeNote.text) || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
     readLabel = safeRead ? '听安全提示' : '听阅读版';
     var originalSpeech = $('reader-speech').querySelector('button');
@@ -371,6 +390,7 @@
           data.images.forEach(function (picture) {
             var anchor = placed[picture.after] || paras[picture.after - 1];
             if (anchor && new URL(picture.src).origin === location.origin) {
+              while(anchor.nextElementSibling && anchor.nextElementSibling.hasAttribute && anchor.nextElementSibling.hasAttribute('data-paper-correction')) anchor=anchor.nextElementSibling;
               var fig = document.createElement('figure'), img = document.createElement('img'), caption = document.createElement('figcaption');
               fig.className = 'swhy-added-fig'; img.src = picture.src; img.alt = picture.alt; img.loading = 'lazy';
               if (picture.width && picture.height) { img.width = picture.width; img.height = picture.height; }
@@ -394,6 +414,9 @@
     $('illus').innerHTML = illusHtml(imgs);
     $('illus').style.display = imgs.length ? '' : 'none';
     var pages = a ? '印刷页 ' + a.page + ((a.last || a.page) > a.page ? '—' + a.last : '') : '';
+    var paperTail=$('paper-safety-tail');
+    if(!paperTail){paperTail=document.createElement('div');paperTail.id='paper-safety-tail';$('page-foot').before(paperTail);}
+    paperTail.innerHTML=paperSafetyHtml(a);paperTail.hidden=!paperTail.innerHTML;
     $('page-foot').innerHTML = '<span>《' + esc(cat.name) + '》· ' + orderLabel(data,state.n) + ' · ' + pages + '</span>' +
       (a && pdfUrl(v, a.page) ? '<a href="' + pdfUrl(v, a.page) + '" target="_blank">对照扫描原页 ↗</a>' : '');
     $('bottom-label').textContent = a ? orderLabel(data,a.n) : cat.name;
@@ -539,7 +562,7 @@
       byParagraph.set(n,(byParagraph.get(n)||'')+markup);
     });
     a.paras.forEach(function (txt, i) {
-      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>' + (byParagraph.get(i+1)||'');
+      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>' + paperCorrectionHtml(a,i+1) + (byParagraph.get(i+1)||'');
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);
@@ -555,7 +578,7 @@
       (a.links && a.links.length ? '<div class="pi">延伸阅读：' + a.links.map(function (l) {
         return '《' + esc(volName(l.v)) + '》第 ' + l.p + ' 页 ' + esc(l.t) + '（关联「' + esc(l.c) + '」）';
       }).join('；') + '</div>' : '') +
-      '<h2>当代科学进展</h2>' + (a.notes || []).map(function (x) {
+      '<h2>当代科学进展</h2>' + readerProgressNotes(a).map(function (x) {
         return '<div class="pi">' + esc(x.year || '') + ' ' + esc(x.title) + '：' + esc(x.text) +
           '（来源：' + (x.sources || []).map(esc).join('；') + '）</div>';
       }).join('') + (a.progress || []).map(function (cid) {
@@ -570,6 +593,7 @@
       (e.images||[]).forEach(function(f){html+='<figure class="pfig"><img src="'+esc(f.src)+'" alt=""><figcaption>'+esc(f.caption)+'</figcaption></figure>';});
       html+='<section><h2>讲给孩子听</h2><p>'+esc(e.kid)+'</p></section><section><h2>想深一层</h2><p>'+esc(e.lens)+'</p></section>';
     }
+    html += paperSafetyHtml(a);
     $('print-area').innerHTML = html;
     // 等插图加载完再打印，保证「另存为 PDF」时不丢图
     var pics = [].slice.call($('print-area').querySelectorAll('img'));

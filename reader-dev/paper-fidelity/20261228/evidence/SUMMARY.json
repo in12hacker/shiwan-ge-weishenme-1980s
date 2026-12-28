@@ -1,0 +1,263 @@
+{
+  "machine_ocr": {
+    "volumes": [
+      {
+        "volume": "医学_1",
+        "physical_pages": 226,
+        "receipts": 226,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 226
+        }
+      },
+      {
+        "volume": "医学_2",
+        "physical_pages": 223,
+        "receipts": 223,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 223
+        }
+      },
+      {
+        "volume": "动物_1",
+        "physical_pages": 262,
+        "receipts": 262,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 262
+        }
+      },
+      {
+        "volume": "动物_2",
+        "physical_pages": 249,
+        "receipts": 249,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 249
+        }
+      },
+      {
+        "volume": "地学_1",
+        "physical_pages": 287,
+        "receipts": 287,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 287
+        }
+      },
+      {
+        "volume": "天文_1",
+        "physical_pages": 322,
+        "receipts": 322,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 322
+        }
+      },
+      {
+        "volume": "数学_1",
+        "physical_pages": 344,
+        "receipts": 344,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 344
+        }
+      },
+      {
+        "volume": "植物_1",
+        "physical_pages": 318,
+        "receipts": 318,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 318
+        }
+      },
+      {
+        "volume": "植物_2",
+        "physical_pages": 289,
+        "receipts": 289,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 289
+        }
+      },
+      {
+        "volume": "气象_1",
+        "physical_pages": 281,
+        "receipts": 281,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 276,
+          "manual_targeted_only": 5
+        }
+      },
+      {
+        "volume": "化学_1",
+        "physical_pages": 284,
+        "receipts": 284,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 276,
+          "manual_targeted_only": 8
+        }
+      },
+      {
+        "volume": "化学_2",
+        "physical_pages": 247,
+        "receipts": 247,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 242,
+          "manual_targeted_only": 5
+        }
+      },
+      {
+        "volume": "物理_1",
+        "physical_pages": 247,
+        "receipts": 247,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 231,
+          "manual_targeted_only": 16
+        }
+      },
+      {
+        "volume": "物理_2",
+        "physical_pages": 241,
+        "receipts": 241,
+        "status_counts": {
+          "ocr_plaintext_unreviewed": 234,
+          "manual_targeted_only": 7
+        }
+      }
+    ],
+    "total_pages": 3820,
+    "ocr_unreviewed": 3779,
+    "manual_targeted": 41,
+    "errors": 0
+  },
+  "article_comparison_count": 1892,
+  "comparison_status": "raw OCR indicators not 1:1 verification",
+  "restoration_actual_online": [
+    {
+      "batch": 1,
+      "master_commit": "3cfef5115f415605258d59dee49cfcb0478316d1",
+      "pages_commit": "75d15f01c9456166e9411c1dcc40bd828ae2e36b",
+      "workflow_run": 52244743828,
+      "files": 6,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 2,
+      "master_commit": "3d20567cc7480be2d7feeac7b03660ea9fb0b01c",
+      "pages_commit": "ca450cf5677ea07780f2cc4ed99910fcf40e0369",
+      "workflow_run": 52246989723,
+      "files": 17,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 3,
+      "master_commit": "4ec004d75636a06c967c9df40f9696e730a442c9",
+      "pages_commit": "ec581eb990791b49b110f7995e3f287e085a5ca2",
+      "workflow_run": 52248178664,
+      "files": 20,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 4,
+      "master_commit": "913cdb02b8648c36e852c062c361211bdad627b8",
+      "pages_commit": "b2d6ab2b07bd04fa8b58b98f4bd545e05aafcc2b",
+      "workflow_run": 52249801643,
+      "files": 31,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 5,
+      "master_commit": "b32d3a10070121dc849946199cd05e88e03abbbf",
+      "pages_commit": "439dab74dcf75ed2e88d433e2e10c7423b27cbfa",
+      "workflow_run": 52250872275,
+      "files": 23,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 6,
+      "master_commit": "8ed727be2461bd1f96b67ab25d20f5eb17388c9b",
+      "pages_commit": "984b758c7c818e20e6c4ec106e8e9ff0eeefff61",
+      "workflow_run": 52251838227,
+      "files": 22,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 7,
+      "master_commit": "e8ee511015737e878740de0f639f4fb16c53410c",
+      "pages_commit": "63ebc88895b8c0148a734c25cfe188c9b37138cc",
+      "workflow_run": 52252987646,
+      "files": 24,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 8,
+      "master_commit": "b6254bca844094673cf1c582d9a0d9b6664eeb82",
+      "pages_commit": "b512f0db50d820276c6b482dabb47b2fd3a51f9a",
+      "workflow_run": 52254763863,
+      "files": 20,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 9,
+      "master_commit": "dc6de79ad995f5938727823620b4e5473c786b32",
+      "pages_commit": "aac26e50966ba7881c765b24ec492c44e32d40f7",
+      "workflow_run": 52255685400,
+      "files": 24,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 10,
+      "master_commit": "9f55b6487d71e34bfb75d7c364737b42404a6166",
+      "pages_commit": "fd9b0566639c4f50e3b0667f6467558dfb899113",
+      "workflow_run": 52256434158,
+      "files": 18,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 11,
+      "master_commit": "8ee40381a4631a71feeb3294e7d1b4f2bcded396",
+      "pages_commit": "ee1db20f3069740c3139e4b93362fcff852b82ee",
+      "workflow_run": 52257505320,
+      "files": 19,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 12,
+      "master_commit": "7d3c7610d5a6c5c73bce85e895b5dff5c1560589",
+      "pages_commit": "0e485db5214f51781964c3069eb8ed2c30263497",
+      "workflow_run": 52258145831,
+      "files": 13,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 13,
+      "master_commit": "d3816076fd91f57737ccd07775879a6b8d37703a",
+      "pages_commit": "f6bc65023293e40b9135cb4d9f100f864836d557",
+      "workflow_run": 52258884641,
+      "files": 22,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 14,
+      "master_commit": "bdaab261b2de4fab41b977086d145229ac770f99",
+      "pages_commit": "7100004746f2daa07a128cc26c425b7d8b6561dc",
+      "workflow_run": 52261508210,
+      "files": 14,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 15,
+      "master_commit": "7083a789a3a7d3efb4fa7fe01e9335ca9d01850c",
+      "pages_commit": "5acbe2b0bb8550ae385b970a2c180d5b07b3d59d",
+      "workflow_run": 52262696066,
+      "files": 11,
+      "status": "actual_online_independent_reader_pass"
+    },
+    {
+      "batch": 16,
+      "master_commit": "2ecc268de3b1809cb4b0aa9fd1c76d57c1e682d6",
+      "pages_commit": "fd24e4de75e067484bc56c730c5269b16512bf57",
+      "workflow_run": 52264247341,
+      "files": 34,
+      "status": "actual_online_independent_reader_pass"
+    }
+  ],
+  "ordinary_original_narration_allowlist_live": 294,
+  "initial_explicit_body_replacements_restored_public_full_or_permitted_original_parts": 111,
+  "illustration_coverage_unchanged": "1747/1918",
+  "paper_manual_review_status": "Medical upper (137) and animal upper (144) independent printed page passes completed, with differences still queued and restricted fragments separate; mathematics 92 and plant lower/medical lower progressing. Paper review is not published 1:1 fidelity. First verified paragraph-specific paper-correction template published B16: 26 reviewed items/158 original paragraphs/15284 pinyin, 20 adjacent notes, 13 final safety cards; original 051 six paragraphs."
+}
