@@ -1,0 +1,567 @@
+{
+  "version": "reader-paper-recovered5-20261229-c4",
+  "master": "785ca47229b416080734481506ba190873df27bd",
+  "pages": "aefc8cfe7ead1c118384e4a73821ea1387279ed4",
+  "master_parent": "663ecea9faaf462a8e127dd4cece3ed556263256",
+  "pages_parent": "d0bb56693d2d16aaa8a21a3d5b7e3dcd082585b2",
+  "stable_ids": [
+    "数学_1/009",
+    "数学_1/033",
+    "数学_1/124",
+    "医学_1/008",
+    "医学_1/011",
+    "医学_1/017",
+    "医学_1/023",
+    "医学_1/039",
+    "医学_1/040",
+    "医学_1/089",
+    "医学_1/134",
+    "地学_1/062",
+    "地学_1/068",
+    "地学_1/081",
+    "地学_1/095",
+    "医学_1/002",
+    "医学_1/003",
+    "医学_1/044",
+    "医学_2/032",
+    "医学_2/094",
+    "物理_1/015",
+    "物理_1/027",
+    "物理_1/036",
+    "物理_1/038",
+    "物理_1/039",
+    "物理_1/046",
+    "物理_1/049",
+    "物理_1/062",
+    "物理_1/064",
+    "物理_1/071",
+    "物理_1/095",
+    "物理_1/100",
+    "动物_2/036",
+    "动物_2/062",
+    "动物_2/086",
+    "动物_2/123",
+    "物理_1/041"
+  ],
+  "prior_approved_revisions": [
+    "数学_1/009",
+    "数学_1/033",
+    "数学_1/124",
+    "医学_1/008",
+    "医学_1/011",
+    "医学_1/017",
+    "医学_1/023",
+    "医学_1/039",
+    "医学_1/040",
+    "医学_1/089",
+    "医学_1/134",
+    "地学_1/062",
+    "地学_1/068",
+    "地学_1/081",
+    "地学_1/095",
+    "医学_1/002",
+    "医学_1/003",
+    "医学_1/044",
+    "医学_2/032",
+    "医学_2/094",
+    "动物_2/036",
+    "动物_2/062",
+    "动物_2/086",
+    "动物_2/123"
+  ],
+  "new_unique_ids": [
+    "物理_1/015",
+    "物理_1/027",
+    "物理_1/036",
+    "物理_1/038",
+    "物理_1/039",
+    "物理_1/046",
+    "物理_1/049",
+    "物理_1/062",
+    "物理_1/064",
+    "物理_1/071",
+    "物理_1/095",
+    "物理_1/100",
+    "物理_1/041"
+  ],
+  "paths": [
+    {
+      "path": "index.html",
+      "before_blob": "e0eff22fafe6c86135afd504ec620c59c037a232",
+      "after_blob": "bc3e80930507e3a1e0e431ad20ff487ef49b7356",
+      "before_sha256": "63ff8474e9e6fe7e5272385e8d1c9a2c9443d9bcc2a4ce6a8b00f1abdc1a313e",
+      "after_sha256": "326b26160a044f3a934df70912fbf7c0a9d245314cfae699b30b5ae9224ba32f",
+      "before_bytes": 10887,
+      "after_bytes": 10887
+    },
+    {
+      "path": "电子版/data/manifest.js",
+      "before_blob": "d6b7954a4208ca3a961509d87eddd8f7ee527255",
+      "after_blob": "bbdd90bde2db2c0e02ba7447b63e080ada6e7864",
+      "before_sha256": "749cf77d4254255d894833678d97d0f18a6ad703dff5dbe57ef9ea8ca2dc9bfb",
+      "after_sha256": "c1dca5cfd348263978a875353ee4ce4ff554420a27346d08149385632e4fa940",
+      "before_bytes": 2562,
+      "after_bytes": 2562
+    },
+    {
+      "path": "电子版/data/search.js",
+      "before_blob": "1910bd4e5d37b459ebabec4df4785068f20c92e5",
+      "after_blob": "bc7c6021d0b21b401fa90e88f3e7953d27317abd",
+      "before_sha256": "ed2493592d832acdda2c0ccde2fc2d76bd0a387bb3fc601731b2806233471576",
+      "after_sha256": "607baef587eff36696d243cd7c97969044148046639d494fd6775013ac01d2a4",
+      "before_bytes": 4419064,
+      "after_bytes": 4419088
+    },
+    {
+      "path": "电子版/data/vols/动物_2.js",
+      "before_blob": "d83697c65288f288d1247637820df4ac06398519",
+      "after_blob": "9f4d45304c8a365e500051e52297f4d17e04486f",
+      "before_sha256": "7d4d52f134b0250360dcf3a27d983e88d6e62421f1231012b3431fb24d4bed81",
+      "after_sha256": "074897b97f787f7e7efff37c9bf0cf2879bd108e521d7fdf290a04ab0a1b0666",
+      "before_bytes": 924418,
+      "after_bytes": 924587
+    },
+    {
+      "path": "电子版/data/vols/医学_1.js",
+      "before_blob": "53b4891a951dbf9941fb54edb0805237f250d011",
+      "after_blob": "9ac4201f85f47ea88ec0c0d5f11a526e0d0c5cbe",
+      "before_sha256": "b8088ed030bee4c6a1959e865e57f47d95630b596d3885964e481ccf4c173cdd",
+      "after_sha256": "9264458a21eb5de10d7c7e244409348f26530d83969306c58dc7c7edb01365c4",
+      "before_bytes": 904375,
+      "after_bytes": 908273
+    },
+    {
+      "path": "电子版/data/vols/医学_2.js",
+      "before_blob": "36ec8e825ec1a3d3d98c5ee410cfe26cdbfbfcaf",
+      "after_blob": "59cfa8d27ca90a730c3993feb27263e26a30a3bf",
+      "before_sha256": "bab00825b18bc51ea88b972220b2c6a102f3e54ffb6542b621f60003fc7bfd23",
+      "after_sha256": "f5b44e620210f621a48d5fe866e55584b6982161649380cf41039b23e4c3ad3b",
+      "before_bytes": 924001,
+      "after_bytes": 925018
+    },
+    {
+      "path": "电子版/data/vols/地学_1.js",
+      "before_blob": "f056a068502872cbc11b74b1e618087dc79a1d8f",
+      "after_blob": "b2fcccec4fef6ced52005fff4f58176973b390b3",
+      "before_sha256": "f5cc0f5a5dc465d357d0461b516a9b7017fba7bbfdea120b93f8c99ffaa8e348",
+      "after_sha256": "e8eb4a6635a0665e43e676dfd36ad9a10de49deb2d7e8ec517d89314c99e869c",
+      "before_bytes": 1012206,
+      "after_bytes": 1012387
+    },
+    {
+      "path": "电子版/data/vols/数学_1.js",
+      "before_blob": "851e5ef70828f979d7206847faa508cc268bab5f",
+      "after_blob": "10970767d134237d428bdd4de3f9960900881636",
+      "before_sha256": "645903a7e07050af10aef1f9209f961ce0ed3ef04f4521ee5807060c505c2ae6",
+      "after_sha256": "ff48feee794d5fe56858c992d70bcd953260f9a6ad03a52f7e6280b4f4192774",
+      "before_bytes": 1008011,
+      "after_bytes": 1008111
+    },
+    {
+      "path": "电子版/data/vols/物理_1.js",
+      "before_blob": "d78bad78aa0abc75bb03bf24f9b9b6d91a3f0474",
+      "after_blob": "2b6817d464affcc4b3e36191b1da331281a28b63",
+      "before_sha256": "c492335c7d922420e6c15a376713f9aae3d55a84c654e2c5fb03f97c2c4533f1",
+      "after_sha256": "1119d67bd200cb8961a492cf997af2a97565e0bb093ebc1263e7d462f1031ea1",
+      "before_bytes": 804695,
+      "after_bytes": 805913
+    },
+    {
+      "path": "电子版/export/books/动物_2.html",
+      "before_blob": "8ac7f4a97d6aaa7202a7b592fa7e792736f67d4e",
+      "after_blob": "9d650664f5bfa6bebe529ba8d423fdb81e9d549b",
+      "before_sha256": "518c9b8b317920ece9476f1b0c76eb8780dddbfbd101370338188b52b2b1775e",
+      "after_sha256": "2b6bd4844d5d706638e4ed5df347da0b6d094bc4622dec8218206e3d2075e4fc",
+      "before_bytes": 3479095,
+      "after_bytes": 3479159
+    },
+    {
+      "path": "电子版/export/books/医学_1.html",
+      "before_blob": "a3cc451aa77711ea4401a6f72b02634f4cd6ae7e",
+      "after_blob": "6a1a20d0a60886f5d31e6c65517f1ee7ba59750d",
+      "before_sha256": "df735201a8689cc268d041598de64c05dacd9bedd2c4e25ee8133911cea71e34",
+      "after_sha256": "1bd0802602eb07e5e0384d6bff2eb88fc08bd54aca1b2bd4c4e64cbc2a5b61d5",
+      "before_bytes": 3221665,
+      "after_bytes": 3225269
+    },
+    {
+      "path": "电子版/export/books/医学_2.html",
+      "before_blob": "f4d8c056a6fc411adc6b630e101f53c72bd83a19",
+      "after_blob": "d24c0f4b5fed8dba8d3ab8d4d41ba3b221a0bb56",
+      "before_sha256": "84872e29a738244a61cdba30c58cdb7e58079690cb0986317d40a98789d50e65",
+      "after_sha256": "a5d59f8fdadfea93d8ce20d0bbbc31c29013dc69f1888646453bbb6b2e97f807",
+      "before_bytes": 3028294,
+      "after_bytes": 3029274
+    },
+    {
+      "path": "电子版/export/books/地学_1.html",
+      "before_blob": "d6d1875babf473d9f063fb24dbfd56a8c2d2afa7",
+      "after_blob": "9447fd42029a4900e1b891c57c90c532f37ff6cf",
+      "before_sha256": "428747e43096c5aea6131f0182ee3dc7b26b71d7c18ae29b802c1c354db0dd45",
+      "after_sha256": "07e8b8f4d6bfc09b2ed9c98acacee35c20dc469ca605053f61c76d1f2122be2e",
+      "before_bytes": 3886348,
+      "after_bytes": 3886387
+    },
+    {
+      "path": "电子版/export/books/数学_1.html",
+      "before_blob": "c1e1bc4c023cf28c3b45460558d9e0948e72494a",
+      "after_blob": "eb7c789ddff84d4dd6a8219b95882f6c6b6ba91a",
+      "before_sha256": "37418b96c7793a599e46bc77bb53034de5c20d587a50b28647f38f425227858b",
+      "after_sha256": "daf657d039ee9664f808ac29208482d853ddc78ee65ea347819ce5718062ebc2",
+      "before_bytes": 3791265,
+      "after_bytes": 3791280
+    },
+    {
+      "path": "电子版/export/books/物理_1.html",
+      "before_blob": "f9121f7fe2d0987a2fa562315c734c3b12d76611",
+      "after_blob": "1211fbb430e66db95596f7173eaf16c6352387f1",
+      "before_sha256": "7c6ccde882e7865097140c21791d028e22e08af4f99301aeeedf7d190c0b5131",
+      "after_sha256": "62349d2545c579f973be275702340a3d99f12f270bd846048adf7b5d4ccb5fd8",
+      "before_bytes": 3071236,
+      "after_bytes": 3071925
+    },
+    {
+      "path": "电子版/export/动物_2/036.html",
+      "before_blob": "24c6fc0fe918f08ee860b9ddc592b30f3e31a274",
+      "after_blob": "775b5deffa551c45e9bf9969585d0cd3364ffb5f",
+      "before_sha256": "95f57a0cf6df4cb661f2b07043af34641e86d79d82589526fc8ba56ea1972f81",
+      "after_sha256": "40d50a0ccde029a61aaa0661d551bce531178e7e1c0699e48efb679d4999d39f",
+      "before_bytes": 24534,
+      "after_bytes": 24566
+    },
+    {
+      "path": "电子版/export/动物_2/062.html",
+      "before_blob": "7ba239d49e800114fed72f8d25ac03e90267d5a7",
+      "after_blob": "822ce52454f1f8656bf0d7ebde99e5d6c6dccaf1",
+      "before_sha256": "84aa893b822e4dbbfad12563b94db6303566e683f828562160e1e6a5b54f61fa",
+      "after_sha256": "b1e39448454322fe5e0f236d5954c0018c0869a705aedb78d8482ffa4966d911",
+      "before_bytes": 30216,
+      "after_bytes": 30248
+    },
+    {
+      "path": "电子版/export/动物_2/086.html",
+      "before_blob": "5743c6d076ff036afbfdb3c2f4e74c70d023b1cf",
+      "after_blob": "758ec65b5504e0feb8278e9f17024cd8508f041b",
+      "before_sha256": "b428f745e64f713af0ed6a88b6c3588ca6c6bc2737dd7167d745a5ef90fafbdd",
+      "after_sha256": "4065187e767c8aa573c3e73ff038cc02f8b16296f8555dcc552c57f17196a0d8",
+      "before_bytes": 33870,
+      "after_bytes": 33837
+    },
+    {
+      "path": "电子版/export/动物_2/123.html",
+      "before_blob": "8baa1266708f557acadb97c396ac77cd565d7a7a",
+      "after_blob": "135986691996257ccb67f71f5386b8ae9918f9bc",
+      "before_sha256": "1fafaafa7315164feef03d77b1882348b416e903ace93ad21063194099b057ec",
+      "after_sha256": "913bd6ded38668ded4a2637984a28ebad6f3e060fcb3f0b4de7f57b3d620a697",
+      "before_bytes": 26452,
+      "after_bytes": 26485
+    },
+    {
+      "path": "电子版/export/医学_1/002.html",
+      "before_blob": "24e5bf6b9915be0b5487729326504fd1e612ed94",
+      "after_blob": "b3ba4efa2a772dc671e96ccdeb1310cadf65f9d9",
+      "before_sha256": "e5d3769db7df49e43690003bf38b53e98f5c676f15d761d4592e561fc468eca4",
+      "after_sha256": "589e670e8d5f7d30f6a0d9c2ea3a3d3e92e83755d71909cfd54025227cb35ee3",
+      "before_bytes": 23926,
+      "after_bytes": 24460
+    },
+    {
+      "path": "电子版/export/医学_1/003.html",
+      "before_blob": "7b82487cb1f0101fe2f95ed25c31ee6e7e1dce33",
+      "after_blob": "744ce906c29acb0b95045b771691c12e2ed4e372",
+      "before_sha256": "428e02029b13c7b979c357b8183cc7c6c83bce88a10ee6e85d7aa3c1f883b70a",
+      "after_sha256": "09fc53634a916eac4be757b5d2571406942dbe0c31afb5c66594c0d4e21ab7c3",
+      "before_bytes": 19992,
+      "after_bytes": 20615
+    },
+    {
+      "path": "电子版/export/医学_1/008.html",
+      "before_blob": "27a098f19889922b3d61fc23d9ec96ebd8338425",
+      "after_blob": "7669a09ead3faf7058a6cbd82f7e5fa00691b392",
+      "before_sha256": "3c4038dced8628744c861c6345d129b6e0e6db1f428f0617ff3a15bc090970c4",
+      "after_sha256": "f4ca296293e1ea4df98f5c6162996a6195de32ce552b1a9617da815a8341d217",
+      "before_bytes": 18062,
+      "after_bytes": 18719
+    },
+    {
+      "path": "电子版/export/医学_1/011.html",
+      "before_blob": "35e1250af5bf59335f00428953f53bfeb315b4f0",
+      "after_blob": "9910bcf3d07be81179ddff5a4b0257cc50019c09",
+      "before_sha256": "7b00ce8db5c6f8af0480699b7ea29d24886ac5c50ea5becfc97fa7b676db3c21",
+      "after_sha256": "16fbf04caa7de3cd62e96b538b8dd947be16795ccbfc10e85673559fe7ddbdb6",
+      "before_bytes": 30450,
+      "after_bytes": 30954
+    },
+    {
+      "path": "电子版/export/医学_1/017.html",
+      "before_blob": "a2b9791f8e4a73a9a639d5e4c89a0171195ee854",
+      "after_blob": "eb3d4f9cfd4f6f203efcecd18dc0d2656ba5640a",
+      "before_sha256": "424f806e8e8266c3bc8cfd814d06f8f629b8960a91214799ca971a18f2c810e1",
+      "after_sha256": "649cf2adc639b67e369f200c25f7aef443d7d2cd0bd2f6233fdcf5a0623aeb76",
+      "before_bytes": 16095,
+      "after_bytes": 17023
+    },
+    {
+      "path": "电子版/export/医学_1/023.html",
+      "before_blob": "2773a8231f7a264a9ea4e64ca90d5a90557d7066",
+      "after_blob": "95544e0436d7083374d66239ac8bbb1c649dbe86",
+      "before_sha256": "48773f2fb38dde5cc7cf83ede75981c24ee5a25df7031ea40d95ada4b4b5c96f",
+      "after_sha256": "151a068c0cd4148f528aab424abeab24d2b97c51863f2eada6dfd06fa6ae367b",
+      "before_bytes": 27695,
+      "after_bytes": 27727
+    },
+    {
+      "path": "电子版/export/医学_1/039.html",
+      "before_blob": "da36f3d41971d3c14db7a9122b756247db6b3435",
+      "after_blob": "e2c95ccbbff23d77beb227b85a17dd5ebcd1c76b",
+      "before_sha256": "fedb9c791f785a47607a02a423b6901115768b139931ccdaf8214ad72fc49fcb",
+      "after_sha256": "b956ae964f7b9526bfa032bdb8edefc1566b61eff2c5a2d23e23b875f9ff37e9",
+      "before_bytes": 31284,
+      "after_bytes": 31252
+    },
+    {
+      "path": "电子版/export/医学_1/040.html",
+      "before_blob": "0be2c4894d82bc7cc4323d96f9c1ba9d1bc1ebf2",
+      "after_blob": "8d36c2e601cb0b66d5a01f505d6217fe1f14a201",
+      "before_sha256": "fc82dc84d75e4577ece06331b06566d3f7aab2ea4c9d895af5a0b1f7f9671c97",
+      "after_sha256": "c32f4991e5634baf1618f36841340949d293d90900ccc48976fdfbdf07a4d6a1",
+      "before_bytes": 26377,
+      "after_bytes": 26098
+    },
+    {
+      "path": "电子版/export/医学_1/044.html",
+      "before_blob": "b29498094fba1408d53d5c6bd0a18af09d19bc99",
+      "after_blob": "378a6e3f262945bb820d3a5d8b8c64d391e37357",
+      "before_sha256": "4ca631aa57ecc60ff099e19d2b0c7049726bae265456053582ab232132a22a81",
+      "after_sha256": "8885d8faf3df07b333bcb7e7675fc466e30a942b72efec91ed72adca3d044e87",
+      "before_bytes": 20513,
+      "after_bytes": 20545
+    },
+    {
+      "path": "电子版/export/医学_1/089.html",
+      "before_blob": "c349aa651796e7c14ac3a88026a806572871f1bb",
+      "after_blob": "e20e624bfcfa6e1a89dd10a46a0998727b309942",
+      "before_sha256": "0a75f6088f3656e48a52bbec5b0c2e93930383c14e0e215211999e5fff1f7aef",
+      "after_sha256": "ee4005bb05de782711258e0e687373949cb43a9efaa413d4b92b4e7e9c4bcfce",
+      "before_bytes": 19634,
+      "after_bytes": 19631
+    },
+    {
+      "path": "电子版/export/医学_1/134.html",
+      "before_blob": "5b63ba025d2bbab0b6c0fa4d4ab679c43d068a98",
+      "after_blob": "5a8c64cf074be4b2980d9f3cf915fa4f09bc01b5",
+      "before_sha256": "32249f814230caa00ec673a4684ed53643ebec6e374c8aa16fdf6bfcb3fb9161",
+      "after_sha256": "438dcc91415e7f82df13842d01ded8cba0ddbbed9cc1251e58cc18f74c84517a",
+      "before_bytes": 27280,
+      "after_bytes": 27888
+    },
+    {
+      "path": "电子版/export/医学_2/032.html",
+      "before_blob": "5719d905853a37bda354abe7cd84643ff947b776",
+      "after_blob": "a9b8b0b324251c7ac65daccdfd5695a775a9c7cf",
+      "before_sha256": "5d455019cc8ae5caff7d8f68d73b12ed7b575792a87cef2f228c4d17529067e4",
+      "after_sha256": "6c328ff825ce9f6ed0d971752c520b4dbebae5b29c269cc59eff17fd7e625c46",
+      "before_bytes": 44912,
+      "after_bytes": 45412
+    },
+    {
+      "path": "电子版/export/医学_2/094.html",
+      "before_blob": "08088e7beef9308410579d9e3bf8b01a473db734",
+      "after_blob": "f0c0fc6d44f2068ce2a60aeea17d7f9938489781",
+      "before_sha256": "12113c4eab270d30d5dd7a09c20594bbf27cceb19cf3fde18ab61e1bf2d4ac7c",
+      "after_sha256": "faaa684e3ff0f5bb74fd635c683156250ebfd558b94bad341ede142e195f330b",
+      "before_bytes": 35543,
+      "after_bytes": 36023
+    },
+    {
+      "path": "电子版/export/地学_1/062.html",
+      "before_blob": "2e186560ada5cb29024a2fa912c1a1fce297951a",
+      "after_blob": "610aa436a1ca224c78e3feef3c75af7dfe0017c2",
+      "before_sha256": "27c181394bfa997af9831074e1c179107a32aa9d0a9356541be2ba49fa3d4a12",
+      "after_sha256": "8f80aa0acd33e604ec9465c1b34463cda3d64976fe7b4e89289f000f83b57bf3",
+      "before_bytes": 20128,
+      "after_bytes": 20094
+    },
+    {
+      "path": "电子版/export/地学_1/068.html",
+      "before_blob": "0b8327e097ec2cb941f3c31d60309db3ca2ac6ff",
+      "after_blob": "48e0adc20ecf036672937b0fe6b8ce2ac41d04af",
+      "before_sha256": "2ffaa11c901ef357ad363bca221881c7d7ed15f4393afbe50ce1e3e544b7f7c3",
+      "after_sha256": "31823cb96b915e16b86579e81c912dda2fb4fc2538a88db4a20bb794529ae37b",
+      "before_bytes": 34961,
+      "after_bytes": 34991
+    },
+    {
+      "path": "电子版/export/地学_1/081.html",
+      "before_blob": "773437b5afa3b6d6cd1f7a4d1e4da375b2fd2acb",
+      "after_blob": "dbb7ff7cfac3c557ee6907d7f80a8fd577efd2b4",
+      "before_sha256": "86e66bb233bbcf83169f0866ccbd6f56c5e337cac4862c15b279a3d21b818d06",
+      "after_sha256": "bd560d3b1a8b4707405a231f627b2c40a4125d81c531d1ed4da272ea4d909017",
+      "before_bytes": 39334,
+      "after_bytes": 39345
+    },
+    {
+      "path": "电子版/export/地学_1/095.html",
+      "before_blob": "43330b21ee09903130df250ad552ead844a621db",
+      "after_blob": "0d6771ac275f08bb709e911a6fdd2ccc08a28d65",
+      "before_sha256": "43358cd207ab2cc13f8e2cc6eecc88f57de329acebb6f713b5ad68f85f4e5dd3",
+      "after_sha256": "8911176ff7368a98dcbc954ecdb3a964ef6641cdf4eca27521665791e9809ad7",
+      "before_bytes": 31248,
+      "after_bytes": 31280
+    },
+    {
+      "path": "电子版/export/数学_1/009.html",
+      "before_blob": "db8486e8506d406d9896b9bfbc04d11ed9fc0dfd",
+      "after_blob": "cb39e7586420364f9b0505a6ff520fb403191443",
+      "before_sha256": "052a4f2aeda5a3aa04688a01832547c2341bffa43cae06eff4466f44e8463238",
+      "after_sha256": "d137254b4f8bdbb512e1819227bbc756fa67de61915267362b2c78b4c1ffbf9a",
+      "before_bytes": 51613,
+      "after_bytes": 51613
+    },
+    {
+      "path": "电子版/export/数学_1/033.html",
+      "before_blob": "17e44ba2bcc8e3bb7820a80bb56c0eb8e419bdf0",
+      "after_blob": "2c81f02a64929f2f66cd1d07a34cc639b9068f25",
+      "before_sha256": "b02f930654fcaec679496db440aec448438fb2bcc7be177e60d709e762473bb0",
+      "after_sha256": "8109fe0dba89489b823b5d2755057d6bd9a4415ad185bfe05b52bf62e645ec0a",
+      "before_bytes": 35636,
+      "after_bytes": 35648
+    },
+    {
+      "path": "电子版/export/数学_1/124.html",
+      "before_blob": "a1077ef2ab7b8100fb4ee048df43ebfb0f38210d",
+      "after_blob": "c1e937a1194aefe40e2dab93410d5def8c42d7d3",
+      "before_sha256": "f2f4e5eb077705f09f6c2375be5efa4578830523bc07297f9f93cb09ffec4d8c",
+      "after_sha256": "c06e57fa879f3427ea2e0e5f36804c1b420a8e6a9587fb514bc8a90a79b436c1",
+      "before_bytes": 28322,
+      "after_bytes": 28325
+    },
+    {
+      "path": "电子版/export/物理_1/015.html",
+      "before_blob": "1e5bbcbafc4c8e403e7f9fb304666744c6e04260",
+      "after_blob": "1ee8f11d595ded8e13424781c5f240645e3fa766",
+      "before_sha256": "017d3c379732d852ad048297d29bfd795279d3efc44c191369c960c05926f12d",
+      "after_sha256": "0b4a73f42a49d521eb64365cc1323839da61092f7ddc7eabbdea44b72efac16e",
+      "before_bytes": 26488,
+      "after_bytes": 26488
+    },
+    {
+      "path": "电子版/export/物理_1/027.html",
+      "before_blob": "e478c675b4c9d7d970824b996259f1483a8a95ef",
+      "after_blob": "863c72050b8da88ae1fd7f3322e71a7f5304d5f0",
+      "before_sha256": "df3e5b5b24aa9ea9056d630e30ca0354c649fcc8f0fd2009588745aa376c622c",
+      "after_sha256": "2fcc8cdbd9ef0b6517a28633fc71c47948e486a4d810570cb0afbf98734088ba",
+      "before_bytes": 20273,
+      "after_bytes": 20277
+    },
+    {
+      "path": "电子版/export/物理_1/036.html",
+      "before_blob": "37f9e74a321dcdbcf540742209f907f598ff79b6",
+      "after_blob": "832c586bf286410d9aea8736988180e1a22bb49e",
+      "before_sha256": "9e066036c1969390a75cea30b95032d29f6bb27d2c9aef655fedd39b2f6249dd",
+      "after_sha256": "fbc1cd99794b3945c48172425de1e9efbeda3734c6b9c59dc44814317332c2bb",
+      "before_bytes": 34105,
+      "after_bytes": 34048
+    },
+    {
+      "path": "电子版/export/物理_1/038.html",
+      "before_blob": "0d312bac5bc6e878988a7645bc132f2aa9e95f80",
+      "after_blob": "2720b60bb6c7c42aa09caf805249c57d69f1c019",
+      "before_sha256": "25f02aa505e3f81ab165ee089cf94398c705b9e3bf9ba75ce6fd6d802504d02a",
+      "after_sha256": "b3c414ab3e1900be80f532a30a70c4289d404a5d8cffb9d6aab0888cc15f976f",
+      "before_bytes": 29680,
+      "after_bytes": 29680
+    },
+    {
+      "path": "电子版/export/物理_1/039.html",
+      "before_blob": "2c71b8207bb98925e3c1f7bf781b955dcd4ec19b",
+      "after_blob": "a9ec6e2f3345dea19a074390df07b1e8aac67bed",
+      "before_sha256": "84a8ae31556d5a58d18626ed3697612a16aefc942b55905bf01a08b78973fe80",
+      "after_sha256": "7dd6ef74a4f52152bc3388a32abb2d2bbc521d22b9f2e649cb80a53a686bd230",
+      "before_bytes": 25785,
+      "after_bytes": 25848
+    },
+    {
+      "path": "电子版/export/物理_1/041.html",
+      "before_blob": "9137558b7e49d01267c9f1221ed7dba3768a7661",
+      "after_blob": "73a9cb382ce676975631b6aae9a8a4f0dec88ca5",
+      "before_sha256": "49d30a676a3f67df0780ab85d381f15309b3280cbce0eb55fe2ddd9ebdb9b088",
+      "after_sha256": "71cf242ce5e17b4cd7f30c64bef05bfaa9cd9f204a56954f74ce483e6443e770",
+      "before_bytes": 36317,
+      "after_bytes": 36709
+    },
+    {
+      "path": "电子版/export/物理_1/046.html",
+      "before_blob": "d4bb156afdf946db93534e833231321a342ecb43",
+      "after_blob": "9bc274aed00c004000ad4e6663e43aed26a848aa",
+      "before_sha256": "247b01c7ebaf241df9ea22905dd0026c92d4c8548879ab60d7fa783f90433085",
+      "after_sha256": "3f19e3b8019812fc4fb3a4ac9dfb925ee2341e16b2b57a7979d63d81373fb34c",
+      "before_bytes": 24980,
+      "after_bytes": 24983
+    },
+    {
+      "path": "电子版/export/物理_1/049.html",
+      "before_blob": "f9626b6b33777f1d86a323002b77e7fb53826811",
+      "after_blob": "a7c0e9d5ac9cbd89edf36f788e89517eb012e256",
+      "before_sha256": "eb43ea92eef91a943f335fd4a262bb20f3b2cc69cc35de90d4e471acd1f844a8",
+      "after_sha256": "22bf49635d05f18ae4732427ba5d3a396e17c5ec67b18a9148bf80604708299b",
+      "before_bytes": 28938,
+      "after_bytes": 28995
+    },
+    {
+      "path": "电子版/export/物理_1/062.html",
+      "before_blob": "7d8f47508351d97131253503cc4be03c608c3eba",
+      "after_blob": "f920eb7b18d29dcad03cb1c82faf4ead6352b272",
+      "before_sha256": "047a5ae5112f73c8dadd4dea12e5e74a2abc46116846c513144c7893e123b0ba",
+      "after_sha256": "f3f71837be3a588b114fcf5d0c2a1ab1b2b28e955d17ec4a6d32b2f9d8820a68",
+      "before_bytes": 29493,
+      "after_bytes": 29557
+    },
+    {
+      "path": "电子版/export/物理_1/064.html",
+      "before_blob": "186eb0e2c6f61c2b2444fc66c033344b665ff443",
+      "after_blob": "e677f12e670bc9a2b653480530f3ff628098fcf4",
+      "before_sha256": "9b41bb04ad3eb53fd5541bd5e02d83341d467342c01ea8e3455d0b1eecb97679",
+      "after_sha256": "31fc8033afb46b66e3602905c9f90daa720abf48bf87036f22a019a4ab3837e4",
+      "before_bytes": 31673,
+      "after_bytes": 31707
+    },
+    {
+      "path": "电子版/export/物理_1/071.html",
+      "before_blob": "f8567fb18ab23042d1db3631bad65eacc7459e02",
+      "after_blob": "b436230a1e65b3235b940d1671881137ca8847e1",
+      "before_sha256": "19f5face073d0ca452bc320ac73f195a7f50e8507e3e88c255900eba8ff32804",
+      "after_sha256": "b0ac2905cc68e56a63c4aff98314ea21b9dc2c7fb1ebeca467f1043bad9ec181",
+      "before_bytes": 26555,
+      "after_bytes": 26590
+    },
+    {
+      "path": "电子版/export/物理_1/095.html",
+      "before_blob": "5b30be3aa486edb5429a546b664897c327656960",
+      "after_blob": "4c2cc0d3918c1c8e47951c9f337fc193f33de2e1",
+      "before_sha256": "50f7bd84a9b43444590a6a60a08c255a7402c3b01abfaa5046d1380cd6edfbf1",
+      "after_sha256": "fa877a18a2f270415b089e204c9e6d37b33824075f8e15934d8fe9a3efc84ef7",
+      "before_bytes": 30506,
+      "after_bytes": 30538
+    },
+    {
+      "path": "电子版/export/物理_1/100.html",
+      "before_blob": "99a596a66ed31b1b2b8b8d7d1f08dc6c30cf8730",
+      "after_blob": "cb5a1d646ad271fe335140064b378db4b0710962",
+      "before_sha256": "173a93fe051c5830d4c2a3c988f048ae6b91d2278e1e0fb9d3b05ddff779d2b3",
+      "after_sha256": "4a0901d245e7fb3f1b771d72f754831246efe0a0ef9e3afe445f3059beb68ff6",
+      "before_bytes": 32487,
+      "after_bytes": 32549
+    },
+    {
+      "path": "电子版/index.html",
+      "before_blob": "6678b80e05b65162b10a48f8aa3b26307830c444",
+      "after_blob": "dd33587f2863a5b2f0035429a5e6521f7dab9f29",
+      "before_sha256": "4e709fb1f369efd0286e3cbbb57dbfe6866e6a8bb6c1050a3c7eb73f17d5addc",
+      "after_sha256": "a6a08ea1cbf397fe9d0532ee638871545b98f4670a92d519824352e34de25270",
+      "before_bytes": 4852,
+      "after_bytes": 4852
+    }
+  ],
+  "git_verification": "Exact parent and all 53 frozen paths before/after Git blobs, original PDFs and media unchanged; old rejected scope excluded."
+}

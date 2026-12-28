@@ -1,0 +1,98 @@
+{
+  "scope": "metadata_only_no_production",
+  "source_data_sha256": "7d4d52f134b0250360dcf3a27d983e88d6e62421f1231012b3431fb24d4bed81",
+  "records": [
+    {
+      "vol": "动物_2",
+      "id": 133,
+      "field": "paperCorrections[0].after",
+      "old": 7,
+      "new": 2,
+      "existing_correction": {
+        "after": 7,
+        "title": "现代科学补注",
+        "text": "成年雪豹体重通常约25～55千克，不是原书所谓普遍200千克。个体体型随性别及生活环境有差异。",
+        "sources": [
+          "https://www.catsg.org/living-species-snowleopard",
+          "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2000545&lang=2&reg=48",
+          "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2202397&lang=2&reg=3"
+        ]
+      },
+      "existing_record_sha256": "d867bd5e0c473e2806a3ec55474f4d1ddf69767261961b23a2293db30cbd2054",
+      "old_paragraph_anchor_sha256": "f72d5e79ef62068cefef63cdca7e57bc0c953d2aafaa28e990b5b36fe9907b9c",
+      "actual_paragraph_anchor_sha256": "c2e2ce9a19bd524744340307afcb6e48f801babca1685ff34d0cd94ea34ab8a9",
+      "evidence": "印222第2自然段中有原印200公斤；现代校正原先落末段后，迁至第2段后。保持原卡完整标题/正文/来源及唯一性。",
+      "pages": [
+        {
+          "printed": 222,
+          "pdf_page": 236,
+          "path": "pages/p-236.png",
+          "sha256": "46489d83d1d156286bf6b5325993efa65d4371d7412ee15279dadc155bc7ef57"
+        }
+      ],
+      "existing_static_card": {
+        "single_path": "电子版/export/动物_2/133.html",
+        "single_Git_blob_at_663ecea9": "ae9096584e695ddbbae4189c583f91fb4ca1ede8",
+        "whole_path": "电子版/export/books/动物_2.html",
+        "whole_file_sha256": "518c9b8b317920ece9476f1b0c76eb8780dddbfbd101370338188b52b2b1775e",
+        "exact_html_sha256": "b237c8cf6d59e9d9b47511c9a28c7b594608a256f19e9c20ddf3d5d80bd3e25a",
+        "marker": "data-paper-correction=\"7\"",
+        "same_card_confirmed_remote_single": true
+      }
+    },
+    {
+      "vol": "动物_2",
+      "id": 89,
+      "paperStart": 144,
+      "paperEnd": 145,
+      "author": "虞快",
+      "current": {
+        "page": 144,
+        "end": 146,
+        "last": 146
+      },
+      "paper_evidence": "印145实际署名，印146为相邻独立题首。",
+      "pages": [
+        {
+          "printed": 145,
+          "pdf_page": 159,
+          "path": "pages/p-159.png",
+          "sha256": "71d236217b92582c43d3cd40e27f847337223f380ed97bf7dd384c59754d4a5f"
+        },
+        {
+          "printed": 146,
+          "pdf_page": 160,
+          "path": "pages/p-160.png",
+          "sha256": "40c0af209551cefeb3e4c2b12103cd54deaeb3cd4e928264f69b52d56b77c64f"
+        }
+      ]
+    },
+    {
+      "vol": "动物_2",
+      "id": 95,
+      "paperStart": 156,
+      "paperEnd": 157,
+      "author": "汪松、盛和林",
+      "current": {
+        "page": 156,
+        "end": 158,
+        "last": 158
+      },
+      "paper_evidence": "印157实际署名，印158为相邻独立题首。",
+      "pages": [
+        {
+          "printed": 157,
+          "pdf_page": 171,
+          "path": "pages/p-171.png",
+          "sha256": "c00ef74afd7a713438efb4360fdf2bf11a2767aaf79bdb960f02d6737c8d5989"
+        },
+        {
+          "printed": 158,
+          "pdf_page": 172,
+          "path": "pages/p-172.png",
+          "sha256": "ca3686f158dac040267e444ef79c940660d63b36f8de5a353ebeeff9700318a9"
+        }
+      ]
+    }
+  ]
+}

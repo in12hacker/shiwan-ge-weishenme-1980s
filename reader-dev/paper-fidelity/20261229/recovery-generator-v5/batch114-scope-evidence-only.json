@@ -1,0 +1,292 @@
+{
+  "scope": "11 complete ordinary title-to-signature paper comparisons, 3 new precise OCR candidates, 8 no new body changes. 4 other actual source observations separately not counted whole; other 7 unknown remain untouched owing specific prior risk or technical scope.",
+  "sourcePDFs": {
+    "气象_1": {
+      "path": "/workspace/scratch/77adc51b8d62/recovered-book/《十万个为什么》气象_1.pdf",
+      "sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b"
+    }
+  },
+  "master": "663ecea9",
+  "dataModels": {
+    "气象_1": {
+      "sha256": "f470f29cf75c2ebf7c3ce98fac3d16d0208df494ddaa1ef3dfdfe7465ef7a4d0",
+      "gitBlob": "8465131469e95a0a7dbd27c416104c52e6332e94"
+    }
+  },
+  "records": [
+    {
+      "vol": "气象_1",
+      "id": 12,
+      "stableID": "气象_1/012",
+      "title": "天空为什么会出现虹？",
+      "author": "叶永烈　严济远",
+      "paperPrint": [
+        26,
+        29
+      ],
+      "physicalPDFPages": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 14,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "27光线/虹示意，29天气移动图",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "c520d484fabbaa0d28f3c9f316a9784b073726f713a6d55e668fcba9abc3d13d"
+    },
+    {
+      "vol": "气象_1",
+      "id": 65,
+      "stableID": "气象_1/065",
+      "title": "为什么雷最容易打中孤立高耸的物体？",
+      "author": "王鹏飞",
+      "paperPrint": [
+        129,
+        131
+      ],
+      "physicalPDFPages": [
+        144,
+        145,
+        146
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "130感应电荷、建筑示意",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "6181b55303e02c449c66e359e3041ec5858c51a610886e3f6f9764d5879d8c29"
+    },
+    {
+      "vol": "气象_1",
+      "id": 67,
+      "stableID": "气象_1/067",
+      "title": "为什么发生雷击时，附近的人会有一些发麻？",
+      "author": "王鹏飞",
+      "paperPrint": [
+        133,
+        134
+      ],
+      "physicalPDFPages": [
+        148,
+        149
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "134回闪示意",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "2452969ea05405d86f24224ee897820bd5331490b54a6919671aa6ee1d7d328d"
+    },
+    {
+      "vol": "气象_1",
+      "id": 89,
+      "stableID": "气象_1/089",
+      "title": "风为什么要划分等级？",
+      "author": "李叔廷",
+      "paperPrint": [
+        167,
+        170
+      ],
+      "physicalPDFPages": [
+        182,
+        183,
+        184,
+        185
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "168–169风力等级旧表；仅图归属，不转录旧海航规则",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "7fb8a2e84482bb76e0f831cc99fbd7fcda21abdbd15749a5a21c149fb22b94b7"
+    },
+    {
+      "vol": "气象_1",
+      "id": 95,
+      "stableID": "气象_1/095",
+      "title": "为什么会产生龙卷风？",
+      "author": "叶永烈",
+      "paperPrint": [
+        186,
+        189
+      ],
+      "physicalPDFPages": [
+        201,
+        202,
+        203,
+        204
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "figureEvidence": "187龙卷风两图",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "c42f660185d7d86d6d848b65eea56fe1f0174a33ac51f74edd4b96dc53a8a32c"
+    },
+    {
+      "vol": "气象_1",
+      "id": 102,
+      "stableID": "气象_1/102",
+      "title": "为什么风总是白天比晚上大？",
+      "author": "李叔廷",
+      "paperPrint": [
+        197,
+        198
+      ],
+      "physicalPDFPages": [
+        212,
+        213
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "198昼夜对照图",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "b97e86c306691f1d153b86c3fce086bca0848fbf723ed7f82c7af4699ddb5573"
+    },
+    {
+      "vol": "气象_1",
+      "id": 104,
+      "stableID": "气象_1/104",
+      "title": "冬季紧刮西北风为什么天气容易放晴？",
+      "author": "林春育",
+      "paperPrint": [
+        200,
+        201
+      ],
+      "physicalPDFPages": [
+        215,
+        216
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "201冷空气示意图",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "bb8563972f4005b62296b662cca8c247f462a700721951546498d86faf39a642"
+    },
+    {
+      "vol": "气象_1",
+      "id": 117,
+      "stableID": "气象_1/117",
+      "title": "气象雷达为什么能探测暴雨、雷雨和台风？",
+      "author": "许以平",
+      "paperPrint": [
+        221,
+        222
+      ],
+      "physicalPDFPages": [
+        236,
+        237
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "222天气雷达示意",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "1665f8be403b4fd34130378c3c67c74d4b59185650aff9c13bd40dd0da72bdc0"
+    },
+    {
+      "vol": "气象_1",
+      "id": 120,
+      "stableID": "气象_1/120",
+      "title": "为什么激光测云仪是较先进的测云高仪器？",
+      "author": "杨家安",
+      "paperPrint": [
+        226,
+        228
+      ],
+      "physicalPDFPages": [
+        241,
+        242,
+        243
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "figureEvidence": "227测云原示意、228激光仪原图；不扩设备技术",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "78915d8398d636e1d3ebb9b894d7c65655a4d62792a6d4c7376b01e8da0f7275"
+    },
+    {
+      "vol": "气象_1",
+      "id": 121,
+      "stableID": "气象_1/121",
+      "title": "为什么要放气象卫星？",
+      "author": "王鹏飞",
+      "paperPrint": [
+        229,
+        232
+      ],
+      "physicalPDFPages": [
+        244,
+        245,
+        246,
+        247
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "figureEvidence": "231气象卫星与电离层图",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "79ba96a57640341b717b44c603b893e42bdbd3457e74952b1fc6ac5e4da21bc1"
+    },
+    {
+      "vol": "气象_1",
+      "id": 129,
+      "stableID": "气象_1/129",
+      "title": "为什么气象上用毫巴作为气压的单位？",
+      "author": "戴期",
+      "paperPrint": [
+        249,
+        249
+      ],
+      "physicalPDFPages": [
+        264
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "figureEvidence": "纯文字",
+      "figureAuditScope": "paper attribution only; bitmaps unchanged",
+      "currentArticleSHA256": "40ec24e686b71740acab7a119c7f612c19c84c9298cd43533e25919dbf3959fd"
+    }
+  ],
+  "partialOrPending": [
+    {
+      "id": 91,
+      "paperPrint": [
+        177,
+        178
+      ],
+      "status": "actual partial; original p1–3 match; current p4 replaced, historical pressure experiment and old storm surge explanation retained source only; no risky expansion"
+    },
+    {
+      "id": 92,
+      "paperPrint": [
+        180,
+        183
+      ],
+      "status": "actual entire original body visibly compared; p1/2/9 agree, p3–8 replaced by modern summary, old local warning thresholds require explicitly historical layer plus modern current warnings; not counted as complete no-change or electronic candidate"
+    },
+    {
+      "id": 128,
+      "paperPrint": [
+        247,
+        248
+      ],
+      "status": "partial; historical mercury procedure left archive, no candidate"
+    },
+    {
+      "id": 137,
+      "paperPrint": [
+        264,
+        266
+      ],
+      "status": "partial; ordinary energy principle visible, specific historical lightning collection and other prohibited/risky examples left archive; no candidate"
+    }
+  ]
+}

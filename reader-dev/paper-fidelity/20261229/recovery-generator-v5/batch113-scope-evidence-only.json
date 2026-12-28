@@ -1,0 +1,577 @@
+{
+  "schema": "B113-independent-paper-scope",
+  "baseline_ref": "663ecea9faaf462a8e127dd4cece3ed556263256",
+  "source_data_blobs": {
+    "医学_1": "53b4891a951dbf9941fb54edb0805237f250d011",
+    "医学_2": "36ec8e825ec1a3d3d98c5ee410cfe26cdbfbfcaf"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v15-actual-complete-metadata.json",
+  "scope_ledger_sha256": "e6707a9081d3472d7859d8e6b4ebbb70721302963c0ac5560b59a7474158faed",
+  "unique_ids": 20,
+  "whole": 20,
+  "partial": 0,
+  "paper_evidence_records": 45,
+  "distinct_paper_images": 41,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 49,
+      "stableId": "医学_1/049",
+      "title": "冬天，为什么站着比坐着暖，坐着比躺着暖？",
+      "printed_range": [
+        86,
+        87
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-049-printed-086.png",
+          "sha256": "9d00566a0a5b7e86bb46ef567f33c64a9f3dc5cda75ad728c335d5dc2032a560",
+          "pdf_page": 100
+        },
+        {
+          "path": "full-paper-evidence/医学_1-049-printed-087.png",
+          "sha256": "aea8165996787784d95801638b537549d357f6b78635f279821a1eeff6ae0f13",
+          "pdf_page": 101
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 55,
+      "stableId": "医学_1/055",
+      "title": "为什么盲肠也有功能？",
+      "printed_range": [
+        93,
+        95
+      ],
+      "data_author": "龚汉石",
+      "paper_author_reading": "龚汉石",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-055-printed-093.png",
+          "sha256": "1e09522ef9a1b30e62eb4d2cb84e1c598125a592bb1fd5d11230d54c9fb8afae",
+          "pdf_page": 107
+        },
+        {
+          "path": "full-paper-evidence/医学_1-055-printed-094.png",
+          "sha256": "137c2ee229b2c1a59124c3b6b64713c1cd87b24e4d4d776486391a5884310f10",
+          "pdf_page": 108
+        },
+        {
+          "path": "full-paper-evidence/医学_1-055-printed-095.png",
+          "sha256": "6ac64d7a97fb1787d74ab0a2315ee23debf6963c4205e36a4a04958b9e55a1b7",
+          "pdf_page": 109
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 58,
+      "stableId": "医学_1/058",
+      "title": "为什么头屑冬天多夏天少？",
+      "printed_range": [
+        98,
+        99
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-058-printed-098.png",
+          "sha256": "e8139813964b9aa5c7b4a56bab0c3b622913d2fc8d067c3b2836ab6863101df2",
+          "pdf_page": 112
+        },
+        {
+          "path": "full-paper-evidence/医学_1-058-printed-099.png",
+          "sha256": "ff31037bc9004464a83fbd6f979ccb07f08f98712ce586bba5b0fa28b388e75f",
+          "pdf_page": 113
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 67,
+      "stableId": "医学_1/067",
+      "title": "被别人呵痒时，为什么会痒得发笑？",
+      "printed_range": [
+        114,
+        115
+      ],
+      "data_author": "倪連",
+      "paper_author_reading": "倪連",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-067-printed-114.png",
+          "sha256": "b2c418ea514e60cb73fbd6cd9adb8b3ba506662dd497695f1dd3e94e226c3b31",
+          "pdf_page": 128
+        },
+        {
+          "path": "full-paper-evidence/医学_1-067-printed-115.png",
+          "sha256": "266bd802c339129dbeac5ef9227c02101c93f53b194b4f2e178254e1dbff479c",
+          "pdf_page": 129
+        }
+      ],
+      "paper_author_note": "纸署连/連同一字形，不做未经二证的繁简署名改写。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 69,
+      "stableId": "医学_1/069",
+      "title": "为什么小孩的皮肤又嫩又有弹性？",
+      "printed_range": [
+        117,
+        118
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": "秦立模",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-069-printed-117.png",
+          "sha256": "97c13921205a5b3fc4a688d623bcaa1c605494fe0357bd9785676afa22d9be3c",
+          "pdf_page": 131
+        },
+        {
+          "path": "full-paper-evidence/医学_1-069-printed-118.png",
+          "sha256": "897d7b37a7f9407dee3199273751e14cef3dcc8a219c7de3842686f52bca1d33",
+          "pdf_page": 132
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 71,
+      "stableId": "医学_1/071",
+      "title": "眼珠子为什么不怕冷？",
+      "printed_range": [
+        120,
+        121
+      ],
+      "data_author": "倪連",
+      "paper_author_reading": "倪連",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-071-printed-120.png",
+          "sha256": "a9b129e4601f12ccebe46a87af0c90215a1191e8ba5cee23e49565233a00db4e",
+          "pdf_page": 134
+        },
+        {
+          "path": "full-paper-evidence/医学_1-071-printed-121.png",
+          "sha256": "da406ff15ffc23980a73107a60bd8ae80f61ee7fb7e7091de4dea7961213cdba",
+          "pdf_page": 135
+        }
+      ],
+      "paper_author_note": "纸署连/連同一字形，不做未经二证的繁简署名改写。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 72,
+      "stableId": "医学_1/072",
+      "title": "眼睛为什么既能看远又能看近？",
+      "printed_range": [
+        121,
+        123
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-072-printed-121.png",
+          "sha256": "da406ff15ffc23980a73107a60bd8ae80f61ee7fb7e7091de4dea7961213cdba",
+          "pdf_page": 135
+        },
+        {
+          "path": "full-paper-evidence/医学_1-072-printed-122.png",
+          "sha256": "bfcb280ebc89dec7e394a2b48fc373d6b0fbef9e00a88cc04d008e6baa0ee2b7",
+          "pdf_page": 136
+        },
+        {
+          "path": "full-paper-evidence/医学_1-072-printed-123.png",
+          "sha256": "d4658eac26037bd8fbd67e2f92209d2c96abfaa4ca4fe0d419b015057eb33e04",
+          "pdf_page": 137
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 73,
+      "stableId": "医学_1/073",
+      "title": "为什么会笑出眼泪来？",
+      "printed_range": [
+        123,
+        124
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-073-printed-123.png",
+          "sha256": "d4658eac26037bd8fbd67e2f92209d2c96abfaa4ca4fe0d419b015057eb33e04",
+          "pdf_page": 137
+        },
+        {
+          "path": "full-paper-evidence/医学_1-073-printed-124.png",
+          "sha256": "af2c8dd36f72ac793d085365eeed379a1ef475de75fb50b5d665f6e176e0f191",
+          "pdf_page": 138
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 76,
+      "stableId": "医学_1/076",
+      "title": "为什么两只眼球总是一起动？",
+      "printed_range": [
+        126,
+        127
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-076-printed-126.png",
+          "sha256": "d4cbfd6a6997ca3b20a14f19b027e8e722cf629a2ee685e3dd49a13ed1288ea1",
+          "pdf_page": 140
+        },
+        {
+          "path": "full-paper-evidence/医学_1-076-printed-127.png",
+          "sha256": "b8296d0627cb6d6918c646c6802e47d00f910b2b1d800b22988100eb24c90027",
+          "pdf_page": 141
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 78,
+      "stableId": "医学_1/078",
+      "title": "为什么早晨醒来时会有眼屎？",
+      "printed_range": [
+        129,
+        130
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-078-printed-129.png",
+          "sha256": "78f0268850cbae5f3b07171815e5ee297b1fd0bf47f08db5fe71f9dd30bfa1c6",
+          "pdf_page": 143
+        },
+        {
+          "path": "full-paper-evidence/医学_1-078-printed-130.png",
+          "sha256": "6f161e1443fa32f53312278434037140ffc1dfecde5f1fc9036d2170997b4274",
+          "pdf_page": 144
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 83,
+      "stableId": "医学_1/083",
+      "title": "为什么上下眼皮的内眼角都有一个小孔？",
+      "printed_range": [
+        136,
+        137
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-083-printed-136.png",
+          "sha256": "1b233688d946badd38c88a8b6e1b15009c42072f4f08991c79a9c0fbbf1e31f3",
+          "pdf_page": 150
+        },
+        {
+          "path": "full-paper-evidence/医学_1-083-printed-137.png",
+          "sha256": "3b988beb1206d2dba4263888e07951f89fcfc7bf8ac71c73b644298b08022958",
+          "pdf_page": 151
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 84,
+      "stableId": "医学_1/084",
+      "title": "为什么听到尖的声音，就觉刺耳？",
+      "printed_range": [
+        137,
+        138
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-084-printed-137.png",
+          "sha256": "3b988beb1206d2dba4263888e07951f89fcfc7bf8ac71c73b644298b08022958",
+          "pdf_page": 151
+        },
+        {
+          "path": "full-paper-evidence/医学_1-084-printed-138.png",
+          "sha256": "3f1f041155eb5d70ac78a79c607d2039b7c94f0c780f4fc746141847ac7ecc83",
+          "pdf_page": 152
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 85,
+      "stableId": "医学_1/085",
+      "title": "耳朵为什么能听见各种声音？",
+      "printed_range": [
+        138,
+        139
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-085-printed-138.png",
+          "sha256": "3f1f041155eb5d70ac78a79c607d2039b7c94f0c780f4fc746141847ac7ecc83",
+          "pdf_page": 152
+        },
+        {
+          "path": "full-paper-evidence/医学_1-085-printed-139.png",
+          "sha256": "7ee76979bb07e106ce964c2679f6e5091db6aaeeb7f9a250e07d9afc26582dcc",
+          "pdf_page": 153
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 88,
+      "stableId": "医学_1/088",
+      "title": "鼻子为什么能闻出各种气味？",
+      "printed_range": [
+        142,
+        144
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-088-printed-142.png",
+          "sha256": "fa40355e42ab60111a85b48c6dbdfd6cfef4f08e49b2415eaaf9a967e8090185",
+          "pdf_page": 156
+        },
+        {
+          "path": "full-paper-evidence/医学_1-088-printed-143.png",
+          "sha256": "246e8d347a97d5c6cda36bf1e8d754caa208b12f7bd866716b4672b6652ee9f0",
+          "pdf_page": 157
+        },
+        {
+          "path": "full-paper-evidence/医学_1-088-printed-144.png",
+          "sha256": "9d69c671f75852ea1d1e56b87a8e3ea7e5f1cb74cf868cd6ef51e347196f540a",
+          "pdf_page": 158
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 54,
+      "stableId": "医学_2/054",
+      "title": "为什么伤口碰着咸的东西会痛？",
+      "printed_range": [
+        86,
+        87
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-054-printed-086.png",
+          "sha256": "4a82cd29763d71ae8ef38a06cd98f5f5e7564fdd545d354655c3bed4c7a884aa",
+          "pdf_page": 100
+        },
+        {
+          "path": "full-paper-evidence/医学_2-054-printed-087.png",
+          "sha256": "8e986354bfe6323fc7894ec8a750d4dd1c3815f920e8b939d9ff3277ca01cf4c",
+          "pdf_page": 101
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 63,
+      "stableId": "医学_2/063",
+      "title": "为什么会引起脂溢性脱发？",
+      "printed_range": [
+        102,
+        103
+      ],
+      "data_author": "李长恒",
+      "paper_author_reading": "李长恒",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-063-printed-102.png",
+          "sha256": "588316df401e764a412a02683ee4bfe281b4ab806a7223bca992dd791e3b617c",
+          "pdf_page": 116
+        },
+        {
+          "path": "full-paper-evidence/医学_2-063-printed-103.png",
+          "sha256": "dc16d57e7902a4d1636a445e9ec98bf54e61a54fff02f72e58dbfb5dbda0e97e",
+          "pdf_page": 117
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 78,
+      "stableId": "医学_2/078",
+      "title": "为什么会发生低热？",
+      "printed_range": [
+        126,
+        127
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-078-printed-126.png",
+          "sha256": "a280a1effb9649fca05197c3a9a73e338331604512764fb9ef178ec56f3b54b5",
+          "pdf_page": 140
+        },
+        {
+          "path": "full-paper-evidence/医学_2-078-printed-127.png",
+          "sha256": "0b76780829bebe9cd82c22e95db81b54939497eb9120cb8aa34b85cdf162dc98",
+          "pdf_page": 141
+        }
+      ],
+      "paper_phonetic_note": "印127原书疰〔zhù〕夏；已有逐字拼音，不重复把注音插正文。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 79,
+      "stableId": "医学_2/079",
+      "title": "为什么有的人晚上要盗汗？",
+      "printed_range": [
+        128,
+        129
+      ],
+      "data_author": "陈瑟希",
+      "paper_author_reading": "陈瑟希",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-079-printed-128.png",
+          "sha256": "2f4cc79a983abcd43910703e355cc57239097de097d37bb3c03c9466b46156a8",
+          "pdf_page": 142
+        },
+        {
+          "path": "full-paper-evidence/医学_2-079-printed-129.png",
+          "sha256": "4d5dcd40858fe47a49a11fedef6cbbe6fa0cf08bddf22adaebe20b042e9a0ee8",
+          "pdf_page": 143
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 106,
+      "stableId": "医学_2/106",
+      "title": "吸烟对人体有哪些害处？",
+      "printed_range": [
+        171,
+        174
+      ],
+      "data_author": "薛兆圣",
+      "paper_author_reading": "薛兆圣",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-106-printed-171.png",
+          "sha256": "0195ad58ab4ab242da5b031f14ab988d1bb7a33d247bf094b4b9fc1240cc94b5",
+          "pdf_page": 185
+        },
+        {
+          "path": "full-paper-evidence/医学_2-106-printed-172.png",
+          "sha256": "41109e5296db1a53068033d0e9ab5b5f1616ce53d60734f08f838bf7b653180e",
+          "pdf_page": 186
+        },
+        {
+          "path": "full-paper-evidence/医学_2-106-printed-173.png",
+          "sha256": "8319b3334d2405531235a8b055606f867a514f04c5cae696718cdf1989cfa3a0",
+          "pdf_page": 187
+        },
+        {
+          "path": "full-paper-evidence/医学_2-106-printed-174.png",
+          "sha256": "12a155587e7687006e1132ace39e88a32c399a648a69beec531ff0e36b3f53da",
+          "pdf_page": 188
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 124,
+      "stableId": "医学_2/124",
+      "title": "为什么会有平脚？",
+      "printed_range": [
+        191,
+        192
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-124-printed-191.png",
+          "sha256": "913c76cfdd96e3478ca4f468ba0baf074b35acd842a88f5b0a36a2f731e7dd8d",
+          "pdf_page": 205
+        },
+        {
+          "path": "full-paper-evidence/医学_2-124-printed-192.png",
+          "sha256": "c9efa2564a4b9f43eb6519190877bb79a684a2a42ddd9cc97ef6f285ee67c72d",
+          "pdf_page": 206
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "schema": "B108-independent-paper-scope",
+  "baseline_ref": "663ecea9faaf462a8e127dd4cece3ed556263256",
+  "source_data_blobs": {
+    "医学_1": "53b4891a951dbf9941fb54edb0805237f250d011",
+    "医学_2": "36ec8e825ec1a3d3d98c5ee410cfe26cdbfbfcaf"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v14-B104-105-metadata.json",
+  "scope_ledger_sha256": "478d44ea11c688d04071772958c330fafdbbefc9d35304830bb5dececd6bd231",
+  "unique_ids": 20,
+  "whole": 20,
+  "partial": 0,
+  "paper_evidence_records": 43,
+  "distinct_paper_images": 40,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 12,
+      "stableId": "医学_1/012",
+      "title": "为什么蹲久了猛地站起来时会觉得头昏眼花？",
+      "printed_range": [
+        18,
+        19
+      ],
+      "data_author": "倪連",
+      "paper_author_reading": "倪連",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-012-printed-018.png",
+          "sha256": "ecc2acce0ad45c70a76fd5e0fac0c4283e7101cc4fb76c42e8a669ec72d96ef7",
+          "pdf_page": 32
+        },
+        {
+          "path": "full-paper-evidence/医学_1-012-printed-019.png",
+          "sha256": "900adcb7d6e3ebbed987f366ffc1467e90d87ba74cde18f3cc97233f8d618680",
+          "pdf_page": 33
+        }
+      ],
+      "paper_author_note": "纸署末字为连/連类字形，扫描不宜擅断简繁，暂保现电子倪連。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 28,
+      "stableId": "医学_1/028",
+      "title": "为什么有的人会口吃？",
+      "printed_range": [
+        44,
+        45
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-028-printed-044.png",
+          "sha256": "3ed3a78687ad4768e555e9b872b62833dd6f4711163fa4a18926d64641145e16",
+          "pdf_page": 58
+        },
+        {
+          "path": "full-paper-evidence/医学_1-028-printed-045.png",
+          "sha256": "6817e0c56353c3a8b2a698d462144a505414748e9058721f991a8fc6b76c0e35",
+          "pdf_page": 59
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 31,
+      "stableId": "医学_1/031",
+      "title": "婴儿刚生下来为什么马上啼哭？",
+      "printed_range": [
+        52,
+        53
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-031-printed-052.png",
+          "sha256": "04f3bab3e7542ef3021ded33671fbf6ccd66bfccfa8c36e066a2655fdd23bd48",
+          "pdf_page": 66
+        },
+        {
+          "path": "full-paper-evidence/医学_1-031-printed-053.png",
+          "sha256": "ed89109399bd9602c929edcd3638ee2a0586513fee35faea92fd303c9373b422",
+          "pdf_page": 67
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 34,
+      "stableId": "医学_1/034",
+      "title": "皮肤划破后为什么血会自动凝结？",
+      "printed_range": [
+        59,
+        60
+      ],
+      "data_author": "叶永烈",
+      "paper_author_reading": "叶永烈",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-034-printed-059.png",
+          "sha256": "b781b9fc2270b5bafc6b412402f225cd967b6a846bc0c0eeb9a7af4d9b0a1a4f",
+          "pdf_page": 73
+        },
+        {
+          "path": "full-paper-evidence/医学_1-034-printed-060.png",
+          "sha256": "52a381fbd3040defd5bc3f581f3832b5fca8080a8a800c1386ef927523fe8304",
+          "pdf_page": 74
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 35,
+      "stableId": "医学_1/035",
+      "title": "为什么血型和遗传有关？",
+      "printed_range": [
+        60,
+        62
+      ],
+      "data_author": "倪顺钧",
+      "paper_author_reading": "倪顺钧",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-035-printed-060.png",
+          "sha256": "52a381fbd3040defd5bc3f581f3832b5fca8080a8a800c1386ef927523fe8304",
+          "pdf_page": 74
+        },
+        {
+          "path": "full-paper-evidence/医学_1-035-printed-061.png",
+          "sha256": "9eec9c4f75bb1ec4a68afeb5d6924216c15f3572004e399862abbac19981855c",
+          "pdf_page": 75
+        },
+        {
+          "path": "full-paper-evidence/医学_1-035-printed-062.png",
+          "sha256": "e540a5dd3a1e1224eff6e5d36af450ab10321e119c7e3bc45a44689a9fae4f47",
+          "pdf_page": 76
+        }
+      ],
+      "paper_table_note": "印62原纸含两张ABO历史表，已实证；不替换或重绘现有原图。请writer在原图索引中确认保留，若缺失另作历史表证核对，不作为正文OCR改写。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 48,
+      "stableId": "医学_1/048",
+      "title": "为什么每个人的指纹不一样？",
+      "printed_range": [
+        83,
+        85
+      ],
+      "data_author": "吴顺德",
+      "paper_author_reading": "吴顺德",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-048-printed-083.png",
+          "sha256": "a9d54e4a79029b73bc76838e39368e178b53465167305dcf42bd4ea2b3455d80",
+          "pdf_page": 97
+        },
+        {
+          "path": "full-paper-evidence/医学_1-048-printed-084.png",
+          "sha256": "af839d9cb656afb3d5ca30614c66aa2533962637b5cd0a2a49535b11d44b7105",
+          "pdf_page": 98
+        },
+        {
+          "path": "full-paper-evidence/医学_1-048-printed-085.png",
+          "sha256": "058b3a08beab71625299922b156d56313eb6e6e918f597e6b66c025e013bf654",
+          "pdf_page": 99
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 50,
+      "stableId": "医学_1/050",
+      "title": "为什么手指比其他部位敏感？",
+      "printed_range": [
+        87,
+        88
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": "秦立模",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-050-printed-087.png",
+          "sha256": "aea8165996787784d95801638b537549d357f6b78635f279821a1eeff6ae0f13",
+          "pdf_page": 101
+        },
+        {
+          "path": "full-paper-evidence/医学_1-050-printed-088.png",
+          "sha256": "ad3f8dcfac43af6eb4edf5dde45c93ff18a8e55028dd3be929d74675cb90951a",
+          "pdf_page": 102
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 53,
+      "stableId": "医学_1/053",
+      "title": "指甲为什么长个不停？",
+      "printed_range": [
+        91,
+        92
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": "秦立模",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-053-printed-091.png",
+          "sha256": "3e2344ce24705a504925c25d071427bf1543cd034183731ac7becb7814dca0ac",
+          "pdf_page": 105
+        },
+        {
+          "path": "full-paper-evidence/医学_1-053-printed-092.png",
+          "sha256": "21b8947982e020d454ef1e9595ed2d0618a120f94f7bff5d610eae1a9e73cee0",
+          "pdf_page": 106
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 59,
+      "stableId": "医学_1/059",
+      "title": "为什么头发常会脱落？",
+      "printed_range": [
+        100,
+        101
+      ],
+      "data_author": "孙克锦",
+      "paper_author_reading": "孙克锦",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-059-printed-100.png",
+          "sha256": "25e15a7ab1d7773ba997ad24215b7378df32be553cddd7953fceeb007b18b31c",
+          "pdf_page": 114
+        },
+        {
+          "path": "full-paper-evidence/医学_1-059-printed-101.png",
+          "sha256": "eb89d551940f12d11ab813b6dd36a9852215815b96353cebf757d4ad9e84f40c",
+          "pdf_page": 115
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 60,
+      "stableId": "医学_1/060",
+      "title": "热天为什么汗流得特别多？",
+      "printed_range": [
+        101,
+        103
+      ],
+      "data_author": "李树莱",
+      "paper_author_reading": "李树莱",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-060-printed-101.png",
+          "sha256": "eb89d551940f12d11ab813b6dd36a9852215815b96353cebf757d4ad9e84f40c",
+          "pdf_page": 115
+        },
+        {
+          "path": "full-paper-evidence/医学_1-060-printed-102.png",
+          "sha256": "9b08f1d2b8a469381ca73730ced906f7fd8a263bced3aca45797e23c79ce7e65",
+          "pdf_page": 116
+        },
+        {
+          "path": "full-paper-evidence/医学_1-060-printed-103.png",
+          "sha256": "c4a5fb5fdb11e07e73d9807c1e6443ef6bc4c191631e3464950f9bff6d4924b9",
+          "pdf_page": 117
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 64,
+      "stableId": "医学_1/064",
+      "title": "冬天的皮肤为什么比较干燥？",
+      "printed_range": [
+        108,
+        109
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-064-printed-108.png",
+          "sha256": "595065a3bf93199c589fd1f39420b8fb250f8b03600ebea876cc35fe32d55142",
+          "pdf_page": 122
+        },
+        {
+          "path": "full-paper-evidence/医学_1-064-printed-109.png",
+          "sha256": "4708fd92fd4236ca339dbe999c3544d58fa94b960015382d7fc4eec82f292328",
+          "pdf_page": 123
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 2,
+      "stableId": "医学_2/002",
+      "title": "为什么要养成“二要二不要”的用眼卫生习惯？",
+      "printed_range": [
+        3,
+        4
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-002-printed-003.png",
+          "sha256": "c2dade36734dc3460ebf9829186f4c90737328ce252bbbb92861a5c90db414ac",
+          "pdf_page": 17
+        },
+        {
+          "path": "full-paper-evidence/医学_2-002-printed-004.png",
+          "sha256": "ec15d2970c33ad29ed8d93463728b49b81c2cf3226467cbb66c47a5c58ed616f",
+          "pdf_page": 18
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 22,
+      "stableId": "医学_2/022",
+      "title": "为什么眼睛的角膜能移植？",
+      "printed_range": [
+        33,
+        33
+      ],
+      "data_author": "王文吉",
+      "paper_author_reading": "王文吉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-022-printed-033.png",
+          "sha256": "a78e3dd2ada55349470c00275177a77a95cfb06dc8e7f6fe1c570ad2a1a785de",
+          "pdf_page": 47
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 27,
+      "stableId": "医学_2/027",
+      "title": "为什么不要随便挖鼻孔？",
+      "printed_range": [
+        39,
+        40
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "倪连",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-027-printed-039.png",
+          "sha256": "116e70b5b6f08668a1ca4f698a3538a1dcb4195de8dbaa77243c4f2043c92167",
+          "pdf_page": 53
+        },
+        {
+          "path": "full-paper-evidence/医学_2-027-printed-040.png",
+          "sha256": "ec029bc5e8f67e324d6cdeef414f85da0074b637d9c6676856473120bbb13f0f",
+          "pdf_page": 54
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 33,
+      "stableId": "医学_2/033",
+      "title": "为什么牙齿长歪了可以扳正？",
+      "printed_range": [
+        50,
+        51
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-033-printed-050.png",
+          "sha256": "f4b87d3d086d9385e1833da3f5b33ca68aad683a82bd8d055f3ae96384036d53",
+          "pdf_page": 64
+        },
+        {
+          "path": "full-paper-evidence/医学_2-033-printed-051.png",
+          "sha256": "2f4f06c69d29856590101bb083c95a685cbc312b1b6dc86b2f178498f18aab1f",
+          "pdf_page": 65
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 34,
+      "stableId": "医学_2/034",
+      "title": "为什么牙齿蛀了要补？",
+      "printed_range": [
+        52,
+        54
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-034-printed-052.png",
+          "sha256": "16f3b073fccbee944297ffd2824aa41fa830feab0a3c194b10da1e18ec1b82a7",
+          "pdf_page": 66
+        },
+        {
+          "path": "full-paper-evidence/医学_2-034-printed-053.png",
+          "sha256": "a941d552e4e79ac39ec0616c39b539da1986bb32db457a49ff25bb6db3a8a5f2",
+          "pdf_page": 67
+        },
+        {
+          "path": "full-paper-evidence/医学_2-034-printed-054.png",
+          "sha256": "a45a100f92bada02e5ad42a307f99d1b3afc297d1ace228185407a096b6b58df",
+          "pdf_page": 68
+        }
+      ],
+      "paper_phonetic_note": "印52龋字旁原书〔qǔ〕注音，当前py精确qǔ，原注音方式无需重复进正文。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 39,
+      "stableId": "医学_2/039",
+      "title": "为什么有的人刷牙时牙龈会出血？",
+      "printed_range": [
+        62,
+        63
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-039-printed-062.png",
+          "sha256": "d88b96c922ff1047a9ab13e147404a1ddfb60a9dc54cba442df2b73b7142b91c",
+          "pdf_page": 76
+        },
+        {
+          "path": "full-paper-evidence/医学_2-039-printed-063.png",
+          "sha256": "17ad234426ae44dc19f3286812b6100e21803a36c619436f2810970290ffbccb",
+          "pdf_page": 77
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 42,
+      "stableId": "医学_2/042",
+      "title": "为什么牙齿会松动？",
+      "printed_range": [
+        67,
+        68
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-042-printed-067.png",
+          "sha256": "3e13ca1339c3b40e98fff9c31df317c1d0aae631b9f69cef4ac9430466b026a1",
+          "pdf_page": 81
+        },
+        {
+          "path": "full-paper-evidence/医学_2-042-printed-068.png",
+          "sha256": "de022b782f66272b4fca7b4d84ccc703b4306e9f944f16881a9c5f8a5d01b794",
+          "pdf_page": 82
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 121,
+      "stableId": "医学_2/121",
+      "title": "为什么配眼镜要验光？",
+      "printed_range": [
+        12,
+        13
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-121-printed-012.png",
+          "sha256": "ab9de8660543a1b0183afa109af2a86807a1c30393d4fc92b6d3191734e9e103",
+          "pdf_page": 26
+        },
+        {
+          "path": "full-paper-evidence/医学_2-121-printed-013.png",
+          "sha256": "1ae2bc0e7b5837fdc9873cec7661e39ee3c1750313892f30390e0f203b1e247a",
+          "pdf_page": 27
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 123,
+      "stableId": "医学_2/123",
+      "title": "为什么乳牙坏了也要医治？",
+      "printed_range": [
+        54,
+        55
+      ],
+      "data_author": "邱志芳",
+      "paper_author_reading": "邱志芳",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-123-printed-054.png",
+          "sha256": "a45a100f92bada02e5ad42a307f99d1b3afc297d1ace228185407a096b6b58df",
+          "pdf_page": 68
+        },
+        {
+          "path": "full-paper-evidence/医学_2-123-printed-055.png",
+          "sha256": "bc354c5f768de431847eed5f78c3c0ea7e1987d9fdc20030813061afc0dbacbb",
+          "pdf_page": 69
+        }
+      ]
+    }
+  ]
+}

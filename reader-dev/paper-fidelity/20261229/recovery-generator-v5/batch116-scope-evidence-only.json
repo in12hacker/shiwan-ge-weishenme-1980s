@@ -1,0 +1,940 @@
+{
+  "scope": "20 newly whole-paper title-to-signature comparisons; seven exact candidates, thirteen no further difference. Earlier draft-only/online electronic status not treated as full paper evidence; compared newly against same approved Git body. No partial or new image.",
+  "evidenceOrigin": "Direct original PDF visual comparison; verified approved physical-volume Git blob; no production or remote changes.",
+  "sourcePDFs": {
+    "物理_2": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4"
+  },
+  "master": "663ecea9faaf462a8e127dd4cece3ed556263256",
+  "dataModels": {
+    "物理_2": {
+      "sha256": "7f90df0eccd8ecd2e09d5152071c082272f7fe5012af2cb95990863ce62de88a",
+      "gitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2"
+    }
+  },
+  "v16MetadataSHA256": "0f8954a2142a2fdbcd66ca81551decfb3c9ff603b343ddbbfd27f3db3d9bfcb8",
+  "uniquePrintPages": 42,
+  "reviewedOriginalParagraphs": 105,
+  "afterOriginalParagraphs": 105,
+  "scopeComposition": {
+    "unknownDraftOnlyWithNewIndependentPaperEvidence": 12,
+    "unknownExistingRenderedWithNewIndependentPaperEvidence": 8
+  },
+  "records": [
+    {
+      "vol": "物理_2",
+      "id": 12,
+      "stableID": "物理_2/012",
+      "title": "为什么饺子煮熟以后会浮起来？",
+      "author": "路明",
+      "paperPrint": [
+        18,
+        19
+      ],
+      "physicalPDFPages": [
+        32,
+        33
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c3c7d4a984af1544f5035bc629ba9b872d0671e53c244ef2d46550204a5a5533",
+      "currentBodySHA256": "32ececd9b6488c0619e5d108810972240a5dfb405f0aac5409c7b45147eb3256",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 18,
+          "pdfPageOneBased": 32,
+          "renderSHA256": "d5b4857536a81df93153093a16b5b2be18acb1d15cb35dd99181a0a4012c8a0c"
+        },
+        {
+          "printPage": 19,
+          "pdfPageOneBased": 33,
+          "renderSHA256": "732633352909f623d7fd0e502832930738441af3d66438c76e958c81c1bb99b6"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged."
+    },
+    {
+      "vol": "物理_2",
+      "id": 16,
+      "stableID": "物理_2/016",
+      "title": "为什么水烧到沸点，温度就不会再升高了？",
+      "author": "王燮山",
+      "paperPrint": [
+        22,
+        24
+      ],
+      "physicalPDFPages": [
+        36,
+        37,
+        38
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "c2687776661615d3b7f2e265d82cd47a9f10cda87f5c684e6ad2ca8eeff51ad0",
+      "currentBodySHA256": "64be24b9804deba98720ab38721cc6d55410ddd4250218d426d57535a42761d0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 22,
+          "pdfPageOneBased": 36,
+          "renderSHA256": "f34ab65e2ec7b20aeb883791a0f496132869dcc51545a82aa1d56437706e1e2f"
+        },
+        {
+          "printPage": 23,
+          "pdfPageOneBased": 37,
+          "renderSHA256": "bc21472c78ec6df88c67ddbf1f2e319be726960053e105a8bef34220d842a181"
+        },
+        {
+          "printPage": 24,
+          "pdfPageOneBased": 38,
+          "renderSHA256": "92dc42cc43776580c265080a9a3f3c5785ac0fb02eb952ca10de5c0bd9af0a69"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "温度自然就升不了",
+          "new": "温度自然就升不高了",
+          "paperPrint": 23,
+          "py": "wēn dù zì rán jiù shēng bù gāo le"
+        }
+      ],
+      "verifiedAfterBodySHA256": "bfce86a51f2c3119c2d962c03e3fbf90309c8a7358dfcefce8c1b559ced8b19d",
+      "verifiedAfterPinyinSHA256": "b1f629e3b2d519ac4f28ceb3187e671a6706d350e55d953903c905a803a84240",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "notes": "Retain printed historical values and ordinary thermodynamics; correct one missing word only."
+    },
+    {
+      "vol": "物理_2",
+      "id": 22,
+      "stableID": "物理_2/022",
+      "title": "为什么暖气片总是装在窗子附近？",
+      "author": "林连宝",
+      "paperPrint": [
+        31,
+        33
+      ],
+      "physicalPDFPages": [
+        45,
+        46,
+        47
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "0443515671bdb10bc2847433915cc4cb585bace275caa179faca94ce5cc51b14",
+      "currentBodySHA256": "3756803509315910e3da076cee305c5e359a6a9fb66bde2e85a6cc3f27620da2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 31,
+          "pdfPageOneBased": 45,
+          "renderSHA256": "000d87c000b15d7ba52aca862a30dab8ad9fb482eefaa8d98d6dcc4a3cf74518"
+        },
+        {
+          "printPage": 32,
+          "pdfPageOneBased": 46,
+          "renderSHA256": "056599b8420f2a2d9f51d4cca16390bbbc336d6ca9b7b3605c253502e4b5581b"
+        },
+        {
+          "printPage": 33,
+          "pdfPageOneBased": 47,
+          "renderSHA256": "b9998c2342b17b0e600a13847d62212b9aefb2bd7fe70715b0686c53e07ef875"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "就让房间逐渐暖和起来",
+          "new": "就使房间逐渐暖和起来",
+          "paperPrint": 32,
+          "py": "jiù shǐ fáng jiān zhú jiàn nuǎn huo qǐ lái"
+        }
+      ],
+      "verifiedAfterBodySHA256": "7f34c527e08df4252dab1319be4b3ace4058f923dc5ca9a7f767b0f9ea89adb3",
+      "verifiedAfterPinyinSHA256": "dc5332f201518ed10e0fa7cf63746b7b9f1e9d6718d9e4955cedbfeef6078a4b",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 23,
+      "stableID": "物理_2/023",
+      "title": "用冰冷却食物，食物应放在冰上还是冰下？",
+      "author": "徐青山",
+      "paperPrint": [
+        33,
+        34
+      ],
+      "physicalPDFPages": [
+        47,
+        48
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "b8c08291d10691cb3004d6bd71b139f560e2d040faf3725d756dd94f26fffd3f",
+      "currentBodySHA256": "e33064cf665bec3e17c3afa09ec0b8d3d3b3ef293c1811f21b3b0d6798998549",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 33,
+          "pdfPageOneBased": 47,
+          "renderSHA256": "b9998c2342b17b0e600a13847d62212b9aefb2bd7fe70715b0686c53e07ef875"
+        },
+        {
+          "printPage": 34,
+          "pdfPageOneBased": 48,
+          "renderSHA256": "ccbedcd57d3038814d951205dfb36f8473e977878f32988da85ce57814d65817"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged."
+    },
+    {
+      "vol": "物理_2",
+      "id": 29,
+      "stableID": "物理_2/029",
+      "title": "搧扇子为什么会凉快？",
+      "author": "徐青山",
+      "paperPrint": [
+        42,
+        43
+      ],
+      "physicalPDFPages": [
+        56,
+        57
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "53857068d1d8f41d6d0c978f462629306f3cf709e9fce110e54ec726dcc964d0",
+      "currentBodySHA256": "61b4c50cc0a9f417f617a268341708f7a53b25d68e6299486657e97c90f4ae5e",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 42,
+          "pdfPageOneBased": 56,
+          "renderSHA256": "55b1e8392b19f98a253da7326007829fccd973715915bcf3aaca5fa011b93794"
+        },
+        {
+          "printPage": 43,
+          "pdfPageOneBased": 57,
+          "renderSHA256": "56993c985c33fbea7073cb36f4217c55489dd6686a224d2b8fec7f5d6d2962ab"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged."
+    },
+    {
+      "vol": "物理_2",
+      "id": 33,
+      "stableID": "物理_2/033",
+      "title": "为什么竹席比草席凉快？",
+      "author": "孙熙民",
+      "paperPrint": [
+        47,
+        48
+      ],
+      "physicalPDFPages": [
+        61,
+        62
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "5a57fc370cca6d8bf4d135c02319d20a1c6502bbcb0bf78ae180b9e295bf9f09",
+      "currentBodySHA256": "4a4eae02c21245ca25765863388b236bfef44e44c2e9c5fef58c387d676ff1c8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 47,
+          "pdfPageOneBased": 61,
+          "renderSHA256": "c34674c7a1bfd295951379b52bb30cbf3ce1da0fa223f3bd0555bd2c929c0306"
+        },
+        {
+          "printPage": 48,
+          "pdfPageOneBased": 62,
+          "renderSHA256": "573ff31b1181cf9a4ad8735e671a6925ecb1b888d8e748a03cda3c80e0bb5b51"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "人体热量",
+          "new": "人体的热量",
+          "paperPrint": 48,
+          "py": "rén tǐ de rè liàng"
+        }
+      ],
+      "verifiedAfterBodySHA256": "514cc881ed2b43ca3db68c26646d2516dc3b8e1fa5c7e156ae6a81b62f8783b1",
+      "verifiedAfterPinyinSHA256": "9840f9bebc6fd7d60547f1104628ea6bd332a8cc51688fcf4c07846bccaa23b7",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 39,
+      "stableID": "物理_2/039",
+      "title": "为什么超高压能够改变物质的性质？",
+      "author": "路明",
+      "paperPrint": [
+        56,
+        58
+      ],
+      "physicalPDFPages": [
+        70,
+        71,
+        72
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "67efb6f9a4ddf5ec571ea37e921ee8a1011cb6be7a47466d5ff1b17097774d92",
+      "currentBodySHA256": "351f831d2e91ba2356a29bdda2ebe6bd6a5422c3a2d7eb478a3e0dc13fd087b6",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 56,
+          "pdfPageOneBased": 70,
+          "renderSHA256": "3924557f44b91424e2c6552c93b7b490c93acad5b966f3cbd88e1dbbec1b0b49"
+        },
+        {
+          "printPage": 57,
+          "pdfPageOneBased": 71,
+          "renderSHA256": "e091d4d731965aefad6421b2e84c1067d61f7ea3a877535290d24fcd0b9a3d32"
+        },
+        {
+          "printPage": 58,
+          "pdfPageOneBased": 72,
+          "renderSHA256": "ba78737edd269a2b6d0993a3c27f9f62dcda26cea81634ad73c85b623d11c289"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 50,
+      "stableID": "物理_2/050",
+      "title": "为什么从竹帘外向内看，什么都看不见？",
+      "author": "曹富津",
+      "paperPrint": [
+        75,
+        76
+      ],
+      "physicalPDFPages": [
+        89,
+        90
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "ac924f3efc5b96b73be07ad8f58df44a4efcf71a33568fb1a65a0d97fe76a939",
+      "currentBodySHA256": "2bdeaf3d37909e5b96148b18442ec2e28b9ec981b5e1505e87a8d840a5161c8c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 75,
+          "pdfPageOneBased": 89,
+          "renderSHA256": "46197d8c857aba986d6eebbe2537a262e7ba2d0f5be0756b701f9e902b84adc5"
+        },
+        {
+          "printPage": 76,
+          "pdfPageOneBased": 90,
+          "renderSHA256": "21f2b1848c4bfd0e30be2ffee4c9c123e549baed1780a0dd66fd1dcd6a290665"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "再射入我们眼睛",
+          "new": "再射入我们的眼睛",
+          "paperPrint": 75,
+          "py": "zài shè rù wǒ men de yǎn jing"
+        }
+      ],
+      "verifiedAfterBodySHA256": "2c0b9819b4f0f324361f7ad211062c71c2e2396abe67c20fe5a880b93d2c1ee3",
+      "verifiedAfterPinyinSHA256": "c1ff5b7023b6d4f25816f574e80f01e490c93e854ae24b2366b494ac58ec5581",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 51,
+      "stableID": "物理_2/051",
+      "title": "黑板是黑色的，为什么也会反光？",
+      "author": "贾冰如",
+      "paperPrint": [
+        76,
+        77
+      ],
+      "physicalPDFPages": [
+        90,
+        91
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "5fe5e949c4b4dd5e094c5189dcd86b93e3100c80d56a8c7640c8adf055d3222f",
+      "currentBodySHA256": "97ab003cb65934d2829040eb7c3767f2b531a8a36354e2ab63883e16d731e77f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 76,
+          "pdfPageOneBased": 90,
+          "renderSHA256": "21f2b1848c4bfd0e30be2ffee4c9c123e549baed1780a0dd66fd1dcd6a290665"
+        },
+        {
+          "printPage": 77,
+          "pdfPageOneBased": 91,
+          "renderSHA256": "3f976dc14c429831a65079a6d89faf5c1c2b5848356c64a141bef8b6cb7153ee"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "学校教室里黑板",
+          "new": "学校教室里的黑板",
+          "paperPrint": 77,
+          "py": "xué xiào jiào shì lǐ de hēi bǎn"
+        }
+      ],
+      "verifiedAfterBodySHA256": "4bc1576e9b6c9f42d456bc41eda49ab10b5583775c6590884c6d3d476d306149",
+      "verifiedAfterPinyinSHA256": "a32a70b558abb8c43dec4d3447cd5db65186d4aa8508235477e175133fc11755",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "vol": "物理_2",
+      "id": 68,
+      "stableID": "物理_2/068",
+      "title": "灯为什么会发光？",
+      "author": "李海沧",
+      "paperPrint": [
+        106,
+        107
+      ],
+      "physicalPDFPages": [
+        120,
+        121
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "140e8bc23e8a8e4d005b21383c39f485ee399b29c65ed68ceeca9486a57ba4b5",
+      "currentBodySHA256": "5d7df429d041cf3f1934b869c8d85d046348efd0c3306adc83d6517ca4912a3a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 106,
+          "pdfPageOneBased": 120,
+          "renderSHA256": "3bab1f464641c9a1db1def76b9f5a5fa811d1f5239efd6bc0ded1f743998e8a8"
+        },
+        {
+          "printPage": 107,
+          "pdfPageOneBased": 121,
+          "renderSHA256": "1a7412806d94605583ec3e6f02920d90deabdac167cc7e577fc1a62867e45327"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged."
+    },
+    {
+      "vol": "物理_2",
+      "id": 74,
+      "stableID": "物理_2/074",
+      "title": "为什么摩擦可以生电？",
+      "author": "俞乐",
+      "paperPrint": [
+        123,
+        124
+      ],
+      "physicalPDFPages": [
+        137,
+        138
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c54a422724d25efe3e8d96caf77c9f11021b23e5a5ad519284902e54c087b19e",
+      "currentBodySHA256": "89c8f85df362825cadfeb62eec87240f6d895868622e090e5a021ed4612206c4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 123,
+          "pdfPageOneBased": 137,
+          "renderSHA256": "e529098fb12901b49e9cac33b8aae8c34a19c3a53ac10ea753bffdbb2d5a4a8a"
+        },
+        {
+          "printPage": 124,
+          "pdfPageOneBased": 138,
+          "renderSHA256": "8f05a367d3d33021741f9bd7bb40d416859ec0b42a705d870baaef9cf586b27a"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged."
+    },
+    {
+      "vol": "物理_2",
+      "id": 75,
+      "stableID": "物理_2/075",
+      "title": "运送汽油的汽车，为什么车尾要拖一条铁链？",
+      "author": "杨谋",
+      "paperPrint": [
+        124,
+        125
+      ],
+      "physicalPDFPages": [
+        138,
+        139
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "e6b95e02d8b4972567c4a8b658b5ab00f6fe44b039fad77352f818b5d19e1779",
+      "currentBodySHA256": "1018652b5076cd2de16899d74103cd780bf8314ca1d8b34183451df1b1c02711",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 124,
+          "pdfPageOneBased": 138,
+          "renderSHA256": "8f05a367d3d33021741f9bd7bb40d416859ec0b42a705d870baaef9cf586b27a"
+        },
+        {
+          "printPage": 125,
+          "pdfPageOneBased": 139,
+          "renderSHA256": "b59fe8930eb9260fd9d7f945a5e8aefd0e0e63543c9a58b44ec132df5b6d41f0"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 80,
+      "stableID": "物理_2/080",
+      "title": "水力为什么能发电？",
+      "author": "俞乐",
+      "paperPrint": [
+        132,
+        134
+      ],
+      "physicalPDFPages": [
+        146,
+        147,
+        148
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8ec88c35dcf927a38e770ab584bfd3104726af77bfbaaeb53e7c9623ccf87ba2",
+      "currentBodySHA256": "e7ad400b05bdb5d9f29244594253d82c1482aee3e4c7f8e88e3f109fe3d08d82",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 132,
+          "pdfPageOneBased": 146,
+          "renderSHA256": "465bacb20bf45904e473c75680518a7d343627fe8eee7202073a2e7ed8c39c41"
+        },
+        {
+          "printPage": 133,
+          "pdfPageOneBased": 147,
+          "renderSHA256": "e5d03d8821ce858fe41c1880cb974c174ccf090185ba595c7962ca6c32e6e592"
+        },
+        {
+          "printPage": 134,
+          "pdfPageOneBased": 148,
+          "renderSHA256": "a44b312796a3f903c28a6c0f709547ca5d8dc80fb62ee0b57338b390951a0b61"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 82,
+      "stableID": "物理_2/082",
+      "title": "为什么会漏电？",
+      "author": "山边石",
+      "paperPrint": [
+        136,
+        137
+      ],
+      "physicalPDFPages": [
+        150,
+        151
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "6d454d56d045ab6bf99a8f13b2bade63dd53b7d379486fd05a2b7ca744a9e140",
+      "currentBodySHA256": "ebd6f12e23295022dd283657f44c8b42feabafa3a5d81cd612fb2e4b3425b749",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 136,
+          "pdfPageOneBased": 150,
+          "renderSHA256": "95660afa72b9c94282c33527ea138863779e7ff002ab0f242e9dd6152a0a557a"
+        },
+        {
+          "printPage": 137,
+          "pdfPageOneBased": 151,
+          "renderSHA256": "aa96e5882a00fb1f25234fa9efdaf2f9beaaad4ec46688634cc5566124000ee9"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 91,
+      "stableID": "物理_2/091",
+      "title": "为什么电车要用直流电，而不用交流电？",
+      "author": "应书填",
+      "paperPrint": [
+        152,
+        153
+      ],
+      "physicalPDFPages": [
+        166,
+        167
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 1,
+      "paragraphCountAfter": 1,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "f60ffdc5462d2134be8fab115108ef9c3167635c761baf3f1ba119b2d268a3c1",
+      "currentBodySHA256": "6383a284fc5c17cf093f04d91257b1532bace2220a60c72a49c424d6907fe150",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 152,
+          "pdfPageOneBased": 166,
+          "renderSHA256": "2e4cad2abc5e1c9c1f2a7556ac678f9a43222b2eeb75535d2aa1cbcd3e4a9fb5"
+        },
+        {
+          "printPage": 153,
+          "pdfPageOneBased": 167,
+          "renderSHA256": "5fde864c8b4f5c41b677a39336c8567d724390f481e143b994286b5ea07ab3d1"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 94,
+      "stableID": "物理_2/094",
+      "title": "为什么电磁铁不通电时，就没有磁性？",
+      "author": "朱章",
+      "paperPrint": [
+        155,
+        157
+      ],
+      "physicalPDFPages": [
+        169,
+        170,
+        171
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "31085a3790415b322a9439e20acad99d943d442b3321a91212989d123422e4b9",
+      "currentBodySHA256": "7ce5032e364903f363dad0a9d4f1d3395ae3ef5af1020f9260209faa2fb45811",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 155,
+          "pdfPageOneBased": 169,
+          "renderSHA256": "8edf9c7faea80960d3e5d3b32d5437cb7b43b46ec5c97315ea3d3e4ca93acb9e"
+        },
+        {
+          "printPage": 156,
+          "pdfPageOneBased": 170,
+          "renderSHA256": "b19c68ec11ef570b7419e2b9cbf51adbd228ef49ed73de3508863e09c79ab825"
+        },
+        {
+          "printPage": 157,
+          "pdfPageOneBased": 171,
+          "renderSHA256": "66abc74ed71a27967d73b1c8a22aff5e92d610851d3ce15a14fc13749b534453"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "转向激磁线圈里电流",
+          "new": "转向激发线圈里电流",
+          "paperPrint": 157,
+          "py": "zhuǎn xiàng jī fā xiàn quān lǐ diàn liú"
+        }
+      ],
+      "verifiedAfterBodySHA256": "c82ae74a8148d3f89c34198f1e9e2d591765eef02b4478091250f76fe5140945",
+      "verifiedAfterPinyinSHA256": "2eff96d1b197a73c0f0c35723775bdd8a08f0e3832ffc7cf482148f17da943bd",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      },
+      "notes": "The printed paragraph itself inconsistently uses 激磁 earlier and 激发 at final specified anchor. Preserve original typography and existing modern explanation, no new procedure."
+    },
+    {
+      "vol": "物理_2",
+      "id": 97,
+      "stableID": "物理_2/097",
+      "title": "为什么晚上收到的短波电台比白天多？",
+      "author": "陈嘉榴",
+      "paperPrint": [
+        161,
+        161
+      ],
+      "physicalPDFPages": [
+        175
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 1,
+      "paragraphCountAfter": 1,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "59832f4fbee7f868e24ed8077d4de1d935e8e2b0f801a1e8f0388b31d86a3225",
+      "currentBodySHA256": "c38de7d57a340cf86bad9541008a171dcc4f4246484cd5b6e342dbb96fdcfbea",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 161,
+          "pdfPageOneBased": 175,
+          "renderSHA256": "1e5a2c51abc921987a61cc37e5034d4427434693332f8b557f6cf4d1352616c2"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 98,
+      "stableID": "物理_2/098",
+      "title": "为什么收音机里扬声器越大，低音越好？",
+      "author": "曹富津",
+      "paperPrint": [
+        162,
+        164
+      ],
+      "physicalPDFPages": [
+        176,
+        177,
+        178
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "282a39b2b4d28adaabce58fa3b603a459e6236eada39226ce002c8ca44e8c256",
+      "currentBodySHA256": "b37964b35420396ce4e25019809d3573bce81aff251d508621442545e9a85fec",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 162,
+          "pdfPageOneBased": 176,
+          "renderSHA256": "0530207b64630ed675ba1adaf2a49959729736d4b4af8a82c8b80d73d6766fd4"
+        },
+        {
+          "printPage": 163,
+          "pdfPageOneBased": 177,
+          "renderSHA256": "bda7607099a1331476800f6df281db85869aef619acac99b1c0fa7f78771a069"
+        },
+        {
+          "printPage": 164,
+          "pdfPageOneBased": 178,
+          "renderSHA256": "aeeb5b6ff47886aea5b29be393a549c1ae9c027038b305a84c4fefef7548fa0d"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "exactChanges": [
+        {
+          "kind": "title",
+          "old": "为什么收音机里扬声器越大，低音越好？",
+          "new": "为什么收音机里的扬声器越大，低音越好？",
+          "paperPrint": 162
+        }
+      ],
+      "verifiedAfterBodySHA256": "b37964b35420396ce4e25019809d3573bce81aff251d508621442545e9a85fec",
+      "verifiedAfterPinyinSHA256": "d275e0e2d6b3fa92c501f027ca0abd048f632e02d7eb39f047a837523ca62507",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "correctedPaperTitle": "为什么收音机里的扬声器越大，低音越好？"
+    },
+    {
+      "vol": "物理_2",
+      "id": 101,
+      "stableID": "物理_2/101",
+      "title": "收音机开得响一些耗电多吗？",
+      "author": "刘家松",
+      "paperPrint": [
+        167,
+        168
+      ],
+      "physicalPDFPages": [
+        181,
+        182
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "25c36b2b3b3dcd2ac49c3fdf97e45c3b3420a361095a529eae8102febd0628e3",
+      "currentBodySHA256": "537ceb67f44dc3d4f566e90ca4e21ad2024dd42b84985e744a0c40105c5c6ea9",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 167,
+          "pdfPageOneBased": 181,
+          "renderSHA256": "98f73d781c88eb7801e12028dda1cc0cbd50a7d0b4f58e094564f04de81a2419"
+        },
+        {
+          "printPage": 168,
+          "pdfPageOneBased": 182,
+          "renderSHA256": "43aeefa343253ad7f4093c1db0fc10899f21271cb3031aa2bed3d514f34d578f"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    },
+    {
+      "vol": "物理_2",
+      "id": 108,
+      "stableID": "物理_2/108",
+      "title": "为什么电视机上的图像是活动的？",
+      "author": "戴道宣、黄聚定、王增林",
+      "paperPrint": [
+        180,
+        181
+      ],
+      "physicalPDFPages": [
+        194,
+        195
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "12fd566cc050faf4adcb4647795c2d1828902786b787863b65cb63fef14fa09c",
+      "currentBodySHA256": "13b64134d6e64f184f2d3d7388dc7f48f477bf81baa1eb8be8f90c188862ba3f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 180,
+          "pdfPageOneBased": 194,
+          "renderSHA256": "393d7be18f9faf3e3296ee51ae51df2727dd0581a656f2d3b7950c1727b68f40"
+        },
+        {
+          "printPage": 181,
+          "pdfPageOneBased": 195,
+          "renderSHA256": "c833277885b56c9819b09812b1649e89560376b2d8def18dd39d3ed1fd3ded27"
+        }
+      ],
+      "figureAuditScope": "Title, complete original body, signature and true printed boundaries; existing images and source unchanged.",
+      "notes": "Existing science history/ordinary principles retained; no technical expansion, no image or access change."
+    }
+  ]
+}

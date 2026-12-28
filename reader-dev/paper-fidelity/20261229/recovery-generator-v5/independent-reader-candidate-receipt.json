@@ -1,0 +1,17 @@
+{
+  "state": "actual independent candidate PASS",
+  "paths": 53,
+  "articleIDs": 37,
+  "priorApprovedRevisions": 24,
+  "newUniqueIDs": 13,
+  "originalParagraphs": 294,
+  "originalPinyin": 24015,
+  "anchoredModernCorrections": 20,
+  "greenSafetyTails": 16,
+  "originalFigures": 89,
+  "approvedDynamicPrintFigures": 33,
+  "originalSearchSpecialRowsVerified": 13,
+  "oldRejected69Untouched": true,
+  "nativeApproval": "53/53 exact; actual HTTP/Chrome separate",
+  "deltaSHA256": "d5cae7b2a736ab4d6b9a61ce742af254bc9fbc2c5fd5e2c5a9f30f6cd578d17a"
+}

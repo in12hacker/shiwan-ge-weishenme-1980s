@@ -1,0 +1,952 @@
+{
+  "scope": "20 newly whole-paper title-to-signature comparisons; seven exact OCR candidates, 13 no-change. All were earlier draft-only unknown status; verified against actual current approved Git text rather than replaying candidate. No partial, no new image.",
+  "evidenceOrigin": "Direct original PDF visual comparison, verified approved data blob, no production/remote modifications.",
+  "sourcePDFs": {
+    "物理_2": "572cd189df74f9dfa6f6fd309a6296df8f16496161e054ec05a2c760add022f4"
+  },
+  "master": "663ecea9faaf462a8e127dd4cece3ed556263256",
+  "dataModels": {
+    "物理_2": {
+      "sha256": "7f90df0eccd8ecd2e09d5152071c082272f7fe5012af2cb95990863ce62de88a",
+      "gitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2"
+    }
+  },
+  "v15MetadataSHA256": "e6707a9081d3472d7859d8e6b4ebbb70721302963c0ac5560b59a7474158faed",
+  "uniquePrintPages": 39,
+  "reviewedOriginalParagraphs": 101,
+  "afterOriginalParagraphs": 101,
+  "scopeComposition": {
+    "unknownDraftOnlyWithNewIndependentPaperEvidence": 20
+  },
+  "records": [
+    {
+      "vol": "物理_2",
+      "id": 1,
+      "stableID": "物理_2/001",
+      "title": "棉袄会给你温暖吗？",
+      "author": "山边石",
+      "paperPrint": [
+        1,
+        2
+      ],
+      "physicalPDFPages": [
+        15,
+        16
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "b35d67e46fcfe76f4cf7134c0e4da3bd619793220d99abf719b046c2203264fe",
+      "currentBodySHA256": "941cb4911f276ad587ad6d5791586bf69d3f68345f6fde4189b24087877940f8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 1,
+          "pdfPageOneBased": 15,
+          "renderSHA256": "ed2cd4f93c544adf5e881f24b8b168632c1bd0e8de37a61d95fd584c1ad0196d"
+        },
+        {
+          "printPage": 2,
+          "pdfPageOneBased": 16,
+          "renderSHA256": "f386b9eb1ed8b974af2cc1150e411dbf42428dffe52b3288b9983be2cc6cce87"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 1,
+      "verifiedAfterBodySHA256": "883350628638d96882f21850ce217a2e6f24764be3b588c9ceeef86b4e8a7f5c",
+      "verifiedAfterPinyinSHA256": "3fab93acb273f15db90ce099d10c015374af80879825d058822ff51a9bd4d37f",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "但是它阻止",
+          "new": "但是它能阻止",
+          "paperPrint": 2,
+          "py": "dàn shì tā néng zǔ zhǐ"
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 3,
+      "stableID": "物理_2/003",
+      "title": "为什么热水瓶能保温？",
+      "author": "湜介",
+      "paperPrint": [
+        3,
+        4
+      ],
+      "physicalPDFPages": [
+        17,
+        18
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "7496d8a940db436ad8b6251e927d8e99de0b29ae8e9bfb79a3f685af61f459bc",
+      "currentBodySHA256": "c74da7191c489b91c6f9b27bd1cdb8c3d9eee00fe9104a1ed0593f81f984b279",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 3,
+          "pdfPageOneBased": 17,
+          "renderSHA256": "3300bf28b0cf53f08e3c8d8692566ab24add4b5547d8bc95dc4f382c3764f2c3"
+        },
+        {
+          "printPage": 4,
+          "pdfPageOneBased": 18,
+          "renderSHA256": "ef2163884cb1d8628fe84e5b25c6e175fd714b07c82cce7615c178e6d65d867c"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 1,
+      "verifiedAfterBodySHA256": "8963fe64fff9c631ff650b5173f5b83429e0c14332a0468ca01d9dd6d7a1cf33",
+      "verifiedAfterPinyinSHA256": "f025f8af9427fa2c3f5c9616556d67f264afef93df763fcb0bab8542a3a11886",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "保温时间",
+          "new": "保暖时间",
+          "paperPrint": 4,
+          "py": "bǎo nuǎn shí jiān"
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 5,
+      "stableID": "物理_2/005",
+      "title": "夏天的自行车胎为什么容易爆破？",
+      "author": "徐青山",
+      "paperPrint": [
+        6,
+        6
+      ],
+      "physicalPDFPages": [
+        20
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "f9d47e3289a13140e51eb320d71921305bc09eccc5b108d7198442b25c4fa06f",
+      "currentBodySHA256": "45083d13fe06a73e1a15fb7a99d2dd2af31169dba41c6ad884256bf3282d7061",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 6,
+          "pdfPageOneBased": 20,
+          "renderSHA256": "82bcbfb7c5388efee9c8184930eab0745ae938fdde941920a95d8b4ba1853060"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 8,
+      "stableID": "物理_2/008",
+      "title": "鸡蛋煮熟后，为什么放在冷水中浸一浸，蛋壳就容易剥掉？",
+      "author": "湜介",
+      "paperPrint": [
+        10,
+        10
+      ],
+      "physicalPDFPages": [
+        24
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8cc505671319ca3b03afdb2e0bd9d9c6e540f953d56622088c3c6c3753364ce2",
+      "currentBodySHA256": "05df7ddbdb1c535c1a2ade6d27f997815b9d6d7d9ba15ad3db73f3bb9b16a592",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 10,
+          "pdfPageOneBased": 24,
+          "renderSHA256": "b3afa675e03fcedd8bd66fb7f96ff6965b085fd8390e1b6c6c2c08faad2807e4"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 9,
+      "stableID": "物理_2/009",
+      "title": "为什么钢轨的接缝处要留一点空隙？",
+      "author": "杨谋",
+      "paperPrint": [
+        12,
+        15
+      ],
+      "physicalPDFPages": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "38fd5cc0a36997d7219efb89bc10af2a5dac54c017fb86c6606569e8f2741de0",
+      "currentBodySHA256": "b4ede8f02f4d1c0c67ea8d575d16e78e6927d3635d7b253f58ebf35b5cecd64d",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 12,
+          "pdfPageOneBased": 26,
+          "renderSHA256": "2d27660fbb95fe52e5961da4a36bece545bdf69a856cb41cac0c70b49e0cb240"
+        },
+        {
+          "printPage": 13,
+          "pdfPageOneBased": 27,
+          "renderSHA256": "e437dc4ea25323fe6d26413e833f4e48839018e9ccb41f246eb15d453e3ddf7d"
+        },
+        {
+          "printPage": 14,
+          "pdfPageOneBased": 28,
+          "renderSHA256": "f5b460531894bc1f4b09c9d2d7484e2863f0842459817c835fb11b69fcd4054a"
+        },
+        {
+          "printPage": 15,
+          "pdfPageOneBased": 29,
+          "renderSHA256": "e3f6038f76e85c25db7455165eddee52daa3b7d8a7fb0e8a111fdac1f805b326"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 1,
+      "verifiedAfterBodySHA256": "b327fbf6251832f1554d9d9cd988406b18da1dad241a92b44c9ebf4f0f6ca6cb",
+      "verifiedAfterPinyinSHA256": "dc4369c049f1ff077bef63aeaeba2ad3293eecec609072910388d5f9b06b16f2",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "notes": "Printed historic engineering account and values remain intact; only glyph of multiplication corrected.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "1000000米x0.0000118x80=944米",
+          "new": "1000000米×0.0000118×80=944米",
+          "paperPrint": 13
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 13,
+      "stableID": "物理_2/013",
+      "title": "为什么粥烧开了会溢出来？",
+      "author": "程伟民",
+      "paperPrint": [
+        19,
+        20
+      ],
+      "physicalPDFPages": [
+        33,
+        34
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "baaac046b40efda938e7bb2d0e647944bf4497b66ae872e29848a50aaa30a893",
+      "currentBodySHA256": "32acd321d56a0acc0cdb736adebaa991f2f6e8f3f3efb3defbe4f5744c7499e2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 19,
+          "pdfPageOneBased": 33,
+          "renderSHA256": "44df4760922e6cc9799c8cc2339caebf06e1676a07b7da99447c66d50817efbc"
+        },
+        {
+          "printPage": 20,
+          "pdfPageOneBased": 34,
+          "renderSHA256": "09ffbeb4396d4e308b9f8357b5b5f583633db3caa649f41baa35054c08bdf68b"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 17,
+      "stableID": "物理_2/017",
+      "title": "为什么急火不容易煮烂肉？",
+      "author": "路明",
+      "paperPrint": [
+        24,
+        26
+      ],
+      "physicalPDFPages": [
+        38,
+        39,
+        40
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "98674d0ce532a323b27b28765e77239e94badda27e145cd8922967ee40aa67b2",
+      "currentBodySHA256": "eece702a595226d4d099430e48bcd7e4662c20698564853eb735cd1ae367916b",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 24,
+          "pdfPageOneBased": 38,
+          "renderSHA256": "11dba3f18a158c0f32c5a6765907af08dcbad03fcadbab7b27ecc262396664d9"
+        },
+        {
+          "printPage": 25,
+          "pdfPageOneBased": 39,
+          "renderSHA256": "3891854ddd37a46851399d5828586e25103199f490df0e155cbf77d1798d8164"
+        },
+        {
+          "printPage": 26,
+          "pdfPageOneBased": 40,
+          "renderSHA256": "68657c51c9c9a78592bcaab254ee2fb3803c33c09330138f1918392e1df16f01"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 4,
+      "verifiedAfterBodySHA256": "3bcacb08e78e15e6b59091ea18f54a45dcac54e93e681f03344c9a31fdf495a3",
+      "verifiedAfterPinyinSHA256": "d303c8546b950c0f5553b60727d69823963ef22160d0fc59757bdfeeec889bcf",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "notes": "Only originally printed ordinary everyday phrasing restored, without adding modern advice.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "由于这层油保护",
+          "new": "由于这层油的保护",
+          "paperPrint": 25,
+          "py": "yóu yú zhè céng yóu de bǎo hù"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "甚至可以比",
+          "new": "甚至可以达到比",
+          "paperPrint": 25,
+          "py": "shèn zhì kě yǐ dá dào bǐ"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "但是你千万不要",
+          "new": "但是你可不要",
+          "paperPrint": 25,
+          "py": "dàn shì nǐ kě bú yào"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "让蒸汽跑掉",
+          "new": "让热汽跑掉",
+          "paperPrint": 26,
+          "py": "ràng rè qì pǎo diào"
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 25,
+      "stableID": "物理_2/025",
+      "title": "屋檐下的冰柱是怎样形成的？",
+      "author": "山边石",
+      "paperPrint": [
+        36,
+        36
+      ],
+      "physicalPDFPages": [
+        50
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d8cfe244774f19e2271ec39291defe5878077c72f33697b13711bb5956c527ec",
+      "currentBodySHA256": "f53c06fab7c831c8a1c648d8c3cd8795f4c744863cbf11f419f3e68e33966e30",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 36,
+          "pdfPageOneBased": 50,
+          "renderSHA256": "c44337e7066ffdaa459948e970172e1af1d45afde5646e047f997aa39f7621ac"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 26,
+      "stableID": "物理_2/026",
+      "title": "冰豆腐为什么会有许多小孔？",
+      "author": "孙熙民",
+      "paperPrint": [
+        37,
+        37
+      ],
+      "physicalPDFPages": [
+        51
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a95ff7336912c720fa91cca13f662b9c29ee15767c3996ed7b873a7d179e01a2",
+      "currentBodySHA256": "7df9d9ae158795e56367d587d7029d7d7d200ec2796a9f1c9854f77d17f55c7b",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 37,
+          "pdfPageOneBased": 51,
+          "renderSHA256": "cd0b4ca35ce6770ea37140c40761ef3d17597cd834ba1e33e58fd964ac0fe23e"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 27,
+      "stableID": "物理_2/027",
+      "title": "冬天，为什么我们呼出气是白色的？",
+      "author": "湜介",
+      "paperPrint": [
+        39,
+        41
+      ],
+      "physicalPDFPages": [
+        53,
+        54,
+        55
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "c019baec11b2f751c71d99aa5f933b5bfec704837e24ff12bfcc95871fa66f97",
+      "currentBodySHA256": "ee00e82b3556f1d1302e3bf4134098f4703a6ad95cb115db94c2e7afe9cc70c3",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 39,
+          "pdfPageOneBased": 53,
+          "renderSHA256": "4de5b2b37325f99d978aafe13791a4fd30b474cfc85a6a0d7eb30c3db8bf3878"
+        },
+        {
+          "printPage": 40,
+          "pdfPageOneBased": 54,
+          "renderSHA256": "c0b1a88f1e6df8b143d91b936701f0e5d0427fb5e7b06b81a594eb6437bfbaf5"
+        },
+        {
+          "printPage": 41,
+          "pdfPageOneBased": 55,
+          "renderSHA256": "7e9b1701dd78077475f6b25327b1397789400332ab82dfe54065cbbab9efb919"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 2,
+      "verifiedAfterBodySHA256": "be97cbe42b7e50a71ffc96692eece6733cb17d867661e230e921311af5633ca5",
+      "verifiedAfterPinyinSHA256": "c913df69878868f4ec177541c1f86a77373315c7fb942f2c0e8c7828c3c3bfe1",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      },
+      "correctedPaperTitle": "冬天，为什么我们呼出的气是白色的？",
+      "exactChanges": [
+        {
+          "kind": "title",
+          "old": "冬天，为什么我们呼出气是白色的？",
+          "new": "冬天，为什么我们呼出的气是白色的？",
+          "paperPrint": 39
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "盐水烧热",
+          "new": "盐水烧烧热",
+          "paperPrint": 40,
+          "py": "yán shuǐ shāo shāo rè"
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 28,
+      "stableID": "物理_2/028",
+      "title": "夏天，为什么棒冰会冒汽？",
+      "author": "徐青山",
+      "paperPrint": [
+        41,
+        41
+      ],
+      "physicalPDFPages": [
+        55
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "bb816ccee4c389882975947f5ab413820f82e63b52b2eafe2f72acdf17dd9086",
+      "currentBodySHA256": "b35d8112d4846399724f9f95a7085500e541a27d3a9e0b702eee18ce3733b5a3",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 41,
+          "pdfPageOneBased": 55,
+          "renderSHA256": "7e9b1701dd78077475f6b25327b1397789400332ab82dfe54065cbbab9efb919"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 30,
+      "stableID": "物理_2/030",
+      "title": "为什么井水冬暖夏凉？",
+      "author": "杨谋",
+      "paperPrint": [
+        43,
+        44
+      ],
+      "physicalPDFPages": [
+        57,
+        58
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "7ad8cff3dab0efe92909465d9b9a47954783accb7373915b307f31682e6ed444",
+      "currentBodySHA256": "032067b0a6ad59626ee2dce6d0190908cf2962f610b8534ed296dd41d25177f8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 43,
+          "pdfPageOneBased": 57,
+          "renderSHA256": "bdb41e53545af4b20ef45657b2d3213e698081640ca0e028c7393df4973305ac"
+        },
+        {
+          "printPage": 44,
+          "pdfPageOneBased": 58,
+          "renderSHA256": "1a51f3abfb2b27eeb329f91d3120464512f4e5ebe123c756d080b7c6106f6eda"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 31,
+      "stableID": "物理_2/031",
+      "title": "冬天的冷水为什么会刺手？",
+      "author": "刘有常",
+      "paperPrint": [
+        44,
+        46
+      ],
+      "physicalPDFPages": [
+        58,
+        59,
+        60
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "e5346fb135c4f9c005d70e201a7a62cf6650697421f09754bca4a59c2287fcd6",
+      "currentBodySHA256": "1418c81a63f1ee5f2eb340bab77bb61c43c78d05b81e8820ecfd55617fc01c12",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 44,
+          "pdfPageOneBased": 58,
+          "renderSHA256": "1a51f3abfb2b27eeb329f91d3120464512f4e5ebe123c756d080b7c6106f6eda"
+        },
+        {
+          "printPage": 45,
+          "pdfPageOneBased": 59,
+          "renderSHA256": "09dc213f7c2226d26209beb5586956211d256d15e06dbc02313e40c4971ea309"
+        },
+        {
+          "printPage": 46,
+          "pdfPageOneBased": 60,
+          "renderSHA256": "38569acb4179cb2d5720cc995c6c8aeafb03c1981ae5629b3e272e312447ab04"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "notes": "Historical original examples already present; no additional text, expanded description, or protection changes."
+    },
+    {
+      "vol": "物理_2",
+      "id": 35,
+      "stableID": "物理_2/035",
+      "title": "为什么脏雪比干净的雪先融化？",
+      "author": "徐青山",
+      "paperPrint": [
+        49,
+        50
+      ],
+      "physicalPDFPages": [
+        63,
+        64
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d3b5e080d894e98a7430b827060b48f0bfd70ab889d868755244f5a951dcfbe0",
+      "currentBodySHA256": "43931e3c19fbaa1d1cb0b64c2bbb66e65442a18e50dc7c68ad54847682d6c290",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 49,
+          "pdfPageOneBased": 63,
+          "renderSHA256": "c24ed7b9afdb1b4cd1efe9265e04beb1c1a271374d46ecbd5b3279ddc1eb58c4"
+        },
+        {
+          "printPage": 50,
+          "pdfPageOneBased": 64,
+          "renderSHA256": "796a7f051a280ee42f01d904ff89266b71d70353fcdd03b71b0d79ef7191c3c3"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 40,
+      "stableID": "物理_2/040",
+      "title": "为什么阳光透过三棱镜后，会变成七色光带？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        58,
+        60
+      ],
+      "physicalPDFPages": [
+        72,
+        73,
+        74
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "17da65a653d69df1fd5ca6a8e8e8527e44d2083e82ef457abb239346b885aabd",
+      "currentBodySHA256": "be2957c7700b76774fbd63c20b9a4810233f89a6f051b501bb386e6425daa35a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 58,
+          "pdfPageOneBased": 72,
+          "renderSHA256": "6126e0662aac8ea7b1b008df3aaf6953f06ddb270174332c20bd9a8cd1612050"
+        },
+        {
+          "printPage": 59,
+          "pdfPageOneBased": 73,
+          "renderSHA256": "798b7720bc5c8e41f03afb2be369bf6a8db9483182d52a6f99613ccd80828cc3"
+        },
+        {
+          "printPage": 60,
+          "pdfPageOneBased": 74,
+          "renderSHA256": "a46a9f5922b50cbffbd205efe726a9565a0e9a3e85039cf2c412d7c141bda306"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 42,
+      "stableID": "物理_2/042",
+      "title": "为什么雨中路灯有一圈圈光环？",
+      "author": "王燮山",
+      "paperPrint": [
+        62,
+        63
+      ],
+      "physicalPDFPages": [
+        76,
+        77
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "af94c77d1dcb5bbc71e2d7d085947d9829cb79fb39bc7e7d65aefa607a3a0c2a",
+      "currentBodySHA256": "3f10fe8e91898518ecca53c7fab7f1217893b413604996fa5afc54d041f90b76",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 62,
+          "pdfPageOneBased": 76,
+          "renderSHA256": "ec4c59b533516135a2e89382580884323238a76e3ebf35161b791d4e45a41431"
+        },
+        {
+          "printPage": 63,
+          "pdfPageOneBased": 77,
+          "renderSHA256": "9eab3393c8cf9861fb2d46ce1e746d88eef94731fd5c5d279cb0c99cc6f4eeee"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "notes": "Historical optical account retained; no new scientific explanation inserted into original."
+    },
+    {
+      "vol": "物理_2",
+      "id": 45,
+      "stableID": "物理_2/045",
+      "title": "海水为什么是蓝色的？",
+      "author": "路明",
+      "paperPrint": [
+        66,
+        67
+      ],
+      "physicalPDFPages": [
+        80,
+        81
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "344b1175a4100186dd46ae202d8861fb6c717c1c03a8d931959aeafd755aa623",
+      "currentBodySHA256": "30b00dc0bc513d0259fb867a598497f7b2481722d54ce22a1bbba97c22e0912c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 66,
+          "pdfPageOneBased": 80,
+          "renderSHA256": "95c072b8b80854e2a488ca0ae1b3d2f21f38d9b487cc82f010395c6ccdd7cd28"
+        },
+        {
+          "printPage": 67,
+          "pdfPageOneBased": 81,
+          "renderSHA256": "2981d6d6aa2677f1b167a6f19a36c060de8f442a4ef8e2c6c9d8722d2f0ed1eb"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 55,
+      "stableID": "物理_2/055",
+      "title": "为什么室内天花板涂白色，而四壁最好不涂白色？",
+      "author": "山边石",
+      "paperPrint": [
+        84,
+        85
+      ],
+      "physicalPDFPages": [
+        98,
+        99
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "bed63d88ff1e699448bf0dffc1ce7581f7baf73b1925f0c067240590d23fdf4d",
+      "currentBodySHA256": "c226b9b188d89b72a29b72614c30d737f5a6b2284adff7d3be75b27e15c50e54",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 84,
+          "pdfPageOneBased": 98,
+          "renderSHA256": "55a86256312704f255a7b1549adc8bbe3f8a2c681497efbe3bdb16f715a5870e"
+        },
+        {
+          "printPage": 85,
+          "pdfPageOneBased": 99,
+          "renderSHA256": "b9f4a4734e7e149b1d43448f5534a1a0e87cd68f9ea5997f4bac733ae1387db5"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 1,
+      "verifiedAfterBodySHA256": "4949a3acf2b78b0e13ec40bd7b14113cee17806828fd0a2a927a360602ac0430",
+      "verifiedAfterPinyinSHA256": "bc996c0838d62acd74df4b64584a7b0a2e756720109df1b407f2279d4709c9a0",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4
+      },
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "朝天棚看的",
+          "new": "朝天花板看的",
+          "paperPrint": 85,
+          "py": "cháo tiān huā bǎn kàn de"
+        }
+      ]
+    },
+    {
+      "vol": "物理_2",
+      "id": 56,
+      "stableID": "物理_2/056",
+      "title": "为什么住宅宜朝南，工厂锯齿形车间却要朝北？",
+      "author": "杨谋",
+      "paperPrint": [
+        86,
+        87
+      ],
+      "physicalPDFPages": [
+        100,
+        101
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "f3b8c5507e62575de2163aecb03f3b2b23b7718cab97562045dea92412c571c9",
+      "currentBodySHA256": "72fa454e94aa5e53739d865a77f7be31629fd7a0f13cb70e870a4196e0758dc9",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 86,
+          "pdfPageOneBased": 100,
+          "renderSHA256": "d059054e9821e3f57760b8623c394c4fcbc4d5c3cba96e8453973afa63a6a835"
+        },
+        {
+          "printPage": 87,
+          "pdfPageOneBased": 101,
+          "renderSHA256": "8bf288c1fdbca1988252f8145b2d8f4ef4868c90cfd63086df107f535949c446"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source."
+    },
+    {
+      "vol": "物理_2",
+      "id": 64,
+      "stableID": "物理_2/064",
+      "title": "宽银幕电影的银幕为什么是弧形的？",
+      "author": "吴惟龙",
+      "paperPrint": [
+        99,
+        100
+      ],
+      "physicalPDFPages": [
+        113,
+        114
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "33cdb9aadbe1e58c08982501a1009b5e044dac43f4432de7314bed3f0cf1b0b2",
+      "currentBodySHA256": "48eb36c3c5176456eef48ca903773501c179434d400350172e1283d656a6d7d7",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 99,
+          "pdfPageOneBased": 113,
+          "renderSHA256": "8db9e0f281b2878fbe514cbeb51f2ab6d27b7c3ac857f2488a6b4e0700142a82"
+        },
+        {
+          "printPage": 100,
+          "pdfPageOneBased": 114,
+          "renderSHA256": "86a387ff053107f51c912a7ca933cfa4c9a282e608e138dc4337483cc7877f0f"
+        }
+      ],
+      "figureAuditScope": "Title, whole original paragraphs, signatures, true printed boundaries; no changes to current images or historical source.",
+      "operationCount": 1,
+      "verifiedAfterBodySHA256": "4fca834e8380161bd6d1c0c1eaa2bf3efe0cb9180eeeb3e2dcae45d0f325aade",
+      "verifiedAfterPinyinSHA256": "01244d2ffc4074482e4523865d82610fa706f9282c62d813357c9e8c2a2d56e8",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "就像以三角形",
+          "new": "就象以三角形",
+          "paperPrint": 100,
+          "py": "jiù xiàng yǐ sān jiǎo xíng"
+        }
+      ]
+    }
+  ]
+}
