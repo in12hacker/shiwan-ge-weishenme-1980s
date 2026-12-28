@@ -1,0 +1,613 @@
+{
+  "base": "verified Git a2fce0e (mathematics unchanged from 31ca4ae)",
+  "source_data_sha256": "ab6d11e10e33a0e646867a31cf586be3fce049c40280de25b8d34dee4ef96031",
+  "source_pdf_sha256": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4",
+  "production_state": "local_audit_draft_only_no_generator_no_publish",
+  "scope_rows": [
+    {
+      "vol": "数学_1",
+      "id": 73,
+      "stable_id": "数学_1/073",
+      "paperStart": 198,
+      "paperEnd": 199,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印198–199，署陈恕行，当前6段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 198,
+          "pdf_page": 212,
+          "paper_path": "pages/p-212.png",
+          "paper_sha256": "6dfae3e40a929e4b43898c18bd669ab126df6e086f25efab1df1c10707adf0a8"
+        },
+        {
+          "printed": 199,
+          "pdf_page": 213,
+          "paper_path": "pages/p-213.png",
+          "paper_sha256": "9f2990a2a7687eb5c437b0c2e7edf829762f22ec41746c714732e6439d8ea7f0"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 76,
+      "stable_id": "数学_1/076",
+      "paperStart": 202,
+      "paperEnd": 203,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印202–203，署俞乐，当前5段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 202,
+          "pdf_page": 216,
+          "paper_path": "pages/p-216.png",
+          "paper_sha256": "6618847a170eabd2da3651e1f5baef8e3fec8a31be04fbaad834c2af6c256333"
+        },
+        {
+          "printed": 203,
+          "pdf_page": 217,
+          "paper_path": "pages/p-217.png",
+          "paper_sha256": "7c8eb6797db446e8018e68d67315ca86f384ef6996f2479c475d8bf96a1374f3"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 78,
+      "stable_id": "数学_1/078",
+      "paperStart": 205,
+      "paperEnd": 207,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名实际目校原纸，印205–207，署路明，当前8段。确切差异见候。",
+      "pages": [
+        {
+          "printed": 205,
+          "pdf_page": 219,
+          "paper_path": "pages/p-219.png",
+          "paper_sha256": "544cda4a73eacf25f9e12597a1df5897c146617daefee0e369dad945f8c3d317"
+        },
+        {
+          "printed": 206,
+          "pdf_page": 220,
+          "paper_path": "pages/p-220.png",
+          "paper_sha256": "13430777c6b577c8c0e8ed22a974bab75ff3bd5ccdafc6daa9c1f4d1b70e5a51"
+        },
+        {
+          "printed": 207,
+          "pdf_page": 221,
+          "paper_path": "pages/p-221.png",
+          "paper_sha256": "d829a77581a20267023b97756074bda98818654c158d8924632d5ddb7ed03a7d"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 81,
+      "stable_id": "数学_1/081",
+      "paperStart": 216,
+      "paperEnd": 219,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印216–219，署许家骏，当前5段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 216,
+          "pdf_page": 230,
+          "paper_path": "pages/p-230.png",
+          "paper_sha256": "69d9f773a31202ed08ebe083b6938540f52df8a1e2c0f20f9a9062f4e25f0765"
+        },
+        {
+          "printed": 217,
+          "pdf_page": 231,
+          "paper_path": "pages/p-231.png",
+          "paper_sha256": "593b01ce8bfe8bbf0d8ef2941b66a37dde148e24879b1f464da45bd9b7f5fa75"
+        },
+        {
+          "printed": 218,
+          "pdf_page": 232,
+          "paper_path": "pages/p-232.png",
+          "paper_sha256": "b9fd4fba7904ca21ed93a989b7f567eaeed38248c223b2948073ef5613c1977f"
+        },
+        {
+          "printed": 219,
+          "pdf_page": 233,
+          "paper_path": "pages/p-233.png",
+          "paper_sha256": "cfe6cffb70c33e5f3fe32a98970249672bc64c4cbf802ede196cd3ad8b365557"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 88,
+      "stable_id": "数学_1/088",
+      "paperStart": 233,
+      "paperEnd": 234,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名实际目校原纸，印233–234，署赵宪初，当前8段。确切差异见候。",
+      "pages": [
+        {
+          "printed": 233,
+          "pdf_page": 247,
+          "paper_path": "pages/p-247.png",
+          "paper_sha256": "bc0dc597fa820b8dc142d151555a367d537c6eef91fe1aa1ed94d9bb35531da4"
+        },
+        {
+          "printed": 234,
+          "pdf_page": 248,
+          "paper_path": "pages/p-248.png",
+          "paper_sha256": "e6612c580a667b12d3b91a2491084bb58ec13f544a9e9460b5564f98672db7ac"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 91,
+      "stable_id": "数学_1/091",
+      "paperStart": 239,
+      "paperEnd": 241,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印239–241，署赵宪初，当前9段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 239,
+          "pdf_page": 253,
+          "paper_path": "pages/p-253.png",
+          "paper_sha256": "db37b69022788e3713b6e2971c0fa20f449e696eb410dbf83ee78f9c53f65a9a"
+        },
+        {
+          "printed": 240,
+          "pdf_page": 254,
+          "paper_path": "pages/p-254.png",
+          "paper_sha256": "e9cf0e6ebd5ef923f64c96b5396cb7c24e15f862817afdfcd60863b16d443112"
+        },
+        {
+          "printed": 241,
+          "pdf_page": 255,
+          "paper_path": "pages/p-255.png",
+          "paper_sha256": "d8af6227edb2923ede568e0d3424fbe15d02d2277d939a3882bb88856bd1e930"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 92,
+      "stable_id": "数学_1/092",
+      "paperStart": 241,
+      "paperEnd": 243,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印241–243，署傅数，当前6段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 241,
+          "pdf_page": 255,
+          "paper_path": "pages/p-255.png",
+          "paper_sha256": "d8af6227edb2923ede568e0d3424fbe15d02d2277d939a3882bb88856bd1e930"
+        },
+        {
+          "printed": 242,
+          "pdf_page": 256,
+          "paper_path": "pages/p-256.png",
+          "paper_sha256": "72bf92a8374e04d2a221157bcc395c7c00105840d2d8caf420aaf19cb9ce4713"
+        },
+        {
+          "printed": 243,
+          "pdf_page": 257,
+          "paper_path": "pages/p-257.png",
+          "paper_sha256": "469d0ee7c5fbb593365013b24b4cda28659464ca66e503ed98ac3aefec7212e3"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 93,
+      "stable_id": "数学_1/093",
+      "paperStart": 243,
+      "paperEnd": 245,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印243–245，署赵易林，当前7段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 243,
+          "pdf_page": 257,
+          "paper_path": "pages/p-257.png",
+          "paper_sha256": "469d0ee7c5fbb593365013b24b4cda28659464ca66e503ed98ac3aefec7212e3"
+        },
+        {
+          "printed": 244,
+          "pdf_page": 258,
+          "paper_path": "pages/p-258.png",
+          "paper_sha256": "0a3891bfe17e98c2e3d9cee0060514f627a8347a02cbcc80abd378f98eeebcca"
+        },
+        {
+          "printed": 245,
+          "pdf_page": 259,
+          "paper_path": "pages/p-259.png",
+          "paper_sha256": "6784d754fd176b89e89d8874f927dc50e7c0f6ef8e7499bd617e434d78b2803b"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 97,
+      "stable_id": "数学_1/097",
+      "paperStart": 250,
+      "paperEnd": 251,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印250–251，署路明，当前5段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 250,
+          "pdf_page": 264,
+          "paper_path": "pages/p-264.png",
+          "paper_sha256": "3d69f14786d87dc28774476e5432d8d3ccf00af78c7714c3318f718c68b9c03f"
+        },
+        {
+          "printed": 251,
+          "pdf_page": 265,
+          "paper_path": "pages/p-265.png",
+          "paper_sha256": "1b4056d82fce64e68d7b6717c756cd32752f89f6ae69a35216eea8b1c1da8646"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 98,
+      "stable_id": "数学_1/098",
+      "paperStart": 251,
+      "paperEnd": 253,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印251–253，署路明，当前4段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 251,
+          "pdf_page": 265,
+          "paper_path": "pages/p-265.png",
+          "paper_sha256": "1b4056d82fce64e68d7b6717c756cd32752f89f6ae69a35216eea8b1c1da8646"
+        },
+        {
+          "printed": 252,
+          "pdf_page": 266,
+          "paper_path": "pages/p-266.png",
+          "paper_sha256": "4fa0bc83ce07e8580bdef77153f5d4c848336a98b133b9e7ffb0c245c8c3dc5f"
+        },
+        {
+          "printed": 253,
+          "pdf_page": 267,
+          "paper_path": "pages/p-267.png",
+          "paper_sha256": "ca8fdd7136efb8dd407508817dfe2bffa682b49164f15f24d0204d46c723d834"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 100,
+      "stable_id": "数学_1/100",
+      "paperStart": 256,
+      "paperEnd": 258,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名实际目校原纸，印256–258，署金志华，当前6段。确切差异见候。",
+      "pages": [
+        {
+          "printed": 256,
+          "pdf_page": 270,
+          "paper_path": "pages/p-270.png",
+          "paper_sha256": "070b5de1d49211a77c7ebc0cfefe24d1da9cbcf0d60ca186a43cecb7dbcf9e76"
+        },
+        {
+          "printed": 257,
+          "pdf_page": 271,
+          "paper_path": "pages/p-271.png",
+          "paper_sha256": "d22dde9d4d808259f1c108d29ba65d6717e339bc6c5ac0469f92719ae89774cd"
+        },
+        {
+          "printed": 258,
+          "pdf_page": 272,
+          "paper_path": "pages/p-272.png",
+          "paper_sha256": "fd85c28180f3d79e29e956c0ad9c2b5e5820994289bad28fbc388bd1685bb146"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 101,
+      "stable_id": "数学_1/101",
+      "paperStart": 258,
+      "paperEnd": 261,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印258–261，署金志华，当前10段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 258,
+          "pdf_page": 272,
+          "paper_path": "pages/p-272.png",
+          "paper_sha256": "fd85c28180f3d79e29e956c0ad9c2b5e5820994289bad28fbc388bd1685bb146"
+        },
+        {
+          "printed": 259,
+          "pdf_page": 273,
+          "paper_path": "pages/p-273.png",
+          "paper_sha256": "96884c2ff04b7050ae8f06b6da7858b78b2ff776b0451bec04d543b075fda238"
+        },
+        {
+          "printed": 260,
+          "pdf_page": 274,
+          "paper_path": "pages/p-274.png",
+          "paper_sha256": "1f3310958940cb2c474a425914a5151659b0e27e0e3399e033a7f7012ae9f48b"
+        },
+        {
+          "printed": 261,
+          "pdf_page": 275,
+          "paper_path": "pages/p-275.png",
+          "paper_sha256": "66506314afc77817c9bd3c3badbd506149c2accd3aa01dd47e274ab29157dd92"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 106,
+      "stable_id": "数学_1/106",
+      "paperStart": 270,
+      "paperEnd": 273,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印270–273，署王梓坤，当前25段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 270,
+          "pdf_page": 284,
+          "paper_path": "pages/p-284.png",
+          "paper_sha256": "d7e8d95491d2374039d6fce8b3f533f96fbb2d85729e3d764675bd3aa260764f"
+        },
+        {
+          "printed": 271,
+          "pdf_page": 285,
+          "paper_path": "pages/p-285.png",
+          "paper_sha256": "a58479a3f74b5274120f7afe20ba8c906debe81d36c358f7230e7572c0bb91ae"
+        },
+        {
+          "printed": 272,
+          "pdf_page": 286,
+          "paper_path": "pages/p-286.png",
+          "paper_sha256": "e256a3cad896c49f14e41cdf510998186dd99d545979a8ad3485427e06590cc1"
+        },
+        {
+          "printed": 273,
+          "pdf_page": 287,
+          "paper_path": "pages/p-287.png",
+          "paper_sha256": "5e12e837aa9f9fcc95133e6fdb7d777dd76a007fdf95c4c03c094fe07181073c"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 110,
+      "stable_id": "数学_1/110",
+      "paperStart": 284,
+      "paperEnd": 287,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名实际目校原纸，印284–287，署张奠宙，当前8段。确切差异见候。",
+      "pages": [
+        {
+          "printed": 284,
+          "pdf_page": 298,
+          "paper_path": "pages/p-298.png",
+          "paper_sha256": "ec73e09bc513a36fbbab988c2e9d0d6f549c317634f819eee2e6f44279b9a9d1"
+        },
+        {
+          "printed": 285,
+          "pdf_page": 299,
+          "paper_path": "pages/p-299.png",
+          "paper_sha256": "a3cfeac47ce0a9c250509a121158466f51c39d60c6236edc8ed336d3f519309d"
+        },
+        {
+          "printed": 286,
+          "pdf_page": 300,
+          "paper_path": "pages/p-300.png",
+          "paper_sha256": "14b2e89ec6469809d27c9c8623fda6edcb76b7b4b57cc5df5d23cb7024dd8aa0"
+        },
+        {
+          "printed": 287,
+          "pdf_page": 301,
+          "paper_path": "pages/p-301.png",
+          "paper_sha256": "48a09d4a5b25e1d22a74e6f76e730081e799569a9d074876b98d3ef97dd36cd3"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 111,
+      "stable_id": "数学_1/111",
+      "paperStart": 287,
+      "paperEnd": 288,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印287–288，署谈祥柏，当前6段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 287,
+          "pdf_page": 301,
+          "paper_path": "pages/p-301.png",
+          "paper_sha256": "48a09d4a5b25e1d22a74e6f76e730081e799569a9d074876b98d3ef97dd36cd3"
+        },
+        {
+          "printed": 288,
+          "pdf_page": 302,
+          "paper_path": "pages/p-302.png",
+          "paper_sha256": "36cc1e896ebd6dae31ab9c0fe727e6de0bb15ea3574a37146070bda873da0cfd"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 112,
+      "stable_id": "数学_1/112",
+      "paperStart": 292,
+      "paperEnd": 295,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印292–295，署费鹤良，当前15段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 292,
+          "pdf_page": 306,
+          "paper_path": "pages/p-306.png",
+          "paper_sha256": "6cb86ee8fe6eb0bf7c020cc7360513b4e5848b7e00efd326b238db59b5ee8d53"
+        },
+        {
+          "printed": 293,
+          "pdf_page": 307,
+          "paper_path": "pages/p-307.png",
+          "paper_sha256": "ff20f1de1dffe291d9a6b65bc6644cf4292ac76b56b64042095924197f3875c0"
+        },
+        {
+          "printed": 294,
+          "pdf_page": 308,
+          "paper_path": "pages/p-308.png",
+          "paper_sha256": "f52d1b9836cb1d1cf609f1e6dd8073b025ff988a083c99780806d4e52e44d7b9"
+        },
+        {
+          "printed": 295,
+          "pdf_page": 309,
+          "paper_path": "pages/p-309.png",
+          "paper_sha256": "954557ceee231b1e4da171293871da0b1b0a0849e5733cf62f3b69f727cba4cd"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 121,
+      "stable_id": "数学_1/121",
+      "paperStart": 184,
+      "paperEnd": 186,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印184–186，署路明，当前10段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 184,
+          "pdf_page": 198,
+          "paper_path": "pages/p-198.png",
+          "paper_sha256": "fcff5d3db06cfe1515d4a29aa1b0e3e70c4b611f8aad90fbd31594aedab6994c"
+        },
+        {
+          "printed": 185,
+          "pdf_page": 199,
+          "paper_path": "pages/p-199.png",
+          "paper_sha256": "867b7f03a159a0a999fcff67c762abe1d8bf95589bec595f39bde14df16cb460"
+        },
+        {
+          "printed": 186,
+          "pdf_page": 200,
+          "paper_path": "pages/p-200.png",
+          "paper_sha256": "e899624bcefb73ccb368413d76a401fc48085794ac147690fbcfafdfb9fc6d08"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 123,
+      "stable_id": "数学_1/123",
+      "paperStart": 291,
+      "paperEnd": 292,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名实际目校原纸，印291–292，署赵宪初，当前2段。确切差异见候。",
+      "pages": [
+        {
+          "printed": 291,
+          "pdf_page": 305,
+          "paper_path": "pages/p-305.png",
+          "paper_sha256": "fad361300128c539654ec331ef0ed73eb975957be816ab83f31278cdd1289f70"
+        },
+        {
+          "printed": 292,
+          "pdf_page": 306,
+          "paper_path": "pages/p-306.png",
+          "paper_sha256": "6cb86ee8fe6eb0bf7c020cc7360513b4e5848b7e00efd326b238db59b5ee8d53"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 128,
+      "stable_id": "数学_1/128",
+      "paperStart": 75,
+      "paperEnd": 76,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名实际目校原纸，印75–76，署路明，当前12段。确切差异见候。",
+      "pages": [
+        {
+          "printed": 75,
+          "pdf_page": 89,
+          "paper_path": "pages/p-089.png",
+          "paper_sha256": "d630d1e1500967e5f2acd7e5901ed1a44f00bb7df8b8a9956f9a49fb4cdf33bc"
+        },
+        {
+          "printed": 76,
+          "pdf_page": 90,
+          "paper_path": "pages/p-090.png",
+          "paper_sha256": "7787fbabe4012678fd3ca35fe6e31d425cc9d8e10c97130532e53bf6fc828cbf"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    },
+    {
+      "vol": "数学_1",
+      "id": 134,
+      "stable_id": "数学_1/134",
+      "paperStart": 89,
+      "paperEnd": 90,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名实际目校原纸，印89–90，署邱调梅，当前14段。无确切原字差异。",
+      "pages": [
+        {
+          "printed": 89,
+          "pdf_page": 103,
+          "paper_path": "pages/p-103.png",
+          "paper_sha256": "f3c24416906af729eca731dd256a45bd0058cbeb3c145ebbb50ecc5c907a89d1"
+        },
+        {
+          "printed": 90,
+          "pdf_page": 104,
+          "paper_path": "pages/p-104.png",
+          "paper_sha256": "b3da32f8363d7573a132df18a06509b4c36e775ac710ee60d6dde9134bb6272b"
+        }
+      ],
+      "figures": "existing figure retention only; original displayed formulas checked as text; no new visual completeness claim"
+    }
+  ],
+  "title_changes_deferred": [],
+  "source_review_required": [],
+  "sourceDecisionSHA256": "b44fb13b0f2b119aef63ed92a36767abf2b2c0a9720e267afa450cf3735a9d40"
+}

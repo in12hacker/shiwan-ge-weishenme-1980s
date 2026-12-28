@@ -1,0 +1,758 @@
+{
+  "state": "new independent exact full-paper discrepancy only, 24 local candidate items",
+  "base": "0d764a974cd267fbf4af45cd488e42ec708c8597",
+  "sources": [
+    {
+      "batch": 89,
+      "decisionSHA256": "ca720727ef2df456f2bceff0f7cb08e05a28d2a438784706936a8e7100c86daf",
+      "receiptSHA256": "e594e702b83c4f9352bd573b5ad82485fbf598a5e864ca2c5156c74f756d42f9"
+    },
+    {
+      "batch": 90,
+      "decisionSHA256": "b44fb13b0f2b119aef63ed92a36767abf2b2c0a9720e267afa450cf3735a9d40",
+      "receiptSHA256": "b44fb13b0f2b119aef63ed92a36767abf2b2c0a9720e267afa450cf3735a9d40"
+    },
+    {
+      "batch": 91,
+      "decisionSHA256": "63122b5b31eed0ce07253eff58b5cffa7337babac9591e357f2308136d6e2d76",
+      "receiptSHA256": "edb7989ad02a88722f7d25014d37633ad86dfc13c8595ddfaa74e5e6c6348be2"
+    },
+    {
+      "batch": 92,
+      "decisionSHA256": "02e1e7c896399376c658a3d9f4ae62620b0f0bc2104e0e3316db7e70971bf34e",
+      "receiptSHA256": "6c89166a88a2af6392556fd49a856c9c2e7294a1e47e51f0e43f3e3051a31fd0"
+    },
+    {
+      "batch": 93,
+      "decisionSHA256": "5d7ef8b003a7db21b522acf5af098a83fba678051314967743d48a94f3627362",
+      "receiptSHA256": "5d7ef8b003a7db21b522acf5af098a83fba678051314967743d48a94f3627362"
+    }
+  ],
+  "items": [
+    {
+      "vol": "动物_2",
+      "id": 72,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "色素的缘故，眼睛",
+          "new": "色素的缘故。眼睛"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 75,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "宽畅",
+          "new": "宽敞",
+          "py": "kuān chǎng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 85,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "一个胃室",
+          "new": "一个室",
+          "py": "yī gè shì"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 100,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "开阔的草原，荒漠",
+          "new": "开阔的草原、荒漠"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "听觉非常灵。",
+          "new": "听觉非常灵敏。",
+          "py": "tīng jué fēi cháng líng mǐn"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 78,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "只有前面一半对",
+          "new": "只前面一半对",
+          "py": "zhǐ qián miàn yī bàn duì"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 88,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "a、b、c自然数数组",
+          "new": "a、b、c的自然数数组",
+          "py": "de zì rán shù shù zǔ"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 100,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "58厘米轴120根",
+          "new": "58厘米的轴120根",
+          "py": "lí mǐ de zhóu gēn"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "32厘米轴60根",
+          "new": "32厘米的轴60根",
+          "py": "lí mǐ de zhóu gēn"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "截取40厘米轴3根",
+          "new": "截取40厘米的轴3根",
+          "py": "jié qǔ lí mǐ de zhóu gēn"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "截取32厘米轴4根、",
+          "new": "截取32厘米的轴4根。",
+          "py": "jié qǔ lí mǐ de zhóu gēn"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "58厘米轴96根",
+          "new": "58厘米的轴96根",
+          "py": "lí mǐ de zhóu gēn"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "40厘米轴48根",
+          "new": "40厘米的轴48根",
+          "py": "lí mǐ de zhóu gēn"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "58厘米轴已经足够",
+          "new": "58厘米的轴已经足够",
+          "py": "lí mǐ de zhóu yǐ jīng zú gòu"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 110,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "和我们的常识完全符合",
+          "new": "和我们常识完全符合",
+          "py": "hé wǒ men cháng shí wán quán fú hé"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "任何一个位置P有一个关于l对称的位置P′，凡将P移到P′",
+          "new": "任何一个位置p有一个关于l对称的位置p′，凡将p移到p′"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 123,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "困难是需要",
+          "new": "困难点是需要",
+          "py": "kùn nán diǎn shì xū yào"
+        }
+      ],
+      "corrections": [
+        {
+          "after": 1,
+          "title": "现代科学补注",
+          "text": "四色定理的意思是满足通常条件的平面地图至多需要四种颜色；有些地图只需要两种或三种，也有些确实需要四种。仅在一点相接的区域通常不算必须异色的邻接。",
+          "sources": [
+            "https://distributedmuseum.illinois.edu/exhibit/four-color-theorem/"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 128,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "总数应该是⋯••",
+          "new": "总数应该是……"
+        },
+        {
+          "kind": "merge",
+          "p": 9,
+          "next": 10
+        }
+      ],
+      "corrections": [
+        {
+          "after": 11,
+          "title": "现代科学补注",
+          "text": "只有当a和b都是整数时，形如a+bi的复数才称为高斯整数，其中i是虚数单位。一般复数并不都是高斯整数。",
+          "sources": [
+            "https://people.reed.edu/~jerry/361/lectures/lec01.pdf"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "天文_1",
+      "id": 38,
+      "title": "为什么人造卫星能测量地球的形状和大小？",
+      "author": "王国荣",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 1,
+          "anchor_sha256": "b1aac1687c9d13f9eb8f215b9177e26aab85e193724c834e46ded7d92ac77dcc",
+          "title": "现代科学补注",
+          "text": "现代地球参考椭球的赤道半径约6378.137公里，极半径约6356.752公里；原书是早期近似测定值。地球实际形状还受地形和重力场影响。",
+          "sources": [
+            "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+          ],
+          "after": 1
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 5,
+          "anchor_sha256": "59fd6178732ee2f14cafe5c56fad4adabde388156fb753ee2c51f8bbe09a2d72",
+          "existing_note_text_sha256": "b7b9f1ef48e24370a430fe620e60e9682413a88cdf39ed6305edbe12c381c365"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 4,
+          "anchor_sha256": "cc1485976c91c089762d47cf3b038bcc2240cdbd31b74b5ab560a7aa9a17a033",
+          "existing_note_text_sha256": "a88adfff5df51e3402b6cc05c9b077b77a22455bb97104c6d3228b34bb162ca6"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        80,
+        81
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 57,
+      "title": "为什么会发生日食和月食？",
+      "author": "石淑仪",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "d4fa4b99297dfb10c503da9625154627f5e4bee2980047028b4ac2115d1cb401",
+          "title": "现代科学补注",
+          "text": "日全食与日环食的区别，不仅取决于日地距离，也取决于月地距离：从地球看，月面视直径有时大于、有时小于太阳视直径。",
+          "sources": [
+            "https://science.nasa.gov/eclipses/types/",
+            "https://science.nasa.gov/moon/eclipses/"
+          ],
+          "after": 2
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 2,
+          "anchor_sha256": "d4fa4b99297dfb10c503da9625154627f5e4bee2980047028b4ac2115d1cb401",
+          "existing_note_text_sha256": "1b69aefce06b247313c955d9a03be6e33896608a3c79bfc85d1be7f7727005be"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 7,
+      "paper_printed_range": [
+        118,
+        120
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 116,
+      "title": "怎样找北极星？",
+      "author": "卞德培",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "merge",
+          "p": 12,
+          "next": 13
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 1,
+          "anchor_sha256": "c1c0e905c5bced28c6b9c6bd38313ae75650114407fcdbd66f09354d6c369aad",
+          "existing_note_text_sha256": "ec96687309eca55b2bc3c12b010323de1ac228d4dd8b808a24c03c272a5fa2aa"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 13,
+      "paper_printed_range": [
+        259,
+        262
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 118,
+      "title": "为什么要编天文年历、航海年历和航空年历？",
+      "author": "刘金铭",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "merge",
+          "p": 2,
+          "next": 3
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 4,
+          "anchor_sha256": "9d4ae740e2708da5614d76ec905f095e749f1ce5c2a89c7d1afb9501de5606a6",
+          "existing_note_text_sha256": "2859c32d53cb3b1eacfab55c2c5e61d3f5a6c7e8f5e13b3b7ece7cf989e24877"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 9,
+          "anchor_sha256": "afac469c454fa0334dfa569a181f818c7a0e0e970f4cd585b13482886a6e51b3",
+          "existing_note_text_sha256": "a97b028eec68ddfde3d905da6f1e9b74bfa82e48b6cb871e521d909a1fd37d28"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 10,
+      "paper_printed_range": [
+        265,
+        267
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 132,
+      "title": "为什么用天文望远镜可以看见肉眼看不到的星星？",
+      "author": "阎林山",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "7a8c42f0af246f0223eb851c2d963bef2681d94f61783039e89b7b6e2302b4a3",
+          "title": "现代科学补注",
+          "text": "折射式以透镜收光，反射式以主反射镜收光；目镜通常也是透镜组合。入眼或探测器的实际光量还受光学系统损耗等影响。",
+          "sources": [
+            "https://science.nasa.gov/universe/telescopes-101/"
+          ],
+          "after": 2
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 4,
+          "anchor_sha256": "2878b892f90a18b9b24eea5d8ff09f8f9e52035a89bc33cf1bee285e5a599ff1",
+          "existing_note_text_sha256": "17ef240e6f61b7b227c03dae9986f73fd853336634cfef2f7b285b220b73fcd3"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 3,
+          "anchor_sha256": "2a06325eaf822710f5923b747f930dac1878285530ce4f3a38331f7464fcf23b",
+          "existing_note_text_sha256": "4a977910ac0d588f42438910983aa81bc2335ee71e3294539550c0c0ba0842fd"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        297,
+        299
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 133,
+      "title": "天文台为什么要用各式各样的光学望远镜？",
+      "author": "阎林山",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "e890522cc4384abe4577bd297fda1cc711404d460595915a302318f623ffbd96",
+          "title": "现代科学补注",
+          "text": "原书所说的百光年距离是当时仪器和技术能力的限制，不是测距方法的物理极限。现代空间测量任务可以对更遥远的恒星测量视差。",
+          "sources": [
+            "https://www.esa.int/articles/about-us/directorates/science/gaia/cosmic-distances"
+          ],
+          "after": 2
+        },
+        {
+          "anchor_original_p": 7,
+          "anchor_sha256": "a9c4d0625b4548150baab123b7a4bcf361f1b1dea059b4f5080ccea3a8082436",
+          "title": "现代科学补注",
+          "text": "后来天文学家不但证实了太阳系外行星的存在，还已经取得一些系外行星的直接影像。拼合大口径镜面不意味着能直接看见所有行星；恒星与行星的亮度差异等因素仍很重要。",
+          "sources": [
+            "https://science.nasa.gov/exoplanets/big-questions/",
+            "https://science.nasa.gov/universe/telescopes-101/"
+          ],
+          "after": 7
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 5,
+          "anchor_sha256": "9dc7012ea33a0d1c4f190d4cd3da7b2ca81bebf762a78a8fb542c589232cf322",
+          "existing_note_text_sha256": "4d3ca56962c3833386d1e098b4d5dd1f8656575e40f3c1f1f6c21da3909bd6ad"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 7,
+          "anchor_sha256": "a9c4d0625b4548150baab123b7a4bcf361f1b1dea059b4f5080ccea3a8082436",
+          "existing_note_text_sha256": "eda099b77c1138ececc25801eb3a8d7ac90238c13254a57b4eb32a04cf37d0b4"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 7,
+      "paper_printed_range": [
+        299,
+        301
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 134,
+      "title": "天文台为什么要给星星拍照？",
+      "author": "阎林山",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "玻璃底片—干片",
+          "new": "玻璃底片——干片"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 5,
+          "anchor_sha256": "fb88659df917b081580b5dc586ac0efc950c6a26420c8b878cda5c0619400428",
+          "existing_note_text_sha256": "0930f169da89c8b5b1d31df28c1efda571e7aaccbc3235496ab790e7de37c440"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 2,
+          "anchor_sha256": "a5b28bd3ff57caedcde5b0981264df23bd3fd624c5d00eb50516c26162e14bc0",
+          "existing_note_text_sha256": "40cb879ca94b301592d08acfa8f2eac1d056108ece9de1fe5587453cee70e2db"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        301,
+        303
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 135,
+      "title": "射电望远镜为什么能观测遥远的星星？",
+      "author": "韩溥",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "口径的16倍多，另外",
+          "new": "口径的16倍多。另外"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 6,
+          "anchor_sha256": "0aa14313f6f14fcc4410531a6e9f72a9298da7c4d8f8025e510ba2408fc1e4bf",
+          "existing_note_text_sha256": "cb002eca29a3318ae8d004df4c227b961296800cbfc48a303cc179257aed1094"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 9,
+          "anchor_sha256": "63243b7d11a777110952d2f7a21ea292b3730d6d990a3e44be21e809775e04f3",
+          "existing_note_text_sha256": "9cc54e8f09a2c92665fbcf4ae436a636f3bf064c06a695acce75ba3e2d24ac33"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 9,
+      "paper_printed_range": [
+        303,
+        306
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 136,
+      "title": "轨道天文台与地面天文台有什么不同？",
+      "author": "蒋栋荣",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "252c71e2014a42b0d4c8b39d9cc493788f04d9c7eb87da108b07abccf256085d",
+          "title": "现代科学补注",
+          "text": "电离层不是地球大气层之外的独立壳层，而是上层大气中含较多电子和离子的区域，与中间层、热层、外逸层部分重叠。",
+          "sources": [
+            "https://spaceplace.nasa.gov/ionosphere/en/"
+          ],
+          "after": 3
+        },
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "c3885a66c7b252ca3e3663d4bc9a65a9bd7ac7ed876bab6b9b4b093b218e8075",
+          "title": "现代科学补注",
+          "text": "现代空间望远镜不全位于近地轨道。哈勃望远镜绕地球运行，韦布望远镜则在日地系统第二拉格朗日点附近绕太阳运行。不同空间望远镜按科学任务选择所在区域，任务寿命和结束方式也不相同。",
+          "sources": [
+            "https://science.nasa.gov/mission/webb/orbit/"
+          ],
+          "after": 5
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "note_index": 1,
+          "anchor_original_p": 3,
+          "anchor_sha256": "252c71e2014a42b0d4c8b39d9cc493788f04d9c7eb87da108b07abccf256085d",
+          "existing_note_text_sha256": "3f76d053ae4509ff10a2144fcd36cf8088ba77c8b3f70f045ba5b7648dd2b2be"
+        },
+        {
+          "note_index": 2,
+          "anchor_original_p": 3,
+          "anchor_sha256": "252c71e2014a42b0d4c8b39d9cc493788f04d9c7eb87da108b07abccf256085d",
+          "existing_note_text_sha256": "52c0b5a7d52ed91062f42381fab83f495c864d87fcfbaefe1e6f2814ff7a5388"
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        306,
+        308
+      ]
+    },
+    {
+      "vol": "气象_1",
+      "id": 23,
+      "mode": "paper-precise-OCR",
+      "author": "林之光",
+      "baseArticleGuardSHA256": "9c3ff9beac6ac2c2abab19d7eb6b96ecff89bda744140a717613d3bdc7e55439",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "东方站最冷在8月月平均气温",
+          "new": "东方站最冷在8月，月平均气温",
+          "paperPrint": 48
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "还在O°C以下，但已十分接近O°C",
+          "new": "还在0°C以下，但已十分接近0°C",
+          "paperPrint": 48
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "最多1968年",
+          "new": "最多的1968年",
+          "paperPrint": 49,
+          "py": "zuì duō de nián"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 100,
+      "mode": "paper-precise-OCR",
+      "author": "陈世训",
+      "baseArticleGuardSHA256": "a328a1dce29563798811cdf1cfc8217047fa98b7ea2c76d5158b4005765ea999",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "在50米高度上为",
+          "new": "在50米的高度上为",
+          "paperPrint": 195,
+          "py": "zài mǐ de gāo dù shàng wéi"
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "在150米高度上为",
+          "new": "在150米的高度上为",
+          "paperPrint": 195,
+          "py": "zài mǐ de gāo dù shàng wéi"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "priorDraftScope": "Prior draft metadata exists; unavailable old decision bytes. This is a freshly observed exact mismatch against approved a2fce0e, not a claim of recovering/replaying that old candidate. Writer must reconcile scope before production."
+    },
+    {
+      "vol": "气象_1",
+      "id": 113,
+      "mode": "paper-precise-OCR",
+      "author": "李叔廷",
+      "baseArticleGuardSHA256": "cc15742cd2d61929bfb746313646c592c79da9a0b7e0c86cbabe904993dc718a",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "放在百叶箱北面，百叶箱影子",
+          "new": "放在百叶箱的北面，百叶箱的影子",
+          "paperPrint": 216,
+          "py": "fàng zài bǎi yè xiāng de běi miàn bǎi yè xiāng de yǐng zi"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "priorDraftScope": "Prior draft metadata exists; unavailable old decision bytes. This is a freshly observed exact mismatch against approved a2fce0e, not a claim of recovering/replaying that old candidate. Writer must reconcile scope before production."
+    },
+    {
+      "vol": "气象_1",
+      "id": 122,
+      "mode": "paper-precise-OCR",
+      "author": "史国宁",
+      "baseArticleGuardSHA256": "beabd5a182834f29e074583498e9255b26b4e1ec78bb441df5d43af2843020f2",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "140多个国家5000余名",
+          "new": "140多个国家的5000余名",
+          "paperPrint": 232,
+          "py": "duō gè guó jiā de yú míng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "priorDraftScope": "Prior draft metadata exists; unavailable old decision bytes. This is a freshly observed exact mismatch against approved a2fce0e, not a claim of recovering/replaying that old candidate. Writer must reconcile scope before production."
+    },
+    {
+      "vol": "天文_1",
+      "id": 115,
+      "mode": "verified-paper-author-only",
+      "changes": [
+        {
+          "kind": "author",
+          "old": "卞德培",
+          "new": "傅德谦"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "paperEvidence": {
+        "sourceFile": "recovery-audit/new-paper/batch91/full-paper-evidence/116-printed-259.png",
+        "sha256": "3eda2edf5a6387c1d179b1ce37b58b475bb94f975da0bd920c48841958fe4b38",
+        "printPage": 259,
+        "cropCoordinates": [
+          710,
+          405,
+          1100,
+          560
+        ],
+        "independentEvidence": "science agent observed author on next printed page and reader separately visually opened only right-side signature crop at 2x; both confirm 傅德谦; current official source author 卞德培; preserve original body, printed pages, images and note fields"
+      }
+    }
+  ],
+  "explicitRevisionAllowlist": [
+    "动物_2/072",
+    "动物_2/075",
+    "动物_2/085",
+    "动物_2/100",
+    "气象_1/100",
+    "气象_1/113",
+    "气象_1/122",
+    "天文_1/115"
+  ],
+  "deferred": "天文_1/062 prior approved original data has 279 Han and zero original pinyin in one existing safety-related paragraph: exact source guard blocked, retained original online, do not manufacture pinyin or force. Historical medical leads not counted as full."
+}

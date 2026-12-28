@@ -1,0 +1,376 @@
+{
+  "schema": "B91-independent-paper-scope",
+  "source_pdf": "《十万个为什么》天文_1.pdf",
+  "source_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "source_data_blob": "88b98f7f869d1970242662142ba80302a2aab0e7",
+  "baseline_ref": "a2fce0e",
+  "scope_ledger": "paper-scope-v11-replayed-metadata.json",
+  "scope_ledger_sha256": "fe274824bcc0c74eeff5083dc93135b9e448534438a7c2df9bfd26b80b80df73",
+  "unique_ids": 12,
+  "whole": 12,
+  "partial": 0,
+  "paper_evidence_records": 37,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "not_reviewed": [
+    33,
+    34,
+    35
+  ],
+  "items": [
+    {
+      "stableId": "天文_1/038",
+      "title": "为什么人造卫星能测量地球的形状和大小？",
+      "data_author": "王国荣",
+      "paper_author_reading": "王国荣",
+      "printed_range": [
+        80,
+        81
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/038-printed-080.png",
+          "sha256": "eec0e463a60428a7af9ec82db7a104ccaaab223bc7efe60588a8fa0d75761912",
+          "pdf_page": 94
+        },
+        {
+          "path": "full-paper-evidence/038-printed-081.png",
+          "sha256": "7b7382dfd9181e4589e2c61aa9267fcd93c999746dd090a28c08944de68d34e8",
+          "pdf_page": 95
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/057",
+      "title": "为什么会发生日食和月食？",
+      "data_author": "石淑仪",
+      "paper_author_reading": "石淑仪",
+      "printed_range": [
+        118,
+        120
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/057-printed-118.png",
+          "sha256": "97a8f10590b4e42925cc72e3a38ca083372fa9cd87a8b2dd3a8045fbcb8c226a",
+          "pdf_page": 132
+        },
+        {
+          "path": "full-paper-evidence/057-printed-119.png",
+          "sha256": "efe341f5ba538a82af3cbf0e80b592eebe194bf1da2bb183e74adc300d93f899",
+          "pdf_page": 133
+        },
+        {
+          "path": "full-paper-evidence/057-printed-120.png",
+          "sha256": "e342be1ca1df635fd579195aa9a588b726817db5e170f13cdde703679a825791",
+          "pdf_page": 134
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/062",
+      "title": "天文学家为什么要观测日食和月食？",
+      "data_author": "南天",
+      "paper_author_reading": "南天",
+      "printed_range": [
+        132,
+        134
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/062-printed-132.png",
+          "sha256": "c41ee299ca02fbffdaa62c7c3cf587a10dc983cfbec68806e008d91196b2f023",
+          "pdf_page": 146
+        },
+        {
+          "path": "full-paper-evidence/062-printed-133.png",
+          "sha256": "f7535c99260634b69dd3886a9b9f8bdd634b58af3ec8c8b0e52c258a3ac9757a",
+          "pdf_page": 147
+        },
+        {
+          "path": "full-paper-evidence/062-printed-134.png",
+          "sha256": "085037850ba8da3095866844aa0c0d6e94b110f637227587da389b09cb412d63",
+          "pdf_page": 148
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/116",
+      "title": "怎样找北极星？",
+      "data_author": "卞德培",
+      "paper_author_reading": "卞德培",
+      "printed_range": [
+        259,
+        262
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/116-printed-259.png",
+          "sha256": "3eda2edf5a6387c1d179b1ce37b58b475bb94f975da0bd920c48841958fe4b38",
+          "pdf_page": 273
+        },
+        {
+          "path": "full-paper-evidence/116-printed-260.png",
+          "sha256": "6a787f847c153dc3d211b3527fe1ca5aad86ee6e82fc88f9961b6e4eff97f968",
+          "pdf_page": 274
+        },
+        {
+          "path": "full-paper-evidence/116-printed-261.png",
+          "sha256": "f5358e1f2953a1ef8db3535d0fcf06486baef9c1a5094872e8a06d8d22b89b74",
+          "pdf_page": 275
+        },
+        {
+          "path": "full-paper-evidence/116-printed-262.png",
+          "sha256": "2a18a2ffb2ead35567fc081dba704fb8b5ae7619f0fd9b24b4fc3c8b6ba39019",
+          "pdf_page": 276
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/117",
+      "title": "怎样用北斗星的位置定时刻？",
+      "data_author": "傅承启",
+      "paper_author_reading": "傅承启",
+      "printed_range": [
+        263,
+        265
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/117-printed-263.png",
+          "sha256": "bd97ffb40bfacc2bd3c6ef46b1e4142448087f4ffb98ec5394de1ffe8a8a5ddf",
+          "pdf_page": 277
+        },
+        {
+          "path": "full-paper-evidence/117-printed-264.png",
+          "sha256": "a6bd4920b84b89180acce23432eafd6765be4a7f5016fb6b2e409a8dc164cb64",
+          "pdf_page": 278
+        },
+        {
+          "path": "full-paper-evidence/117-printed-265.png",
+          "sha256": "5a7a55d0d4a568d68c61783400dec6d26e351add677b3bc0233651ffe7e3cf3b",
+          "pdf_page": 279
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/118",
+      "title": "为什么要编天文年历、航海年历和航空年历？",
+      "data_author": "刘金铭",
+      "paper_author_reading": "刘金铭",
+      "printed_range": [
+        265,
+        267
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/118-printed-265.png",
+          "sha256": "5a7a55d0d4a568d68c61783400dec6d26e351add677b3bc0233651ffe7e3cf3b",
+          "pdf_page": 279
+        },
+        {
+          "path": "full-paper-evidence/118-printed-266.png",
+          "sha256": "04bc690bd333d78eaab2b51f45468b0cd750f70b321f43d5b024e840c0be757d",
+          "pdf_page": 280
+        },
+        {
+          "path": "full-paper-evidence/118-printed-267.png",
+          "sha256": "0c165566fcdfd5647590dea579c0011ecf111a8df25055bf12da8daa8bcd96bc",
+          "pdf_page": 281
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/131",
+      "title": "为什么天文台的观测室大多是圆顶的？",
+      "data_author": "全和钧",
+      "paper_author_reading": "全和钧",
+      "printed_range": [
+        295,
+        297
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/131-printed-295.png",
+          "sha256": "099b2352f138c60f7be5b85cd28ed00ac3a3c20c68c6277ee6e12a7bcb466407",
+          "pdf_page": 309
+        },
+        {
+          "path": "full-paper-evidence/131-printed-296.png",
+          "sha256": "201994d8077782ae95d40005d7489a2e9ba073346350b7dd1920da3845c03eb4",
+          "pdf_page": 310
+        },
+        {
+          "path": "full-paper-evidence/131-printed-297.png",
+          "sha256": "0eae390a4b41edb79447c6805b2d18973914a16babe236c65b4ac5a49d725b9e",
+          "pdf_page": 311
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/132",
+      "title": "为什么用天文望远镜可以看见肉眼看不到的星星？",
+      "data_author": "阎林山",
+      "paper_author_reading": "阎林山",
+      "printed_range": [
+        297,
+        299
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/132-printed-297.png",
+          "sha256": "0eae390a4b41edb79447c6805b2d18973914a16babe236c65b4ac5a49d725b9e",
+          "pdf_page": 311
+        },
+        {
+          "path": "full-paper-evidence/132-printed-298.png",
+          "sha256": "855ba972eef0c6d99c8a3c3a1dacc777fec90f4d56bd88ca822f84e1d461409f",
+          "pdf_page": 312
+        },
+        {
+          "path": "full-paper-evidence/132-printed-299.png",
+          "sha256": "452f21c7d11e61b90e32c5f19f59f346e61a50c06061741e511abcd7a6c2e143",
+          "pdf_page": 313
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/133",
+      "title": "天文台为什么要用各式各样的光学望远镜？",
+      "data_author": "阎林山",
+      "paper_author_reading": "阎林山",
+      "printed_range": [
+        299,
+        301
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/133-printed-299.png",
+          "sha256": "452f21c7d11e61b90e32c5f19f59f346e61a50c06061741e511abcd7a6c2e143",
+          "pdf_page": 313
+        },
+        {
+          "path": "full-paper-evidence/133-printed-300.png",
+          "sha256": "526315382f4952d518e68bc041b97ac021aeb97a0bed534a49ba47884c90d634",
+          "pdf_page": 314
+        },
+        {
+          "path": "full-paper-evidence/133-printed-301.png",
+          "sha256": "4a341e2d42fb0e92f5dca7fe6943fc1a1233d9c2b757be040f58f1ea90b936ac",
+          "pdf_page": 315
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/134",
+      "title": "天文台为什么要给星星拍照？",
+      "data_author": "阎林山",
+      "paper_author_reading": "阎林山",
+      "printed_range": [
+        301,
+        303
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/134-printed-301.png",
+          "sha256": "4a341e2d42fb0e92f5dca7fe6943fc1a1233d9c2b757be040f58f1ea90b936ac",
+          "pdf_page": 315
+        },
+        {
+          "path": "full-paper-evidence/134-printed-302.png",
+          "sha256": "32755ff3f55926ca18feba45e1a7b9c3079e011800568eb99a40c5f3875daccb",
+          "pdf_page": 316
+        },
+        {
+          "path": "full-paper-evidence/134-printed-303.png",
+          "sha256": "530d96341b34bbf39c88c74873ae67add94695df3ec12a546fcace8043fac6b9",
+          "pdf_page": 317
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/135",
+      "title": "射电望远镜为什么能观测遥远的星星？",
+      "data_author": "韩溥",
+      "paper_author_reading": "韩溥",
+      "printed_range": [
+        303,
+        306
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/135-printed-303.png",
+          "sha256": "530d96341b34bbf39c88c74873ae67add94695df3ec12a546fcace8043fac6b9",
+          "pdf_page": 317
+        },
+        {
+          "path": "full-paper-evidence/135-printed-304.png",
+          "sha256": "66eb98daa13e74a4f309a427b8f9e91d1410381e9e04375418b2ad90160040e2",
+          "pdf_page": 318
+        },
+        {
+          "path": "full-paper-evidence/135-printed-305.png",
+          "sha256": "e5a25aa855fad79d19be6039fa366b9568582d1533a695446d13c5c98854ac7c",
+          "pdf_page": 319
+        },
+        {
+          "path": "full-paper-evidence/135-printed-306.png",
+          "sha256": "a8baf08dc882e659786505018dab78f9e472b28d01aae5a4fae662af9bc1e07c",
+          "pdf_page": 320
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/136",
+      "title": "轨道天文台与地面天文台有什么不同？",
+      "data_author": "蒋栋荣",
+      "paper_author_reading": "蒋栋荣",
+      "printed_range": [
+        306,
+        308
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/136-printed-306.png",
+          "sha256": "a8baf08dc882e659786505018dab78f9e472b28d01aae5a4fae662af9bc1e07c",
+          "pdf_page": 320
+        },
+        {
+          "path": "full-paper-evidence/136-printed-307.png",
+          "sha256": "b69800f3a577bdf0e47ac1b63c290095a82a83ae3f36a0f070886a27e5f70fd8",
+          "pdf_page": 321
+        },
+        {
+          "path": "full-paper-evidence/136-printed-308.png",
+          "sha256": "e584157ca4ba9a23dbfc061ed8d69ff633995e2aa8597e569f2f86471edb84c5",
+          "pdf_page": 322
+        }
+      ]
+    }
+  ],
+  "prior115SignatureReconfirmation": "116-printed-259.png 顶部原署傅德谦，非卞德培；作者异文仍交独立reader，不自行更改。"
+}

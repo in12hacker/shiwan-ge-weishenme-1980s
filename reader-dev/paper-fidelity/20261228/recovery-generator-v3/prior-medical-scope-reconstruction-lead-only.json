@@ -1,0 +1,69 @@
+{
+  "schema": "B91-prior-medical-metadata-recovery",
+  "scopeLedger": "paper-scope-v11-replayed-metadata.json",
+  "scopeLedgerSHA256": "fe274824bcc0c74eeff5083dc93135b9e448534438a7c2df9bfd26b80b80df73",
+  "newPaperReviews": 0,
+  "actualNewWholePaperCount": 0,
+  "priorWholeTextRecommendations": 5,
+  "priorPartialExplicit": 2,
+  "priorExactScopeUnknown": 1,
+  "note": "No surviving per-ID paper raster receipts consulted for these rows. This list records explicit contemporary agent statements, not new proof of title-to-signature visual scope. Other historical 265 total was aggregate only, does not justify per-ID promotion. Existing v11 partials 54/82/61 omitted to avoid double count.",
+  "rows": [
+    {
+      "vol": "医学_1",
+      "id": 38,
+      "priorScope": "explicit_whole_text_restore_recommendation",
+      "evidence": "book_mobile: “先038/113/127全文作为next batch” (after paper SCI review).",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_1",
+      "id": 47,
+      "priorScope": "explicit_whole_text_restore_recommendation",
+      "evidence": "book_mobile: “已实读原047四段全部…无实验操作，原样恢复”；后候原4段及纸本署名校勘已交独立reader。",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_1",
+      "id": 51,
+      "priorScope": "explicit_whole_text_restore_recommendation",
+      "evidence": "book_mobile: “051首批会按纸恢复完整6段”；B16再次确认完整6原段/末句加强。",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_1",
+      "id": 113,
+      "priorScope": "explicit_whole_text_restore_recommendation",
+      "evidence": "book_mobile: “先038/113/127全文作为next batch” (after paper SCI review).",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_1",
+      "id": 127,
+      "priorScope": "explicit_whole_text_restore_recommendation",
+      "evidence": "book_mobile: “先038/113/127全文作为next batch”；另原2段尾署名内嵌（纸3）证。",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_1",
+      "id": 62,
+      "priorScope": "partial_explicit_prior_ordinary_text",
+      "evidence": "book_mobile: “SCI纸证已有印106前三安全句”；其余明确不复。",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_1",
+      "id": 125,
+      "priorScope": "partial_explicit_prior_ordinary_text",
+      "evidence": "book_mobile: “082/125部分不滞留”，明确纸本段首/末普通句之局部校勘。",
+      "paperRasterRecovered": false
+    },
+    {
+      "vol": "医学_2",
+      "id": 4,
+      "priorScope": "unresolved_exact_paper_scope",
+      "evidence": "book_mobile: “你此前证印原8段、2/3节OCR吞字”；精确正文仍未重建，不能计完整。",
+      "paperRasterRecovered": false
+    }
+  ]
+}

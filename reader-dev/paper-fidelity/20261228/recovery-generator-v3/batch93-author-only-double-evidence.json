@@ -1,0 +1,32 @@
+{
+  "base_production_ref": "a2fce0e6463ba3741dfa630b4bf7f1a500a42e47",
+  "state": "independent author-only correction, neither new full-paper count nor prior refusal",
+  "items": [
+    {
+      "vol": "天文_1",
+      "id": 115,
+      "mode": "verified-paper-author-only",
+      "changes": [
+        {
+          "kind": "author",
+          "old": "卞德培",
+          "new": "傅德谦"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "paperEvidence": {
+        "sourceFile": "recovery-audit/new-paper/batch91/full-paper-evidence/116-printed-259.png",
+        "sha256": "3eda2edf5a6387c1d179b1ce37b58b475bb94f975da0bd920c48841958fe4b38",
+        "printPage": 259,
+        "cropCoordinates": [
+          710,
+          405,
+          1100,
+          560
+        ],
+        "independentEvidence": "science agent observed author on next printed page and reader separately visually opened only right-side signature crop at 2x; both confirm 傅德谦; current official source author 卞德培; preserve original body, printed pages, images and note fields"
+      }
+    }
+  ]
+}

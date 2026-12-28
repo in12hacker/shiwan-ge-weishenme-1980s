@@ -1,0 +1,996 @@
+{
+  "scope": "20 new complete visual paper reads, 54 distinct printed pages; 16 no-change, 4 precise OCR candidates; no publication",
+  "evidenceOrigin": "New direct original paper visual title-to-signature observation against actual approved data; not reconstructed lost old receipt bytes. Previous draft/published electronic classification preserved.",
+  "sourcePDFs": {
+    "气象_1": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "地学_1": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548"
+  },
+  "master": "a2fce0e6463ba3741dfa630b4bf7f1a500a42e47",
+  "dataModels": {
+    "气象_1": {
+      "sha256": "36c1051a70a6f675b3353731fcb5da245aa088938cc41034daee5caee5e61ebb",
+      "gitBlob": "462402277cdb73d1f3470312b1524eca9e5e555d"
+    },
+    "地学_1": {
+      "sha256": "6665db8325a555abf88069ec679e4bb5681ee750e1f7599ce895bc887f425eab",
+      "gitBlob": "d3db33af0ba2b8ae755640b8df5c85ee297a7d9b"
+    }
+  },
+  "v11MetadataSHA256": "6c886034a9bfd80c81d3baa78f2e8a4c1bb6bbdfe352c904b5355d9a233e00bb",
+  "uniquePrintPages": 54,
+  "reviewedOriginalParagraphs": 126,
+  "scopeComposition": {
+    "unknownNoExact": 11,
+    "unknownDraftOnly": 7,
+    "unknownPreviouslyPublishedCandidate": 2
+  },
+  "excluded": [
+    "气象_1/093: prior restricted signal-table material not reopened",
+    "all 69 prior denied IDs excluded"
+  ],
+  "records": [
+    {
+      "vol": "气象_1",
+      "id": 22,
+      "stableID": "气象_1/022",
+      "title": "世界上最冷和最热的地方在哪里？",
+      "author": "史美汀",
+      "paperPrint": [
+        45,
+        46
+      ],
+      "physicalPDFPages": [
+        60,
+        61
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "498927ee959ad6189def9336671402e7dbf4087872fbd2e56780f068843c6ed5",
+      "currentBodySHA256": "acbde9448c5571d4d2ab3ccff62d83298f9c0bc9e6d51a9c38dd59a217ace1b1",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 45,
+          "pdfPageOneBased": 60,
+          "renderSHA256": "1fc20004e3f3f39fdcea4670b3d96114b084fd47468f0b50576ad1aff8a8dd50"
+        },
+        {
+          "printPage": 46,
+          "pdfPageOneBased": 61,
+          "renderSHA256": "8ae6580e9db5e141df9baf96f4325d63bfc43285176333299f9f23bda98af938"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 23,
+      "stableID": "气象_1/023",
+      "title": "南、北极的气候是怎样的？",
+      "author": "林之光",
+      "paperPrint": [
+        47,
+        50
+      ],
+      "physicalPDFPages": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "9c3ff9beac6ac2c2abab19d7eb6b96ecff89bda744140a717613d3bdc7e55439",
+      "currentBodySHA256": "51b1f02dcff108f8cebf7be229484eb9a5a90ff4707475a513cc8aa39b02c8f7",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 47,
+          "pdfPageOneBased": 62,
+          "renderSHA256": "92df51d8354d3b4e8c20f047cec1c9eb3d0369810f490644803bca8219d02237"
+        },
+        {
+          "printPage": 48,
+          "pdfPageOneBased": 63,
+          "renderSHA256": "dc65d83e8bd7f565bb5c8965f0883c9b470ec9903aa341a0610db1509cce1bca"
+        },
+        {
+          "printPage": 49,
+          "pdfPageOneBased": 64,
+          "renderSHA256": "d0ae2d857c845492de58f72be54d7f90e0b734ad25fa9b2b90eee7c707b4056a"
+        },
+        {
+          "printPage": 50,
+          "pdfPageOneBased": 65,
+          "renderSHA256": "300f256babad7a8bdf6816b2bbd0180f141fdd37109e6c06aa68c91843666ac8"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "东方站最冷在8月月平均气温",
+          "new": "东方站最冷在8月，月平均气温",
+          "paperPrint": 48
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "还在O°C以下，但已十分接近O°C",
+          "new": "还在0°C以下，但已十分接近0°C",
+          "paperPrint": 48
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "最多1968年",
+          "new": "最多的1968年",
+          "paperPrint": 49,
+          "py": "zuì duō de nián"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 3,
+        "secondApply": 0,
+        "beforeBodySHA256": "51b1f02dcff108f8cebf7be229484eb9a5a90ff4707475a513cc8aa39b02c8f7",
+        "afterBodySHA256": "175af10bc3488cab5e3a945a5499f005b22bd5d03e53a86df62e36146f6b7bb4",
+        "beforePinyinSHA256": "7e3f19dc59182ff6448e38243f80fd05bc4930f2bbc7d6d2cf08ab8c1578dd51",
+        "afterPinyinSHA256": "fb85572a2f2fb37add278c792c9d8c1d8ceda027eb8900526615083c9f6aad76",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 24,
+      "stableID": "气象_1/024",
+      "title": "为什么北半球的冷热变化比南半球大？",
+      "author": "陈世训",
+      "paperPrint": [
+        50,
+        52
+      ],
+      "physicalPDFPages": [
+        65,
+        66,
+        67
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "58889f4b6a7e96fb194b001cde302e760f600ed9fe74c854c7aae03a75284a69",
+      "currentBodySHA256": "817000a056ff7b03b8ee787a651607a137399daf25494ebf093a56274471a141",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 50,
+          "pdfPageOneBased": 65,
+          "renderSHA256": "300f256babad7a8bdf6816b2bbd0180f141fdd37109e6c06aa68c91843666ac8"
+        },
+        {
+          "printPage": 51,
+          "pdfPageOneBased": 66,
+          "renderSHA256": "ec0b6be6c5d57d3bc289b7ba07603de54b46737ee2704899c207f23135dc6f10"
+        },
+        {
+          "printPage": 52,
+          "pdfPageOneBased": 67,
+          "renderSHA256": "1714ab80bb00b30294ea1efb1835101390fffb46320eee406aa1c16f8f9e5934"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 25,
+      "stableID": "气象_1/025",
+      "title": "在北半球为什么冬天地球离太阳近，天气反而冷；夏天地球离太阳远，反而热？",
+      "author": "李叔廷",
+      "paperPrint": [
+        52,
+        54
+      ],
+      "physicalPDFPages": [
+        67,
+        68,
+        69
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "66f85de3496faa3190b980da7ac981d056b6fc8cfbf714fc75d05748d4b1d413",
+      "currentBodySHA256": "c24608f4e735e0fd56f74be71657f00867d6d5cad385bc797183ccd21b88a9a9",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 52,
+          "pdfPageOneBased": 67,
+          "renderSHA256": "1714ab80bb00b30294ea1efb1835101390fffb46320eee406aa1c16f8f9e5934"
+        },
+        {
+          "printPage": 53,
+          "pdfPageOneBased": 68,
+          "renderSHA256": "2559ba59ccef258027f4d2c38c6f7f63965e9c245fe6c397eca4a6199adcdb6a"
+        },
+        {
+          "printPage": 54,
+          "pdfPageOneBased": 69,
+          "renderSHA256": "010a7309408df1c5d088b90b59b695f0640b733e9eefb7fa479ba6b81b42556b"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 26,
+      "stableID": "气象_1/026",
+      "title": "为什么我国的气候是多种多样的？",
+      "author": "史美汀",
+      "paperPrint": [
+        54,
+        57
+      ],
+      "physicalPDFPages": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "e5c95a05490829b0b6f1692faa2773e2bb6b74f56d5593ca520bd5a2c2d3cccf",
+      "currentBodySHA256": "5f84c19a00c3db7203a5cbf3c45de219588618740d8c1d2ea199a14ffb19ea2a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 54,
+          "pdfPageOneBased": 69,
+          "renderSHA256": "010a7309408df1c5d088b90b59b695f0640b733e9eefb7fa479ba6b81b42556b"
+        },
+        {
+          "printPage": 55,
+          "pdfPageOneBased": 70,
+          "renderSHA256": "8f0dcf7d8c505c3506da0b5908b4fcbc08ecde15a48801d116f07b1ea3daaeca"
+        },
+        {
+          "printPage": 56,
+          "pdfPageOneBased": 71,
+          "renderSHA256": "6beed5dd857db81c069a5267d475284c716b7d8946219b95ad3a7939f94ff5b2"
+        },
+        {
+          "printPage": 57,
+          "pdfPageOneBased": 72,
+          "renderSHA256": "ede4d1dd525a957924d07984a61f685913775dd296bb64f6eb1de8ac19c0be3b"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 66,
+      "stableID": "气象_1/066",
+      "title": "为什么雷常常会使枯树焚身，活树剥皮？",
+      "author": "王鹏飞",
+      "paperPrint": [
+        131,
+        132
+      ],
+      "physicalPDFPages": [
+        146,
+        147
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a298926e7d9032bbc57d3121c4ec177d89c9776f60bec6530a5781ec6b5e1ff0",
+      "currentBodySHA256": "67f494761639df0ac8ecf4a2c0e62b7004ae1b370fa8346873ad722b65ad78ba",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 131,
+          "pdfPageOneBased": 146,
+          "renderSHA256": "e8904f0e19464757a56f39b585d933da643c387c6d2db87f98b3a8ceb0886be1"
+        },
+        {
+          "printPage": 132,
+          "pdfPageOneBased": 147,
+          "renderSHA256": "095d61b889a13b9617d17100ad58bae40f01ab9a61777d3a4c1e798d30e83db3"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 68,
+      "stableID": "气象_1/068",
+      "title": "夏天为什么常常有雷阵雨？",
+      "author": "钱自强",
+      "paperPrint": [
+        134,
+        137
+      ],
+      "physicalPDFPages": [
+        149,
+        150,
+        151,
+        152
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "e8871ad14adeb79a4ed27a8f61017711b673292433eea585961ffba9d5f1b84f",
+      "currentBodySHA256": "0bcfcc40ee13f8690f91c668e376a703c8e067c6c29a2213c0fbfae752ae9c98",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 134,
+          "pdfPageOneBased": 149,
+          "renderSHA256": "1c5e47c74a239348b6f548222c6807b9f5c6843493afac2c98283383900ecc0d"
+        },
+        {
+          "printPage": 135,
+          "pdfPageOneBased": 150,
+          "renderSHA256": "737123ac3c6e399a08cd771460844aab8ab976c44393e21a5fed9b849d0a1cfa"
+        },
+        {
+          "printPage": 136,
+          "pdfPageOneBased": 151,
+          "renderSHA256": "1066591ad4247f70f30ac9a6644d97c8b72fa9ecefe7ed262b2af7f214a2df3d"
+        },
+        {
+          "printPage": 137,
+          "pdfPageOneBased": 152,
+          "renderSHA256": "6b49f022f609d0bebe6f576949fe4662c3e9b832b23125c1dba8d1973921078a"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 70,
+      "stableID": "气象_1/070",
+      "title": "为什么说“天东雨，隔堵墙，这边下雨，那边出太阳”？",
+      "author": "蒋德隆",
+      "paperPrint": [
+        138,
+        139
+      ],
+      "physicalPDFPages": [
+        153,
+        154
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "93796dfaad82c87a4638c678639ed2a30722fd5de54a7df0d7c61a84ebb6f2b7",
+      "currentBodySHA256": "305cc3f3e32af6ce3ae2d047e0ca108ad79fc3ba9d858750d6c49155b31ab8c1",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 138,
+          "pdfPageOneBased": 153,
+          "renderSHA256": "fc9989e69ae30df7f9d0fb45f8f04f1f74b49901d626636b37d83aa0f5a7dd24"
+        },
+        {
+          "printPage": 139,
+          "pdfPageOneBased": 154,
+          "renderSHA256": "ed528980cc36a9949bf2ee78801e9ef309d34d409968a4bf1a65e4e76f65294e"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 71,
+      "stableID": "气象_1/071",
+      "title": "为什么闪电会出现树枝状或球状的？",
+      "author": "王鹏飞",
+      "paperPrint": [
+        139,
+        142
+      ],
+      "physicalPDFPages": [
+        154,
+        155,
+        156,
+        157
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d5bd132f176549d76fddacceb2ac818e81e3563ca95febdbd37611da6405335e",
+      "currentBodySHA256": "628c159cbf7dd528feffa4926d14044854a17b8b8b8bb653565348efce3a8ff0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 139,
+          "pdfPageOneBased": 154,
+          "renderSHA256": "ed528980cc36a9949bf2ee78801e9ef309d34d409968a4bf1a65e4e76f65294e"
+        },
+        {
+          "printPage": 140,
+          "pdfPageOneBased": 155,
+          "renderSHA256": "05764bae9a22e2ebd86c746adfde8a2b6deaa0e0589f6d0346bddff862225ba6"
+        },
+        {
+          "printPage": 141,
+          "pdfPageOneBased": 156,
+          "renderSHA256": "d09be7a95ebffc2e4f6a7cc0bbdb2208f89fe7e38400db20a2f22b64b5be6d5d"
+        },
+        {
+          "printPage": 142,
+          "pdfPageOneBased": 157,
+          "renderSHA256": "7605aed1f2a46828c295b553e09c3894baed8523654cc6863562d34f6cbb69ef"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 72,
+      "stableID": "气象_1/072",
+      "title": "冰雹为什么出现在暖季，冬天反而没有？",
+      "author": "钱自强",
+      "paperPrint": [
+        142,
+        144
+      ],
+      "physicalPDFPages": [
+        157,
+        158,
+        159
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "0b003ec69695d22bfd5cd0909018255adced8553fb36273212a843b866e0e305",
+      "currentBodySHA256": "dfddf6c0a5a2d9b5bf494f01a56325f565d5c4f91bc72e103d284b81ea575b15",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 142,
+          "pdfPageOneBased": 157,
+          "renderSHA256": "7605aed1f2a46828c295b553e09c3894baed8523654cc6863562d34f6cbb69ef"
+        },
+        {
+          "printPage": 143,
+          "pdfPageOneBased": 158,
+          "renderSHA256": "c58f21b88bed9a89be93292ad9079eba9b89db0c37167c3b73b1252bfe943b5b"
+        },
+        {
+          "printPage": 144,
+          "pdfPageOneBased": 159,
+          "renderSHA256": "960731c2939d4b5fce204555054e453d75a3ff01b414793266c5a8db97fc135a"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 73,
+      "stableID": "气象_1/073",
+      "title": "霜是怎样形成的？",
+      "author": "湜介",
+      "paperPrint": [
+        144,
+        146
+      ],
+      "physicalPDFPages": [
+        159,
+        160,
+        161
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d439ca5c1621408a2120209ac3cc1b47124a4c9b2026a8beff409a1b267a8a6b",
+      "currentBodySHA256": "a7e9246b458b922eec77b65b3b17fc5a0a5bf5c7af78a2319c3fec7199ed2db5",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 144,
+          "pdfPageOneBased": 159,
+          "renderSHA256": "960731c2939d4b5fce204555054e453d75a3ff01b414793266c5a8db97fc135a"
+        },
+        {
+          "printPage": 145,
+          "pdfPageOneBased": 160,
+          "renderSHA256": "3ee4508410b98d202bfd22b4993b02ee258dfafada461415b9e00a3fca2a57c9"
+        },
+        {
+          "printPage": 146,
+          "pdfPageOneBased": 161,
+          "renderSHA256": "b0a3bdda73183c697e69a0c605d0a8772ac72d9a78630047f0128feea0ab2a64"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 100,
+      "stableID": "气象_1/100",
+      "title": "为什么风在高处比在低处刮得大？",
+      "author": "陈世训",
+      "paperPrint": [
+        194,
+        195
+      ],
+      "physicalPDFPages": [
+        209,
+        210
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "a328a1dce29563798811cdf1cfc8217047fa98b7ea2c76d5158b4005765ea999",
+      "currentBodySHA256": "af297625bce1f98390035047fd9543afa4767240a51c5a6106c93d2e15bef4d7",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 194,
+          "pdfPageOneBased": 209,
+          "renderSHA256": "aa64cefe00ed6bdd59d19d08e23209d8f805525eb6cb6d8ced72eff21bbdf818"
+        },
+        {
+          "printPage": 195,
+          "pdfPageOneBased": 210,
+          "renderSHA256": "e0a186efaf12d4dbfbfcd1b106400eb0de1d3e7b7fd682348bf90d45066b7207"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "在50米高度上为",
+          "new": "在50米的高度上为",
+          "paperPrint": 195,
+          "py": "zài mǐ de gāo dù shàng wéi"
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "在150米高度上为",
+          "new": "在150米的高度上为",
+          "paperPrint": 195,
+          "py": "zài mǐ de gāo dù shàng wéi"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 2,
+        "secondApply": 0,
+        "beforeBodySHA256": "af297625bce1f98390035047fd9543afa4767240a51c5a6106c93d2e15bef4d7",
+        "afterBodySHA256": "e0b5f0b50d334d18a551f065903f194ba362545a4e3b78667660166380cdf454",
+        "beforePinyinSHA256": "a7225ba812511b368bc1b547bb293bb3695e706eaa66b7280251168a6de5f731",
+        "afterPinyinSHA256": "1749492e0ead200cd24204bf1b300cf03b13cd01602c9cac3d2f3f689b3eecd0",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 109,
+      "stableID": "气象_1/109",
+      "title": "寒潮是怎样形成的？",
+      "author": "许以平",
+      "paperPrint": [
+        208,
+        210
+      ],
+      "physicalPDFPages": [
+        223,
+        224,
+        225
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "9bd7742ce1e42bfbf215d6b8b54aaeea52864be4bdb249eea5400f5aac935dc6",
+      "currentBodySHA256": "4e7f7bfbb1575edfdba5a88e9586e8650f7813c725663a0a071b45d6e1afcca6",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 208,
+          "pdfPageOneBased": 223,
+          "renderSHA256": "e7a9543dbeb76f9ee8219b84b346e0401a964c76452095fd7755a9fb77a21071"
+        },
+        {
+          "printPage": 209,
+          "pdfPageOneBased": 224,
+          "renderSHA256": "5c12a9f37f49de6ce2602339ae54461ce7a1706657092d9865a20af91907f308"
+        },
+        {
+          "printPage": 210,
+          "pdfPageOneBased": 225,
+          "renderSHA256": "7b72f7fd5d633b5c512ed7b7e5eccd4181a4dd246ab02b1966216de7c02e4c6b"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 111,
+      "stableID": "气象_1/111",
+      "title": "为什么有露水时一般是晴天？",
+      "author": "叶永烈",
+      "paperPrint": [
+        212,
+        214
+      ],
+      "physicalPDFPages": [
+        227,
+        228,
+        229
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "2fa76863ad42ad418bc76f9687c8a2743027d934d70c200b6ff3f7078444e874",
+      "currentBodySHA256": "205edcda68dfcf0334638de307f2f5ef6edef7777efdaa0b74ce80f4dcf88760",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 212,
+          "pdfPageOneBased": 227,
+          "renderSHA256": "8ee0a98b36325ece900b50b0e5b8c08b2c7a29e2f82baa45a5246e95e2142b2a"
+        },
+        {
+          "printPage": 213,
+          "pdfPageOneBased": 228,
+          "renderSHA256": "a2706673c2fe629f11674889ef43e1580c6e3b8b3bd8410e7f1969b44ed04b8e"
+        },
+        {
+          "printPage": 214,
+          "pdfPageOneBased": 229,
+          "renderSHA256": "0d7903890b3634796fe11faa1837f637e98390cbe56496cbe295d2691c944615"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 113,
+      "stableID": "气象_1/113",
+      "title": "为什么气象站的仪器，高的放在北面，低的放在南面？",
+      "author": "李叔廷",
+      "paperPrint": [
+        215,
+        217
+      ],
+      "physicalPDFPages": [
+        230,
+        231,
+        232
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "cc15742cd2d61929bfb746313646c592c79da9a0b7e0c86cbabe904993dc718a",
+      "currentBodySHA256": "9b6f388b13d3c8a165dc515861f031c50dd09540813db1163539e5823380116a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 215,
+          "pdfPageOneBased": 230,
+          "renderSHA256": "2c313b6c66e791ceb4d8a8c0c5212c09e6d2c28d1f3a3359c6fe5d3465832904"
+        },
+        {
+          "printPage": 216,
+          "pdfPageOneBased": 231,
+          "renderSHA256": "069706fb62d3a8327a048ebe99c9d95401eda6d0d2aad1c13799bf40e6a620fc"
+        },
+        {
+          "printPage": 217,
+          "pdfPageOneBased": 232,
+          "renderSHA256": "e8081ae5b3c2b89aa16097897ed22b3392c410c228555a6bcb30d707085f2bf9"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "放在百叶箱北面，百叶箱影子",
+          "new": "放在百叶箱的北面，百叶箱的影子",
+          "paperPrint": 216,
+          "py": "fàng zài bǎi yè xiāng de běi miàn bǎi yè xiāng de yǐng zi"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "9b6f388b13d3c8a165dc515861f031c50dd09540813db1163539e5823380116a",
+        "afterBodySHA256": "129c823d4d15f57ecd9eca69a7b1d928cc888c7eece5fe291d07131209f7363f",
+        "beforePinyinSHA256": "dd815c4c009075248d878acaac598ef4becece8dee9e3320dd94fffb700da83f",
+        "afterPinyinSHA256": "8ac716803ad00e418fae8bc2d3aefca8fb913610c3a541fb351c63dfe7dd64ee",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 118,
+      "stableID": "气象_1/118",
+      "title": "为什么利用高空风能预测天气？",
+      "author": "戴期",
+      "paperPrint": [
+        223,
+        224
+      ],
+      "physicalPDFPages": [
+        238,
+        239
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "1b3f956b9c82e0770c73fc55eb183eab95da2875b411918abd52bc836af82415",
+      "currentBodySHA256": "5efdc5745a782d4c4118eec05e065f00ebd794f0d921025022015cf4109f26bd",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 223,
+          "pdfPageOneBased": 238,
+          "renderSHA256": "b4232e40977967e74a87361e454b868a2f6d3ae3a9712e63b3ee168cba10ade8"
+        },
+        {
+          "printPage": 224,
+          "pdfPageOneBased": 239,
+          "renderSHA256": "7cbac7ed6d4c28f7db9256c3bbb642f8f75199c834b73bf636b4444f0bd36d10"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "气象_1",
+      "id": 122,
+      "stableID": "气象_1/122",
+      "title": "为什么要进行“全球大气试验”？",
+      "author": "史国宁",
+      "paperPrint": [
+        232,
+        236
+      ],
+      "physicalPDFPages": [
+        247,
+        248,
+        249,
+        250,
+        251
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 14,
+      "paragraphCountAfter": 14,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "beabd5a182834f29e074583498e9255b26b4e1ec78bb441df5d43af2843020f2",
+      "currentBodySHA256": "7897459fb7b2a7ee239be62554b17668dbd304e1d34ce43775590bba600785dc",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 232,
+          "pdfPageOneBased": 247,
+          "renderSHA256": "18b92c992d78e9635624166bc37195bf3eb4d0a12d2d3fac10909c06660645fe"
+        },
+        {
+          "printPage": 233,
+          "pdfPageOneBased": 248,
+          "renderSHA256": "f2927cafd38aa95cb1b94e60561d72c47b39253bbff04a1184a2dea576c4a543"
+        },
+        {
+          "printPage": 234,
+          "pdfPageOneBased": 249,
+          "renderSHA256": "58201ff465fc95168c88543acb40d11387a6363584d53ac067a1dea4a2f43f68"
+        },
+        {
+          "printPage": 235,
+          "pdfPageOneBased": 250,
+          "renderSHA256": "503059b076de135d97b87b9e5f313e32ea2ad79c60698b033983002c92efded4"
+        },
+        {
+          "printPage": 236,
+          "pdfPageOneBased": 251,
+          "renderSHA256": "b198c03df0ff0b93895aee710cbd8f9e25aa5365417ef65b010a8a5803fcbed9"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "140多个国家5000余名",
+          "new": "140多个国家的5000余名",
+          "paperPrint": 232,
+          "py": "duō gè guó jiā de yú míng"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "7897459fb7b2a7ee239be62554b17668dbd304e1d34ce43775590bba600785dc",
+        "afterBodySHA256": "84d867d02f0046b8371e5d637a936ad4043865599ea5d233185766a2ef34c364",
+        "beforePinyinSHA256": "48fa510e1b56300ea170163f4465f16f815ea38ee0199c7eaca5b99406c7f375",
+        "afterPinyinSHA256": "bd88987f595da2dd734066efc93561a7ff15dadd6fdc7c659f1dd0beabdf442b",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 130,
+      "stableID": "气象_1/130",
+      "title": "为什么在高压中心附近一般都是晴好天气？",
+      "author": "戴期",
+      "paperPrint": [
+        250,
+        251
+      ],
+      "physicalPDFPages": [
+        265,
+        266
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a0f82bd22fba1a129062ddb728dfa235b478070ddb61c4e7daf818be786b7e99",
+      "currentBodySHA256": "dab9f2b8869643ebbae610aadbdf4f1ea8b3248d01737405379c633b3ed176d5",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "draft_only_pending_candidate",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 250,
+          "pdfPageOneBased": 265,
+          "renderSHA256": "31aedde8b75fd18a4e949b52352f34cc20419d23a76a13296c415b08800fd8f0"
+        },
+        {
+          "printPage": 251,
+          "pdfPageOneBased": 266,
+          "renderSHA256": "992ed1e4048dc1ef3f869f815e5e1ad156f41dba867883d64d4c955e2bae39cf"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "地学_1",
+      "id": 2,
+      "stableID": "地学_1/002",
+      "title": "地球内部为什么可以分成许多圈层？",
+      "author": "石工",
+      "paperPrint": [
+        3,
+        5
+      ],
+      "physicalPDFPages": [
+        16,
+        17,
+        18
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8f6a5cf9aa617b5d0dde36cc4d7ef3a5af13bd8cf9097de867a2f471a5c65826",
+      "currentBodySHA256": "17431ec570861056c80de25172a75eaa631138d4fc4003794191519555651e87",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 3,
+          "pdfPageOneBased": 16,
+          "renderSHA256": "32218da1d2dcecebb1b5106aaae5414df68e4acccc3b6a6971efa01954463eb2"
+        },
+        {
+          "printPage": 4,
+          "pdfPageOneBased": 17,
+          "renderSHA256": "56ae49d4a170ea7294857b3a3c90cb561c6bfb96b31af335bead178686db530b"
+        },
+        {
+          "printPage": 5,
+          "pdfPageOneBased": 18,
+          "renderSHA256": "7226b5f3b6eaa037b20381375ead67f44dac339ec0020026ccdac8899c7a8242"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review"
+    },
+    {
+      "vol": "地学_1",
+      "id": 4,
+      "stableID": "地学_1/004",
+      "title": "地球的形状和大小会变化吗？",
+      "author": "卫杰文",
+      "paperPrint": [
+        8,
+        10
+      ],
+      "physicalPDFPages": [
+        21,
+        22,
+        23
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "0ccf10efac8448e8a0df965824f1b91437ee4550142eca5ce9e7469c17d757b1",
+      "currentBodySHA256": "fdb2e2d2c2eb017cb91e363329f5fce5d7d4b210e2d7e233cd1b66687b559333",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 8,
+          "pdfPageOneBased": 21,
+          "renderSHA256": "e0407dd9b95856a53f7e114e759489015a48d1ecdc5d37160366c686092f78e8"
+        },
+        {
+          "printPage": 9,
+          "pdfPageOneBased": 22,
+          "renderSHA256": "5656230c0bc0d7526090d1b4a8fb273d281af58193992479a74ef577c6ab0b6e"
+        },
+        {
+          "printPage": 10,
+          "pdfPageOneBased": 23,
+          "renderSHA256": "4baa8bad5b1c6bdfda56a0507670948f7183af3a8bd4c3c7095ec9a542af283d"
+        }
+      ],
+      "figureAuditScope": "Paper identity and boundary only; current media/registry unchanged, not a new image review",
+      "historicalOriginalFlag": "Original print p9 explicitly says 1%毫米; p10 says 10万吨. Preserve historical source, not an OCR correction."
+    }
+  ]
+}

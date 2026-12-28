@@ -1,0 +1,459 @@
+{
+  "scope": "20 genuinely unknown full-paper records from v11, existing old electronic candidates; no old denied IDs or known full receipts reopened",
+  "sourcePDFs": {
+    "动物_2": {
+      "path": "/workspace/scratch/77adc51b8d62/recovered-book/《十万个为什么》动物_2.pdf",
+      "sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e"
+    }
+  },
+  "master": "a2fce0e",
+  "dataModels": {
+    "动物_2": {
+      "sha256": "c59c3d3a85bd5eba045c10e989d98552235b3735c994b88a21de39eed2be32d8",
+      "gitBlob": "ae1a90d499a2f6347b1f3c269c75633e16ab4c6c"
+    }
+  },
+  "records": [
+    {
+      "vol": "动物_2",
+      "id": 63,
+      "stableID": "动物_2/063",
+      "title": "鸡为什么喜欢吃小石子？",
+      "author": "劳伯勋",
+      "paperPrint": [
+        106,
+        107
+      ],
+      "physicalPDFPages": [
+        120,
+        121
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印106鸡啄地与肌胃两图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "27f381270ef562016785dd4ecefaa32b2161fdce9531f690e97b5ae3c9882a6c"
+    },
+    {
+      "vol": "动物_2",
+      "id": 64,
+      "stableID": "动物_2/064",
+      "title": "母鸡为什么有时会打鸣？",
+      "author": "潘星光",
+      "paperPrint": [
+        107,
+        108
+      ],
+      "physicalPDFPages": [
+        121,
+        122
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印107母鸡与性别变化组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "a20488e79bb6e898bf7d7e8cf9b7ece9e5fcd1aafa7e7e11b3d834a232ac3848"
+    },
+    {
+      "vol": "动物_2",
+      "id": 65,
+      "stableID": "动物_2/065",
+      "title": "为什么红“脸”母鸡会生蛋？",
+      "author": "谢善勤",
+      "paperPrint": [
+        108,
+        109
+      ],
+      "physicalPDFPages": [
+        122,
+        123
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 0,
+      "figureEvidence": "纯文字",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "61ecd8a416dd5edb6c471c7673101075611ef544a153da938f5c10041f3f8ed4"
+    },
+    {
+      "vol": "动物_2",
+      "id": 67,
+      "stableID": "动物_2/067",
+      "title": "母鸡生蛋后，为什么会咯咯地叫？",
+      "author": "谢善勤",
+      "paperPrint": [
+        110,
+        111
+      ],
+      "physicalPDFPages": [
+        124,
+        125
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印111鸡与蛋形组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "ba0dfa289b865af259e74ca912bd2119af01c2adda8a211b478616aa7c88f919"
+    },
+    {
+      "vol": "动物_2",
+      "id": 71,
+      "stableID": "动物_2/071",
+      "title": "哺乳动物是胎生的，为什么鸭嘴兽是卵生的？",
+      "author": "盛和林",
+      "paperPrint": [
+        120,
+        121
+      ],
+      "physicalPDFPages": [
+        134,
+        135
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印120鸭嘴兽",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "a34d4019485bc515d64ad1c593fb580a99bf865eb89c63d5fbd9e4e1a6cd2b7f"
+    },
+    {
+      "vol": "动物_2",
+      "id": 72,
+      "stableID": "动物_2/072",
+      "title": "白兔子的眼睛为什么是红色的？",
+      "author": "叶茂蜀",
+      "paperPrint": [
+        121,
+        122
+      ],
+      "physicalPDFPages": [
+        135,
+        136
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 0,
+      "figureEvidence": "印122下兔群图归后题",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "920efd96b17aba840a4b73c80f08e16cb9b087311ad4987625532fdfac740bfc"
+    },
+    {
+      "vol": "动物_2",
+      "id": 75,
+      "stableID": "动物_2/075",
+      "title": "猫的胡子有什么用？",
+      "author": "劳伯勋",
+      "paperPrint": [
+        125,
+        126
+      ],
+      "physicalPDFPages": [
+        139,
+        140
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "印126猫胡须与洞鼠示意",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "a58194574ab6bd237df352fb6e6e871ea2d749731d66a8138ee576818a753829"
+    },
+    {
+      "vol": "动物_2",
+      "id": 76,
+      "stableID": "动物_2/076",
+      "title": "猫的眼睛为什么会一日三变？",
+      "author": "方惠泰",
+      "paperPrint": [
+        126,
+        127
+      ],
+      "physicalPDFPages": [
+        140,
+        141
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印127瞳孔三个状态组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "d3eacaae669e5dc482d4a3d23b5696d9528a8fe054e4f8535bfce29518c2cbb3"
+    },
+    {
+      "vol": "动物_2",
+      "id": 78,
+      "stableID": "动物_2/078",
+      "title": "为什么狗在睡觉时把嘴藏在前肢下，猫睡觉时把耳朵挤在前肢下？",
+      "author": "曹咏清",
+      "paperPrint": [
+        129,
+        130
+      ],
+      "physicalPDFPages": [
+        143,
+        144
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印129狗卧姿、130猫卧姿",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "ed2ecc7f07fb649b054e9648c57af3d0ebec6e021e37f0d12e4b10834b0bb1ca"
+    },
+    {
+      "vol": "动物_2",
+      "id": 79,
+      "stableID": "动物_2/079",
+      "title": "狗的嗅觉为什么特别灵敏？",
+      "author": "刘浦山",
+      "paperPrint": [
+        130,
+        131
+      ],
+      "physicalPDFPages": [
+        144,
+        145
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印130犬与草丛旧图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "4e90af13cc55bccb6062e6421f5e7069725de7fb090bcf70996d63ce5a08f264"
+    },
+    {
+      "vol": "动物_2",
+      "id": 80,
+      "stableID": "动物_2/080",
+      "title": "夏天狗的舌头为什么常常要伸出来？",
+      "author": "汪松",
+      "paperPrint": [
+        131,
+        132
+      ],
+      "physicalPDFPages": [
+        145,
+        146
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印132狗伸舌于日下",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "d909665b18df6d42410a71c46a1a5bb4d9f027856af900af7cbb8d810dd8f434"
+    },
+    {
+      "vol": "动物_2",
+      "id": 84,
+      "stableID": "动物_2/084",
+      "title": "牛没有上颌门齿，它怎样咀嚼饲料？",
+      "author": "曹咏清",
+      "paperPrint": [
+        136,
+        137
+      ],
+      "physicalPDFPages": [
+        150,
+        151
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印136牛牙骨、137牛食草",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "a8c4aaf8fdc3185f813b09fd84c36be4a6bd20f12a658ac5dcddf70e8c53dc63"
+    },
+    {
+      "vol": "动物_2",
+      "id": 85,
+      "stableID": "动物_2/085",
+      "title": "牛和羊吃完草后，嘴巴为什么还不停地咀嚼？",
+      "author": "盛和林",
+      "paperPrint": [
+        137,
+        139
+      ],
+      "physicalPDFPages": [
+        151,
+        152,
+        153
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印138胃结构及牛羊群",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "5b6379eced0d6111da0bb9c8b26c01bd04abb564132b00fd8c78d7d4ef8f0ec3"
+    },
+    {
+      "vol": "动物_2",
+      "id": 87,
+      "stableID": "动物_2/087",
+      "title": "夏天水牛为什么喜欢浸在水里？",
+      "author": "唐宗堃",
+      "paperPrint": [
+        141,
+        142
+      ],
+      "physicalPDFPages": [
+        155,
+        156
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印142水牛浸水",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "deabf36e3f785a876b6c7e3254d2f0aac1055ffb3df1d8df543a1f1d676e684c"
+    },
+    {
+      "vol": "动物_2",
+      "id": 88,
+      "stableID": "动物_2/088",
+      "title": "为什么骡子不会生小骡子？",
+      "author": "王敬东",
+      "paperPrint": [
+        142,
+        143
+      ],
+      "physicalPDFPages": [
+        156,
+        157
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印143骡",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "2fb20b561c5a7f2bf34710c3bd6f37c9636eabad225f6dfb06325027f6ac7a1b"
+    },
+    {
+      "vol": "动物_2",
+      "id": 90,
+      "stableID": "动物_2/090",
+      "title": "马的耳朵为什么时常摇动？",
+      "author": "刘浦山",
+      "paperPrint": [
+        146,
+        147
+      ],
+      "physicalPDFPages": [
+        160,
+        161
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印146马的姿态四例组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "8755d2a51b80feef07ff73be6414e6ce9fd5d08d6738d0a814695518eecd21d2"
+    },
+    {
+      "vol": "动物_2",
+      "id": 96,
+      "stableID": "动物_2/096",
+      "title": "动物冬眠时，整整一冬不吃东西为什么不饿？",
+      "author": "梁传诗",
+      "paperPrint": [
+        158,
+        159
+      ],
+      "physicalPDFPages": [
+        172,
+        173
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印158三秤及冬眠组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "73f30c39b8f2f6b5f9185e150e0f9753762f585e1c28c681a1cc905741f3b332"
+    },
+    {
+      "vol": "动物_2",
+      "id": 98,
+      "stableID": "动物_2/098",
+      "title": "松鼠等小动物为什么要贮藏食物？",
+      "author": "汪松",
+      "paperPrint": [
+        161,
+        162
+      ],
+      "physicalPDFPages": [
+        175,
+        176
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印161松鼠与蘑菇",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "11a6f93bb1dfb84a05889bd615b4600875894047c193be8e040a5c41e1a0ef72"
+    },
+    {
+      "vol": "动物_2",
+      "id": 99,
+      "stableID": "动物_2/099",
+      "title": "有没有会“飞”的鼠？",
+      "author": "汪松",
+      "paperPrint": [
+        162,
+        163
+      ],
+      "physicalPDFPages": [
+        176,
+        177
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印162鼯鼠滑翔",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "2264694309cc1814498e843628ed13d725049b49d1b00ed4158ef3ccf2f65141"
+    },
+    {
+      "vol": "动物_2",
+      "id": 100,
+      "stableID": "动物_2/100",
+      "title": "沙漠里的跳鼠为什么善跑善跳？",
+      "author": "张曼丽",
+      "paperPrint": [
+        163,
+        164
+      ],
+      "physicalPDFPages": [
+        177,
+        178
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 0,
+      "figureEvidence": "纯文字",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "29276f3d56f9d9209af01b9cf0d28328a4a13e21b2e63492014369fdbe664001"
+    }
+  ]
+}
