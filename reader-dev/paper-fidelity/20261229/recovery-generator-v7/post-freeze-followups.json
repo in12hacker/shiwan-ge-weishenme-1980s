@@ -1,0 +1,40 @@
+{
+  "status": "deferred_followup_metadata_only",
+  "production_change": false,
+  "scope": "animal2/133 existing modern note only; frozen releases unchanged",
+  "source_review": {
+    "primary": "https://www.catsg.org/living-species-snowleopard",
+    "finding": "IUCN/SSC Cat Specialist Group species facts list weight 30–50 kg.",
+    "supporting": "https://snowleopard.org/wp-content/uploads/2025/06/Downloadable-Snow-Leopard-Fact-Sheet.pdf",
+    "supporting_finding": "Independent 33–46 kg fact sheet, not substituted for source-specific range.",
+    "unrelated_existing_links": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2000545&lang=2&reg=48",
+      "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2202397&lang=2&reg=3"
+    ],
+    "caution": "Parent's independent reviewer confirms these support conservation/population rather than weight; independently recheck before future edit."
+  },
+  "frozen_note_guard": {
+    "stable_id": "动物_2/133",
+    "after": 2,
+    "old_text": "成年雪豹体重通常约25～55千克，不是原书所谓普遍200千克。个体体型随性别及生活环境有差异。",
+    "record_sha256": "a9c5302b8f40d61bd4d1683b13b1bb81a712a4b5803d61a200ce532a557b7007",
+    "original_p2_sha256": "c2e2ce9a19bd524744340307afcb6e48f801babca1685ff34d0cd94ea34ab8a9"
+  },
+  "proposed_text": "IUCN/SSC猫科动物专家组给出的雪豹体重约为30～50千克，远低于原书所说的200千克。",
+  "acceptance": "Rebind after actual final publication; independently verify exact original record and source, modify only modern note and its supporting citations across single/static/whole-book/dynamic/print. Original paper, pinyin, old images, flags, other sources and cards unchanged. Normal review, native approval, live verification. Do not modify currently frozen candidate.",
+  "publication_chain": {
+    "authorization": "Parent explicitly approved combining final two batches only after actual first 39 finish and independent online acceptance.",
+    "first_workflow": 52338773118,
+    "first_master": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+    "first_pages": "4286d3bfd8ff7de0a6820f61246310335be7f390",
+    "intermediate_master": "e298a0df8deb7e36445ccb76dfa7588abf693b28",
+    "intermediate_pages": "8b506f0708d590d951db37fa45efde0ec096f40e",
+    "final_master": "a9e44faa360be0bd3c5f386476b36c7df8c8f165",
+    "final_pages": "c04712bbb26c3d131e6006d55c4bc1666336022b",
+    "combined_ids": 83,
+    "combined_paths": 102,
+    "net_new": 6,
+    "condition": "First workflow actual success and 39 live independent pass; confirm exact fast-forward and intermediate signed commits. No alternate or active-run retries.",
+    "monitor": "Parent scheduled half-hour monitor; no busy polling."
+  }
+}
