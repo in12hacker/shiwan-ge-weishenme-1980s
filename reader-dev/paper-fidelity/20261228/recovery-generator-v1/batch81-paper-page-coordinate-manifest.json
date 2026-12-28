@@ -1,0 +1,737 @@
+{
+  "scope": "B81 machine-verifiable original source and exact page coordinates; no retrospective visual image hash claim",
+  "originalReceiptSHA256": "8620d9ab7b2cc7131ab6c5671403c07e8843c942ed54fe48d83ffa87b9d411c5",
+  "decisionSHA256": "f0f5f9e8a1e9a0c6e5a94eac96c055ef44cf468192cd9ccc4ffdd06395dca5d0",
+  "sourcePDFs": {
+    "动物_1": {
+      "path": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "matchesOriginalReceipt": true
+    },
+    "动物_2": {
+      "path": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "matchesOriginalReceipt": true
+    }
+  },
+  "records": [
+    {
+      "stableID": "动物_1/013",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        26,
+        28
+      ],
+      "pages": [
+        {
+          "printedPage": 26,
+          "physicalPDFPage1Based": 40,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 27,
+          "physicalPDFPage1Based": 41,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 28,
+          "physicalPDFPage1Based": 42,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/037",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        68,
+        71
+      ],
+      "pages": [
+        {
+          "printedPage": 68,
+          "physicalPDFPage1Based": 82,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 69,
+          "physicalPDFPage1Based": 83,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 70,
+          "physicalPDFPage1Based": 84,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 71,
+          "physicalPDFPage1Based": 85,
+          "actualRenderDPI": 75,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/047",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        85,
+        86
+      ],
+      "pages": [
+        {
+          "printedPage": 85,
+          "physicalPDFPage1Based": 99,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 86,
+          "physicalPDFPage1Based": 100,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/090",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        154,
+        155
+      ],
+      "pages": [
+        {
+          "printedPage": 154,
+          "physicalPDFPage1Based": 168,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 155,
+          "physicalPDFPage1Based": 169,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/093",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        158,
+        159
+      ],
+      "pages": [
+        {
+          "printedPage": 158,
+          "physicalPDFPage1Based": 172,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 159,
+          "physicalPDFPage1Based": 173,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/099",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        169,
+        170
+      ],
+      "pages": [
+        {
+          "printedPage": 169,
+          "physicalPDFPage1Based": 183,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 170,
+          "physicalPDFPage1Based": 184,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/110",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        188,
+        190
+      ],
+      "pages": [
+        {
+          "printedPage": 188,
+          "physicalPDFPage1Based": 202,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 189,
+          "physicalPDFPage1Based": 203,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 190,
+          "physicalPDFPage1Based": 204,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/111",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        191,
+        193
+      ],
+      "pages": [
+        {
+          "printedPage": 191,
+          "physicalPDFPage1Based": 205,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 192,
+          "physicalPDFPage1Based": 206,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 193,
+          "physicalPDFPage1Based": 207,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/125",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        217,
+        218
+      ],
+      "pages": [
+        {
+          "printedPage": 217,
+          "physicalPDFPage1Based": 231,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 218,
+          "physicalPDFPage1Based": 232,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/134",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        235,
+        237
+      ],
+      "pages": [
+        {
+          "printedPage": 235,
+          "physicalPDFPage1Based": 249,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 236,
+          "physicalPDFPage1Based": 250,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 237,
+          "physicalPDFPage1Based": 251,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/135",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        237,
+        239
+      ],
+      "pages": [
+        {
+          "printedPage": 237,
+          "physicalPDFPage1Based": 251,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 238,
+          "physicalPDFPage1Based": 252,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 239,
+          "physicalPDFPage1Based": 253,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/140",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sourcePDFSHA256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+      "printedPageRange": [
+        246,
+        247
+      ],
+      "pages": [
+        {
+          "printedPage": 246,
+          "physicalPDFPage1Based": 260,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 247,
+          "physicalPDFPage1Based": 261,
+          "actualRenderDPI": 68,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/005",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        9,
+        10
+      ],
+      "pages": [
+        {
+          "printedPage": 9,
+          "physicalPDFPage1Based": 23,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 10,
+          "physicalPDFPage1Based": 24,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/021",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        38,
+        39
+      ],
+      "pages": [
+        {
+          "printedPage": 38,
+          "physicalPDFPage1Based": 52,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 39,
+          "physicalPDFPage1Based": 53,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/022",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        39,
+        42
+      ],
+      "pages": [
+        {
+          "printedPage": 39,
+          "physicalPDFPage1Based": 53,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 40,
+          "physicalPDFPage1Based": 54,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 41,
+          "physicalPDFPage1Based": 55,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 42,
+          "physicalPDFPage1Based": 56,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/024",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        44,
+        45
+      ],
+      "pages": [
+        {
+          "printedPage": 44,
+          "physicalPDFPage1Based": 58,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 45,
+          "physicalPDFPage1Based": 59,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/027",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        48,
+        49
+      ],
+      "pages": [
+        {
+          "printedPage": 48,
+          "physicalPDFPage1Based": 62,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 49,
+          "physicalPDFPage1Based": 63,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/032",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        56,
+        57
+      ],
+      "pages": [
+        {
+          "printedPage": 56,
+          "physicalPDFPage1Based": 70,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 57,
+          "physicalPDFPage1Based": 71,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/052",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        87,
+        89
+      ],
+      "pages": [
+        {
+          "printedPage": 87,
+          "physicalPDFPage1Based": 101,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 88,
+          "physicalPDFPage1Based": 102,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 89,
+          "physicalPDFPage1Based": 103,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/053",
+      "sourcePDF": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "printedPageRange": [
+        89,
+        92
+      ],
+      "pages": [
+        {
+          "printedPage": 89,
+          "physicalPDFPage1Based": 103,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 90,
+          "physicalPDFPage1Based": 104,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 91,
+          "physicalPDFPage1Based": 105,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        },
+        {
+          "printedPage": 92,
+          "physicalPDFPage1Based": 106,
+          "actualRenderDPI": 70,
+          "renderFormat": "jpeg",
+          "renderDelivery": "pdftoppm stdout base64 directly viewed in tool response",
+          "retainedImagePath": null,
+          "retainedImageSHA256": null
+        }
+      ]
+    }
+  ],
+  "uniqueRenderedFullPageCount": 49,
+  "retainedHistoricalRenderCount": 0,
+  "notes": [
+    "Original review calls rendered JPEG directly to stdout and embedded data URLs; no PNG or JPEG files were written. No prior raster SHA available. Original PDF bytes and exact 1-based physical pages remain independently verifiable. No re-rendering or new visual review performed."
+  ],
+  "animal1_111": {
+    "sourcePDFPhysicalPage": 206,
+    "sourcePaperPrintPage": 192,
+    "actualCropDPI": 300,
+    "actualCropRectPixels": [
+      140,
+      1140,
+      800,
+      190
+    ],
+    "retainedImagePath": null,
+    "retainedImageSHA256": null,
+    "glyphs": [
+      "U+29F7E",
+      "U+29F8C"
+    ],
+    "approvedOriginalReplacement": {
+      "kind": "replace",
+      "p": 3,
+      "old": "深海里的鱼，一般捕到的都是雌鱼；",
+      "new": "深海里的𩽾𩾌鱼，一般捕到的都是雌鱼；",
+      "py": "shēn hǎi lǐ de ān kāng yú yī bān bǔ dào de dōu shì cí yú"
+    },
+    "rendererGuard": "Confirm Ext-B ruby for printed 𩽾(U+29F7E)𩾌(U+29F8C); evidence exact simplified fish glyphs in 300dpi crop; only if supported, do not silently normalize. Pronunciation ān kāng per CNS first glyph and Unihan-based dictionaries; second glyph source education ministry 鱇 kāng and HanziFinder simplified variant."
+  }
+}

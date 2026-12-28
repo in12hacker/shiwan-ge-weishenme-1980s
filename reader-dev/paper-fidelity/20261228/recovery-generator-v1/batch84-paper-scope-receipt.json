@@ -1,0 +1,836 @@
+{
+  "scope": "20 genuinely previously unknown/no candidate original whole paper, 18 no change, 2 precise candidates; not publication",
+  "evidenceOrigin": "New direct paper observations from recovered original PDF, not a restoration of the lost historical receipt bytes",
+  "sourcePDFs": {
+    "气象_1": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b"
+  },
+  "master": "31ca4ae",
+  "dataModels": {
+    "气象_1": {
+      "sha256": "8385b2c1f2c735661baf937d4e1439934e67db372f05c112a29c49728078e1bb",
+      "gitBlob": "d332ddb8405eaaf167c1e8160dad53a011d9813e"
+    }
+  },
+  "v9MetadataSHA256": "359f1e7be449b93aff872b672cf771df92503dd13d87b9d20cec1b7a6a488d9d",
+  "uniquePrintPages": 40,
+  "reviewedOriginalParagraphs": 106,
+  "records": [
+    {
+      "vol": "气象_1",
+      "id": 103,
+      "stableID": "气象_1/103",
+      "title": "西北风为什么特别冷？",
+      "author": "李叔廷　王鹏飞",
+      "paperPrint": [
+        199,
+        200
+      ],
+      "physicalPDFPages": [
+        214,
+        215
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "35b94207cba9f8d0663136a0d6711b0f6b68e10a1cc7b4bf0f37892f3dd47120",
+      "currentBodySHA256": "6ae8999587aa083da19957ef5909cc20cae1141867e8171b2dfecf0d782d25e8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 199,
+          "pdfPageOneBased": 214,
+          "renderSHA256": "b33e23dc4424ab0e98a08a7133c18f32d203fa033d99a406861b0a58ff493174"
+        },
+        {
+          "printPage": 200,
+          "pdfPageOneBased": 215,
+          "renderSHA256": "63dd54c4b06081e2ce293f46b01df4f4b7682b836510e99b3ea63b2a3a15aa66"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 105,
+      "stableID": "气象_1/105",
+      "title": "为什么说“南风吹到底，北风来还礼”？",
+      "author": "余汝南",
+      "paperPrint": [
+        202,
+        203
+      ],
+      "physicalPDFPages": [
+        217,
+        218
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "336cafeaaa98649016a4cb8ab19f90c1a9bcae59806f4c28a32b040c1607f0c4",
+      "currentBodySHA256": "04088ec4f7a576af67b8b97e8dc85aed8cef91177c185ba109d1debba8a5fad9",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 202,
+          "pdfPageOneBased": 217,
+          "renderSHA256": "89a5e4baace4d447a891c2f08680ea39b6bf16cbe781fc2246e40be8b27f4d2c"
+        },
+        {
+          "printPage": 203,
+          "pdfPageOneBased": 218,
+          "renderSHA256": "dcb4fb013d4624d214ee95deecf34dbac456b116310b03d2b20f9df457c5636e"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 106,
+      "stableID": "气象_1/106",
+      "title": "为什么说“东南风，燥松松”？",
+      "author": "严济远",
+      "paperPrint": [
+        203,
+        204
+      ],
+      "physicalPDFPages": [
+        218,
+        219
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "bdac35b1f32770bf217ebccbacfd8e567ad8824edf5a57032eb563984d96b953",
+      "currentBodySHA256": "daab8ff43e9c9c87f300abf0f3aedd1fe23f0b2fa33c7d53630157a92322579c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 203,
+          "pdfPageOneBased": 218,
+          "renderSHA256": "dcb4fb013d4624d214ee95deecf34dbac456b116310b03d2b20f9df457c5636e"
+        },
+        {
+          "printPage": 204,
+          "pdfPageOneBased": 219,
+          "renderSHA256": "a0141ee8b9bdff19632336b4db6e414a5530c5f808833edfd8b6baa80f5e1905"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 107,
+      "stableID": "气象_1/107",
+      "title": "为什么说“春南夏北，转眼雨落”？",
+      "author": "李叔廷",
+      "paperPrint": [
+        204,
+        205
+      ],
+      "physicalPDFPages": [
+        219,
+        220
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "ff5436deb0e73d7df1097df0b7c3a29d3feff31eeaf7f5b1d2000b4d855e7945",
+      "currentBodySHA256": "c094a1eb11dda8530f320e7caf10d86d26e2a74a11f665749ca34ff96d270e6b",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 204,
+          "pdfPageOneBased": 219,
+          "renderSHA256": "a0141ee8b9bdff19632336b4db6e414a5530c5f808833edfd8b6baa80f5e1905"
+        },
+        {
+          "printPage": 205,
+          "pdfPageOneBased": 220,
+          "renderSHA256": "4f22e00afce2e5f26cc71416097f95287f05af9ee382182c92d85307c45cb560"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 108,
+      "stableID": "气象_1/108",
+      "title": "为什么江淮流域有黄梅天？",
+      "author": "钱自强",
+      "paperPrint": [
+        205,
+        207
+      ],
+      "physicalPDFPages": [
+        220,
+        221,
+        222
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "deafe964c3f10bc0fdd42b6f771d7648fb0c02ff95390d71a87b3bf15329db1c",
+      "currentBodySHA256": "06108ce8b4a68e7676eea1a9e62d28b0531631cf8b25d44a7af8b27705376064",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 205,
+          "pdfPageOneBased": 220,
+          "renderSHA256": "4f22e00afce2e5f26cc71416097f95287f05af9ee382182c92d85307c45cb560"
+        },
+        {
+          "printPage": 206,
+          "pdfPageOneBased": 221,
+          "renderSHA256": "67ae99a326e44e4b6dbd86e6ef83c9ce95937d480aa3d4f28d62acaa84161e7b"
+        },
+        {
+          "printPage": 207,
+          "pdfPageOneBased": 222,
+          "renderSHA256": "67263bebb74f01e31448d51b6519736ee31e4cd28d637b80e37c9a1d447a4510"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 110,
+      "stableID": "气象_1/110",
+      "title": "江南地区为什么一般大冷三天左右就要回暖？",
+      "author": "许以平",
+      "paperPrint": [
+        210,
+        212
+      ],
+      "physicalPDFPages": [
+        225,
+        226,
+        227
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "1e9d4c6253572127b2ec83e5f0a7ea847426e0248cbeb81f2eda624902ec7a43",
+      "currentBodySHA256": "73222399eefdf0902d8c4af8792e358f5dd7107d7ffecbf6182d9be9f9d74a05",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 210,
+          "pdfPageOneBased": 225,
+          "renderSHA256": "cf11a5be44b90f8422f8197b6a0b0c31749580e549851567d821ab8310eb6cec"
+        },
+        {
+          "printPage": 211,
+          "pdfPageOneBased": 226,
+          "renderSHA256": "1db389a30982aaf1034958d5afeddb1a136bfd86b9a826a754c5476f94614027"
+        },
+        {
+          "printPage": 212,
+          "pdfPageOneBased": 227,
+          "renderSHA256": "5521fcb4ac3c000847632a2a389d70793cca587c36134725f6198e55a015ebad"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 112,
+      "stableID": "气象_1/112",
+      "title": "为什么气象观测场地要建立在四周空旷的地方？",
+      "author": "李叔廷",
+      "paperPrint": [
+        214,
+        215
+      ],
+      "physicalPDFPages": [
+        229,
+        230
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "f32bb2af2116b6fe26c2af9df854a2d65d94a6f1db88149b75e8886f07c76de5",
+      "currentBodySHA256": "be6c6a4493c98eca27bbc892e9162101577c20c73f43dc68b54317dbbb59cfcb",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 214,
+          "pdfPageOneBased": 229,
+          "renderSHA256": "151a5c7d6db1f65b4d1dabc444cff58785b88fa6ee1297a68040ccbf9ddfc2e1"
+        },
+        {
+          "printPage": 215,
+          "pdfPageOneBased": 230,
+          "renderSHA256": "9711d76af09f2fea4fc009091fc05f4ea7593a1b5ecba8a86bbadda352efe9c4"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 114,
+      "stableID": "气象_1/114",
+      "title": "气象台、站的百叶箱外壁为什么要漆成白色？",
+      "author": "李叔廷",
+      "paperPrint": [
+        217,
+        218
+      ],
+      "physicalPDFPages": [
+        232,
+        233
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "d20a319acf6e270959b6e17037b7384c203aa53cfdfaf82b49992c7b084b001c",
+      "currentBodySHA256": "c1a48af9886b4ad389ffea0d6fb54f45e968f1a74835656e9e606b710dbebfdc",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 217,
+          "pdfPageOneBased": 232,
+          "renderSHA256": "395ccc19c266ccbf3bebfb07cd95ae6a67d17512e763abc90cc1e8ae8af10e96"
+        },
+        {
+          "printPage": 218,
+          "pdfPageOneBased": 233,
+          "renderSHA256": "add982421eaaf9ca1e708e1b6e1b9f54170df452ecc221912ce018c6571e590e"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "都是漆成白色。",
+          "new": "都是漆成白色的。",
+          "py": "dōu shì qī chéng bái sè de",
+          "paperPrint": 217
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "c1a48af9886b4ad389ffea0d6fb54f45e968f1a74835656e9e606b710dbebfdc",
+        "afterBodySHA256": "4c33ad3261f55cbcf8f499242365173d298caeb2aa0c70be4299a4cf3dae9765",
+        "beforePinyinSHA256": "ec460a1bd1d8078712d96d7dfceb3531e86bbcd4e1d2ba0e6cf8eeec249941a7",
+        "afterPinyinSHA256": "f3000c980ffd9bfe3bd8f4cd50040de58f49be0524358c116e7755e531b45554",
+        "allOtherFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 115,
+      "stableID": "气象_1/115",
+      "title": "为什么观测气温、湿度的仪器要放在百叶箱内，气压表放在室内？",
+      "author": "束家欣",
+      "paperPrint": [
+        218,
+        219
+      ],
+      "physicalPDFPages": [
+        233,
+        234
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "98abad77c277640e277d03b8169ac5ff449a4f005cd478f47a3c9a5598008497",
+      "currentBodySHA256": "3b5920b4cd0205c75abf2b5fe11c20812f8732e15d78601367a55cb93f88bae3",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 218,
+          "pdfPageOneBased": 233,
+          "renderSHA256": "add982421eaaf9ca1e708e1b6e1b9f54170df452ecc221912ce018c6571e590e"
+        },
+        {
+          "printPage": 219,
+          "pdfPageOneBased": 234,
+          "renderSHA256": "9f37ea8539e3bd311504768fe7d32a72c8d2fc049a9f361c909cd2a4abeaddf5"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 116,
+      "stableID": "气象_1/116",
+      "title": "为什么自动记录的雨量筒能记录雨量？",
+      "author": "李叔廷",
+      "paperPrint": [
+        219,
+        221
+      ],
+      "physicalPDFPages": [
+        234,
+        235,
+        236
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "b7953c06bbfecfa22178a63efb17286dbb15bfdfd5c73149fffa71343931f933",
+      "currentBodySHA256": "47d463310116017eb7dff88b803b184a3aa81776b80a9f368f2e022ef6669e34",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 219,
+          "pdfPageOneBased": 234,
+          "renderSHA256": "9f37ea8539e3bd311504768fe7d32a72c8d2fc049a9f361c909cd2a4abeaddf5"
+        },
+        {
+          "printPage": 220,
+          "pdfPageOneBased": 235,
+          "renderSHA256": "c37b24d2985abf964babc301ad6bbadbc2c7e5477c5dfc47e0fae4bfd7255a90"
+        },
+        {
+          "printPage": 221,
+          "pdfPageOneBased": 236,
+          "renderSHA256": "baa35de80989658f230102c3067fdc488da8be0a7e5846f9bc12ca199bba4796"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "某一瞬间",
+          "new": "某一瞬息间",
+          "py": "mǒu yī shùn xī jiān",
+          "paperPrint": 220
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "47d463310116017eb7dff88b803b184a3aa81776b80a9f368f2e022ef6669e34",
+        "afterBodySHA256": "eca110f7bb68a68656ff1e84abd0aabd697b09a71c82d8acc367772b001627f2",
+        "beforePinyinSHA256": "557fe08978da0d980658a3e96f79fd75c6bf982cb4d583653e1e9ef63ee55f24",
+        "afterPinyinSHA256": "be4bb5aec6b1a6b732a92458ca3a4eb071339774c5514acd8a16ef8c7e1faf08",
+        "allOtherFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 119,
+      "stableID": "气象_1/119",
+      "title": "为什么用声音能探测大气？",
+      "author": "王鹏飞",
+      "paperPrint": [
+        224,
+        226
+      ],
+      "physicalPDFPages": [
+        239,
+        240,
+        241
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "11d20554b88366ea58fa59bd57ec1d1be08c763f446ec1e55c8b61a1fe48ec3f",
+      "currentBodySHA256": "d368f61891d6bcc18a0f24488428f2b34b09af5ac445dde939e94c6ac495b0cd",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 224,
+          "pdfPageOneBased": 239,
+          "renderSHA256": "5c5d8a254578355aff59814538c23644bdc37980640b3a765557a7943c82fd01"
+        },
+        {
+          "printPage": 225,
+          "pdfPageOneBased": 240,
+          "renderSHA256": "6679738641b411e21dc07bcc249a2b4835e207ab47072c115332751cc77c4dad"
+        },
+        {
+          "printPage": 226,
+          "pdfPageOneBased": 241,
+          "renderSHA256": "d060a4febc0be5acb8fa371364961dd63917430a501ec478dcad71f1f8885876"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 123,
+      "stableID": "气象_1/123",
+      "title": "气象台站为什么能预报天气？",
+      "author": "束家欣",
+      "paperPrint": [
+        236,
+        238
+      ],
+      "physicalPDFPages": [
+        251,
+        252,
+        253
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a151d819666bc47397c32a399790115b8d780410b2d1504ac798acb8ccb48ca1",
+      "currentBodySHA256": "bc6586952a40175983d55b178e9810af5b224eb8f93c345beee55ddaf5b66fa1",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 236,
+          "pdfPageOneBased": 251,
+          "renderSHA256": "06723870868383fc75d553b3e9cf3e96583662476c615f2c05e07eb543c506a8"
+        },
+        {
+          "printPage": 237,
+          "pdfPageOneBased": 252,
+          "renderSHA256": "2d348efbfda5210ddb6aec484d20047fc05694490be577af5ec59444822bc138"
+        },
+        {
+          "printPage": 238,
+          "pdfPageOneBased": 253,
+          "renderSHA256": "1b552b969cac577bb65b471c348b136263c19a3ad7d11e068c39202dc2da0100"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 124,
+      "stableID": "气象_1/124",
+      "title": "为什么天气预报也要使用电子计算机？",
+      "author": "戴期",
+      "paperPrint": [
+        240,
+        241
+      ],
+      "physicalPDFPages": [
+        255,
+        256
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a82875bc8acbc966ee287846d38108e942b85427b71ec498398310896e699e52",
+      "currentBodySHA256": "0ecfd39a7113b1e7c6e6f789d25a52e3324da26213e197d917d2d9939bbe8a37",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 240,
+          "pdfPageOneBased": 255,
+          "renderSHA256": "dafed5206be327eca3148f0e9a3f6174caa75f26628b2407a3de3234392814e2"
+        },
+        {
+          "printPage": 241,
+          "pdfPageOneBased": 256,
+          "renderSHA256": "6a7476d069c7847a59a7d430f7c52cf7e737983a38b9da96423614d2298f551e"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 125,
+      "stableID": "气象_1/125",
+      "title": "为什么气象预报中要广播天气形势？",
+      "author": "戴期",
+      "paperPrint": [
+        242,
+        244
+      ],
+      "physicalPDFPages": [
+        257,
+        258,
+        259
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "6fb0229f2b2cc5a139e1568aa08996ea59bba2a496bc0049e52d2636efa4fa27",
+      "currentBodySHA256": "32dc6f01b9cb621601bcac7c6a50623caf7bce66a28efdc4ea4fbc6f70c5e546",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 242,
+          "pdfPageOneBased": 257,
+          "renderSHA256": "638ecdd3c1287b1342c65f4c076b4c1589a577012de682259f5fdc3852da73db"
+        },
+        {
+          "printPage": 243,
+          "pdfPageOneBased": 258,
+          "renderSHA256": "6b774b04a7ed83ee27bd49f6026d7b1f32d2df963990cd0e15bddfd778bb367c"
+        },
+        {
+          "printPage": 244,
+          "pdfPageOneBased": 259,
+          "renderSHA256": "0f13b91e73a458cbe3ef96f243cd9a70ed24c81cfa7c82c06d0aae5aff5b8a82"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 126,
+      "stableID": "气象_1/126",
+      "title": "为什么气压表能测晴雨？",
+      "author": "束家欣",
+      "paperPrint": [
+        244,
+        245
+      ],
+      "physicalPDFPages": [
+        259,
+        260
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "efa5b2c1b4490192e0e595d2368fa615dd66ae74afef8d4523e66952dbbe5457",
+      "currentBodySHA256": "f9c50fc420ea4fcb9afaddc97ed6ca9c373269e3c2f7124e5c23dbf2d94f7251",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 244,
+          "pdfPageOneBased": 259,
+          "renderSHA256": "0f13b91e73a458cbe3ef96f243cd9a70ed24c81cfa7c82c06d0aae5aff5b8a82"
+        },
+        {
+          "printPage": 245,
+          "pdfPageOneBased": 260,
+          "renderSHA256": "e1a628c3cfdc42b10efa62a44d6f71bf6cf4c199f59489d45dbe1e7b8538c9a3"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 127,
+      "stableID": "气象_1/127",
+      "title": "什么是“冷锋”、“暖锋”和“静止锋”？",
+      "author": "戴期",
+      "paperPrint": [
+        245,
+        246
+      ],
+      "physicalPDFPages": [
+        260,
+        261
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "77c1f4a539e890953c826882dfa7aea11ad1ce2bf2297329ea74f8fd251fcdb8",
+      "currentBodySHA256": "5827fa78f20db2d8d826553074711d91f2376fc3874e36146cad75f7045cd727",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 245,
+          "pdfPageOneBased": 260,
+          "renderSHA256": "e1a628c3cfdc42b10efa62a44d6f71bf6cf4c199f59489d45dbe1e7b8538c9a3"
+        },
+        {
+          "printPage": 246,
+          "pdfPageOneBased": 261,
+          "renderSHA256": "f1fb43678a8cd3cd3a6a8b17119bf31995c00470b8d2b26ba08086c8cf5680e8"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 131,
+      "stableID": "气象_1/131",
+      "title": "为什么副热带高压控制的地区天气较暖和？",
+      "author": "戴期",
+      "paperPrint": [
+        252,
+        253
+      ],
+      "physicalPDFPages": [
+        267,
+        268
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "318a377ac7581274fd614814763b35a4001cca82d9702fc8279eaecf1bead91a",
+      "currentBodySHA256": "067f4b83e61086f91fa59d7e83177004e6b6c30f5906af021fcc7614489956ee",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 252,
+          "pdfPageOneBased": 267,
+          "renderSHA256": "d68a1f59e14965bcdfeb7faf7e66fb95b2d89839a51e39f4c385acffd4034632"
+        },
+        {
+          "printPage": 253,
+          "pdfPageOneBased": 268,
+          "renderSHA256": "5d3d7f0ae7d7155bef8faaee60dfae774566555749597a06eebeee8959cb9a3e"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 140,
+      "stableID": "气象_1/140",
+      "title": "我国上空的气流为什么大部分是自西向东流动的？",
+      "author": "许以平",
+      "paperPrint": [
+        170,
+        172
+      ],
+      "physicalPDFPages": [
+        185,
+        186,
+        187
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "b7202d5fd747df56a3c2cbecdc3088bfa44c2f26776e08de63699a9559b4274c",
+      "currentBodySHA256": "37ae76f068672f94e37c515f37a2282b26756b74854d89f202ce0e19f686efbc",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 170,
+          "pdfPageOneBased": 185,
+          "renderSHA256": "5de66cb2ce6520098b2ab6b408fa6ddb8f488586af586114efdc744c1c43da86"
+        },
+        {
+          "printPage": 171,
+          "pdfPageOneBased": 186,
+          "renderSHA256": "26eef7b1e69408b74ce524c2bec9678432b56acef9fa44f31e04409fc68266ab"
+        },
+        {
+          "printPage": 172,
+          "pdfPageOneBased": 187,
+          "renderSHA256": "c8d85f2918d7527a0c4ecc83e5acecf5fb5db6b79ea3bec0db696cc991c65529"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 141,
+      "stableID": "气象_1/141",
+      "title": "为什么台风移动的路径有一定的规律？",
+      "author": "李叔廷",
+      "paperPrint": [
+        174,
+        176
+      ],
+      "physicalPDFPages": [
+        189,
+        190,
+        191
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "b23bd71a927979265156175fce6ec68510fe510ce06160b224196ddb66939047",
+      "currentBodySHA256": "c7b851a03a6ca71dacf6382dc961b4508bdcc5c2d4417b96cbafb4daeb8c2fd2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 174,
+          "pdfPageOneBased": 189,
+          "renderSHA256": "97678cbe0ee22561816791a1c8603b0d31fbe9c8b8d30dfbf8550e8fc927ac07"
+        },
+        {
+          "printPage": 175,
+          "pdfPageOneBased": 190,
+          "renderSHA256": "8651d0ec00ce532a3565bca798236e636b8b96b2dd008cb47d5523bcbf65eac5"
+        },
+        {
+          "printPage": 176,
+          "pdfPageOneBased": 191,
+          "renderSHA256": "f6d5ba9a29a10701b74c4269d8e2743ff4d2b91ce822a5bb5579451570a556f2"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    },
+    {
+      "vol": "气象_1",
+      "id": 143,
+      "stableID": "气象_1/143",
+      "title": "气象台为什么要绘天气图？",
+      "author": "余汝南",
+      "paperPrint": [
+        238,
+        240
+      ],
+      "physicalPDFPages": [
+        253,
+        254,
+        255
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "377916962370da482dde12685427ec20f3ca0f11a484c2f921fa75788bfc2189",
+      "currentBodySHA256": "675fc20724afb4d81ed67bfafc4b5aece3a85f723ef8fdfcc6d64daf608b08c5",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 238,
+          "pdfPageOneBased": 253,
+          "renderSHA256": "1b552b969cac577bb65b471c348b136263c19a3ad7d11e068c39202dc2da0100"
+        },
+        {
+          "printPage": 239,
+          "pdfPageOneBased": 254,
+          "renderSHA256": "e86ddcc8a806c5426cd0456e4e85ad65a26b479e078739103c6f6aa6bca065d5"
+        },
+        {
+          "printPage": 240,
+          "pdfPageOneBased": 255,
+          "renderSHA256": "dafed5206be327eca3148f0e9a3f6174caa75f26628b2407a3de3234392814e2"
+        }
+      ],
+      "figureAuditScope": "Paper article boundary and source identity only; existing images and registry not fetched or modified"
+    }
+  ],
+  "candidateCount": 2,
+  "noChangeCount": 18,
+  "existingProtectionAndImagesChanged": false,
+  "productionOrGitWritten": false,
+  "verificationLimit": "Original PDF and exact recovered data only; in-memory text and pinyin guards passed. No production generator/website/remote commit attempted."
+}

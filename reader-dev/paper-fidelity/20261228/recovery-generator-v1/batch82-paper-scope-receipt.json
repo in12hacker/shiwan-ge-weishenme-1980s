@@ -1,0 +1,607 @@
+{
+  "base": "verified Git 31ca4ae",
+  "source_data_sha256": "8385b2c1f2c735661baf937d4e1439934e67db372f05c112a29c49728078e1bb",
+  "source_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "production_state": "local_audit_draft_only_no_generator_no_publish",
+  "scope_rows": [
+    {
+      "vol": "气象_1",
+      "id": 27,
+      "stable_id": "气象_1/027",
+      "paperStart": 57,
+      "paperEnd": 58,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印57–58，卫杰文，8段。",
+      "pages": [
+        {
+          "printed": 57,
+          "pdf_page": 72,
+          "paper_path": "pages/p-072.png",
+          "paper_sha256": "0a08439d451e1b12f035a66da52148f9c2da5d6dfd80c458db012630a12b31d3"
+        },
+        {
+          "printed": 58,
+          "pdf_page": 73,
+          "paper_path": "pages/p-073.png",
+          "paper_sha256": "66ba8f493c3008b3266659e459754f29ea9c1240827ceb4f9f166e5c38bd5fa6"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 28,
+      "stable_id": "气象_1/028",
+      "paperStart": 59,
+      "paperEnd": 61,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；比较短，一般→比较短的，一般；21～25日、沈阳→21～25日，沈阳。 印59–61，陈世训，6段。",
+      "pages": [
+        {
+          "printed": 59,
+          "pdf_page": 74,
+          "paper_path": "pages/p-074.png",
+          "paper_sha256": "4b35c5b5d26e832d6663630fcfca421caac56eaf9885a52dd9ed7992a0982c77"
+        },
+        {
+          "printed": 60,
+          "pdf_page": 75,
+          "paper_path": "pages/p-075.png",
+          "paper_sha256": "e4799d3c101ddb6fd5a9e2f126da21e9a82975887181bb41c3678870927755e2"
+        },
+        {
+          "printed": 61,
+          "pdf_page": 76,
+          "paper_path": "pages/p-076.png",
+          "paper_sha256": "c3932f08f3e6af8425f2ab4470497b6c1abf1fd01e173175f9bf769acef0eb8a"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 29,
+      "stable_id": "气象_1/029",
+      "paperStart": 61,
+      "paperEnd": 62,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印61–62，戴期，6段。",
+      "pages": [
+        {
+          "printed": 61,
+          "pdf_page": 76,
+          "paper_path": "pages/p-076.png",
+          "paper_sha256": "c3932f08f3e6af8425f2ab4470497b6c1abf1fd01e173175f9bf769acef0eb8a"
+        },
+        {
+          "printed": 62,
+          "pdf_page": 77,
+          "paper_path": "pages/p-077.png",
+          "paper_sha256": "55ed32e2182ab3513988fbc9c5b0a2b2196cecced4aedee05ceb16ee3c311ccf"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 30,
+      "stable_id": "气象_1/030",
+      "paperStart": 63,
+      "paperEnd": 66,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；9.7°C之多⋯•。→9.7°C之多……。。历史陈述保原，另给已核可靠资料的段下独立说明。 印63–66，林之光，7段。",
+      "pages": [
+        {
+          "printed": 63,
+          "pdf_page": 78,
+          "paper_path": "pages/p-078.png",
+          "paper_sha256": "c13a32408e60e18a9f11bef59cb3e4451cda124e2db4b43cb2432311eb57b2fa"
+        },
+        {
+          "printed": 64,
+          "pdf_page": 79,
+          "paper_path": "pages/p-079.png",
+          "paper_sha256": "ace3ae35d826865999512e0d554eda58f4cc444deffdf447a1ddddef959ec500"
+        },
+        {
+          "printed": 65,
+          "pdf_page": 80,
+          "paper_path": "pages/p-080.png",
+          "paper_sha256": "4cfa852cd5d2d80ac04ff389b6ecb1b2741fc47019e124cd047bc2d01e1647a9"
+        },
+        {
+          "printed": 66,
+          "pdf_page": 81,
+          "paper_path": "pages/p-081.png",
+          "paper_sha256": "c02e15f71bbeaa9d65233b4cd39d71f3add639f9a7b736ff37a1060e7670b931"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 31,
+      "stable_id": "气象_1/031",
+      "paperStart": 66,
+      "paperEnd": 69,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；1968~1969年→1968～1969年；不是笑话⋯•。→不是笑话……。。历史陈述保原，另给已核可靠资料的段下独立说明。 印66–69，林之光，8段。",
+      "pages": [
+        {
+          "printed": 66,
+          "pdf_page": 81,
+          "paper_path": "pages/p-081.png",
+          "paper_sha256": "c02e15f71bbeaa9d65233b4cd39d71f3add639f9a7b736ff37a1060e7670b931"
+        },
+        {
+          "printed": 67,
+          "pdf_page": 82,
+          "paper_path": "pages/p-082.png",
+          "paper_sha256": "e30eb6f246e2df0e6e5e21b2cffce00b997d8d23dc57a1ba9b10746a4384bdb7"
+        },
+        {
+          "printed": 68,
+          "pdf_page": 83,
+          "paper_path": "pages/p-083.png",
+          "paper_sha256": "848e8e29c541453e17c325ca8ea3090d03a5d90e842e6f9c77db9781ba87e598"
+        },
+        {
+          "printed": 69,
+          "pdf_page": 84,
+          "paper_path": "pages/p-084.png",
+          "paper_sha256": "55bed1de2b1b80460c3e27ae7e8af01d7eeb95b351b8848bb4e48d65ecd69a88"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 32,
+      "stable_id": "气象_1/032",
+      "paperStart": 69,
+      "paperEnd": 72,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "separate_modern_correction_candidate",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。历史陈述保原，另给已核可靠资料的段下独立说明。 印69–72，林之光，7段。",
+      "pages": [
+        {
+          "printed": 69,
+          "pdf_page": 84,
+          "paper_path": "pages/p-084.png",
+          "paper_sha256": "55bed1de2b1b80460c3e27ae7e8af01d7eeb95b351b8848bb4e48d65ecd69a88"
+        },
+        {
+          "printed": 70,
+          "pdf_page": 85,
+          "paper_path": "pages/p-085.png",
+          "paper_sha256": "ca106dbcad33c949de69c1427be7c25ebe07d4fb2ea0d433574a2d44124a86ba"
+        },
+        {
+          "printed": 71,
+          "pdf_page": 86,
+          "paper_path": "pages/p-086.png",
+          "paper_sha256": "b04fd5fd8bd3c88b10cf36e3da5b2d85ae124e0733f9e8810daf10ec72e2ed15"
+        },
+        {
+          "printed": 72,
+          "pdf_page": 87,
+          "paper_path": "pages/p-087.png",
+          "paper_sha256": "7bcb870a7d59e5348b77e1f5b1fab831510f6f599f5eaedc7423800d8eaee4f9"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 33,
+      "stable_id": "气象_1/033",
+      "paperStart": 72,
+      "paperEnd": 74,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印72–74，李天任，5段。",
+      "pages": [
+        {
+          "printed": 72,
+          "pdf_page": 87,
+          "paper_path": "pages/p-087.png",
+          "paper_sha256": "7bcb870a7d59e5348b77e1f5b1fab831510f6f599f5eaedc7423800d8eaee4f9"
+        },
+        {
+          "printed": 73,
+          "pdf_page": 88,
+          "paper_path": "pages/p-088.png",
+          "paper_sha256": "c1755f384848a26d94ec584e6294e2053b560af99a0d0023b73ac080221dd8a1"
+        },
+        {
+          "printed": 74,
+          "pdf_page": 89,
+          "paper_path": "pages/p-089.png",
+          "paper_sha256": "b1483d719e8145fe4cde8ee4064628d5d628e22e032b95046250e898338ab188"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 34,
+      "stable_id": "气象_1/034",
+      "paperStart": 74,
+      "paperEnd": 76,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；1000~3000米→1000～3000米；另方面爬过山后→另一方面爬过山后。 印74–76，王钧衡，10段。",
+      "pages": [
+        {
+          "printed": 74,
+          "pdf_page": 89,
+          "paper_path": "pages/p-089.png",
+          "paper_sha256": "b1483d719e8145fe4cde8ee4064628d5d628e22e032b95046250e898338ab188"
+        },
+        {
+          "printed": 75,
+          "pdf_page": 90,
+          "paper_path": "pages/p-090.png",
+          "paper_sha256": "f1a0cb4942dcabbb949277bf7d62708db778a83183bfda54d3dcfa2523ab95fe"
+        },
+        {
+          "printed": 76,
+          "pdf_page": 91,
+          "paper_path": "pages/p-091.png",
+          "paper_sha256": "107668034a8219700f2ca7cc1bc2c8839d158d82e38baeb85cbde3d3fb3bf036"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 35,
+      "stable_id": "气象_1/035",
+      "paperStart": 77,
+      "paperEnd": 79,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印77–79，卫杰文，5段。",
+      "pages": [
+        {
+          "printed": 77,
+          "pdf_page": 92,
+          "paper_path": "pages/p-092.png",
+          "paper_sha256": "d86084787d5672d707befc52a081cfa770d63a1fe14952b6ad3a342a8aa1cd53"
+        },
+        {
+          "printed": 78,
+          "pdf_page": 93,
+          "paper_path": "pages/p-093.png",
+          "paper_sha256": "9834f1c88b3acfc070f9d4b195f8a50ca872229202c6ba450da4a9510a3be013"
+        },
+        {
+          "printed": 79,
+          "pdf_page": 94,
+          "paper_path": "pages/p-094.png",
+          "paper_sha256": "6bc1b0214b5c60de0d4eb2ffb4330eac9ba1dac4406daa7a5c745749374ac8d2"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 36,
+      "stable_id": "气象_1/036",
+      "paperStart": 79,
+      "paperEnd": 81,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印79–81，李叔廷，5段。",
+      "pages": [
+        {
+          "printed": 79,
+          "pdf_page": 94,
+          "paper_path": "pages/p-094.png",
+          "paper_sha256": "6bc1b0214b5c60de0d4eb2ffb4330eac9ba1dac4406daa7a5c745749374ac8d2"
+        },
+        {
+          "printed": 80,
+          "pdf_page": 95,
+          "paper_path": "pages/p-095.png",
+          "paper_sha256": "75bbc61ae3d15adc99ab409fb97e2472d55945921348aebc4a25e98422cccbea"
+        },
+        {
+          "printed": 81,
+          "pdf_page": 96,
+          "paper_path": "pages/p-096.png",
+          "paper_sha256": "3c39adbc6f0da96f3ee82d71d60017f8237e4d29697e157b9cf685a7890d359f"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 37,
+      "stable_id": "气象_1/037",
+      "paperStart": 81,
+      "paperEnd": 82,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印81–82，卫杰文，7段。",
+      "pages": [
+        {
+          "printed": 81,
+          "pdf_page": 96,
+          "paper_path": "pages/p-096.png",
+          "paper_sha256": "3c39adbc6f0da96f3ee82d71d60017f8237e4d29697e157b9cf685a7890d359f"
+        },
+        {
+          "printed": 82,
+          "pdf_page": 97,
+          "paper_path": "pages/p-097.png",
+          "paper_sha256": "872d36e2c4cb9ef206dda3c5bd192f84d541617a086306234b72ab659ece4f05"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 38,
+      "stable_id": "气象_1/038",
+      "paperStart": 83,
+      "paperEnd": 84,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印83–84，卫杰文，5段。",
+      "pages": [
+        {
+          "printed": 83,
+          "pdf_page": 98,
+          "paper_path": "pages/p-098.png",
+          "paper_sha256": "bbacd6cf5b8c39b7ea3974b173df37084a863b444e709ef14dd0f43ced0c8cce"
+        },
+        {
+          "printed": 84,
+          "pdf_page": 99,
+          "paper_path": "pages/p-099.png",
+          "paper_sha256": "0d314f85753287ed60699f0bd51901be9dee407b3b6e088e129a40899b714713"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 39,
+      "stable_id": "气象_1/039",
+      "paperStart": 84,
+      "paperEnd": 87,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；同纬度上浙江省→同纬度上的浙江省；属热带、副热带→属热带副热带。历史陈述保原，另给已核可靠资料的段下独立说明。 印84–87，林之光，8段。",
+      "pages": [
+        {
+          "printed": 84,
+          "pdf_page": 99,
+          "paper_path": "pages/p-099.png",
+          "paper_sha256": "0d314f85753287ed60699f0bd51901be9dee407b3b6e088e129a40899b714713"
+        },
+        {
+          "printed": 85,
+          "pdf_page": 100,
+          "paper_path": "pages/p-100.png",
+          "paper_sha256": "4785628c40080a9a220719644560167cfaa19ac3e81939a4cb3e6561104e25d3"
+        },
+        {
+          "printed": 86,
+          "pdf_page": 101,
+          "paper_path": "pages/p-101.png",
+          "paper_sha256": "4d1caa64a2188f3f5179fad551aa16c26559afac89eea12bc3d01d08e820b485"
+        },
+        {
+          "printed": 87,
+          "pdf_page": 102,
+          "paper_path": "pages/p-102.png",
+          "paper_sha256": "b6259013b0e0c437cf9ac801195e36c6f9c4f7423c47072f413dbb001a98aa16"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 40,
+      "stable_id": "气象_1/040",
+      "paperStart": 87,
+      "paperEnd": 88,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印87–88，卫杰文，4段。",
+      "pages": [
+        {
+          "printed": 87,
+          "pdf_page": 102,
+          "paper_path": "pages/p-102.png",
+          "paper_sha256": "b6259013b0e0c437cf9ac801195e36c6f9c4f7423c47072f413dbb001a98aa16"
+        },
+        {
+          "printed": 88,
+          "pdf_page": 103,
+          "paper_path": "pages/p-103.png",
+          "paper_sha256": "a59181d1d6c792bc089c450f1608d68ed2c554ff87b6bbc0942aa0f3936bdf74"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 41,
+      "stable_id": "气象_1/041",
+      "paperStart": 88,
+      "paperEnd": 90,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印88–90，蒋德隆，2段。",
+      "pages": [
+        {
+          "printed": 88,
+          "pdf_page": 103,
+          "paper_path": "pages/p-103.png",
+          "paper_sha256": "a59181d1d6c792bc089c450f1608d68ed2c554ff87b6bbc0942aa0f3936bdf74"
+        },
+        {
+          "printed": 89,
+          "pdf_page": 104,
+          "paper_path": "pages/p-104.png",
+          "paper_sha256": "c30238f82db743a1959e0116a1ec238bfc535ba04868a1b2a336a533288aebfc"
+        },
+        {
+          "printed": 90,
+          "pdf_page": 105,
+          "paper_path": "pages/p-105.png",
+          "paper_sha256": "9519778eed2bd8fb0a7a694833b04d93928b288848d50b67c59c88a10d5c74e4"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 42,
+      "stable_id": "气象_1/042",
+      "paperStart": 90,
+      "paperEnd": 91,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印90–91，严济远，2段。",
+      "pages": [
+        {
+          "printed": 90,
+          "pdf_page": 105,
+          "paper_path": "pages/p-105.png",
+          "paper_sha256": "9519778eed2bd8fb0a7a694833b04d93928b288848d50b67c59c88a10d5c74e4"
+        },
+        {
+          "printed": 91,
+          "pdf_page": 106,
+          "paper_path": "pages/p-106.png",
+          "paper_sha256": "60bc0a5d85e0d39ec850e056408f496735742bbafb33cc900cf13dcc4132ea6b"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 43,
+      "stable_id": "气象_1/043",
+      "paperStart": 91,
+      "paperEnd": 93,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印91–93，杨炎明，8段。",
+      "pages": [
+        {
+          "printed": 91,
+          "pdf_page": 106,
+          "paper_path": "pages/p-106.png",
+          "paper_sha256": "60bc0a5d85e0d39ec850e056408f496735742bbafb33cc900cf13dcc4132ea6b"
+        },
+        {
+          "printed": 92,
+          "pdf_page": 107,
+          "paper_path": "pages/p-107.png",
+          "paper_sha256": "3c9696fb693db3a66676137d0f0b6bb7c82e2001ac57fb53a7765606bcdef252"
+        },
+        {
+          "printed": 93,
+          "pdf_page": 108,
+          "paper_path": "pages/p-108.png",
+          "paper_sha256": "9ced059aee4b95b720ad40f5dce15ffb3ccacec34b95b80e1938e595631a5045"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 44,
+      "stable_id": "气象_1/044",
+      "paperStart": 93,
+      "paperEnd": 95,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；只有全年10%左右→只有全年的10%左右；占全部年数23.4%→占全部年数的23.4%；8月平均降水量→8月的平均降水量。 印93–95，陈世训，2段。",
+      "pages": [
+        {
+          "printed": 93,
+          "pdf_page": 108,
+          "paper_path": "pages/p-108.png",
+          "paper_sha256": "9ced059aee4b95b720ad40f5dce15ffb3ccacec34b95b80e1938e595631a5045"
+        },
+        {
+          "printed": 94,
+          "pdf_page": 109,
+          "paper_path": "pages/p-109.png",
+          "paper_sha256": "3603f01102f5ede455553edc81a0251f88a283dc8f3cddcb6c6bf1fdc56aa438"
+        },
+        {
+          "printed": 95,
+          "pdf_page": 110,
+          "paper_path": "pages/p-110.png",
+          "paper_sha256": "c865ecb170b3031e6188d61e2d60b286e018d40ddae74b78724464c679f01c97"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 74,
+      "stable_id": "气象_1/074",
+      "paperStart": 146,
+      "paperEnd": 147,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "从题首至署名逐行实审；正文及署名、段界与当前校本一致。 印146–147，曹恩爵，4段。",
+      "pages": [
+        {
+          "printed": 146,
+          "pdf_page": 161,
+          "paper_path": "pages/p-161.png",
+          "paper_sha256": "e6669df2f1f35cb89e6d478ed8bf9270b5d1a2d3bc8177f2124d878f4a8e73b6"
+        },
+        {
+          "printed": 147,
+          "pdf_page": 162,
+          "paper_path": "pages/p-162.png",
+          "paper_sha256": "259a67e4fab017d031b4644331003fcdd19835f957e03a56d702fd5bc82477ed"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 75,
+      "stable_id": "气象_1/075",
+      "paperStart": 147,
+      "paperEnd": 148,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "从题首至署名逐行实审；空气中部分的水汽→空气中一部分的水汽。 印147–148，林春育，5段。",
+      "pages": [
+        {
+          "printed": 147,
+          "pdf_page": 162,
+          "paper_path": "pages/p-162.png",
+          "paper_sha256": "259a67e4fab017d031b4644331003fcdd19835f957e03a56d702fd5bc82477ed"
+        },
+        {
+          "printed": 148,
+          "pdf_page": 163,
+          "paper_path": "pages/p-163.png",
+          "paper_sha256": "68fdeb86b630329d6954642ad901f95d710fd2e0cc0c967388cbf5e7a49cf1b6"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    }
+  ],
+  "title_changes_deferred": [],
+  "source_review_required": [],
+  "sourceDecisionSHA256": "421d80d76f483a9a460a6e6aff95a15501393c16b744128806ad353e3e9a31ee"
+}

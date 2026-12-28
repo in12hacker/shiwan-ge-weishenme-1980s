@@ -1,0 +1,472 @@
+{
+  "scope": "20 genuinely previously unknown/no candidate original whole paper, 9 no change, 11 precise candidates; not publication",
+  "sourcePDFs": {
+    "动物_1": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+    "动物_2": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e"
+  },
+  "master": "31ca4ae",
+  "dataModels": {
+    "动物_1": {
+      "sha256": "d8cc5a3561fbd7d79ecedeb1a63e7f22d0cfdd5ccd2b3ca6805b32d9e2e89159",
+      "gitBlob": "d293737c02548c033d4752a7fd6690aa7ef27269"
+    },
+    "动物_2": {
+      "sha256": "6effab9e93908c1da580350389451d49dd2325ad20d57e4558a72fbfdbb7e766",
+      "gitBlob": "ad440aaf2d8d8673d2f14c26783573db1009bd67"
+    }
+  },
+  "records": [
+    {
+      "vol": "动物_1",
+      "id": 13,
+      "stableID": "动物_1/013",
+      "title": "为什么田螺生活在水中，而蜗牛却生活在陆地上？",
+      "author": "刘月英",
+      "paperPrint": [
+        26,
+        28
+      ],
+      "physicalPDFPages": [
+        40,
+        41,
+        42
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印27田螺/蜗牛两图；印26上前题，28下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "8f9b6bcee424ba7abb1a9c3cc8d37759489bbc9c409f935b059dc57fb8595662"
+    },
+    {
+      "vol": "动物_1",
+      "id": 37,
+      "stableID": "动物_1/037",
+      "title": "昆虫有没有“鼻子”和“耳朵”？",
+      "author": "陈宁生",
+      "paperPrint": [
+        68,
+        71
+      ],
+      "physicalPDFPages": [
+        82,
+        83,
+        84,
+        85
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 4,
+      "figureEvidence": "印68/69触角与口器组图、70听器和蝙蝠/飞蛾两组；71下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "fbafdda9793694283faea22f40466121fa7425a09a3e4a569c7a3a66f1fc593b"
+    },
+    {
+      "vol": "动物_1",
+      "id": 47,
+      "stableID": "动物_1/047",
+      "title": "蜻蜓为什么要“点水”？",
+      "author": "张作人",
+      "paperPrint": [
+        85,
+        86
+      ],
+      "physicalPDFPages": [
+        99,
+        100
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 1,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印85下水生阶段与羽化图，86下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "4ec33918e0f5e4c075efd9c31a3af7b2694e6828f0a855e7d49bf32d1b232a02"
+    },
+    {
+      "vol": "动物_1",
+      "id": 90,
+      "stableID": "动物_1/090",
+      "title": "为什么雷雨前或闷热天蚊虫特别多？",
+      "author": "孙仲康",
+      "paperPrint": [
+        154,
+        155
+      ],
+      "physicalPDFPages": [
+        168,
+        169
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 1,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印155上两图，154上蚊交配属前题，155下马蜂属后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "8bc3b7e3810220d066a6f1d3c0c0ea15f187428c5aea45e7d5535889d7670c6f"
+    },
+    {
+      "vol": "动物_1",
+      "id": 93,
+      "stableID": "动物_1/093",
+      "title": "为什么蜜蜂能知道什么地方可以采蜜？",
+      "author": "于瑞荣",
+      "paperPrint": [
+        158,
+        159
+      ],
+      "physicalPDFPages": [
+        172,
+        173
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印158三蜂分工，159双舞图",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "085d56063d88598a70c4ffc3371138af89c2fae97e3d0cd09914f57c60032b6f"
+    },
+    {
+      "vol": "动物_1",
+      "id": 99,
+      "stableID": "动物_1/099",
+      "title": "为什么蚂蚁会打仗？",
+      "author": "王世维",
+      "paperPrint": [
+        169,
+        170
+      ],
+      "physicalPDFPages": [
+        183,
+        184
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印169蚂蚁行径图，170蚁巢图",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "f030095992b49a6a9452c108bcdef52ca46c28b152cee39b18f4f318f2e96f4d"
+    },
+    {
+      "vol": "动物_1",
+      "id": 110,
+      "stableID": "动物_1/110",
+      "title": "为什么鱼体的两侧一般都长有侧线？",
+      "author": "裘永根　邵沅",
+      "paperPrint": [
+        188,
+        190
+      ],
+      "physicalPDFPages": [
+        202,
+        203,
+        204
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "印189侧线鱼组/狗鱼捕食图、190鱼与侧线剖面图",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "5f20b1be29533aae76523f418e003ab85aba7e14e995d1aa19254ff91778e85f"
+    },
+    {
+      "vol": "动物_1",
+      "id": 111,
+      "stableID": "动物_1/111",
+      "title": "从外形上能辨别鱼的雌雄吗？",
+      "author": "黄正一",
+      "paperPrint": [
+        191,
+        193
+      ],
+      "physicalPDFPages": [
+        205,
+        206,
+        207
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "印191两鱼组与192鱼图，193下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "edc649f3f14ce89fb76907483f2b3acb2c2b5cb089900943ddbe08ee2a567627"
+    },
+    {
+      "vol": "动物_1",
+      "id": 125,
+      "stableID": "动物_1/125",
+      "title": "鲤鱼为什么会跳水？",
+      "author": "陈素芝",
+      "paperPrint": [
+        217,
+        218
+      ],
+      "physicalPDFPages": [
+        231,
+        232
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印217鲤鱼跃水、218三种跃水场景；219另题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "dede1b237dcf7fa35d7cdea79a3db87977f24f433a3894b808a338ddf9c9d6b7"
+    },
+    {
+      "vol": "动物_1",
+      "id": 134,
+      "stableID": "动物_1/134",
+      "title": "为什么有的鱼能上岸或钻入泥中？",
+      "author": "邵沅",
+      "paperPrint": [
+        235,
+        237
+      ],
+      "physicalPDFPages": [
+        249,
+        250,
+        251
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "印235三底栖鱼组、236攀鲈、237肺鱼组",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "1df619524a330ef2613c759a2eba032a32cbc47345e1f35ac6e446aa0f0f0b16"
+    },
+    {
+      "vol": "动物_1",
+      "id": 135,
+      "stableID": "动物_1/135",
+      "title": "为什么菜市场上没有活的带鱼和黄鱼？",
+      "author": "曹玉茹、陈素芝",
+      "paperPrint": [
+        237,
+        239
+      ],
+      "physicalPDFPages": [
+        251,
+        252,
+        253
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印238多种鱼图，239下耳石属后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "0a5512197cc94e5f9b82f67ca9479f82b8a6dbfb061541d49c92274f936e3458"
+    },
+    {
+      "vol": "动物_1",
+      "id": 140,
+      "stableID": "动物_1/140",
+      "title": "河豚身体为什么会膨胀？",
+      "author": "张玉玲",
+      "paperPrint": [
+        246,
+        247
+      ],
+      "physicalPDFPages": [
+        260,
+        261
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印246河豚膨胀前后和水面防御情形；247下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "112191bae4275490bdbf398ccf55dce0f4d8a82c7c6df9b30579445830e02e56"
+    },
+    {
+      "vol": "动物_2",
+      "id": 5,
+      "stableID": "动物_2/005",
+      "title": "为什么雨天里青蛙的叫声特别大？",
+      "author": "童致校",
+      "paperPrint": [
+        9,
+        10
+      ],
+      "physicalPDFPages": [
+        23,
+        24
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印9雨蛙鸣叫图，10下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "3a581d6e85c36519c2bfce3f6d14a9c76e7e300a5fd6bec6adccda5a700a6e28"
+    },
+    {
+      "vol": "动物_2",
+      "id": 21,
+      "stableID": "动物_2/021",
+      "title": "响尾蛇的尾巴为什么会发响？",
+      "author": "方惠泰",
+      "paperPrint": [
+        38,
+        39
+      ],
+      "physicalPDFPages": [
+        52,
+        53
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印38哨子、39响尾蛇",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "2cfb9f1d98f139f50e3e68afe2823e27d3143d32a307b726027c9b14585a3b39"
+    },
+    {
+      "vol": "动物_2",
+      "id": 22,
+      "stableID": "动物_2/022",
+      "title": "为什么蛇长期不吃东西不会饿死？",
+      "author": "劳伯勋",
+      "paperPrint": [
+        39,
+        42
+      ],
+      "physicalPDFPages": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印40蝮蛇，42下变色龙后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "a1e9f12c00201b0868e36df3afe8ce5912431be157aff1dc2ad253874edca32b"
+    },
+    {
+      "vol": "动物_2",
+      "id": 24,
+      "stableID": "动物_2/024",
+      "title": "海龟为什么会流泪？",
+      "author": "刘浦山",
+      "paperPrint": [
+        44,
+        45
+      ],
+      "physicalPDFPages": [
+        58,
+        59
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印44海龟与头部盐腺图",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "616f79da1e35e2161c58db443a0dc80d7ffad0f53dd550f3166de06058ca1e8d"
+    },
+    {
+      "vol": "动物_2",
+      "id": 27,
+      "stableID": "动物_2/027",
+      "title": "壁虎的尾巴断后会钻到人耳朵里去吗？",
+      "author": "黄祝坚",
+      "paperPrint": [
+        48,
+        49
+      ],
+      "physicalPDFPages": [
+        62,
+        63
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印48壁虎与男孩图，49下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "41e318d77cd408a0fef3f70a55f4cf8d414b76079e49d03fa41416474a0bf946"
+    },
+    {
+      "vol": "动物_2",
+      "id": 32,
+      "stableID": "动物_2/032",
+      "title": "鸟类为什么会鸣叫？",
+      "author": "王承周",
+      "paperPrint": [
+        56,
+        57
+      ],
+      "physicalPDFPages": [
+        70,
+        71
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "印56鸟类两组图、57鸣鸟；58另题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "dbcdbd572f01799a4705d5ed694e77af6a1ab646f1e21adf758b79b7eaf81889"
+    },
+    {
+      "vol": "动物_2",
+      "id": 52,
+      "stableID": "动物_2/052",
+      "title": "为什么鹦鹉、八哥会学人话？",
+      "author": "王承周",
+      "paperPrint": [
+        87,
+        89
+      ],
+      "physicalPDFPages": [
+        101,
+        102,
+        103
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印88鹦鹉及八哥图，89下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "4843d2a4ee551ded5e03967b752d8f5bec6c55777abf632be7b96bcd3b7b8d1a"
+    },
+    {
+      "vol": "动物_2",
+      "id": 53,
+      "stableID": "动物_2/053",
+      "title": "为什么鸽子能从遥远的地方飞回自己的家？",
+      "author": "王世维",
+      "paperPrint": [
+        89,
+        92
+      ],
+      "physicalPDFPages": [
+        103,
+        104,
+        105,
+        106
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "印90鸽头像、91飞鸽与地景，92下后题",
+      "figureAuditScope": "paper attribution only; existing current bitmaps not fetched or modified",
+      "currentArticleSHA256": "a5d6807870c9c8ca190b616ecce4bbdd3951bd0d87d340fa4dc14e5a62388594"
+    }
+  ]
+}

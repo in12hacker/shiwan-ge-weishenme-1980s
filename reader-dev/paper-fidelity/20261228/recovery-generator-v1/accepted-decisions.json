@@ -1,0 +1,1057 @@
+{
+  "state": "new independent full paper scope only, local candidate; no old refused article/partial scope included",
+  "base": "31ca4ae637cb11129f0cea49a61a860ade36f27e",
+  "sources": [
+    {
+      "batch": 81,
+      "decisionSHA256": "f0f5f9e8a1e9a0c6e5a94eac96c055ef44cf468192cd9ccc4ffdd06395dca5d0",
+      "receiptSHA256": "8620d9ab7b2cc7131ab6c5671403c07e8843c942ed54fe48d83ffa87b9d411c5"
+    },
+    {
+      "batch": 82,
+      "decisionSHA256": "421d80d76f483a9a460a6e6aff95a15501393c16b744128806ad353e3e9a31ee",
+      "receiptSHA256": "421d80d76f483a9a460a6e6aff95a15501393c16b744128806ad353e3e9a31ee"
+    },
+    {
+      "batch": 83,
+      "decisionSHA256": "d879777aa81137e8578ad032f87032aa75576fe7b047b776c9748f112eb9b9c0",
+      "receiptSHA256": "ad01822a9709f4e481d757c3fe8f61ca7f68c4c3106e31153782e9fad499aa84"
+    },
+    {
+      "batch": 84,
+      "decisionSHA256": "6711862bb09793e35ebd7cd36ead81b20a9298db29b67960cf3e57273afb45f6",
+      "receiptSHA256": "e1ccdcf0ca1ab92d34e79a568648d1c4e0c46e017746fab9985c6d3129058d2e"
+    }
+  ],
+  "items": [
+    {
+      "vol": "动物_1",
+      "id": 90,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 1,
+          "after": [
+            "在人附近蚊虫特别多的原因。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 99,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "泥土⋯⋯",
+          "new": "泥土……"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "跟敌害跟竞争者",
+          "new": "跟敌害、跟竞争者"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "正在杀斗争",
+          "new": "正在咬杀斗争",
+          "py": "zhèng zài yǎo shā dòu zhēng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 110,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "安全地绕过暗礁和险滩。"
+          ]
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "鳉如美国盲鱼",
+          "new": "如美国的盲鳉鱼",
+          "py": "rú měi guó de máng jiāng yú"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 111,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "深海里的鱼，一般捕到的都是雌鱼；",
+          "new": "深海里的𩽾𩾌鱼，一般捕到的都是雌鱼；",
+          "py": "shēn hǎi lǐ de ān kāng yú yī bān bǔ dào de dōu shì cí yú"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "rendererRequirement": "Confirm Ext-B ruby for printed 𩽾(U+29F7E)𩾌(U+29F8C); evidence exact simplified fish glyphs in 300dpi crop; only if supported, do not silently normalize. Pronunciation ān kāng per CNS first glyph and Unihan-based dictionaries; second glyph source education ministry 鱇 kāng and HanziFinder simplified variant."
+    },
+    {
+      "vol": "动物_1",
+      "id": 125,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "1米以上。据科学家们的分析",
+          "new": "1米以上。鱼为什么会跳水呢？根据科学家们的分析",
+          "py": "mǐ yǐ shàng yú wèi shén me huì tiào shuǐ ne gēn jù kē xué jiā men de fēn xī"
+        },
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "1米以上。"
+          ]
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "船板地面",
+          "new": "船板、地面"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 140,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "title",
+          "old": "河豚身体为什么会膨胀？",
+          "new": "河豚的身体为什么会膨胀？",
+          "py": "hé tún de shēn tǐ wèi shén me huì péng zhàng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 21,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 4,
+          "after": [
+            "为什么它的尾巴会发出响声呢？"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 22,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "以大量的科研数据来证明蛇类惊人的耐饿能力："
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 27,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 4,
+          "after": [
+            "不要任意杀害。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 32,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "insert_before",
+          "p": 1,
+          "text": "黎明拂晓，太阳刚从东方升起，早起的麻雀开始在树枝上追逐跳跃，吱吱喳喳地喧闹。大公鸡也一跃而起，站立在高处，迎着朝霞，引吭高歌，与麻雀此呼彼应。新的一天又开始了。",
+          "py": "lí míng fú xiǎo tài yáng gāng cóng dōng fāng shēng qǐ zǎo qǐ de má què kāi shǐ zài shù zhī shàng zhuī zhú tiào yuè zhī zhī zhā zhā de xuān nào dà gōng jī yě yī yuè ér qǐ zhàn lì zài gāo chù yíng zhe zhāo xiá yǐn háng gāo gē yǔ má què cǐ hū bǐ yìng xīn de yī tiān yòu kāi shǐ le"
+        },
+        {
+          "kind": "insert_before",
+          "p": 1,
+          "text": "鸟类为什么会鸣叫？",
+          "py": "niǎo lèi wèi shén me huì míng jiào"
+        },
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "这种鸣叫是比较普遍的，音调也单纯。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": [],
+      "rendererRequirement": "Two distinct opening paragraphs inserted before prior p1 in order; current p1 untouched; source photo p56 1st text and next stand-alone question."
+    },
+    {
+      "vol": "动物_2",
+      "id": 53,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 6,
+          "after": [
+            "但结果却十之八九都飞向乙地。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 28,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "比较短，一般",
+          "new": "比较短的，一般",
+          "py": "bǐ jiào duǎn de yī bān"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "21～25日、沈阳",
+          "new": "21～25日，沈阳"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 30,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "9.7°C之多⋯•。",
+          "new": "9.7°C之多……。"
+        }
+      ],
+      "corrections": [
+        {
+          "after": 6,
+          "title": "现代科学补注",
+          "text": "原书的−72℃是历史说法。世界气象组织所核定的亚洲最低气温纪录为−67.8℃，北半球最低气温纪录为1991年格陵兰的−69.6℃。比较时须区分历史报道与经验证的气象站极值。",
+          "sources": [
+            "https://wmo.int/asu-map?map=Temp_014",
+            "https://public.wmo.int/media/press-release/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 31,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "1968~1969年",
+          "new": "1968～1969年"
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "不是笑话⋯•。",
+          "new": "不是笑话……。"
+        }
+      ],
+      "corrections": [
+        {
+          "after": 1,
+          "title": "现代科学补注",
+          "text": "原书−52.3℃是出版时的纪录。2023年1月22日，漠河阿木尔镇劲涛站实测−53℃，打破此前低温纪录；不同测站的实测值及其统计口径仍应分别看待。",
+          "sources": [
+            "https://smylzqx.alljournals.cn/smylz/article/pdf/20240722001#page=2"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 32,
+      "mode": "paper-layout-and-correction",
+      "changes": [],
+      "corrections": [
+        {
+          "after": 6,
+          "title": "现代科学补注",
+          "text": "按《降水量等级》国家标准，24小时雨量50.0–99.9毫米为暴雨，100.0–249.9毫米为大暴雨，250.0毫米及以上为特大暴雨。这与原书中叙述历史雨量时采用的阈值不完全相同。",
+          "sources": [
+            "https://www.cma.gov.cn/zfxxgk/gknr/flfgbz/bz/202209/P020220921551942529160.pdf#page=4"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 34,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "1000~3000米",
+          "new": "1000～3000米"
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "另方面爬过山后",
+          "new": "另一方面爬过山后",
+          "py": "lìng yī fāng miàn pá guò shān hòu"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 39,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "同纬度上浙江省",
+          "new": "同纬度上的浙江省",
+          "py": "tóng wěi dù shàng de zhè jiāng shěng"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "属热带、副热带",
+          "new": "属热带副热带"
+        }
+      ],
+      "corrections": [
+        {
+          "after": 8,
+          "title": "现代科学补注",
+          "text": "利用太阳能可以减少化石能源消耗，但设备制造、运输、土地利用和退役回收仍可能产生环境影响，不能理解为全生命周期绝对无污染。",
+          "sources": [
+            "https://www.energy.gov/sites/default/files/2021-09/Solar%20Futures%20Study.pdf#page=115"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 44,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "只有全年10%左右",
+          "new": "只有全年的10%左右",
+          "py": "zhǐ yǒu quán nián de zuǒ yòu"
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "占全部年数23.4%",
+          "new": "占全部年数的23.4%",
+          "py": "zhàn quán bù nián shù de"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "8月平均降水量",
+          "new": "8月的平均降水量",
+          "py": "yuè de píng jūn jiàng shuǐ liàng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 75,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "空气中部分的水汽",
+          "new": "空气中一部分的水汽",
+          "py": "kōng qì zhōng yī bù fèn de shuǐ qì"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "天文_1",
+      "id": 19,
+      "title": "宇宙中什么天体发出的射电最强烈？",
+      "author": "高树",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 3,
+          "after": [
+            "但是在宇宙中却并不算太少。"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "ef56479c5910ba95da2f3ae997d716cd1f763cd9abf36c81f65f6299b1090b82",
+          "title": "现代科学补注",
+          "text": "类星体并非整个异常巨大的天体，而是星系中心极其明亮的活动星系核，其能量主要来自物质向超大质量黑洞附近聚集。射电强度还要看波段与测量方式，不能用一组历史估计给所有天体固定排名。",
+          "sources": [
+            "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-are-active-galactic-nuclei/"
+          ],
+          "after": 4
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 3,
+      "paper_printed_range": [
+        41,
+        42
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 21,
+      "title": "宇宙中别的星星上有人吗？",
+      "author": "李竞",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "1978年一个",
+          "new": "1978年的一个",
+          "py": "nián de yí gè"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "afbe8d2ae18de143758d66f5ecbf309f64cebb94021ccfbe91fef792fa04163a",
+          "original_note_index": 2,
+          "original_note_text_sha256": "f0212e8b73ec43965017fcbea6252895b019da6057fce0035dcbb1a4946fb442",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 5
+        },
+        {
+          "anchor_original_p": 6,
+          "anchor_sha256": "17295b22654a92dc7015e2bbd9fd7bab3c64fcd8f95dfb8530100fb275efb710",
+          "original_note_index": 1,
+          "original_note_text_sha256": "9f149ff4d59ba2f3fc276ec860df56c91b3c5da8b9609113eeccd27725622c96",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 6
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        46,
+        48
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 22,
+      "title": "“飞碟”真是天外来客吗？",
+      "author": "韩溥",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "到1969年22年中",
+          "new": "到1969年的22年中",
+          "py": "dào nián de nián zhōng"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "生命是宇宙间普遍现象",
+          "new": "生命是宇宙间的普遍现象",
+          "py": "shēng mìng shì yǔ zhòu jiān de pǔ biàn xiàn xiàng"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "夭折不仅",
+          "new": "夭折，不仅"
+        },
+        {
+          "kind": "insert_after",
+          "p": 2,
+          "text": "“飞碟”果真是天外来客吗？",
+          "py": "fēi dié guǒ zhēn shì tiān wài lái kè ma"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "02f8b70c8e126943a60a3f516a953f58113d0db92c5370159da0f04ac283a62e",
+          "original_note_index": 1,
+          "original_note_text_sha256": "28b2cb0c835da2ddc0e3ea373cbe991809aa981a002e7d2d55ed2b7c2fce19c0",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 4
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        49,
+        51
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 28,
+      "title": "为什么地球的自转有时快有时慢？",
+      "author": "王国忠",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 5,
+          "after": [
+            "发生过什么怀疑。"
+          ]
+        },
+        {
+          "kind": "split",
+          "p": 12,
+          "after": [
+            "提出许多见解来："
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 1,
+          "anchor_sha256": "cc496a150e367beae6409c0e54245c1a265413bdc94cd59ad98b4ce1dd520ccc",
+          "title": "现代科学补注",
+          "text": "相对遥远恒星自转一周约23小时56分，是恒星日。通常说的一昼夜是平均太阳日，约24小时。",
+          "sources": [
+            "https://science.nasa.gov/earth/facts/"
+          ],
+          "after": 1
+        },
+        {
+          "anchor_original_p": 10,
+          "anchor_sha256": "08cac57ed7f24de21e39ebf6912c54ec423c3f6a8630e933146f15901e53e12b",
+          "title": "现代科学补注",
+          "text": "地球自转速率存在短期波动与长期趋势，不能把每月快慢或每世纪增长说成固定量。月球潮汐在长期使地球自转逐渐减慢，地球内部、海洋、大气与质量重新分布也影响转速。",
+          "sources": [
+            "https://eclipse.gsfc.nasa.gov/SEhelp/rotation.html",
+            "https://www.nasa.gov/science-research/earth-science/nasa-funded-studies-explain-how-climate-is-changing-earths-rotation/"
+          ],
+          "after": 11
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 15,
+      "paper_printed_range": [
+        60,
+        63
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 51,
+      "title": "月亮不发光，为什么却能发出无线电波？",
+      "author": "高树",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 1,
+          "anchor_sha256": "b7bab461814b8a37559b2f8635dbf7452e0a8e87029ed842df2a560d7b6584a7",
+          "title": "现代科学补注",
+          "text": "光是电磁辐射；热是由温差引起的能量传递，并不等同于某个波段。热传递包括传导、对流和辐射，只有热辐射借助电磁波传递。",
+          "sources": [
+            "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+          ],
+          "after": 1
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 4,
+          "anchor_sha256": "1ba8cc5f42e22ea5c30017c04dfc1fecdc0c429b06d5b5480ecf7b829aa85e97",
+          "original_note_index": 1,
+          "original_note_text_sha256": "bdf0686e7b017af013efb8228b6f6b51530a229c6cff313c6a5447f3f63c9c2c",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 4
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        104,
+        105
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 53,
+      "title": "太阳为什么能发光和热？",
+      "author": "韩溥",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "动力站，如果",
+          "new": "动力站。如果"
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "只消1分钟太阳发出的",
+          "new": "只消1分钟，太阳发出的"
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "太阳上氢的贮藏，至少",
+          "new": "太阳上氢的贮藏至少"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 7,
+          "anchor_sha256": "596c52b10730c4c100940d1acc7652341997cabb3ae2f2b36d077681aea084b0",
+          "title": "现代科学补注",
+          "text": "太阳目前由核心的氢核聚变维持能量供给。它不会始终保持现在的光度和大小，未来将演化成红巨星，后来留下白矮星。",
+          "sources": [
+            "https://science.nasa.gov/sun/facts/",
+            "https://science.nasa.gov/universe/stars/types/"
+          ],
+          "after": 7
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 7,
+      "paper_printed_range": [
+        107,
+        109
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 67,
+      "title": "怎样寻找行星？",
+      "author": "周志强",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "“姐妹”—-",
+          "new": "“姐妹”——"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "最亮的星星：",
+          "new": "最亮的星星；"
+        },
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "共同特点介绍一下："
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 12,
+          "anchor_sha256": "48954fdfaebf42b0164df14f3ed20eee066df31c63b3b4f38e72b3293dd7f8b2",
+          "original_note_index": 1,
+          "original_note_text_sha256": "959b107c6e4859fcc7e9ee540d5de9c491259246d065791d2939a2e24ef5f365",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 13
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 12,
+      "paper_printed_range": [
+        143,
+        145
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 76,
+      "title": "火星的两颗卫星告诉我们什么？",
+      "author": "徐时松",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "6515693ebc25b1a2764ea5e59307dc5a2fb6dcf8e94d9082dd804f68f6494dae",
+          "title": "现代科学补注",
+          "text": "火卫一和火卫二都是不规则形状的天然卫星，起源仍在研究中。谷神星则是近球形的矮行星，不能把几颗最大小行星都视为与火卫一、火卫二形状相同。",
+          "sources": [
+            "https://science.nasa.gov/mars/moons/",
+            "https://science.nasa.gov/dwarf-planets/ceres/facts/"
+          ],
+          "after": 3
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        163,
+        165
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 84,
+      "title": "天王星的光环是怎样发现的？",
+      "author": "阎林山、毛爱珍",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 1,
+          "after": [
+            "又陆续发现天王星和木星也有光环。"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "3a2b745aafbcae790ed576f9d7845cf8e9d0879b0ee2f470732dedf23144b945",
+          "title": "现代科学补注",
+          "text": "现在已确认天王星拥有13条光环。其赤道面和自转轴随行星整体大幅倾斜；木星、土星、天王星和海王星四颗巨行星均有环。",
+          "sources": [
+            "https://science.nasa.gov/uranus/facts/",
+            "https://science.nasa.gov/solar-system/planets/"
+          ],
+          "after": 3
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        184,
+        187
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 88,
+      "title": "太阳系的其他行星上有没有生物？",
+      "author": "李竞",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "表面满大小环形山",
+          "new": "表面满布大小环形山",
+          "py": "biǎo miàn mǎn bù dà xiǎo huán xíng shān"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 4,
+          "anchor_sha256": "8b0d1e6653cff5db7e99b8a398c0a155dcf0a042ce4a3bab5a2affbf7ef30cae",
+          "title": "现代科学补注",
+          "text": "水星两极永久阴影区可以保留水冰；其白天地表酷热并不意味着整个水星不存在水。",
+          "sources": [
+            "https://science.nasa.gov/mercury/facts/"
+          ],
+          "after": 4
+        },
+        {
+          "anchor_original_p": 9,
+          "anchor_sha256": "c06555acbe66427832807fade577d1c1ba5caa303784cc0fedadc906146264a1",
+          "title": "现代科学补注",
+          "text": "木卫二、土卫二等冰壳下存在液态水海洋的证据，使它们成为重要的生命探索目标。不过地球之外尚无经科学确认的生命，可能适居与已经发现生命是不同的判断。",
+          "sources": [
+            "https://science.nasa.gov/mission/europa-clipper/why-europa-overview/",
+            "https://science.nasa.gov/astrobiology/learning-resources/alp/explore-solar-system-signs-of-life/"
+          ],
+          "after": 9
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 6,
+          "anchor_sha256": "b8f255246a54ab33fcf1204becb13d3fc76d57b8496aa30d2de180411f05591d",
+          "original_note_index": 1,
+          "original_note_text_sha256": "390906fafafa5c341533e58211a905b571211a03c6a9200bda5cdd1f1e992b90",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 6
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 10,
+      "paper_printed_range": [
+        193,
+        196
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 89,
+      "title": "小行星是怎样发现的？",
+      "author": "徐青山",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "有什么行星。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 12,
+          "anchor_sha256": "09643138496b6e3ec910aa3448b65401e3b929295fa3b1b836f7e64cbc6adbd0",
+          "original_note_index": 2,
+          "original_note_text_sha256": "ff0d5e95299025e45736d4d5c32ee4dd28e18970a7a62f291f1f44e35d066e7a",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 13
+        },
+        {
+          "anchor_original_p": 13,
+          "anchor_sha256": "76383f99086f1a3433823540ad7fa22786fd9730c69c2103af4c9f03d58292ed",
+          "original_note_index": 1,
+          "original_note_text_sha256": "50be34a506e8cb81243d6edf9cbb9877fa38b51dffe7f0da99a46ea7c5d2c945",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 14
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 13,
+      "paper_printed_range": [
+        196,
+        200
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 90,
+      "title": "彗星是什么？",
+      "author": "湜介",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "彗星绕太阳转周期",
+          "new": "彗星绕太阳转的周期",
+          "py": "huì xīng rào tài yáng zhuǎn de zhōu qī"
+        },
+        {
+          "kind": "split",
+          "p": 8,
+          "after": [
+            "散布在广漠的宇宙空间里。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "aabb801ff664d42cade95e9f4b1428ae98824de8d714911603ab95590b01058d",
+          "original_note_index": 1,
+          "original_note_text_sha256": "43500606dd9721c4467f6b5173c3d7470c21c2a611d9ee151d51a275a118e9e0",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 3
+        },
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "fc5353c214d5fce4867eb11fcbbe64392c15e68be660fa2688e40e5f0e6b17d7",
+          "original_note_index": 2,
+          "original_note_text_sha256": "ba0fe812156270d96625becf11c03b0d253d88888b3b84f93ebb4d52a357d26f",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 2
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 8,
+      "paper_printed_range": [
+        201,
+        204
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 100,
+      "title": "恒星都是同样大小吗？",
+      "author": "钱伯辰",
+      "mode": "paper-full-scope-verified",
+      "changes": [],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "fb217811327edd06049626887ab8cc52ab8f49426f326690de19dd1e38178a14",
+          "title": "现代科学补注",
+          "text": "白矮星和中子星是恒星演化留下的致密遗骸，不是仍在进行常规核聚变的小恒星。中子星主要由极高密度物质组成，其内部状态还在研究；不能将它简单视为普通中子气体。",
+          "sources": [
+            "https://science.nasa.gov/universe/stars/types/"
+          ],
+          "after": 2
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        224,
+        227
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 105,
+      "title": "为什么有些恒星的亮度会变化？",
+      "author": "全和钧",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "因此变星是普遍，",
+          "new": "因此变星是普遍的，",
+          "py": "yīn cǐ biàn xīng shì pǔ biàn de"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 9,
+          "anchor_sha256": "093828654f79b47ed8fd4eb991740052a6f1c094f93db4591578f769c46cb051",
+          "original_note_index": 1,
+          "original_note_text_sha256": "f39174ea3f7cc0459d4877f257e4bc2fea645a3aa0d7a4017782b16cf6f7f1e6",
+          "instruction": "将已有科学补注在对应原段下展示；保留原字、来源及其它卡片，不重复新增。",
+          "after": 9
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 10,
+      "paper_printed_range": [
+        234,
+        236
+      ]
+    },
+    {
+      "vol": "气象_1",
+      "id": 114,
+      "mode": "paper-precise-OCR",
+      "author": "李叔廷",
+      "baseArticleGuardSHA256": "d20a319acf6e270959b6e17037b7384c203aa53cfdfaf82b49992c7b084b001c",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "都是漆成白色。",
+          "new": "都是漆成白色的。",
+          "py": "dōu shì qī chéng bái sè de",
+          "paperPrint": 217
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 116,
+      "mode": "paper-precise-OCR",
+      "author": "李叔廷",
+      "baseArticleGuardSHA256": "b7953c06bbfecfa22178a63efb17286dbb15bfdfd5c73149fffa71343931f933",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "某一瞬间",
+          "new": "某一瞬息间",
+          "py": "mǒu yī shùn xī jiān",
+          "paperPrint": 220
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    }
+  ]
+}

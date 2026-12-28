@@ -1,0 +1,637 @@
+{
+  "schema": "B83-independent-paper-scope",
+  "source_pdf": "《十万个为什么》天文_1.pdf",
+  "source_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "source_data_blob": "a366698ebce4016e41e4a7354449962243a79f04",
+  "baseline_ref": "31ca4ae",
+  "scope_ledger": "paper-scope-v9-recovered-metadata.json",
+  "scope_ledger_sha256": "359f1e7be449b93aff872b672cf771df92503dd13d87b9d20cec1b7a6a488d9d",
+  "unique_ids": 20,
+  "whole": 17,
+  "partial": 3,
+  "paper_evidence_records": 68,
+  "previous_B77_B80_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "stableId": "天文_1/019",
+      "title": "宇宙中什么天体发出的射电最强烈？",
+      "paper_author": "高树",
+      "printed_range": [
+        41,
+        42
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/019-printed-041.png",
+          "sha256": "dd3cb6ac81893227e4cb7a48f1abd9ddb97a790bfb4712be52e19d5458c0a7f4",
+          "pdf_page": 55
+        },
+        {
+          "path": "full-paper-evidence/019-printed-042.png",
+          "sha256": "19b71cae28c4918ea22a3c0567ae02885635c1a88169de582b026a0c532cce71",
+          "pdf_page": 56
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/021",
+      "title": "宇宙中别的星星上有人吗？",
+      "paper_author": "李竞",
+      "printed_range": [
+        46,
+        48
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/021-printed-046.png",
+          "sha256": "74a183e7056828c394753695e804d32e0da0dbc1489144cf1cfd6938434e1f25",
+          "pdf_page": 60
+        },
+        {
+          "path": "full-paper-evidence/021-printed-047.png",
+          "sha256": "982a47d0086d623389d5a4612a85873e51f6865db8922090c0e29ad97800a379",
+          "pdf_page": 61
+        },
+        {
+          "path": "full-paper-evidence/021-printed-048.png",
+          "sha256": "306229a62081d7248d4e0100fb83893c51f5e72b8a06876281c4ab98f7c866fa",
+          "pdf_page": 62
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/022",
+      "title": "“飞碟”真是天外来客吗？",
+      "paper_author": "韩溥",
+      "printed_range": [
+        49,
+        51
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/022-printed-049.png",
+          "sha256": "69b9e8b1a13aceea311297365bef26eb1230be177e638c67b453cf4df38ad8dd",
+          "pdf_page": 63
+        },
+        {
+          "path": "full-paper-evidence/022-printed-050.png",
+          "sha256": "bd6229d9cbdf9883aa40d134a914397ca450ac20117b4ce916a7b39f480d1060",
+          "pdf_page": 64
+        },
+        {
+          "path": "full-paper-evidence/022-printed-051.png",
+          "sha256": "417f109285eef34e9b085d9b53eec4ed2a92fd3f140b32a5b25fd20843f73388",
+          "pdf_page": 65
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/026",
+      "title": "为什么我们感觉不到地球在转动？",
+      "paper_author": "戴文赛、湜介",
+      "printed_range": [
+        55,
+        58
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "partial_ordinary_only",
+      "public_text_compatibility": "limited_preserve_existing",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/026-printed-055.png",
+          "sha256": "6afd5b4d7a1b2737dc2173326f8416054a1ed1e86b79af4f8fcb352c22170dba",
+          "pdf_page": 69
+        },
+        {
+          "path": "full-paper-evidence/026-printed-056.png",
+          "sha256": "ae2c20cc092be8d6498e35c9d99f11859301cdac86496e3a71d1185f34bce31a",
+          "pdf_page": 70
+        },
+        {
+          "path": "full-paper-evidence/026-printed-057.png",
+          "sha256": "cd526e27a7cf8a08e73dc5483a52027833346fcc658a3241e0bbce867b2c6af0",
+          "pdf_page": 71
+        },
+        {
+          "path": "full-paper-evidence/026-printed-058.png",
+          "sha256": "c8d2b56bbd5b5d877e47242e780022a363b08d5a04e541282af3891a1276c7a9",
+          "pdf_page": 72
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/028",
+      "title": "为什么地球的自转有时快有时慢？",
+      "paper_author": "王国忠",
+      "printed_range": [
+        60,
+        63
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/028-printed-060.png",
+          "sha256": "9c5e9c51b4b3eb338ea5fc35db058b079b5f868d51a6708873ffeadf65e65855",
+          "pdf_page": 74
+        },
+        {
+          "path": "full-paper-evidence/028-printed-061.png",
+          "sha256": "81e102f230b7b57d10480c8ca181a303d6fb0e3a8284cdd024b85f07d1f39e7f",
+          "pdf_page": 75
+        },
+        {
+          "path": "full-paper-evidence/028-printed-062.png",
+          "sha256": "0921389c7b9c5d86277798d82a47817591633feab02ec139405b05ca7cf4f397",
+          "pdf_page": 76
+        },
+        {
+          "path": "full-paper-evidence/028-printed-063.png",
+          "sha256": "2528297ebebc17ee37b4fa784d1963f7e0f0a3b366731bc4b5749f3e6d8f8485",
+          "pdf_page": 77
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/051",
+      "title": "月亮不发光，为什么却能发出无线电波？",
+      "paper_author": "高树",
+      "printed_range": [
+        104,
+        105
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/051-printed-104.png",
+          "sha256": "f60f52c2f9b67af12f5d5338b05f0b866964118966e2764572f6d6bfc0b100f0",
+          "pdf_page": 118
+        },
+        {
+          "path": "full-paper-evidence/051-printed-105.png",
+          "sha256": "53278d7e9733dab85a773c309e7077486a1e26936778d192c3fca4a40f37918b",
+          "pdf_page": 119
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/053",
+      "title": "太阳为什么能发光和热？",
+      "paper_author": "韩溥",
+      "printed_range": [
+        107,
+        109
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/053-printed-107.png",
+          "sha256": "333e462e8f528007cfd30ef1f9d4777115534f46531720d9bb136528ef1dbb87",
+          "pdf_page": 121
+        },
+        {
+          "path": "full-paper-evidence/053-printed-108.png",
+          "sha256": "53571ca767bcae33330b8846e6152167a7fc57b9e1ad3f40581b140d38a7d8cc",
+          "pdf_page": 122
+        },
+        {
+          "path": "full-paper-evidence/053-printed-109.png",
+          "sha256": "82aefcf64ff5f62acfd64132fc91ae59b7cf9a0f2611a50b036481b810a176da",
+          "pdf_page": 123
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/054",
+      "title": "太阳的温度是怎样知道的？",
+      "paper_author": "韩溥",
+      "printed_range": [
+        109,
+        111
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "partial_ordinary_only",
+      "public_text_compatibility": "limited_preserve_existing",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/054-printed-109.png",
+          "sha256": "82aefcf64ff5f62acfd64132fc91ae59b7cf9a0f2611a50b036481b810a176da",
+          "pdf_page": 123
+        },
+        {
+          "path": "full-paper-evidence/054-printed-110.png",
+          "sha256": "66f1f6bec9f40f9991f34fe66727dfa46d5e75849fde07fcfe2af9dacceaaa86",
+          "pdf_page": 124
+        },
+        {
+          "path": "full-paper-evidence/054-printed-111.png",
+          "sha256": "602e63bee103827598d5f42014293d9d7df9bdff0825f339f36311daf0f27987",
+          "pdf_page": 125
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/056",
+      "title": "太阳上的黑子是什么？",
+      "paper_author": "石工",
+      "printed_range": [
+        115,
+        117
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "partial_ordinary_only",
+      "public_text_compatibility": "limited_preserve_existing",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/056-printed-115.png",
+          "sha256": "f9c3c8005028a734585170ac66c6fbe88d0406c58120010d44e1bf4b2b855814",
+          "pdf_page": 129
+        },
+        {
+          "path": "full-paper-evidence/056-printed-116.png",
+          "sha256": "4187cd5cdf747407989ffebbe2a1d2ceb79e8fa6176cfb102a25dda82caa742b",
+          "pdf_page": 130
+        },
+        {
+          "path": "full-paper-evidence/056-printed-117.png",
+          "sha256": "08f756b11728d7ab2b95ef20f00b5f3c8670e1b13264cf9404608782fda31f7e",
+          "pdf_page": 131
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/067",
+      "title": "怎样寻找行星？",
+      "paper_author": "周志强",
+      "printed_range": [
+        143,
+        145
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/067-printed-143.png",
+          "sha256": "c4060518249f115581f73dc3bcc9012bf89793193b842f39884a7c82b02a855b",
+          "pdf_page": 157
+        },
+        {
+          "path": "full-paper-evidence/067-printed-144.png",
+          "sha256": "a9320a5429a710989d8bb1345807456a9154e82180adf23bb99eb81c20bc90c3",
+          "pdf_page": 158
+        },
+        {
+          "path": "full-paper-evidence/067-printed-145.png",
+          "sha256": "17e930a4cbcd22c9ab66c21cc4d0777b86d8e3248dc6d97c251d7b452d2c2d68",
+          "pdf_page": 159
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/076",
+      "title": "火星的两颗卫星告诉我们什么？",
+      "paper_author": "徐时松",
+      "printed_range": [
+        163,
+        165
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/076-printed-163.png",
+          "sha256": "78ba23f088f446648c4c479d0b525434c20f0c1deb41dd80e713790fc2ca6766",
+          "pdf_page": 177
+        },
+        {
+          "path": "full-paper-evidence/076-printed-164.png",
+          "sha256": "f7740a1563346c9854db3260b282e76d1d925431c6b477b594f02aa6d96ae3bc",
+          "pdf_page": 178
+        },
+        {
+          "path": "full-paper-evidence/076-printed-165.png",
+          "sha256": "c29869e6ce948e162bd49f0d2d20ee71173f43e6d8e946dd058e230da56976f9",
+          "pdf_page": 179
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/083",
+      "title": "太阳系还有第十颗大行星吗？",
+      "paper_author": "向英",
+      "printed_range": [
+        181,
+        184
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/083-printed-181.png",
+          "sha256": "deff003f2c32dc4b58b062eae6a5ac2f00ddb91f38154904c493a95d064fc6ee",
+          "pdf_page": 195
+        },
+        {
+          "path": "full-paper-evidence/083-printed-182.png",
+          "sha256": "26c18804035d0bf0127ec46d9a6e2fb4e801bf520686a7d34c8406295508e11a",
+          "pdf_page": 196
+        },
+        {
+          "path": "full-paper-evidence/083-printed-183.png",
+          "sha256": "68f369ddfb4e8b3869485dc9d386e96817c5c385efbc9828d2f9eaa4b64dac77",
+          "pdf_page": 197
+        },
+        {
+          "path": "full-paper-evidence/083-printed-184.png",
+          "sha256": "74a8869db4fba202965fa34f911d371ee14c25b82c9362df33106f96d7e63e14",
+          "pdf_page": 198
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/084",
+      "title": "天王星的光环是怎样发现的？",
+      "paper_author": "阎林山、毛爱珍",
+      "printed_range": [
+        184,
+        187
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/084-printed-184.png",
+          "sha256": "74a8869db4fba202965fa34f911d371ee14c25b82c9362df33106f96d7e63e14",
+          "pdf_page": 198
+        },
+        {
+          "path": "full-paper-evidence/084-printed-185.png",
+          "sha256": "ab7900a43477008841ede97d08ed30d4ac16571b488b89708f3e3f6ba6377491",
+          "pdf_page": 199
+        },
+        {
+          "path": "full-paper-evidence/084-printed-186.png",
+          "sha256": "04c8f0092113e86fa702bf660587212bbaea78f0f94c5cb66a2da231a03ab856",
+          "pdf_page": 200
+        },
+        {
+          "path": "full-paper-evidence/084-printed-187.png",
+          "sha256": "73e3505457d18b17ed4c6355cafaecb8be2369aa926e656b6213464f352e1cdb",
+          "pdf_page": 201
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/088",
+      "title": "太阳系的其他行星上有没有生物？",
+      "paper_author": "李竞",
+      "printed_range": [
+        193,
+        196
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/088-printed-193.png",
+          "sha256": "c8cf25d7c2d9b636d44aed416ce988d0959a1c5802266034157857eefc9f64e0",
+          "pdf_page": 207
+        },
+        {
+          "path": "full-paper-evidence/088-printed-194.png",
+          "sha256": "5f33cf4d55fdfc190521a15e2f8d54d19091d4812de1df4a99f59620c9be8a56",
+          "pdf_page": 208
+        },
+        {
+          "path": "full-paper-evidence/088-printed-195.png",
+          "sha256": "2957c81e28c1e1c346017e4259585e98e20f5a88e3f3bec06ab6785eb756a473",
+          "pdf_page": 209
+        },
+        {
+          "path": "full-paper-evidence/088-printed-196.png",
+          "sha256": "ff4fedb73ad29324fe74a07b0af0b122d15b5d0b97056410006fdcd459057917",
+          "pdf_page": 210
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/089",
+      "title": "小行星是怎样发现的？",
+      "paper_author": "徐青山",
+      "printed_range": [
+        196,
+        200
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/089-printed-196.png",
+          "sha256": "ff4fedb73ad29324fe74a07b0af0b122d15b5d0b97056410006fdcd459057917",
+          "pdf_page": 210
+        },
+        {
+          "path": "full-paper-evidence/089-printed-197.png",
+          "sha256": "be37953fb19de9e4da7fa54b7e4cbdd5f4f9c44be9241779031a26438ac26df9",
+          "pdf_page": 211
+        },
+        {
+          "path": "full-paper-evidence/089-printed-198.png",
+          "sha256": "9ea220ac00b924c83b721c415abe3c8c5259d9a21091c1a75467665e48839a60",
+          "pdf_page": 212
+        },
+        {
+          "path": "full-paper-evidence/089-printed-199.png",
+          "sha256": "aaec08170a4e98ba2a0cace23dbd28bbdab9819f73606669f490d9c15c4fc1e9",
+          "pdf_page": 213
+        },
+        {
+          "path": "full-paper-evidence/089-printed-200.png",
+          "sha256": "e5a601a5d759d091e2b78d4a58a1db3ce87cc54e631ea83ad960ed6661b4cac4",
+          "pdf_page": 214
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/090",
+      "title": "彗星是什么？",
+      "paper_author": "湜介",
+      "printed_range": [
+        201,
+        204
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/090-printed-201.png",
+          "sha256": "35ac43220e17fce8738143e6831ad43e7a8ffa4063b6226a1bc725acee518925",
+          "pdf_page": 215
+        },
+        {
+          "path": "full-paper-evidence/090-printed-202.png",
+          "sha256": "315e19fe5650900e0fe9091d56bab33892402084c70bf4789df764aedfb4620e",
+          "pdf_page": 216
+        },
+        {
+          "path": "full-paper-evidence/090-printed-203.png",
+          "sha256": "1612dbd511eebc7e84ea7c829b9d7b198aecf1f4a2b0384ddab080bf7fd647e5",
+          "pdf_page": 217
+        },
+        {
+          "path": "full-paper-evidence/090-printed-204.png",
+          "sha256": "a6b2c1d4f1305cb64bd23a8dd8c4e32a9e7d196031462dc93c7f2975932b1a43",
+          "pdf_page": 218
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/094",
+      "title": "为什么要观测流星？",
+      "paper_author": "高树",
+      "printed_range": [
+        210,
+        212
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/094-printed-210.png",
+          "sha256": "a69b65dce8730cb4eabc6d91adf92f9f4c23c4cc500e4a0c07eaf6cae721cf35",
+          "pdf_page": 224
+        },
+        {
+          "path": "full-paper-evidence/094-printed-211.png",
+          "sha256": "f8c073ca5dba42aa5cdd9fdbb7754a132804cefe5dcfd163a78019f37a69e0c0",
+          "pdf_page": 225
+        },
+        {
+          "path": "full-paper-evidence/094-printed-212.png",
+          "sha256": "a68a13895683ecd2031d19eb504331a8d2fe4d49d8257858ce74b69b418c300d",
+          "pdf_page": 226
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/097",
+      "title": "为什么要研究陨石？",
+      "paper_author": "卞德培",
+      "printed_range": [
+        217,
+        220
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/097-printed-217.png",
+          "sha256": "cba2404acafe375ead785aed721ee8da80cd76b2bace0d7ccf287868bddd3262",
+          "pdf_page": 231
+        },
+        {
+          "path": "full-paper-evidence/097-printed-218.png",
+          "sha256": "ba462402c4c5c82325c2363592a745f6a8358f54dce04ae8e0a9364eeada12f7",
+          "pdf_page": 232
+        },
+        {
+          "path": "full-paper-evidence/097-printed-219.png",
+          "sha256": "eaf0c7e045a6066739e86aab584107c9ba6868ba667c0c76244a4ecdeb2f2ae8",
+          "pdf_page": 233
+        },
+        {
+          "path": "full-paper-evidence/097-printed-220.png",
+          "sha256": "2a3b83433f001eb4cab5b74982c983377bd6542f83bdec4809282b1d271a67ba",
+          "pdf_page": 234
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/100",
+      "title": "恒星都是同样大小吗？",
+      "paper_author": "钱伯辰",
+      "printed_range": [
+        224,
+        227
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/100-printed-224.png",
+          "sha256": "4fb6b92a4aa6ce5bdd2420034dd2829b29e1d4dcc014fe4e8158f8efba346ff1",
+          "pdf_page": 238
+        },
+        {
+          "path": "full-paper-evidence/100-printed-225.png",
+          "sha256": "de16185d9196bdccb49e84a61e2b65a7919675c9a735ad645918f9bc551d72e8",
+          "pdf_page": 239
+        },
+        {
+          "path": "full-paper-evidence/100-printed-226.png",
+          "sha256": "75fe5bdce603de777ce1e374238e3cc771a83c8aefbfafbee28781e5f40aebb1",
+          "pdf_page": 240
+        },
+        {
+          "path": "full-paper-evidence/100-printed-227.png",
+          "sha256": "ca870989b843144087ec6c08cc0fe3dd24c1a19bfac4e3c1ead027940593f376",
+          "pdf_page": 241
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/105",
+      "title": "为什么有些恒星的亮度会变化？",
+      "paper_author": "全和钧",
+      "printed_range": [
+        234,
+        236
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "public_text_compatibility": "ordinary_paper_review_complete",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/105-printed-234.png",
+          "sha256": "66e60b33b3f644e6b8190481b122a28ecba32b8e772197816c328422ac887878",
+          "pdf_page": 248
+        },
+        {
+          "path": "full-paper-evidence/105-printed-235.png",
+          "sha256": "02eb1a54c365b65099841a9389bd021e1195ff67afac3658430e9348d8e009bf",
+          "pdf_page": 249
+        },
+        {
+          "path": "full-paper-evidence/105-printed-236.png",
+          "sha256": "b52bff1e6c8c023df577830c5953f4976489483e281de50be003b635ac211e32",
+          "pdf_page": 250
+        }
+      ]
+    }
+  ]
+}
