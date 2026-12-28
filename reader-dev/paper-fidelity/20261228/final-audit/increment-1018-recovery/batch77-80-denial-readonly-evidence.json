@@ -1,0 +1,339 @@
+[
+  {
+    "path": "电子版/data/search.js",
+    "beforeBlob": "034b25baa0820af9410519327a5f70f3c30c9328",
+    "deniedCandidateBlob": "47f5dc03729894d40ca1853c447408e4e7f5cc05",
+    "phraseBefore": 2,
+    "phraseAfter": 2,
+    "changed": [
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          87
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          95
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          98
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          101
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          114
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          115
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_1",
+          117
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_2",
+          3
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》动物_2",
+          12
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          70
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          107
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          108
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          109
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          137
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          111
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          112
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          122
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          125
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          126
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》天文_1",
+          127
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          45
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          46
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          47
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          52
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          55
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          62
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          64
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          84
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          85
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          86
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      },
+      {
+        "id": [
+          "《十万个为什么》气象_1",
+          96
+        ],
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "titleSame": true
+      }
+    ],
+    "action": "read-only metadata comparison; denied object not retried"
+  },
+  {
+    "path": "电子版/data/vols/动物_2.js",
+    "beforeBlob": "ad440aaf2d8d8673d2f14c26783573db1009bd67",
+    "deniedCandidateBlob": "6a5c1e8ab8288d3dfd922a9545ba380b585cd186",
+    "phraseBefore": 0,
+    "phraseAfter": 0,
+    "changed": [
+      {
+        "id": 3,
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "changedKeys": [
+          "chars",
+          "paras",
+          "py",
+          "paperLayoutV1"
+        ],
+        "accessBefore": {
+          "publicSafeView": null,
+          "publicArchiveOnly": null
+        },
+        "accessAfter": {
+          "publicSafeView": null,
+          "publicArchiveOnly": null
+        }
+      },
+      {
+        "id": 12,
+        "phraseBefore": 0,
+        "phraseAfter": 0,
+        "changedKeys": [
+          "chars",
+          "paras",
+          "py",
+          "paperLayoutV1"
+        ],
+        "accessBefore": {
+          "publicSafeView": null,
+          "publicArchiveOnly": null
+        },
+        "accessAfter": {
+          "publicSafeView": null,
+          "publicArchiveOnly": null
+        }
+      }
+    ],
+    "action": "read-only metadata comparison; denied object not retried"
+  }
+]

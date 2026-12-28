@@ -1,0 +1,54 @@
+{
+  "actualMaster": "31ca4ae637cb11129f0cea49a61a860ade36f27e",
+  "actualPages": "75f110c73d8476e152d30a1d333457b458188527",
+  "previousDevelopment": "3e0119377d7cb948bdad84585e1bc5c1146685b6",
+  "actualVerifiedUnique": 1018,
+  "newOfficialVerifiedReleases": [
+    {
+      "workflow": 52309563975,
+      "HTTP": 47,
+      "Chrome": 31
+    },
+    {
+      "workflow": 52311895421,
+      "HTTP": 36,
+      "Chrome": 22
+    },
+    {
+      "workflow": 52313924622,
+      "HTTP": 36,
+      "Chrome": 25
+    }
+  ],
+  "scope": {
+    "scope": {
+      "whole_explicit": 946,
+      "processed_type_unknown": 874,
+      "partial_explicit": 98
+    },
+    "electronic": {
+      "explicit_paper_no_change_no_candidate": 316,
+      "rendered_candidate_with_delta": 1067,
+      "no_exact_electronic_decision_reconstructed": 457,
+      "decision_prepared_not_rendered_or_no_delta": 21,
+      "draft_only_pending_candidate": 57
+    },
+    "publication": {
+      "not_in_these_confirmed_paper_batches": 831,
+      "B16_49_plus_132_confirmed_online_decision": 888,
+      "B72_76_confirmed_online_decision": 25,
+      "B61_66_confirmed_online_decision": 31,
+      "B56_60_confirmed_online_decision": 19,
+      "B77_80_native_rejected_bundle_unpublished": 38,
+      "B68_71_confirmed_online_decision": 22,
+      "B50_55_confirmed_online_decision": 33,
+      "B34_31_rejected_unpublished": 31
+    },
+    "durableV5Whole": 717,
+    "reconstructedReportedWhole": 229,
+    "explicitNoChange": 316
+  },
+  "integrity": "Whole original paper visually completed 946 based on previous actual checks; 717 durable v5 compact records +229 individually reconstructed from contemporaneous independent full-paper reports, but original temporary paper images and full receipt files unavailable. Preserve status and do not redo automatically; explicitly not fully artifact-reverifiable. Original source PDFs are restored separately. No vague machine OCR inferred whole.",
+  "denied": "B77–80 two explicit Git blob denials, 48 other blob approvals, all38 unchanged online; read-only check no new restriction phrase, access unchanged, nevertheless no retry/splitting or tree/ref created; old31 refusals also unchanged.",
+  "recovery": "Cloud workspace lost; renewed empty disk confirmed. Reconstructed only metadata from exact durable Git and contemporaneous independent reports; old paper render/receipt bytes not restored, no duplicate production. Current 14 originals available from authorized master, preserved exact Git."
+}
