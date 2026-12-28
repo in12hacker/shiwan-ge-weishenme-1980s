@@ -1,0 +1,267 @@
+{
+  "master": "dc4215cbedeb4759a8a1fdb18a58a6160b3449b3",
+  "pages": "bfe954768ed967c4212500c12eb59308fbe28a5f",
+  "base_master": "e7632d9eb9ef90eb6ff6725e51351bb03a20d06e",
+  "base_pages": "d612c8731e0959405d344edc38351dbb24e0f93b",
+  "batches": [
+    47,
+    48,
+    49
+  ],
+  "stable_ids": [
+    [
+      "地学_1",
+      74
+    ],
+    [
+      "物理_1",
+      6
+    ],
+    [
+      "物理_1",
+      16
+    ],
+    [
+      "物理_1",
+      20
+    ],
+    [
+      "物理_1",
+      24
+    ],
+    [
+      "物理_1",
+      58
+    ],
+    [
+      "物理_1",
+      66
+    ],
+    [
+      "动物_1",
+      102
+    ],
+    [
+      "动物_1",
+      123
+    ],
+    [
+      "动物_2",
+      35
+    ],
+    [
+      "动物_2",
+      46
+    ]
+  ],
+  "final_paths": [
+    {
+      "path": "电子版/export/地学_1/074.html",
+      "before_blob": "0158b2461c3dec847e672b5438d6e06ea0cdbe52",
+      "after_blob": "76f7228716a73c48a27f6945bee6118db14353c2",
+      "before_sha256": "733bd99177e92ba822a9f302fdd680a0ec885b02cb2d90628b76addd730bced8",
+      "after_sha256": "ade3ff631bccc4ed5a6add05e60fde6576ef3155419a99e55a820bd06a22e351",
+      "before_bytes": 32740,
+      "after_bytes": 32740
+    },
+    {
+      "path": "电子版/data/vols/地学_1.js",
+      "before_blob": "ab25c00ddf40693a22487c9c465b5847b864a373",
+      "after_blob": "93da44ec11fcc9c1c47dcdbc272681800390e409",
+      "before_sha256": "788128a355709f302d22ee40df576f639f50c9a6bc3729c3ad4bc31d0a3bf707",
+      "after_sha256": "06e3932bac64b85c27a6e9f63071e83b2158f72e1e80f0ea8079685d80ac6791",
+      "before_bytes": 1011344,
+      "after_bytes": 1011365
+    },
+    {
+      "path": "电子版/export/books/地学_1.html",
+      "before_blob": "af1c3a9f9cfa822865a92963a90f063436c9a3e4",
+      "after_blob": "9d016312c8f97d63710ecaf0627951ebbe961589",
+      "before_sha256": "36597a0f0e3c029e0395303d2c53c746710444e872d593b6961bdd7355c2dcfe",
+      "after_sha256": "234ea355c2474eed19d0ce7c5c5f8e76b8ffb9e4cfddd53fcdda183145dabc86",
+      "before_bytes": 3886089,
+      "after_bytes": 3886089
+    },
+    {
+      "path": "电子版/data/search.js",
+      "before_blob": "ff4dfaed652a7d11fba5bed7d33ea28e3e592580",
+      "after_blob": "874776eae8ceeab945d3370ecc22cf990a914067",
+      "before_sha256": "cb94eb76fd31fcf49b514afaa930782c1f4a9674e7a6ff9a78782944a933ad67",
+      "after_sha256": "f2e97cfc37e72f5bb9ec2d1c30e955914b0853af6ffad30ea47e3192de179532",
+      "before_bytes": 4417810,
+      "after_bytes": 4417974
+    },
+    {
+      "path": "index.html",
+      "before_blob": "c25701fef0d2687e077b3b3e72b9c8c07cb88f57",
+      "after_blob": "2194efb8433d3c7365e575c8b88fc00ffbdae423",
+      "before_sha256": "a3c7685fefe1db976dcce1732cb0c332ff6c176ffa2e3e4e1b3790abf53ac25d",
+      "after_sha256": "3a90caa1f297f9420669275ca714c694bcd20e1d1320761749692b8626307200",
+      "before_bytes": 10892,
+      "after_bytes": 10887
+    },
+    {
+      "path": "电子版/index.html",
+      "before_blob": "bba011b1ac43b058d96450e6bf8e9aa0e6d17b17",
+      "after_blob": "6115d2a03a17a3d28924394d26a76f3fcaddab78",
+      "before_sha256": "2b1e69d1ead188ea6f1d079f2085e834ffccce3dd7f947f33b4a98ca5f287531",
+      "after_sha256": "abef2956b55b6d5c48a3f133b621d855b3925627f048ff1eadd088e29010588f",
+      "before_bytes": 4857,
+      "after_bytes": 4852
+    },
+    {
+      "path": "电子版/data/manifest.js",
+      "before_blob": "332f33eba5728894ec0d015361da6aa87b2ef6f8",
+      "after_blob": "15158d954d9f488d3eef45d8bcb4962a99722001",
+      "before_sha256": "2f3d4f751375e053c5c5c5bbcf7310ec49f8b41d62fb53af2ba9bc3a580cdd3a",
+      "after_sha256": "e779973b9fe2736201c24c6a539574228b416bc4210cba923d3cb69fc355d25c",
+      "before_bytes": 2567,
+      "after_bytes": 2562
+    },
+    {
+      "path": "电子版/export/物理_1/006.html",
+      "before_blob": "567e1ead11d55bc431e50bddcdced7e8fa1d754e",
+      "after_blob": "4acc3adb31d7b9ae39e2253e65a54bf81c840755",
+      "before_sha256": "ac4bf6cec24779302b9dee45f78839f637b648f10f5b67eed2468c75ff3fd387",
+      "after_sha256": "04f25792982462d511aa9331a84cde81a99627456aa3a4a1e00312cc0a30f1c6",
+      "before_bytes": 23238,
+      "after_bytes": 23171
+    },
+    {
+      "path": "电子版/export/物理_1/016.html",
+      "before_blob": "821d2b8688889b10cad8abbe15b972e9671abe82",
+      "after_blob": "7aa5e9a7fae08daad1c752739200673a0334ef3a",
+      "before_sha256": "a014e21d9359f5a1ac602b6766d373694daa46a4cbc8f99a9b505b667e816a08",
+      "after_sha256": "406424f5790cbdcef52326dea6fd97d626c2db9e58bca8a21bc3c3a96ba4e5a0",
+      "before_bytes": 23392,
+      "after_bytes": 23424
+    },
+    {
+      "path": "电子版/export/物理_1/020.html",
+      "before_blob": "8f7c0e0e2fe20cad8c366b01548ba4ab56add131",
+      "after_blob": "27b7e2a6c389b8c233e8b8bc0df27c057fd87181",
+      "before_sha256": "8c5bf704763e08e56e41e990d7c5281f6192b35f546e72fe4bda932eb285f1b9",
+      "after_sha256": "2e8a4ed56df63ae179bbcdd9109d88c7a2ae5fd1f0092359c66182a637ca5f20",
+      "before_bytes": 18986,
+      "after_bytes": 19043
+    },
+    {
+      "path": "电子版/export/物理_1/024.html",
+      "before_blob": "429d2f3a95a76953271fbb1e16c34c0b25abe2a2",
+      "after_blob": "26a270e031793cbd2fb4440085ec289571733281",
+      "before_sha256": "36ac1b659ee5932c492c3cb725f1307de53914e4642ecc11761c70021bce09f2",
+      "after_sha256": "4e9cb08ae4c03f2c5e4b1c733cd82ae0241e2147e020d7216d87564393ec3590",
+      "before_bytes": 17204,
+      "after_bytes": 17236
+    },
+    {
+      "path": "电子版/export/物理_1/058.html",
+      "before_blob": "be68e385cf305d4c64b0f5dd90dfe29f9a32a3e0",
+      "after_blob": "cccf8b1d86677d2d049553f906fbf27a131d608f",
+      "before_sha256": "b583d7f53da5d94fd8d42f02c7aa45c1b7ddd284b3a549bfe86984715ec7b6c8",
+      "after_sha256": "de879a78458c1f3e68c644047f4af0e4c8abe5a3632b1810da2ca829688d63b6",
+      "before_bytes": 26484,
+      "after_bytes": 26575
+    },
+    {
+      "path": "电子版/export/物理_1/066.html",
+      "before_blob": "3b4d2a9d7f8f83656cbf1752422ec31c24e5d1a6",
+      "after_blob": "1e4411572ab4d30e41876f84016ee48dadda15ac",
+      "before_sha256": "f1893fc23b3a11ae4de5edf00ebb9ba540e93fc462143b9e5c5a9d83b4a2c593",
+      "after_sha256": "d40fcd2aac4c31b9cfdbd4f42c459f1bfaee9f02d0c040cce811b26faa550cb0",
+      "before_bytes": 43623,
+      "after_bytes": 43655
+    },
+    {
+      "path": "电子版/data/vols/物理_1.js",
+      "before_blob": "423f6a6320f89f9dd9df615af33f42e151f1aa18",
+      "after_blob": "8932f7745683cfd7d17adf1fffc2e626c6cd6cbf",
+      "before_sha256": "c5974766423fef21d4fcdf47037b45579c61888bd6040080245a72a36454e7c1",
+      "after_sha256": "47523464ba0a84277158f7a50561ccee97e6e2198a212952d492a8a4c9c759c0",
+      "before_bytes": 804294,
+      "after_bytes": 804471
+    },
+    {
+      "path": "电子版/export/books/物理_1.html",
+      "before_blob": "85c310259c33bbaa2edcd7eb4d6f4672398c1dd6",
+      "after_blob": "7c589c34240cd280feeecab4ce56372bda6338fa",
+      "before_sha256": "f8ecb66f1c56dd699886bc7c52c3da87a8ff89287db02a80d0d8333174aaf7a4",
+      "after_sha256": "16e5fc4d012f4dda8679811c8e64382466e5e6a63215bd9a6b4bc5fc1e03468f",
+      "before_bytes": 3070779,
+      "after_bytes": 3070956
+    },
+    {
+      "path": "电子版/export/动物_1/102.html",
+      "before_blob": "dccfdf00a58848a70ed6562a96126c431392455d",
+      "after_blob": "efc50938c44b7eda3a7a50ab42f102ce73d463fe",
+      "before_sha256": "64ac3aeaf79c72009c56dfdfee8ac51d8ce1164c96c7f46d954907a72c3d6da7",
+      "after_sha256": "c8ec393d28f8bc754878f0a72ee0c8c5df35cc64312a39034f1f4dff477a66f1",
+      "before_bytes": 30718,
+      "after_bytes": 31084
+    },
+    {
+      "path": "电子版/export/动物_1/123.html",
+      "before_blob": "e294dac26736027fb132b81f39adfd9bfa549ffc",
+      "after_blob": "5d70d49f99090df7ea6898b4123a027ba12b6937",
+      "before_sha256": "c229fa22365ac4e8c09b929dbb8bddcc4d4218a7f8e3f493dd0c20d4d154aca3",
+      "after_sha256": "d028ea79655f8453c9e76da73c77338cb3300285e6c505c02279fa66e246ed41",
+      "before_bytes": 19873,
+      "after_bytes": 20911
+    },
+    {
+      "path": "电子版/data/vols/动物_1.js",
+      "before_blob": "902a96a58f6f986534566dd34fb5e400acd1592c",
+      "after_blob": "26dc2dcc2d68f45001ad907fd61612f857e80382",
+      "before_sha256": "b5eaa5063c00133bdd4fda57b3a68011f4285b6da81d4a1fb7b7de0f10e32160",
+      "after_sha256": "f5c4bfb647a85e4fd643fdcaa46300c94672a00318a67b086e38cbcc8f5d5451",
+      "before_bytes": 945465,
+      "after_bytes": 946200
+    },
+    {
+      "path": "电子版/export/books/动物_1.html",
+      "before_blob": "05f09f80939e40c10c0d7c46ca56ba413c9a9bac",
+      "after_blob": "ec68b134ab231f2cf54efa1e3456beacc588e5a5",
+      "before_sha256": "3d70da0bf6d45514d4011a07ad8d991a213aacded2838d14dad1e32792f7166b",
+      "after_sha256": "382604fc64286bfff7e74621640a01e46040f69ffac5b7415941031f02ec51e4",
+      "before_bytes": 3630985,
+      "after_bytes": 3632389
+    },
+    {
+      "path": "电子版/export/动物_2/035.html",
+      "before_blob": "55361a172a9075147560c1e22f67c7351c5ffa00",
+      "after_blob": "19e04e36c351d38250ea1f8dd4cd30e4e198d118",
+      "before_sha256": "14fc4e45ae3c152bca9f63e8fe9ea1fad786bc458292dc11472485d6414e12f3",
+      "after_sha256": "404b8a63b7f4030885c28997013b39e9ac0fbeb278d78da8bf6c09b7617d5ce4",
+      "before_bytes": 45043,
+      "after_bytes": 44932
+    },
+    {
+      "path": "电子版/export/动物_2/046.html",
+      "before_blob": "b96b511a48df08496fee52d43f7e98fee6de9bf0",
+      "after_blob": "6d9cd1000f46f8852e12a07e5a93d1fefe404599",
+      "before_sha256": "313a26efe4cc714257031de77952d8d7270ad1353b096e75676e989b69d74b29",
+      "after_sha256": "3f4d349010c8df8357d2833afc9eaf88436279310b584a46484d063489e72a53",
+      "before_bytes": 20032,
+      "after_bytes": 20127
+    },
+    {
+      "path": "电子版/data/vols/动物_2.js",
+      "before_blob": "d46b244fe91e07f2087e645b8ee0e256c238bdfa",
+      "after_blob": "7349fc3c17c959a3ed75b229cdd7c7058eb5fc77",
+      "before_sha256": "cc440648996309a44cb2d33a51ca7a0e58f10ee287583b91ded89aef63b75fe2",
+      "after_sha256": "abcd33a11463d01ace35858b4d27c9e3dee1503994de46f51961769592a7a875",
+      "before_bytes": 922026,
+      "after_bytes": 922073
+    },
+    {
+      "path": "电子版/export/books/动物_2.html",
+      "before_blob": "7358e1df830f67ef8ecc8fe1fc4bd0668686a48e",
+      "after_blob": "37bc2dc7fe75e2f61ace5ea1ccb7e9c13cd208a1",
+      "before_sha256": "0a5d9995d088b172fba750c8df0d3d5f2bee613f787b65dc6c81218ecd83a5bf",
+      "after_sha256": "ff28fa640b6345e226c4fc30cee1f66d8ba3ae2963bfa81ba515b54ee56075b7",
+      "before_bytes": 3474664,
+      "after_bytes": 3474648
+    }
+  ],
+  "status": "approved candidate exact Git verified"
+}

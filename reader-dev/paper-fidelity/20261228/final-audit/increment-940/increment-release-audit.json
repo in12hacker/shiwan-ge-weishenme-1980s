@@ -1,0 +1,61 @@
+{
+  "productionMaster": "a2af85224d5bc859b51e7c276ca045991ce60315",
+  "productionPages": "52878b00ef9f548118c74f7a09d1392e08695996",
+  "previousDevelopment": "fa65e89bf1fdd8c3584015365967a79ebafca984",
+  "scopeMetadataSHA256": "40033aed50032df9822c4214e56310ff1f151d07d9346f96d383160040d81ec2",
+  "totals": {
+    "total": 1918,
+    "scope": {
+      "processed_type_unknown": 1103,
+      "whole_explicit": 717,
+      "partial_explicit": 98
+    },
+    "electronic": {
+      "no_exact_electronic_decision_reconstructed": 686,
+      "rendered_candidate_with_delta": 968,
+      "decision_prepared_not_rendered_or_no_delta": 21,
+      "explicit_paper_no_change_no_candidate": 186,
+      "draft_only_pending_candidate": 57
+    },
+    "explicitPaperNoChange": 186,
+    "targetedNoNewChangeExplicit": 28,
+    "historicalRestorationCandidateIds": 153,
+    "paperPublicationState": {
+      "not_in_these_confirmed_paper_batches": 930,
+      "B16_49_plus_132_confirmed_online_decision": 888,
+      "B61_63_next_candidate_only": 17,
+      "B56_60_confirmed_online_decision": 19,
+      "B50_55_confirmed_online_decision": 33,
+      "B34_31_rejected_unpublished": 31
+    }
+  },
+  "actualReleases": [
+    {
+      "receipt": "batch47-49-final-cumulative-receipt.json",
+      "sha256": "8f05f94a936fd73f3fcb5e5df3a4fef07190505133efd64ce715ceeb07a9dd51",
+      "workflow": 52301867368,
+      "http": 23,
+      "realUI": 11,
+      "status": "complete PASS"
+    },
+    {
+      "receipt": "batch50-55-final-cumulative-receipt.json",
+      "sha256": "eff357755367c4d66d61cd9ca5226464f20da3e6792f98b69b0f181acb680747",
+      "workflow": 52304879869,
+      "http": 48,
+      "realUI": 33,
+      "status": "complete PASS"
+    },
+    {
+      "receipt": "batch56-60-final-cumulative-receipt.json",
+      "sha256": "ec32d06cbf9f6323831e61869d2511d5366233bcdbaf9fd69df39bef53f754bc",
+      "workflow": 52307149121,
+      "http": 34,
+      "realUI": 19,
+      "status": "complete PASS"
+    }
+  ],
+  "scopePolicy": "Historical printed body and images retained, parallel modern notes and tail reminders. 31 prior refused not changed; 132 substantive separate correction remains approved. Only explicit whole/partial evidence counted; candidate != publication; historical B1–15 and image coverage separate. Original 14 PDFs and 6012 media unchanged. Staging and production branch unaffected by development audit merge.",
+  "paperEvidenceNew": 36,
+  "newCandidatesNotPublished": 17
+}
