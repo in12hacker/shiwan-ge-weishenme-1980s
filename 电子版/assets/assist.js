@@ -148,7 +148,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     toastT = setTimeout(function () { toastEl.classList.remove('show'); }, 2800);
   }
   function roots() { try { return (cfg.roots ? cfg.roots() : []).filter(Boolean); } catch (e) { return []; } }
-  function paras(root) { return [].slice.call((root || document).querySelectorAll('p')); }
+  function paras(root) { return [].slice.call((root || document).querySelectorAll('p')).filter(function(p){ return !p.closest('[data-paper-correction],[data-paper-safety-tail]'); }); }
 
   /* ---------- 段落文本与锚点包裹（拼音 ruby 结构安全） ---------- */
   function baseTextOf(node) {
