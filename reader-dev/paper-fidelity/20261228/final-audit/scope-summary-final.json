@@ -1,0 +1,44 @@
+{
+  "known_public_stable_ids": 1918,
+  "paper_original_count": 1919,
+  "historical_archive_extra": 1,
+  "paper_scope": {
+    "processed_type_unknown": 1243,
+    "partial_explicit": 98,
+    "whole_explicit": 577
+  },
+  "explicit_full_paper_no_change": 114,
+  "targeted_no_new_change": 25,
+  "released_unique_paper_revision_B16_plus": 877,
+  "explicit_source_operations_unique": 599,
+  "explicit_modern_correction_unique": 457,
+  "explicit_new_tail_unique": 157,
+  "prior_rejected_still_pending": 31,
+  "counts_by_volume": {
+    "地学_1": 58,
+    "动物_2": 89,
+    "植物_2": 62,
+    "气象_1": 14,
+    "化学_1": 85,
+    "医学_2": 128,
+    "动物_1": 42,
+    "化学_2": 83,
+    "植物_1": 46,
+    "医学_1": 130,
+    "物理_2": 72,
+    "数学_1": 31,
+    "天文_1": 11,
+    "物理_1": 26
+  },
+  "master": "e7632d9eb9ef90eb6ff6725e51351bb03a20d06e",
+  "pages": "d612c8731e0959405d344edc38351dbb24e0f93b",
+  "old_development_parent": "85cf5c7b37ac7913ab8e39a1071153da1fb57b6b",
+  "original_assets": {
+    "master_media_and_scan_blob_count": 6012,
+    "original_pdf_count": 14,
+    "unchanged_from_old_development": true,
+    "public_pages_7995_all_match_master": true
+  },
+  "source_ledger_sha256": "0942e2d424a86000e1e7041663cfc2877b6b4aa5da451613567f5abc670c39a6",
+  "limits": "Scope processed evidence is not a claim of exact full-paper fidelity; missing complete proofs remain. Earlier historical text restoration and ordinary narration fixes tracked separately. Counts overlap. This is metadata only."
+}

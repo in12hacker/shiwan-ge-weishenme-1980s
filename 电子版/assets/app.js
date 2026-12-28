@@ -97,7 +97,7 @@
     var syl = py ? py.split(' ') : [], i = 0, out = '';
     for (var k = 0; k < text.length; k++) {
       var ch = text[k];
-      if (/[\u4e00-\u9fff]/.test(ch)) {
+      if (/[\u3400-\u9fff]/.test(ch)) {
         var rt = syl[i++] || '';
         // 相邻 ruby 之间没有天然断点，补 wbr 保证各引擎都能逐字换行
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
@@ -113,7 +113,7 @@
     a.paras.forEach(function (t, i) {
       var syl = (a.py[i] || '').split(' '), k = 0;
       for (var j = 0; j < t.length; j++) {
-        if (/[\u4e00-\u9fff]/.test(t[j])) {
+        if (/[\u3400-\u9fff]/.test(t[j])) {
           if (a.rare.indexOf(t[j]) >= 0 && !map[t[j]]) map[t[j]] = syl[k];
           k++;
         }
@@ -294,13 +294,24 @@
           '原页第 ' + x.page + ' 页</figcaption></figure>';
       }).join('') + '</div>';
   }
+  function paperTableHtml(a,i,pyOn) {
+    var table=(a.paperTables||[]).find(function(t){return t.paragraph===i+1;});
+    if(!table || a.publicSafeView || a.publicArchiveOnly) return '';
+    var tokens=(a.py[i]||'').split(/\s+/),at=0;
+    return '<p class="paper-original-table" role="table" style="display:table;width:100%;border-collapse:collapse;font-size:.9em;text-indent:0">'+table.rows.map(function(row){
+      return '<span role="row" style="display:table-row">'+row.map(function(cell){
+        var n=(cell.match(/[\u3400-\u9fff]/g)||[]).length,py=tokens.slice(at,at+n).join(' ');at+=n;
+        return '<span role="cell" style="display:table-cell;padding:.22em .28em;border-bottom:1px solid #b9c6b9;text-align:left">'+rich(cell,pyOn?py:null)+'</span>';
+      }).join(' ')+'</span>';
+    }).join('\n')+'</p>';
+  }
   function contentHtml(a) {
     if (!a || !a.paras || !a.paras.length)
       return '<p style="text-indent:0;color:#999">这一篇没有可用的文字。</p>';
     var pyOn = state.py || state.kids;
     var out = '';
     a.paras.forEach(function (txt, i) {
-      out += '<p>' + rich(txt, pyOn ? a.py[i] : null) + '</p>' + paperCorrectionHtml(a,i+1);
+      out += (paperTableHtml(a,i,pyOn) || ('<p>' + rich(txt, pyOn ? a.py[i] : null) + '</p>')) + paperCorrectionHtml(a,i+1);
     });
     if (a.author) out += '<div class="author">（' + esc(a.author) + '）</div>';
     if (!pyOn) out += rareHtml(a);
@@ -562,7 +573,7 @@
       byParagraph.set(n,(byParagraph.get(n)||'')+markup);
     });
     a.paras.forEach(function (txt, i) {
-      html += '<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>' + paperCorrectionHtml(a,i+1) + (byParagraph.get(i+1)||'');
+      html += (paperTableHtml(a,i,state.py || state.kids) || ('<p>' + rich(txt, (state.py || state.kids) ? a.py[i] : null) + '</p>')) + paperCorrectionHtml(a,i+1) + (byParagraph.get(i+1)||'');
     });
     if (a.author) html += '<p style="text-align:right;text-indent:0">（' + esc(a.author) + '）</p>';
     var imgs = illusOf(a);
