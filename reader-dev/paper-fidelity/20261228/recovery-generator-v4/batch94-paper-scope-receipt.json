@@ -1,0 +1,470 @@
+{
+  "scope": "20 genuinely unknown full-paper records from v12, existing old electronic candidates; no old denied IDs or known full receipts reopened; 107 not counted, stopped at historical animal experiment, no new edits",
+  "sourcePDFs": {
+    "动物_2": {
+      "path": "/workspace/scratch/77adc51b8d62/recovered-book/《十万个为什么》动物_2.pdf",
+      "sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e"
+    }
+  },
+  "master": "0d764a",
+  "dataModels": {
+    "动物_2": {
+      "sha256": "d06d1f027b0095f32d8fac2e4abe0c90e41c1b4d7880ee4322205b68141bd1db",
+      "gitBlob": "094a094a107306463b356d7b407a0de75cc4791f"
+    }
+  },
+  "records": [
+    {
+      "vol": "动物_2",
+      "id": 101,
+      "stableID": "动物_2/101",
+      "title": "为什么把麝鼠叫做“软黄金”？",
+      "author": "张曼丽",
+      "paperPrint": [
+        164,
+        166
+      ],
+      "physicalPDFPages": [
+        178,
+        179,
+        180
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "165麝鼠",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "81f33b97b77803d9db15e56dcd9fea93be1d9d31bacdc827e8a13591fa76d614"
+    },
+    {
+      "vol": "动物_2",
+      "id": 102,
+      "stableID": "动物_2/102",
+      "title": "鼹鼠为什么怕阳光照射？",
+      "author": "刘浦山",
+      "paperPrint": [
+        166,
+        167
+      ],
+      "physicalPDFPages": [
+        180,
+        181
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "166地下鼹鼠、167地上鼹鼠",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "b645e70ce7090083723d4988a41fb35884ec62490f7da1a4fbac50e09645420a"
+    },
+    {
+      "vol": "动物_2",
+      "id": 103,
+      "stableID": "动物_2/103",
+      "title": "为什么袋鼠只分布在少数地区？",
+      "author": "翟人杰",
+      "paperPrint": [
+        167,
+        169
+      ],
+      "physicalPDFPages": [
+        181,
+        182,
+        183
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "168袋鼠组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "68b5575d4d746050f9018a8349020ab3f05d0aa04f455bc2281fe096005b73f0"
+    },
+    {
+      "vol": "动物_2",
+      "id": 104,
+      "stableID": "动物_2/104",
+      "title": "黄鼠狼是益兽还是害兽？",
+      "author": "黄正一",
+      "paperPrint": [
+        170,
+        171
+      ],
+      "physicalPDFPages": [
+        184,
+        185
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "170黄鼬",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "8682e664fa5f8a59893d57eb2407e82e582f1c4ce08bb3bb690f886dd987181e"
+    },
+    {
+      "vol": "动物_2",
+      "id": 105,
+      "stableID": "动物_2/105",
+      "title": "黄鼠狼为什么能吃刺猬？",
+      "author": "梁传诗",
+      "paperPrint": [
+        171,
+        172
+      ],
+      "physicalPDFPages": [
+        185,
+        186
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 0,
+      "figureEvidence": "纯文字",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "bb03855fd6683075f161822b7032634e3749c2b1f43e8e2d426ff946b1555145"
+    },
+    {
+      "vol": "动物_2",
+      "id": 106,
+      "stableID": "动物_2/106",
+      "title": "蝙蝠是老鼠变来的吗？",
+      "author": "张曼丽",
+      "paperPrint": [
+        172,
+        174
+      ],
+      "physicalPDFPages": [
+        186,
+        187,
+        188
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 4,
+      "figureEvidence": "173蝙蝠头、鸟头、鸟翼；174蝙蝠倒挂及翼组图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "2aee2ee7ad2a6bbbf9cec074fdbf701d491ec7f1b066d9315f7d59e1b2adbcf7"
+    },
+    {
+      "vol": "动物_2",
+      "id": 108,
+      "stableID": "动物_2/108",
+      "title": "为什么许多蝙蝠睡觉都是将身体倒挂着？",
+      "author": "汪松",
+      "paperPrint": [
+        177,
+        178
+      ],
+      "physicalPDFPages": [
+        191,
+        192
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "177倒挂；178休息及飞行",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "3f5e7d3380815e3f9695fa6e6ceec973f1d2bf346388cc2fe75d3a804f09d3c1"
+    },
+    {
+      "vol": "动物_2",
+      "id": 109,
+      "stableID": "动物_2/109",
+      "title": "河狸为什么要筑堤？",
+      "author": "许维枢",
+      "paperPrint": [
+        179,
+        180
+      ],
+      "physicalPDFPages": [
+        193,
+        194
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "179河狸、180堤巢",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "39a614fddc2208ade2718a480fd3c58b0e4fafff3e0db97134dab0508259f70b"
+    },
+    {
+      "vol": "动物_2",
+      "id": 111,
+      "stableID": "动物_2/111",
+      "title": "豪猪身上为什么长许多棘针？",
+      "author": "王承周",
+      "paperPrint": [
+        181,
+        183
+      ],
+      "physicalPDFPages": [
+        195,
+        196,
+        197
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "181豪猪、182遇敌",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "012c292c30847e8095dd5fbd333bcbf1dee80f3dece2fdb5d3aacf6cd1920ec4"
+    },
+    {
+      "vol": "动物_2",
+      "id": 112,
+      "stableID": "动物_2/112",
+      "title": "为什么说大熊猫是稀有珍奇动物？",
+      "author": "张曼丽",
+      "paperPrint": [
+        183,
+        185
+      ],
+      "physicalPDFPages": [
+        197,
+        198,
+        199
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "183熊猫",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "a1bad4f6216d05a2ffb35bfd954cdb43e63da9a092415f56d9963dddf0c9add9"
+    },
+    {
+      "vol": "动物_2",
+      "id": 113,
+      "stableID": "动物_2/113",
+      "title": "人工繁殖大熊猫为什么特别难？",
+      "author": "汪松",
+      "paperPrint": [
+        185,
+        186
+      ],
+      "physicalPDFPages": [
+        199,
+        200
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "185饲养熊猫",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "6f017646f59abb02fc63aa59cb332bd967cec549144299e52d4b07342102aeb8"
+    },
+    {
+      "vol": "动物_2",
+      "id": 114,
+      "stableID": "动物_2/114",
+      "title": "为什么水中会有哺乳动物？",
+      "author": "虞快",
+      "paperPrint": [
+        186,
+        189
+      ],
+      "physicalPDFPages": [
+        200,
+        201,
+        202,
+        203
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "187鲸、189抹香鲸",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "fa89feedcb8117f4b8dbac83c8955e0439b3d6470f8a895da7271832a15157c5"
+    },
+    {
+      "vol": "动物_2",
+      "id": 115,
+      "stableID": "动物_2/115",
+      "title": "从古到今最大的动物是什么？",
+      "author": "刘后一",
+      "paperPrint": [
+        189,
+        191
+      ],
+      "physicalPDFPages": [
+        203,
+        204,
+        205
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "190鲸与恐龙比较图",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "01f63ea958bdf4cbdb9f9ed2bbf2268a14e7f1acb60befdecc2cfc568d7f3041"
+    },
+    {
+      "vol": "动物_2",
+      "id": 116,
+      "stableID": "动物_2/116",
+      "title": "鲸为什么会喷水？",
+      "author": "盛和林",
+      "paperPrint": [
+        191,
+        192
+      ],
+      "physicalPDFPages": [
+        205,
+        206
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "192鲸喷水及呼吸",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "2ec6251c2d96d740719639fa61abc91b106a16c3e53c7d6a890d228149999f48"
+    },
+    {
+      "vol": "动物_2",
+      "id": 117,
+      "stableID": "动物_2/117",
+      "title": "须鲸的身体特别大，为什么偏偏吃小虾？",
+      "author": "高耀亭",
+      "paperPrint": [
+        193,
+        194
+      ],
+      "physicalPDFPages": [
+        207,
+        208
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "193鲸形及口内组图、194滤食",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "71944568b61c84579331198b5d8a1650c8c7da8179939bf91ebf516c16f78434"
+    },
+    {
+      "vol": "动物_2",
+      "id": 118,
+      "stableID": "动物_2/118",
+      "title": "为什么把抹香鲸叫做“潜水冠军”？",
+      "author": "萧建亨",
+      "paperPrint": [
+        194,
+        196
+      ],
+      "physicalPDFPages": [
+        208,
+        209,
+        210
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "195抹香鲸与头足类",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "0e3bfcd48e8ed5b4a85c158738cf00da1f9ffa151b43291fa1b8329d4206853f"
+    },
+    {
+      "vol": "动物_2",
+      "id": 119,
+      "stableID": "动物_2/119",
+      "title": "海豚为什么游得特别快？",
+      "author": "刘浦山",
+      "paperPrint": [
+        196,
+        198
+      ],
+      "physicalPDFPages": [
+        210,
+        211,
+        212
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 3,
+      "figureEvidence": "196水流组图、197海豚及皮肤组图；仅归属",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "8f931389d74345b81bdd9d0fed60e0d99106e4ea146279541f7b86372e3f9be8"
+    },
+    {
+      "vol": "动物_2",
+      "id": 120,
+      "stableID": "动物_2/120",
+      "title": "白鳍豚的鳍是白色的吗？",
+      "author": "黄正一",
+      "paperPrint": [
+        198,
+        200
+      ],
+      "physicalPDFPages": [
+        212,
+        213,
+        214
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "199白鳍豚",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "7f01f94152358efd272afff73ef14240ad3bece43960e337c050c4e8df172014"
+    },
+    {
+      "vol": "动物_2",
+      "id": 121,
+      "stableID": "动物_2/121",
+      "title": "“美人鱼”是一种什么动物？",
+      "author": "裘永根",
+      "paperPrint": [
+        200,
+        202
+      ],
+      "physicalPDFPages": [
+        214,
+        215,
+        216
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "201海牛",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "88f7d29f33ffe8372308a6edfadfd6b3540488caf16dcf5c7c98bc478ebfcbcb"
+    },
+    {
+      "vol": "动物_2",
+      "id": 122,
+      "stableID": "动物_2/122",
+      "title": "狐真会“迷人”吗？",
+      "author": "王承周",
+      "paperPrint": [
+        203,
+        204
+      ],
+      "physicalPDFPages": [
+        217,
+        218
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "203狐与幼仔",
+      "figureAuditScope": "paper attribution only; current bitmaps unchanged",
+      "currentArticleSHA256": "b11fe0ca8784126137243bb22a1337e78d5e186e1e010635148c113c9de549bd"
+    }
+  ]
+}

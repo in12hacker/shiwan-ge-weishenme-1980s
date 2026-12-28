@@ -1,0 +1,555 @@
+{
+  "schema": "B96-independent-paper-scope",
+  "baseline_ref": "0d764a",
+  "source_data_blobs": {
+    "医学_1": "9f87757b7afa70d71a41e3b1668c63de5b79d6ea",
+    "医学_2": "20a8b48705a680576e989d1ddce335f89deddd35"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v12-new-metadata.json",
+  "scope_ledger_sha256": "06a74ed63eb1a8c2e7eace9fc66c3fe0c09951c6384976b3ff87cb447baf35b4",
+  "unique_ids": 20,
+  "whole": 19,
+  "partial": 1,
+  "paper_evidence_records": 41,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 4,
+      "stableId": "医学_1/004",
+      "title": "为什么早上读书时印象最深，记得最牢？",
+      "printed_range": [
+        6,
+        7
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-004-printed-006.png",
+          "sha256": "b734eeecc61ed518a6eeb4e64a26f03c2a42967b7699d72b96628f1c209621e2",
+          "pdf_page": 20
+        },
+        {
+          "path": "full-paper-evidence/医学_1-004-printed-007.png",
+          "sha256": "b7cfd6980c599beebbe3612400488828517cdac92abeedd4c5dbb69472c9e32e",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 5,
+      "stableId": "医学_1/005",
+      "title": "争辩时为什么会面红耳赤？",
+      "printed_range": [
+        7,
+        8
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-005-printed-007.png",
+          "sha256": "b7cfd6980c599beebbe3612400488828517cdac92abeedd4c5dbb69472c9e32e",
+          "pdf_page": 21
+        },
+        {
+          "path": "full-paper-evidence/医学_1-005-printed-008.png",
+          "sha256": "bf1f2d6ba20175589c04e6b01f2e4284ca11bbb92b108cd8f8913d6f0e110c98",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 6,
+      "stableId": "医学_1/006",
+      "title": "为什么走长路时两个人边谈边走就不觉吃力？",
+      "printed_range": [
+        9,
+        10
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-006-printed-009.png",
+          "sha256": "4872f175f13bcc766e7c31ad7a95d51dac199092708179f1dc5bd90bdf0251c4",
+          "pdf_page": 23
+        },
+        {
+          "path": "full-paper-evidence/医学_1-006-printed-010.png",
+          "sha256": "a4dce2eafc1f2096d425057834836aa42aa487a3d94af5dd637db191fb2003dc",
+          "pdf_page": 24
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 7,
+      "stableId": "医学_1/007",
+      "title": "为什么每上一节课要休息10分钟？",
+      "printed_range": [
+        10,
+        12
+      ],
+      "data_author": "吴其乐",
+      "paper_author_reading": "吴其乐",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-007-printed-010.png",
+          "sha256": "a4dce2eafc1f2096d425057834836aa42aa487a3d94af5dd637db191fb2003dc",
+          "pdf_page": 24
+        },
+        {
+          "path": "full-paper-evidence/医学_1-007-printed-011.png",
+          "sha256": "48ae5d7d7bb23005620597ce9a2684c61db770c0a92cd669041055ea80a07f27",
+          "pdf_page": 25
+        },
+        {
+          "path": "full-paper-evidence/医学_1-007-printed-012.png",
+          "sha256": "dc7078c12ad1d18aec7e345ab659d575c61aea2389ec3b03c669082a00ed837d",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 16,
+      "stableId": "医学_1/016",
+      "title": "人睡觉的时候为什么会打呼噜？",
+      "printed_range": [
+        24,
+        25
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-016-printed-024.png",
+          "sha256": "7ad028cb987ffb982f1b7447b7be3c9212c87615cf7bf3c3282e6fe46c861b99",
+          "pdf_page": 38
+        },
+        {
+          "path": "full-paper-evidence/医学_1-016-printed-025.png",
+          "sha256": "de0aae807c83726f9df5c9a93c88376ab896fe48c5a1256332560ae37aafa1b1",
+          "pdf_page": 39
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 19,
+      "stableId": "医学_1/019",
+      "title": "为什么刚睡醒时会浑身没劲？",
+      "printed_range": [
+        29,
+        31
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-019-printed-029.png",
+          "sha256": "bb27294d8f4b93df929a2e75daa76f39c62c845e8ec3c4ac8f67d305e257ea54",
+          "pdf_page": 43
+        },
+        {
+          "path": "full-paper-evidence/医学_1-019-printed-030.png",
+          "sha256": "eec16fca6b580e2cc2b28c063d8ec07e282e7e58e75492dcb94935239bafa144",
+          "pdf_page": 44
+        },
+        {
+          "path": "full-paper-evidence/医学_1-019-printed-031.png",
+          "sha256": "d76d8e86546e300a7e48ee98d736d56dd61b70538b9e2e7d17a18d8f7b94f0ed",
+          "pdf_page": 45
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 20,
+      "stableId": "医学_1/020",
+      "title": "为什么要闭上眼才能入睡？",
+      "printed_range": [
+        31,
+        32
+      ],
+      "data_author": "倪連",
+      "paper_author_reading": "旧字形倪 + 另一字待独立署名复核",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-020-printed-031.png",
+          "sha256": "d76d8e86546e300a7e48ee98d736d56dd61b70538b9e2e7d17a18d8f7b94f0ed",
+          "pdf_page": 45
+        },
+        {
+          "path": "full-paper-evidence/医学_1-020-printed-032.png",
+          "sha256": "0a63d9c3f973fd6f05a56354112eaefadb12f91612d180eb86540caaa2f86b89",
+          "pdf_page": 46
+        }
+      ],
+      "historicalBoundary": "已有旧研究叙述不新转录、不扩；正文未新改，既有现代科普与不模仿旧实验说明不变。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 21,
+      "stableId": "医学_1/021",
+      "title": "为什么有的梦记得很清楚，有的记不清楚？",
+      "printed_range": [
+        32,
+        34
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-021-printed-032.png",
+          "sha256": "0a63d9c3f973fd6f05a56354112eaefadb12f91612d180eb86540caaa2f86b89",
+          "pdf_page": 46
+        },
+        {
+          "path": "full-paper-evidence/医学_1-021-printed-033.png",
+          "sha256": "8d7b003f84ec97aa9b3c03fb88a52f0e24a6a765520aba616030f8543435f68e",
+          "pdf_page": 47
+        },
+        {
+          "path": "full-paper-evidence/医学_1-021-printed-034.png",
+          "sha256": "a82d2266c4fe9d5c6d46676562cacfe85100b9c54eb3b1b44760452bb3b8475e",
+          "pdf_page": 48
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 22,
+      "stableId": "医学_1/022",
+      "title": "为什么有的人睡着了会说梦话？",
+      "printed_range": [
+        35,
+        36
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-022-printed-035.png",
+          "sha256": "8a5546fed8498c27a2405a99e6dc7e2df5fe44463d1b0768b54a38872b3b656d",
+          "pdf_page": 49
+        },
+        {
+          "path": "full-paper-evidence/医学_1-022-printed-036.png",
+          "sha256": "1e9e31e5a9d131e6b7aed81410745484d53f73f1a9bfa118cd926092cc7ab4d8",
+          "pdf_page": 50
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 26,
+      "stableId": "医学_1/026",
+      "title": "为什么人在情势紧急时力气特别大？",
+      "printed_range": [
+        40,
+        41
+      ],
+      "data_author": "倪連",
+      "paper_author_reading": "旧字形倪 + 另一字待独立署名复核",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-026-printed-040.png",
+          "sha256": "741c1b239276046e47021b80417a44b6dd87efe1cb00773ce0889c8fe7626f4a",
+          "pdf_page": 54
+        },
+        {
+          "path": "full-paper-evidence/医学_1-026-printed-041.png",
+          "sha256": "6232465fc78495c376462cce8dbcc4ebb57671a43013345ae8077a245cd7978e",
+          "pdf_page": 55
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 27,
+      "stableId": "医学_1/027",
+      "title": "为什么大多数人右手的力气比左手大？",
+      "printed_range": [
+        41,
+        43
+      ],
+      "data_author": "叶永烈",
+      "paper_author_reading": "叶永烈",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-027-printed-041.png",
+          "sha256": "6232465fc78495c376462cce8dbcc4ebb57671a43013345ae8077a245cd7978e",
+          "pdf_page": 55
+        },
+        {
+          "path": "full-paper-evidence/医学_1-027-printed-042.png",
+          "sha256": "45fff651c680570510e0f03649e765f0b7279c049980321c71f2a153d07df9f3",
+          "pdf_page": 56
+        },
+        {
+          "path": "full-paper-evidence/医学_1-027-printed-043.png",
+          "sha256": "044aa75b87e9dc1b24b5ffd45c2ebcf4caef73b4c816cfb806b0f3a4360a73ef",
+          "pdf_page": 57
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 43,
+      "stableId": "医学_1/043",
+      "title": "为什么人的身体早上比晚上长一些？",
+      "printed_range": [
+        76,
+        77
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "湜介",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-043-printed-076.png",
+          "sha256": "2083016c99de2363451c9c41cf530dc6e91895aba8949aa39a2367f4ae2b630b",
+          "pdf_page": 90
+        },
+        {
+          "path": "full-paper-evidence/医学_1-043-printed-077.png",
+          "sha256": "be70538c9d2227e310276263e7371d58ba2f9b68a0110682e11ca21df56d6589",
+          "pdf_page": 91
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 68,
+      "stableId": "医学_1/068",
+      "title": "有些人为什么脸上有酒涡？",
+      "printed_range": [
+        115,
+        116
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-068-printed-115.png",
+          "sha256": "266bd802c339129dbeac5ef9227c02101c93f53b194b4f2e178254e1dbff479c",
+          "pdf_page": 129
+        },
+        {
+          "path": "full-paper-evidence/医学_1-068-printed-116.png",
+          "sha256": "77645c79558283aa64245124366a0ba8624269b907ccabbc6a6ffe105a6c8d7e",
+          "pdf_page": 130
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 1,
+      "stableId": "医学_2/001",
+      "title": "为什么有的人分辨不出颜色？",
+      "printed_range": [
+        1,
+        2
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-001-printed-001.png",
+          "sha256": "1e73000376342cde3a240a6e7d0a2ad3bd82b17bfe5928b5913a30b6368bab98",
+          "pdf_page": 15
+        },
+        {
+          "path": "full-paper-evidence/医学_2-001-printed-002.png",
+          "sha256": "331d6130f5112901e163faa014d6029939d4a40a69ecd0ed68bdc78539b1c242",
+          "pdf_page": 16
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 5,
+      "stableId": "医学_2/005",
+      "title": "为什么有些人的眼睛会有散光？",
+      "printed_range": [
+        8,
+        9
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-005-printed-008.png",
+          "sha256": "9b54ae868934d442906e7616114afadd3badcc3cf1b7be19f44f1f6bd5905151",
+          "pdf_page": 22
+        },
+        {
+          "path": "full-paper-evidence/医学_2-005-printed-009.png",
+          "sha256": "599d39db143364256b25bb91faa8ba91d7e34817fddc09e32adedce22446d27f",
+          "pdf_page": 23
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 6,
+      "stableId": "医学_2/006",
+      "title": "为什么老年人会发生老光眼？",
+      "printed_range": [
+        9,
+        10
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-006-printed-009.png",
+          "sha256": "599d39db143364256b25bb91faa8ba91d7e34817fddc09e32adedce22446d27f",
+          "pdf_page": 23
+        },
+        {
+          "path": "full-paper-evidence/医学_2-006-printed-010.png",
+          "sha256": "1981f11cf494ff31b7ecf81e2f8a250c50fecf2a3b19ddb923620d9f7d1fde71",
+          "pdf_page": 24
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 12,
+      "stableId": "医学_2/012",
+      "title": "为什么眼皮会跳？",
+      "printed_range": [
+        20,
+        20
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_explicit",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-012-printed-020.png",
+          "sha256": "4e0959097bce7bfe2d2de78717555b9f1607d2d4094ce1995d0b4f97dd12030c",
+          "pdf_page": 34
+        }
+      ],
+      "reason": "末段有旧自行用药主张；仅普通眼睑生理原段核，未核复其药物文字或生成公开候。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 24,
+      "stableId": "医学_2/024",
+      "title": "为什么有时耳朵里会发响？",
+      "printed_range": [
+        35,
+        36
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-024-printed-035.png",
+          "sha256": "a1fa2d1f1be2a485aed336e9c67e115facc7c8e33ed293fd2a8ca1ba46836bc9",
+          "pdf_page": 49
+        },
+        {
+          "path": "full-paper-evidence/医学_2-024-printed-036.png",
+          "sha256": "0afa273cfba69dc34db429e8986858f9e345767ae9ab87636f30725bc6dbf43c",
+          "pdf_page": 50
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 28,
+      "stableId": "医学_2/028",
+      "title": "为什么患鼻炎的人辨不出香臭？",
+      "printed_range": [
+        41,
+        41
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-028-printed-041.png",
+          "sha256": "de25bfd57649b3453b68f65a9fbfbdfec7cb06263953c472509ab1e90455f7ed",
+          "pdf_page": 55
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 53,
+      "stableId": "医学_2/053",
+      "title": "为什么人跌倒后会有乌青块？",
+      "printed_range": [
+        85,
+        85
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-053-printed-085.png",
+          "sha256": "bbeb4cc7ec88f19dee7a04ac5b2e5dc20db4d16b5c08be5ad68cf91f564e6ff2",
+          "pdf_page": 99
+        }
+      ]
+    }
+  ]
+}

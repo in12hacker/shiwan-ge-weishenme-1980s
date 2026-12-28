@@ -1,0 +1,107 @@
+{
+  "scope": "Two additional actual paper comparisons with preexisting omitted or substituted passages. Not whole-paper-complete, no public text or protection changes, no candidate.",
+  "master": "ec999beb3ffda5c99979a47ad8142bf9a5b78e1d",
+  "dataModels": {
+    "物理_1": {
+      "sha256": "c492335c7d922420e6c15a376713f9aae3d55a84c654e2c5fb03f97c2c4533f1",
+      "gitBlob": "d78bad78aa0abc75bb03bf24f9b9b6d91a3f0474"
+    }
+  },
+  "sourcePDFs": {
+    "物理_1": "80f65efe98ed046b7c3fbeca26e43b30798e85dd790202504160b1a1f29118f4"
+  },
+  "v14MetadataSHA256": "404beaa393e0abd979a0cee596ebbfd83ec779060123ee5d55264c4ffcdc9d58",
+  "uniquePrintPages": 6,
+  "records": [
+    {
+      "vol": "物理_1",
+      "id": 5,
+      "stableID": "物理_1/005",
+      "title": "时间能放大吗？",
+      "author": "周扃",
+      "paperPrint": [
+        12,
+        14
+      ],
+      "physicalPDFPages": [
+        26,
+        27,
+        28
+      ],
+      "paperTextWholeRead": false,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_partial_public_text_preserved",
+      "currentArticleSHA256": "528e47b2857184a283d1488bf29be28ee001bd647f5a2815cf85aedc31971417",
+      "currentBodySHA256": "54ea82af1dee2d6294c9f6391e2981d6ca877611f383a7346f54f52ff8cd11e0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 12,
+          "pdfPageOneBased": 26,
+          "renderSHA256": "ccb8f2c9a545d991aeb7c00a4a036b9679c96d2c19f434de6b1f130001403f14"
+        },
+        {
+          "printPage": 13,
+          "pdfPageOneBased": 27,
+          "renderSHA256": "afd587f2825a037ab0232a492397446e5047d72cc11706c212486fc0c4e75a7f"
+        },
+        {
+          "printPage": 14,
+          "pdfPageOneBased": 28,
+          "renderSHA256": "48d8a1921355aa6cc858cc95f1cc5c4081149446101abac8f9fbe60f5eaa33f5"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "scopeLimitation": "Current paragraphs 1–5, paragraph 6 ordinary beginning/ending, paragraphs 7–9; original paper has an additional already-omitted explicitly weapon-specific historical application statement at p13.",
+      "notes": "No new public candidate; retain original scan and currently published ordinary text. Do not reinsert omitted weapon-specialized content. No new protection flag or deletion."
+    },
+    {
+      "vol": "物理_1",
+      "id": 59,
+      "stableID": "物理_1/059",
+      "title": "为什么薄壳型屋顶特别坚牢？",
+      "author": "林秀",
+      "paperPrint": [
+        101,
+        103
+      ],
+      "physicalPDFPages": [
+        115,
+        116,
+        117
+      ],
+      "paperTextWholeRead": false,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_partial_public_text_preserved",
+      "currentArticleSHA256": "32275228414de5c3d36d74de2d9497978a46e19792baed31fa9a8f0c53640a62",
+      "currentBodySHA256": "11afb3d6ea758a8fb5bcc70c2d41b90be65ca288838c87e194c7385609cc4dad",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPublicationStateBefore": "not_in_these_confirmed_paper_batches",
+      "paperPageEvidence": [
+        {
+          "printPage": 101,
+          "pdfPageOneBased": 115,
+          "renderSHA256": "6a6d11bc11b04a7173af0d743eabca8e1ef3775bc2e527f4129c937c45288b60"
+        },
+        {
+          "printPage": 102,
+          "pdfPageOneBased": 116,
+          "renderSHA256": "c9d5a8f3a80cbe8915f2fdcbeca20fc61f5acb497a40c78cce5e6bea2e2bc938"
+        },
+        {
+          "printPage": 103,
+          "pdfPageOneBased": 117,
+          "renderSHA256": "edb8f5c4c6f12358daf12d40d60faa13bce0767cfe0613edeaaaceea847914f4"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "scopeLimitation": "Current original paragraphs 3–8 match the corresponding paper paragraphs. Current paragraphs 1–2 are modern substitute, replacing a concrete harmful live-animal demonstration and its short response.",
+      "notes": "No new public candidate; preserve existing safe public passage and original scan. No new protection flag or deletion; do not reinsert harmful demonstration."
+    }
+  ]
+}

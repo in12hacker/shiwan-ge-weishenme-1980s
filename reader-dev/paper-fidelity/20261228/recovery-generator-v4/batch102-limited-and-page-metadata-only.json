@@ -1,0 +1,93 @@
+{
+  "scope": "metadata_only_no_production_no_reopen",
+  "source_data_sha256": "7d4d52f134b0250360dcf3a27d983e88d6e62421f1231012b3431fb24d4bed81",
+  "records": [
+    {
+      "vol": "动物_2",
+      "id": 94,
+      "stable_id": "动物_2/094",
+      "paperStatus": "partial_direct_printed_text_verified",
+      "verified_scope": "印153题首、第一二段及第三段起首的一般自然足迹形态；余纸154–156未审、未复核旧狩猎动作。",
+      "reason": "当前公开稿含具体历史狩猎动作；本次停止其余段复核，历史原档继续保留、不改变现正文、既有安全提示和批准状态。",
+      "pages": [
+        {
+          "printed": 153,
+          "pdf_page": 167,
+          "path": "pages/p-167.png",
+          "sha256": "eedacc3c091cdbd990dc0742ab55c505265196785519de8302d3f394bbd28520"
+        }
+      ]
+    },
+    {
+      "vol": "动物_2",
+      "id": 61,
+      "paperStart": 102,
+      "paperEnd": 103,
+      "author": "沈卉君",
+      "current": {
+        "page": 102,
+        "end": 104,
+        "last": 104
+      },
+      "paper_evidence": "印103末已见作者署名；印104另起062标题。",
+      "pages": [
+        {
+          "printed": 103,
+          "pdf_page": 117,
+          "path": "pages/p-117.png",
+          "sha256": "aac337c0e8684980bd65995a0976c57dc5e5514affea1d991f19c1a076f03ef3"
+        },
+        {
+          "printed": 104,
+          "pdf_page": 118,
+          "path": "pages/p-118.png",
+          "sha256": "618581098c83c4510e3e479f3dd18ea1f6846abd878283b7281ae58686b82641"
+        }
+      ]
+    },
+    {
+      "vol": "动物_2",
+      "id": 93,
+      "paperStart": 150,
+      "paperEnd": 152,
+      "author": "黄正一",
+      "current": {
+        "page": 150,
+        "end": 153,
+        "last": 153
+      },
+      "paper_evidence": "印152末作者署名；印153另起094标题。",
+      "pages": [
+        {
+          "printed": 152,
+          "pdf_page": 166,
+          "path": "pages/p-166.png",
+          "sha256": "46f1f2264808ac809fd9d438520b2155aee46f3d6b710fd4dc5d83d08d216d5c"
+        },
+        {
+          "printed": 153,
+          "pdf_page": 167,
+          "path": "pages/p-167.png",
+          "sha256": "eedacc3c091cdbd990dc0742ab55c505265196785519de8302d3f394bbd28520"
+        }
+      ]
+    },
+    {
+      "vol": "动物_2",
+      "id": 62,
+      "paperStart": 104,
+      "paperEnd": 105,
+      "paperFootnote": "① 即现在日本四国南部高知县管辖地区。",
+      "paperAnchor": "原p4土佐①；纸脚注位于印104底部独立横线之后，非正文。",
+      "current": "电子第4段保土佐①，notes无该原纸脚注；不推定静态是否已有脚注，待真实入口元数据核。",
+      "pages": [
+        {
+          "printed": 104,
+          "pdf_page": 118,
+          "path": "pages/p-118.png",
+          "sha256": "618581098c83c4510e3e479f3dd18ea1f6846abd878283b7281ae58686b82641"
+        }
+      ]
+    }
+  ]
+}

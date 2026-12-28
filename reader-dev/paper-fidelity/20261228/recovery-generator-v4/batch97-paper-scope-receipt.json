@@ -1,0 +1,1083 @@
+{
+  "scope": "20 whole title-to-signature paper reads, 60 distinct print pages; 12 no change and 8 exact candidates",
+  "evidenceOrigin": "New direct original PDF visual comparison against approved 0d764a; old electronic delta history retained, no reconstruction of lost old paper receipt.",
+  "sourcePDFs": {
+    "地学_1": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548"
+  },
+  "master": "0d764a974cd267fbf4af45cd488e42ec708c8597",
+  "dataModels": {
+    "地学_1": {
+      "sha256": "6665db8325a555abf88069ec679e4bb5681ee750e1f7599ce895bc887f425eab",
+      "gitBlob": "d3db33af0ba2b8ae755640b8df5c85ee297a7d9b"
+    }
+  },
+  "v12MetadataSHA256": "06a74ed63eb1a8c2e7eace9fc66c3fe0c09951c6384976b3ff87cb447baf35b4",
+  "uniquePrintPages": 60,
+  "reviewedOriginalParagraphs": 151,
+  "scopeComposition": {
+    "unknownPreviouslyPublishedElectronicDelta": 20
+  },
+  "records": [
+    {
+      "vol": "地学_1",
+      "id": 11,
+      "stableID": "地学_1/011",
+      "title": "地球内部到底是什么样子？",
+      "author": "史美汀",
+      "paperPrint": [
+        22,
+        25
+      ],
+      "physicalPDFPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "7770b9508d3af389c924299e88c8a990f710e98a22e73f4475092f3fd0d2eab3",
+      "currentBodySHA256": "427df1e6b49f5d076f722df8b1f78b1ad7a6ea8bb61a0caeefa17485e2f98b90",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 22,
+          "pdfPageOneBased": 35,
+          "renderSHA256": "6537f416d94ae317610afe64bf2d270b6574707722ca88fa22c5a01c8ffe218e"
+        },
+        {
+          "printPage": 23,
+          "pdfPageOneBased": 36,
+          "renderSHA256": "474abd59c6e44da1633ee004e54102f1b3d9e99913fa8d695b069d9df0d668fb"
+        },
+        {
+          "printPage": 24,
+          "pdfPageOneBased": 37,
+          "renderSHA256": "5842d0a0f10302643355c55cab80a9e6734f171c1fa84326e4b436f5f8e94e56"
+        },
+        {
+          "printPage": 25,
+          "pdfPageOneBased": 38,
+          "renderSHA256": "c8d5686e2956fd60a06eb6e3271939cbf2e8eaf4a54bc503249ef4b3ac22c37d"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 12,
+      "stableID": "地学_1/012",
+      "title": "为什么说地热是世界上一种新能源？",
+      "author": "北地　张庆麟",
+      "paperPrint": [
+        25,
+        28
+      ],
+      "physicalPDFPages": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "89e135e2bc79247bc4c044d2c71791f55a5b4eab547cffe8293aa03612cc6f2c",
+      "currentBodySHA256": "64904d41c50f94721664e19da596544d7e4e7bf85292d379a74c16c39b0bfaa2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 25,
+          "pdfPageOneBased": 38,
+          "renderSHA256": "c8d5686e2956fd60a06eb6e3271939cbf2e8eaf4a54bc503249ef4b3ac22c37d"
+        },
+        {
+          "printPage": 26,
+          "pdfPageOneBased": 39,
+          "renderSHA256": "23c5be9732a5a43ce2cb42d76e5d5baf68f513e9a90f4a6514de15cdc83fc30b"
+        },
+        {
+          "printPage": 27,
+          "pdfPageOneBased": 40,
+          "renderSHA256": "7e6d56cff2028f6fed82b31d7a4f4106c5ae9c1cab244dfb699a41cd38587815"
+        },
+        {
+          "printPage": 28,
+          "pdfPageOneBased": 41,
+          "renderSHA256": "b5f1f43d7cc418724414df73021620a25dfaf3a367b3fda41607edbb8e2a33c3"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 13,
+      "stableID": "地学_1/013",
+      "title": "指南针为什么能指示方向？",
+      "author": "",
+      "paperPrint": [
+        28,
+        29
+      ],
+      "physicalPDFPages": [
+        41,
+        42
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "7bbb1d4bab169564df3e269697bc9e87ef76b246aa1323347e443e59acd7ec9d",
+      "currentBodySHA256": "80d2abfb1d8572d08c722cac8f0dbab5372d7d3c29ad3caa1132f7dfb1cef88a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 28,
+          "pdfPageOneBased": 41,
+          "renderSHA256": "b5f1f43d7cc418724414df73021620a25dfaf3a367b3fda41607edbb8e2a33c3"
+        },
+        {
+          "printPage": 29,
+          "pdfPageOneBased": 42,
+          "renderSHA256": "43dd4fe474245996b45e28c923417bb6c34c79ea2cbab5a3514158b8f1b6fdef"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "sourceNote": "Print p29 ends without a signature; new independent heading starts p30. Keep empty electronic author.",
+      "exactChanges": [
+        {
+          "kind": "split",
+          "p": 4,
+          "after": [
+            "南纬65°48′。"
+          ],
+          "paperPrint": 29
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "80d2abfb1d8572d08c722cac8f0dbab5372d7d3c29ad3caa1132f7dfb1cef88a",
+        "afterBodySHA256": "d62687671f12f6f79364270babb752ac73859099fe846677e6a435b348fec038",
+        "beforePinyinSHA256": "0e159b803487da7e6448047619265b53c2d3b6892b4cfc3cd6794ab5eefa0222",
+        "afterPinyinSHA256": "5d8726204878e6967ba41889c10fee8fdc409e38225be1c03180092c77289eb4",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 14,
+      "stableID": "地学_1/014",
+      "title": "指南针指的是正南方吗？",
+      "author": "张庆麟",
+      "paperPrint": [
+        30,
+        32
+      ],
+      "physicalPDFPages": [
+        43,
+        44,
+        45
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "5a982ec57d2bc5cd96169275556bcc58ff5e54a13c7f9abb5c3057adfa3b85f0",
+      "currentBodySHA256": "7ff88dbf13bc9f6bbbd097e3702fcb085e650227a28dbabc5cbc43c332fa7238",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 30,
+          "pdfPageOneBased": 43,
+          "renderSHA256": "a4481737999f69186893568530d72fa19594416b850bdd4648251be4ae5ed76e"
+        },
+        {
+          "printPage": 31,
+          "pdfPageOneBased": 44,
+          "renderSHA256": "e686196ebce52c76a1f6c420df964b6a849e443a6f83ff474157fc2e008f23fc"
+        },
+        {
+          "printPage": 32,
+          "pdfPageOneBased": 45,
+          "renderSHA256": "323721162f685b916dce8304b95902d045743d0e124885f41a99840288269b79"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "地球的磁场",
+          "new": "地球的磁性",
+          "paperPrint": 31,
+          "py": "dì qiú de cí xìng"
+        },
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "东偏3°18，那么",
+          "new": "东偏3°18'），那么",
+          "paperPrint": 32
+        },
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "再往东加上3°18；",
+          "new": "再往东加上3°18'；",
+          "paperPrint": 32
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 3,
+        "secondApply": 0,
+        "beforeBodySHA256": "7ff88dbf13bc9f6bbbd097e3702fcb085e650227a28dbabc5cbc43c332fa7238",
+        "afterBodySHA256": "82996019b95e65a85d5400f33ef397b794c3591488c3148610c6c590b6cbba8c",
+        "beforePinyinSHA256": "7fc270b1d9f53459d2a370ddc089e48909f5d25302a674c8a3efbfcafdf8e9a5",
+        "afterPinyinSHA256": "2d7b25354c6c13bb2d8b66507826d985c308b2bf7d1ab167c94b926024db7d11",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 16,
+      "stableID": "地学_1/016",
+      "title": "为什么大西洋两岸的陆地可以拼合拢来？",
+      "author": "石工",
+      "paperPrint": [
+        34,
+        37
+      ],
+      "physicalPDFPages": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "395a83e46604a8d436757501ce20e7dba78e672445e341bca8fc0fbcb1f82e90",
+      "currentBodySHA256": "98874d89765d94c06afe7a7d5f865bbf8768619e9dedb3d1e8ddebec5133ca39",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 34,
+          "pdfPageOneBased": 47,
+          "renderSHA256": "51b844c5c9c9619abed9db1880c23c81eb7db3d2e422045b110a3423673e4466"
+        },
+        {
+          "printPage": 35,
+          "pdfPageOneBased": 48,
+          "renderSHA256": "2f2ba9b9900217af0d63b05a49417758634c4238adb5ea49f983680db0f7ec96"
+        },
+        {
+          "printPage": 36,
+          "pdfPageOneBased": 49,
+          "renderSHA256": "26f88a7230b9636d3097aa45e3a2b50424d21842dc482e53cb5454cd6e0cedcb"
+        },
+        {
+          "printPage": 37,
+          "pdfPageOneBased": 50,
+          "renderSHA256": "931d1559da9a93cc5f7c87a16de693d8022e73248df1efae1411b28434ab3108"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 20,
+      "stableID": "地学_1/020",
+      "title": "为什么地球上有那么多山？",
+      "author": "史美汀",
+      "paperPrint": [
+        44,
+        46
+      ],
+      "physicalPDFPages": [
+        57,
+        58,
+        59
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "1b01b3c9d89269418ee7c4567f3f398b115447325770f1b1d52e4192cce94987",
+      "currentBodySHA256": "86f80bd52e91deb4d7a90fb0fccce097b0130a2d52fe2b8c7c08ea8c2b6bfc6e",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 44,
+          "pdfPageOneBased": 57,
+          "renderSHA256": "208d02f08952205ed933db80151da62431e76995e62c07a2bfaee2e08c52f7c3"
+        },
+        {
+          "printPage": 45,
+          "pdfPageOneBased": 58,
+          "renderSHA256": "f19729f37a63f8324e39f71284b946c6a61df9cd38414d01aa3ce7b2c47270f9"
+        },
+        {
+          "printPage": 46,
+          "pdfPageOneBased": 59,
+          "renderSHA256": "3128d1682ad5f0a0f88c52d2153d4d13fcb8ae8b44376cfc4eeec2f42674b9f3"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 23,
+      "stableID": "地学_1/023",
+      "title": "杭州的飞来峰是飞来的吗？",
+      "author": "刘兴诗",
+      "paperPrint": [
+        49,
+        51
+      ],
+      "physicalPDFPages": [
+        62,
+        63,
+        64
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "41ed21ce4e95fbf683096e9ad92bd3f090fef212d7420747f442e2cdd8f763c5",
+      "currentBodySHA256": "75e22af21545161c5fe2db82fdd6213af144cdf4a5923ba66b370386128926be",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 49,
+          "pdfPageOneBased": 62,
+          "renderSHA256": "b73cb46d89c44834056bcbe8243d465dde2978b38ffe910a10bcfedeb8535199"
+        },
+        {
+          "printPage": 50,
+          "pdfPageOneBased": 63,
+          "renderSHA256": "a66f165096c744c7ac3092450840335cb076e9506ef015a5c13530ce89876efb"
+        },
+        {
+          "printPage": 51,
+          "pdfPageOneBased": 64,
+          "renderSHA256": "cc435183988216abd3430a96f8547748409434b5bdc99a8f82098d82d8996084"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 27,
+      "stableID": "地学_1/027",
+      "title": "为什么南极大陆是世界上最高的大陆？",
+      "author": "梅安新",
+      "paperPrint": [
+        61,
+        62
+      ],
+      "physicalPDFPages": [
+        74,
+        75
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "21a061bbfde4a90cd3986e7d6c2a4bcaabcc482a018ae6f4d69e8b4ad091ecf4",
+      "currentBodySHA256": "99d5def2653422d711d9ba285986993ddd1a420ab455faa8afa5229b76280f6a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 61,
+          "pdfPageOneBased": 74,
+          "renderSHA256": "a6f5ce0648f656a315c54df6c4872ed5dbfe932821cd08dc30d0f4260a06db9a"
+        },
+        {
+          "printPage": 62,
+          "pdfPageOneBased": 75,
+          "renderSHA256": "d9f7bf8db7bc5f374ecd00ccfcd498495088f7c8d05a31bd43e52703ccfa58a9"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "sourceNote": "Print p61 literally 百分之25%; preserve original wording."
+    },
+    {
+      "vol": "地学_1",
+      "id": 30,
+      "stableID": "地学_1/030",
+      "title": "为什么日本和夏威夷群岛等地方火山特别多？",
+      "author": "冷兆和",
+      "paperPrint": [
+        67,
+        69
+      ],
+      "physicalPDFPages": [
+        80,
+        81,
+        82
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paragraphCountAfter": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "ab44314f327f4443ba876881383f658df8deee19b85d58ee422b0bc5742e81cc",
+      "currentBodySHA256": "ef27ae053839c2f3526fa7d7334ea2b0ae530d17c706cfcfbd7bbb9cd0216632",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 67,
+          "pdfPageOneBased": 80,
+          "renderSHA256": "1e1f8c7b77c8a425fbf60757fdb03c505b44ab85686b67ed8cbbf4738077b99c"
+        },
+        {
+          "printPage": 68,
+          "pdfPageOneBased": 81,
+          "renderSHA256": "50bed724ef9e8b925089724ca1ad323b08059a177d87b093aff9c71917597bb4"
+        },
+        {
+          "printPage": 69,
+          "pdfPageOneBased": 82,
+          "renderSHA256": "f92d75f6e04168dc9a1d99b9eac34279f47376f42e4312514985e488d107701d"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 31,
+      "stableID": "地学_1/031",
+      "title": "为什么说山西大同的火山是死火山？",
+      "author": "谢翠华、丁梦林",
+      "paperPrint": [
+        69,
+        71
+      ],
+      "physicalPDFPages": [
+        82,
+        83,
+        84
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "80025c9a93afb818de0bf9093c50174c15a7c8c0c34b03c2517536bb1a10423a",
+      "currentBodySHA256": "8b2f25acbfd3917db3fd0cc7ab68971914dff15cc6bbe8fdc68539f3c2346b0c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 69,
+          "pdfPageOneBased": 82,
+          "renderSHA256": "f92d75f6e04168dc9a1d99b9eac34279f47376f42e4312514985e488d107701d"
+        },
+        {
+          "printPage": 70,
+          "pdfPageOneBased": 83,
+          "renderSHA256": "a5431c2dbee469ead58a77bef47ba6eb5e642678d737fca45ac44593b808ea23"
+        },
+        {
+          "printPage": 71,
+          "pdfPageOneBased": 84,
+          "renderSHA256": "8b9557360411ca827816cc0eff34d946a03a116b4e650cf3615f551bda1e76c9"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "它们就已停止了活动",
+          "new": "他们就已停止了活动",
+          "paperPrint": 70,
+          "py": "tā men jiù yǐ tíng zhǐ le huó dòng"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "8b2f25acbfd3917db3fd0cc7ab68971914dff15cc6bbe8fdc68539f3c2346b0c",
+        "afterBodySHA256": "48022c433ac5a88b0faa3230a515f5d716fb3db2ef3d8acbf648c0024c46f77e",
+        "beforePinyinSHA256": "84505a4aa3326d5ae8ebd91e740e07b73c99a6a42fee37066471a7e859e213fd",
+        "afterPinyinSHA256": "84505a4aa3326d5ae8ebd91e740e07b73c99a6a42fee37066471a7e859e213fd",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 33,
+      "stableID": "地学_1/033",
+      "title": "世界上哪些地方地震多？",
+      "author": "杨纫章　石凡",
+      "paperPrint": [
+        74,
+        78
+      ],
+      "physicalPDFPages": [
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "f022799b7fc03bde8f306c8bcfa40fb5e11891aded9b465b24fa763d3497557d",
+      "currentBodySHA256": "a713dd2e7b6351812e9d81e1af495bbc9c138b008dbe987321be04fa7a135193",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 74,
+          "pdfPageOneBased": 87,
+          "renderSHA256": "893745b0654b3c63a570158846ddd73707892b771f23ebf645075017004be58a"
+        },
+        {
+          "printPage": 75,
+          "pdfPageOneBased": 88,
+          "renderSHA256": "803fafee87e455687aa854c5cd4297137e6821c2c5a443995a8ec5ff1728802f"
+        },
+        {
+          "printPage": 76,
+          "pdfPageOneBased": 89,
+          "renderSHA256": "047473409332bde01af030ce9396a88eb094d5bdd0c3441a8cb6635f80ebeda2"
+        },
+        {
+          "printPage": 77,
+          "pdfPageOneBased": 90,
+          "renderSHA256": "588367e5db4e7e746cecd769071a4880ca030b3ba066f13381fc669ed2f9bbaa"
+        },
+        {
+          "printPage": 78,
+          "pdfPageOneBased": 91,
+          "renderSHA256": "55d1a5ce84a8899e97a0d08ee825ba796399448d992f509b88ed32283979a230"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "断裂，沿水平和垂直方向错动",
+          "new": "断裂，在沿水平和垂直方向错动",
+          "paperPrint": 76,
+          "py": "duàn liè zài yán shuǐ píng hé chuí zhí fāng xiàng cuò dòng"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "a713dd2e7b6351812e9d81e1af495bbc9c138b008dbe987321be04fa7a135193",
+        "afterBodySHA256": "ae69fe2207a5e50054dcde5d5f7b7e1b15e384ec8cb4a4353536833d6509db14",
+        "beforePinyinSHA256": "5f00999a15fd7eda7d6cf450510c2a63fb1a1f67b79f560295ac4a19bc2092f8",
+        "afterPinyinSHA256": "a54f6e61ab862bc1588e6abf705c518d20fd919ed32bf49c1ab5b623341101da",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 38,
+      "stableID": "地学_1/038",
+      "title": "醉汉林是怎么一回事？",
+      "author": "张庆麟",
+      "paperPrint": [
+        89,
+        90
+      ],
+      "physicalPDFPages": [
+        102,
+        103
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "3aefccc8bda385fd5ae893c3cd54bab1bc85ade132e980fd0cdc7ea9f8739980",
+      "currentBodySHA256": "a7dbb30d5627b6f4daf522401e239cf793cf65874554e2351473b7993ca87cc1",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 89,
+          "pdfPageOneBased": 102,
+          "renderSHA256": "3a30c6dd1ce5b1e42e9814ac47522ad4117119f5ff93a63b78c4f73bf90e5fee"
+        },
+        {
+          "printPage": 90,
+          "pdfPageOneBased": 103,
+          "renderSHA256": "26add731e9de29333bcc1b06e11e62d1ffa03c68bb82f94cf627d6ddb9751641"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "树冠昂起，是滑坡发生以后",
+          "new": "树冠昂起是滑坡发生以后",
+          "paperPrint": 90
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "a7dbb30d5627b6f4daf522401e239cf793cf65874554e2351473b7993ca87cc1",
+        "afterBodySHA256": "9b4507cf3229b1b11d2734e54cc56d272505ef1a79a50aaec98e34736d2ac465",
+        "beforePinyinSHA256": "9aeba25d32498905f15fdcabb71ea7ac9756b4ef3177459c9bafc609ccb6d52b",
+        "afterPinyinSHA256": "9aeba25d32498905f15fdcabb71ea7ac9756b4ef3177459c9bafc609ccb6d52b",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 39,
+      "stableID": "地学_1/039",
+      "title": "山崩是怎样造成的？",
+      "author": "张庆麟",
+      "paperPrint": [
+        91,
+        92
+      ],
+      "physicalPDFPages": [
+        104,
+        105
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "0de5527b280a1b8a3ce59f8ec9c7a90cd19cdb8dacd7f861f3134338c8839f2d",
+      "currentBodySHA256": "6ad05945f10ee2abe46e855bada0b20be4fa6db02e9cc841c839497676d79694",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 91,
+          "pdfPageOneBased": 104,
+          "renderSHA256": "8e2edb01a4d68cfc968db9ed2297c6164c70b8eda058c10b808adc90609885f2"
+        },
+        {
+          "printPage": 92,
+          "pdfPageOneBased": 105,
+          "renderSHA256": "de98fb8fba152f4c997d5fc365b855661a6329055720bb3b30f6766d8b881f17"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 40,
+      "stableID": "地学_1/040",
+      "title": "为什么会产生泥石流？",
+      "author": "赵不亿",
+      "paperPrint": [
+        92,
+        95
+      ],
+      "physicalPDFPages": [
+        105,
+        106,
+        107,
+        108
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paragraphCountAfter": 11,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "6a11826e6db69f7b69a83f8be3eacb077b46f486e767aa09118d92a6da34cc2f",
+      "currentBodySHA256": "76b7c161f286d5ad228a249a1d4968a3d379bf157ee60f6bb859303f957b5738",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 92,
+          "pdfPageOneBased": 105,
+          "renderSHA256": "de98fb8fba152f4c997d5fc365b855661a6329055720bb3b30f6766d8b881f17"
+        },
+        {
+          "printPage": 93,
+          "pdfPageOneBased": 106,
+          "renderSHA256": "bfcfa90965f8e2018a078e5fb1370a0c0f53da11f49770d46e8a2be2f0d1f8ef"
+        },
+        {
+          "printPage": 94,
+          "pdfPageOneBased": 107,
+          "renderSHA256": "cdc299c19496fe324eb8c9e01b493fa2e820dd8285587faa3383b4d791a26c9d"
+        },
+        {
+          "printPage": 95,
+          "pdfPageOneBased": 108,
+          "renderSHA256": "e0a8c7974a475705b965715c6160f3d72e32da913690493ad85e2e68e821b391"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "sourceNote": "Print p94 literally 质量大于外摩擦力; historical dimensional error not OCR."
+    },
+    {
+      "vol": "地学_1",
+      "id": 42,
+      "stableID": "地学_1/042",
+      "title": "长江、黄河等大河哪来那么多的水？",
+      "author": "杨纫章",
+      "paperPrint": [
+        97,
+        100
+      ],
+      "physicalPDFPages": [
+        110,
+        111,
+        112,
+        113
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "57732b584160a8e782dc5e903e907329044bc38c2e106aaef0a6dcf3c2d769e8",
+      "currentBodySHA256": "b5775a10c114602d26a18349f4743b1cd9ffe9d0ffcb3110241f4aef64d9edf0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 97,
+          "pdfPageOneBased": 110,
+          "renderSHA256": "b38e7d6d58fbc407a37c14f7cdb558122dfa72868b2e35254bf5ee46951ceae0"
+        },
+        {
+          "printPage": 98,
+          "pdfPageOneBased": 111,
+          "renderSHA256": "35d793c3d8ff31c80d8078bea4a1cc91166331a059c19dade639dbd24e06677a"
+        },
+        {
+          "printPage": 99,
+          "pdfPageOneBased": 112,
+          "renderSHA256": "cb9ad522524447adf0d36edeed6134e7fc49c8dff4e64710107f2eedc0986a9e"
+        },
+        {
+          "printPage": 100,
+          "pdfPageOneBased": 113,
+          "renderSHA256": "21cc2472e97dd3f9aed361285b4fee28f20e1f7209a0123e830226c377ceb078"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "也说出了些科学道理",
+          "new": "也说出了一些科学道理",
+          "paperPrint": 98,
+          "py": "yě shuō chū le yì xiē kē xué dào lǐ"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "b5775a10c114602d26a18349f4743b1cd9ffe9d0ffcb3110241f4aef64d9edf0",
+        "afterBodySHA256": "db339f9aa9272b32705dca8a195876541e7f0a42a3348b3ee9bedaf5f6503522",
+        "beforePinyinSHA256": "32086b26f21493fa4c83c28a7aab1a6eb5a0851cf1a163b599e7771fbda0cd44",
+        "afterPinyinSHA256": "b0a663eacef1f8f0a395e992b07fed47c98819cf7ccf99f9993d5e3e28fead9d",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 46,
+      "stableID": "地学_1/046",
+      "title": "为什么会发生洪水？",
+      "author": "王仰之",
+      "paperPrint": [
+        107,
+        109
+      ],
+      "physicalPDFPages": [
+        120,
+        121,
+        122
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "6ef92cfeb43a96ea1593b80691da032fec2615f85c1825ebfd816d205e577ed3",
+      "currentBodySHA256": "501469b37e48989c87cd54bd1dac17e16c7faf4601e4f736f5168beb754a2a72",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 107,
+          "pdfPageOneBased": 120,
+          "renderSHA256": "e13f27fa69a6e56b258ac372231955e91c58ece7455f76fc128c928c323c9f12"
+        },
+        {
+          "printPage": 108,
+          "pdfPageOneBased": 121,
+          "renderSHA256": "5598e32160b6ed89245f104681f241bf70cf1be8f0e4c271d173649b085b27ee"
+        },
+        {
+          "printPage": 109,
+          "pdfPageOneBased": 122,
+          "renderSHA256": "655d080f2d39596ec95a8be37dfa46820de49a22a1307484a203faad9a85dcbf"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "进入江河的水量的多少",
+          "new": "进入江河水量的多少",
+          "paperPrint": 108,
+          "py": "jìn rù jiāng hé shuǐ liàng de duō shǎo"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "501469b37e48989c87cd54bd1dac17e16c7faf4601e4f736f5168beb754a2a72",
+        "afterBodySHA256": "ebfa4f844a56bab7ea5b017b34766bd030b6f490fcf02b16e8f244c2a7f50cab",
+        "beforePinyinSHA256": "8f280ab6f78ec0c94c4d2bd9352aebb24530b6728d928be50aabe4164f1df656",
+        "afterPinyinSHA256": "bfc58db84f9fd1c2e98750ce50db73c4c38361dc65fcc75cd44241623fe5b675",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 48,
+      "stableID": "地学_1/048",
+      "title": "河流的力量是哪里来的？",
+      "author": "王仰之",
+      "paperPrint": [
+        111,
+        113
+      ],
+      "physicalPDFPages": [
+        124,
+        125,
+        126
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "25fa9c7552274be9c456a5456c704716fdfb59abfd892b3a46883a5154d86e22",
+      "currentBodySHA256": "34571a982283d36e5ee3141e9172cc747c5ccf102e598a8d9cd7dbeac095d76f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 111,
+          "pdfPageOneBased": 124,
+          "renderSHA256": "cb818a20905c3ed01abeaac0029b8abe0738beface049226dbacf779a1872cf5"
+        },
+        {
+          "printPage": 112,
+          "pdfPageOneBased": 125,
+          "renderSHA256": "b231d222aa2f54b8ec6277d034841ec95adbd7a3d0e5ce66b0e09afdcdd8f708"
+        },
+        {
+          "printPage": 113,
+          "pdfPageOneBased": 126,
+          "renderSHA256": "e927390fd0a9d9d749b76f192fb97087ac0e7a920e9aaf96893ce7e3999a1c68"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "水流愈急",
+          "new": "水流愈快",
+          "paperPrint": 112,
+          "py": "shuǐ liú yù kuài"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "34571a982283d36e5ee3141e9172cc747c5ccf102e598a8d9cd7dbeac095d76f",
+        "afterBodySHA256": "115e77e136e24d7dd3c3b9af4a1f7471857fc963c0c99951c002076b11f56305",
+        "beforePinyinSHA256": "a5cd9846abde50fae6e12bde7bc11347f48c979e6ce82cb62a41342ea8c8403c",
+        "afterPinyinSHA256": "c017d286ce22be68dc9a3e739f1063937e0056723a470a29a5a1cb1dfdb37722",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 51,
+      "stableID": "地学_1/051",
+      "title": "为什么长江中下游一带湖泊特别多？",
+      "author": "石工",
+      "paperPrint": [
+        122,
+        124
+      ],
+      "physicalPDFPages": [
+        135,
+        136,
+        137
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8cbb3b8177dcbcb06330fabe32881fab1985b8a2ab3f9e222f9ff6b7aa6a4bdf",
+      "currentBodySHA256": "fc73e0e7cb7c990f15421a618e411a92a546918c274e1aa0aceacd4fddf8755e",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 122,
+          "pdfPageOneBased": 135,
+          "renderSHA256": "58d766e229354888582de50ed46264160d985d0a99be1025314e717160570c31"
+        },
+        {
+          "printPage": 123,
+          "pdfPageOneBased": 136,
+          "renderSHA256": "2cd64d3131215e73420b83f46f125d82436e116c85a85370c1dce63e3b49405a"
+        },
+        {
+          "printPage": 124,
+          "pdfPageOneBased": 137,
+          "renderSHA256": "6bc8fd6db6c60b384fc157e6ab91edce1d4674ebcc4d86f0e1349f9f78255685"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 52,
+      "stableID": "地学_1/052",
+      "title": "为什么高原和高山上也会有湖泊？",
+      "author": "李天任",
+      "paperPrint": [
+        129,
+        132
+      ],
+      "physicalPDFPages": [
+        142,
+        143,
+        144,
+        145
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paragraphCountAfter": 11,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c10e727bcae57ddbda0775ed057aef0dbb666ef62c19e75e02aaa215dff04476",
+      "currentBodySHA256": "fdb2a6146a950affe2059cb64e8df5266a394f953bae36b4543c39a17420e9ec",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 129,
+          "pdfPageOneBased": 142,
+          "renderSHA256": "bb3a835c7c3d588ea7797e4b857ee3eab2f21d92fe3c5e4512a290d894bed2b0"
+        },
+        {
+          "printPage": 130,
+          "pdfPageOneBased": 143,
+          "renderSHA256": "d933d2cf9fb691e9fc28d10a7b6329db13880ec39c41122c1c3cf9d43a4d6c6f"
+        },
+        {
+          "printPage": 131,
+          "pdfPageOneBased": 144,
+          "renderSHA256": "fc8cefb7356fc935c29576f14e306fc4d3bee401f71b22d6cd6c7185997e3a6d"
+        },
+        {
+          "printPage": 132,
+          "pdfPageOneBased": 145,
+          "renderSHA256": "7cb5ad7adf351224f4d669cd2779b01b9e5184f16f955d5499068e25ec66911c"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action"
+    },
+    {
+      "vol": "地学_1",
+      "id": 56,
+      "stableID": "地学_1/056",
+      "title": "为什么说许多湖泊的寿命是不长的？",
+      "author": "刘兴诗",
+      "paperPrint": [
+        138,
+        140
+      ],
+      "physicalPDFPages": [
+        151,
+        152,
+        153
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paragraphCountAfter": 11,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "fd18f1368a5185f1b6e244d713fac01a09a85cdbaa6a124863a39009627b32b9",
+      "currentBodySHA256": "5b4bdb688f97873e9364a90d45b2db62ab3e5afd541efa451b464fad3ef40a2e",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 138,
+          "pdfPageOneBased": 151,
+          "renderSHA256": "aaa95960a51eca66bedcbb56627a007488d4715c2803e7e92c4272e52f3965a0"
+        },
+        {
+          "printPage": 139,
+          "pdfPageOneBased": 152,
+          "renderSHA256": "e9331a51699318a301be2c1a16db4a97ee2ce98af781241e58b36fa384828ce0"
+        },
+        {
+          "printPage": 140,
+          "pdfPageOneBased": 153,
+          "renderSHA256": "9c89c8b3d3733629a98e34cc70b55b4a6e693483473793f4063f99ac0d4591b4"
+        }
+      ],
+      "figureAuditScope": "Paper figure identity, no current image quality/public media action",
+      "sourceNote": "Print p139 literally 420万立方米/21000年/8亿9千万立方米. Preserve historically inconsistent arithmetic, separate modern clarification unchanged."
+    }
+  ]
+}

@@ -1,0 +1,990 @@
+{
+  "scope": "20 whole title-to-signature paper reads, 52 distinct print pages; 16 no change, 4 exact candidates (8 operations)",
+  "evidenceOrigin": "New direct original PDF visual comparison against approved ec999beb; retain earlier electronic decision status, do not reconstruct missing earlier paper receipt.",
+  "sourcePDFs": {
+    "地学_1": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548"
+  },
+  "master": "ec999beb3ffda5c99979a47ad8142bf9a5b78e1d",
+  "dataModels": {
+    "地学_1": {
+      "sha256": "6665db8325a555abf88069ec679e4bb5681ee750e1f7599ce895bc887f425eab",
+      "gitBlob": "d3db33af0ba2b8ae755640b8df5c85ee297a7d9b"
+    }
+  },
+  "v13MetadataSHA256": "83c7c8184fe5bbcc9dd6f8220909c3cecc00772d685627e32828c51014cbb586",
+  "uniquePrintPages": 52,
+  "reviewedOriginalParagraphs": 153,
+  "afterOriginalParagraphs": 153,
+  "scopeComposition": {
+    "unknownPreviouslyPublishedElectronicDelta": 20
+  },
+  "records": [
+    {
+      "vol": "地学_1",
+      "id": 57,
+      "stableID": "地学_1/057",
+      "title": "沼泽地是怎样形成的？",
+      "author": "卫杰文",
+      "paperPrint": [
+        141,
+        143
+      ],
+      "physicalPDFPages": [
+        154,
+        155,
+        156
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a71541c60997bf5586ad570ae1f75e48164fac02a65c76c3c1ca08af2e10bc13",
+      "currentBodySHA256": "7ca0c18a034de6333a101f9abdab69cd4bff07ff8c12bed8880f2f4bfe01d912",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 141,
+          "pdfPageOneBased": 154,
+          "renderSHA256": "0c8539687f7a38149f953d9cb3cb7a43f461c7bf65c9b628d94b112ec9902f4d"
+        },
+        {
+          "printPage": 142,
+          "pdfPageOneBased": 155,
+          "renderSHA256": "433ce381529eab7d881034cd435dfd0deb47033e612986a544020d199f1f96bb"
+        },
+        {
+          "printPage": 143,
+          "pdfPageOneBased": 156,
+          "renderSHA256": "48dc772f772bfd37dd0898f35f149a55b900904038bf505e28eb7fa3db0d63fa"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "notes": "Original historical orthography retained; no modern rewriting."
+    },
+    {
+      "vol": "地学_1",
+      "id": 58,
+      "stableID": "地学_1/058",
+      "title": "海水是哪里来的，它为什么不会干？",
+      "author": "史美汀",
+      "paperPrint": [
+        143,
+        145
+      ],
+      "physicalPDFPages": [
+        156,
+        157,
+        158
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "949a001659f895cb2226e74265921e6930782c68fc044d75c13f711b1a57268c",
+      "currentBodySHA256": "6d194b75c85d889237231f3e5f41931a0434bfc7aaed1dbad3d057865d7eff7a",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 143,
+          "pdfPageOneBased": 156,
+          "renderSHA256": "48dc772f772bfd37dd0898f35f149a55b900904038bf505e28eb7fa3db0d63fa"
+        },
+        {
+          "printPage": 144,
+          "pdfPageOneBased": 157,
+          "renderSHA256": "7dc612fd3a2a28a9696907dc5d7244dc26f1d5ee819cb01efecf06905b200e43"
+        },
+        {
+          "printPage": 145,
+          "pdfPageOneBased": 158,
+          "renderSHA256": "856bb3defccb478229f688a25ce23dc57eb4494004c5dddfc16b54dfd4226000"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 60,
+      "stableID": "地学_1/060",
+      "title": "海水为什么是咸的？",
+      "author": "王仰之　石工",
+      "paperPrint": [
+        147,
+        150
+      ],
+      "physicalPDFPages": [
+        160,
+        161,
+        162,
+        163
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 11,
+      "paragraphCountAfter": 11,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "491f1d5965e529fba4a593580da0bc7212aa96c2cc191cc67fdbe65338239e6e",
+      "currentBodySHA256": "10242db396ab5105aede135c2b7716c689afb12d1e92721551527b5db3a6865f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 147,
+          "pdfPageOneBased": 160,
+          "renderSHA256": "297d618d4c6c26ab18551a4d4b9ffcbde5b64adc98a8a2c63ae4e4c03364399b"
+        },
+        {
+          "printPage": 148,
+          "pdfPageOneBased": 161,
+          "renderSHA256": "793417abf175e7128ecd71e3b14f3ad8fd0ed203cfdea822268936397bc90953"
+        },
+        {
+          "printPage": 149,
+          "pdfPageOneBased": 162,
+          "renderSHA256": "0c4d5171d702cc37d76407efddd915eef2dcb7672ac85127b96deec8dcd67ab1"
+        },
+        {
+          "printPage": 150,
+          "pdfPageOneBased": 163,
+          "renderSHA256": "c4a02e7648d528d7eb68f6e9c011a243c27857c54f05e5824e4a1e93d8b39126"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 62,
+      "stableID": "地学_1/062",
+      "title": "浅海的底为什么总是比较平坦的？",
+      "author": "石工",
+      "paperPrint": [
+        151,
+        152
+      ],
+      "physicalPDFPages": [
+        164,
+        165
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "47a0cfd055bfd07e41142bc04d233784b62c9d64de8c225dc7a96ff9ebe1f63e",
+      "currentBodySHA256": "ef628896b200e0afd2cb50c57b55945fddc7112d58bb010676b63ee2cabb4f3b",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 151,
+          "pdfPageOneBased": 164,
+          "renderSHA256": "20bd07a0ec5ff9271ff9a4b1c5acb1db526db7e95b53d011d6d31e6fe585fe19"
+        },
+        {
+          "printPage": 152,
+          "pdfPageOneBased": 165,
+          "renderSHA256": "f7cc267329565c40a7274581759ba9340aabdb0a3d119406a35ea1f38c32cca0"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "浅海海底也称大陆架",
+          "new": "浅海底也称大陆架",
+          "py": "qiǎn hǎi dǐ yě chēng dà lù jià",
+          "paperPrint": 151
+        }
+      ],
+      "verifiedAfterBodySHA256": "d8d6eddf6abf7555881f6c8e75537b55ab67337712b63a58b80115a01f20e7fb",
+      "verifiedAfterPinyinSHA256": "ec1c2c65c5a3ff5654a97bacc864bc19f0f8f9e7fe99257e843ce055fefdb611",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 64,
+      "stableID": "地学_1/064",
+      "title": "大洋底正在扩张吗？",
+      "author": "刘光鼎",
+      "paperPrint": [
+        156,
+        158
+      ],
+      "physicalPDFPages": [
+        169,
+        170,
+        171
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d7c64e9dde1758bfa34a26108e0099d4d0fd053f6a8a4bfcddc6a6c64f3fae8e",
+      "currentBodySHA256": "5282e3eb7b8611d40dec3d910aaead8e604382d0514dcc31b4203fd2f27cb2ca",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 156,
+          "pdfPageOneBased": 169,
+          "renderSHA256": "e93a1fb1ad2d19ba2f6105dc9aabf19c1bcbfa7fffb2f81541ec89734184f6ca"
+        },
+        {
+          "printPage": 157,
+          "pdfPageOneBased": 170,
+          "renderSHA256": "1cd2505026b6c6d9ad6aa5d9971a22af0c4baef3d332632a8a387313ec4c825e"
+        },
+        {
+          "printPage": 158,
+          "pdfPageOneBased": 171,
+          "renderSHA256": "8f3d040fb2839a75978e9f2e30c9e291a40a434d8b8bab82e4ec3734785e572f"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 65,
+      "stableID": "地学_1/065",
+      "title": "大洋水和大洋底的年岁一样大吗？",
+      "author": "刘光鼎",
+      "paperPrint": [
+        158,
+        159
+      ],
+      "physicalPDFPages": [
+        171,
+        172
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "cdda7ab8a3b524f12341e3994e721af0824ade61ff153309ea9d07ec29f9924c",
+      "currentBodySHA256": "06d136484bcf2827bda947511086c908d9b0a657d4f09146bd49325fc4ffac54",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 158,
+          "pdfPageOneBased": 171,
+          "renderSHA256": "8f3d040fb2839a75978e9f2e30c9e291a40a434d8b8bab82e4ec3734785e572f"
+        },
+        {
+          "printPage": 159,
+          "pdfPageOneBased": 172,
+          "renderSHA256": "c8290bfc0d899eef27a4287345e4c2815a6de5cd38d65d66b215b0a6c93977bc"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "notes": "Original historical geological quantities retained."
+    },
+    {
+      "vol": "地学_1",
+      "id": 68,
+      "stableID": "地学_1/068",
+      "title": "海岸线的位置为什么会经常变化？",
+      "author": "",
+      "paperPrint": [
+        164,
+        165
+      ],
+      "physicalPDFPages": [
+        177,
+        178
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "ce413c3670bf51d48876f17a78d6be53dc4b6662caf0bb6fff9ef4f0888e5947",
+      "currentBodySHA256": "c00b1a37539a1c331d40a1aa3b3cdd5453cce4e7139ac1ecd3ef2be34e783924",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 164,
+          "pdfPageOneBased": 177,
+          "renderSHA256": "92a16c1b4c784eb1b29282e206e7cc903eefa09d030f94decce111fa072238ec"
+        },
+        {
+          "printPage": 165,
+          "pdfPageOneBased": 178,
+          "renderSHA256": "7b318aee7f51fb105d11da4ce8c5fedac7088d1fc99e507ff193faf785d42164"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "notes": "No printed closing author before next independent title; empty canonical author is correct.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "其中：主要原因",
+          "new": "其中主要原因",
+          "paperPrint": 164
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "河口由于沙沉积",
+          "new": "河口由于泥沙沉积",
+          "py": "hé kǒu yóu yú ní shā chén jī",
+          "paperPrint": 165
+        }
+      ],
+      "verifiedAfterBodySHA256": "094bd9168fdc26afb9a1612a45f4ea4dd043375dfb5c9638c216caa8268a6717",
+      "verifiedAfterPinyinSHA256": "f0c7433427b7fe3b405207886828edd1eb60e0f85aba8707b68820674518d901",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 70,
+      "stableID": "地学_1/070",
+      "title": "海洋中的岛屿是怎样形成的？",
+      "author": "石工",
+      "paperPrint": [
+        167,
+        170
+      ],
+      "physicalPDFPages": [
+        180,
+        181,
+        182,
+        183
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c9c5751a67f124b0ef54ce9a30d275b8c643e954f15c5ffb6122bd38ce5ab56a",
+      "currentBodySHA256": "7ab183d8adfda8b4c9a8a8a5357f0a33a2e7d22cd10d4231cb2bae144a9750e8",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 167,
+          "pdfPageOneBased": 180,
+          "renderSHA256": "c5bf3115ecedbd4e5ead3d5b1562393684f073dd5cb2038dcc1ff0b5d5ede6d5"
+        },
+        {
+          "printPage": 168,
+          "pdfPageOneBased": 181,
+          "renderSHA256": "9c9f746dd95387af07c4ead578b311d21b502271355b612e39f41199623459b4"
+        },
+        {
+          "printPage": 169,
+          "pdfPageOneBased": 182,
+          "renderSHA256": "f8b62058f9178cc870375b11891d16e4fd12ce3d67f165e009f394a50158f7b6"
+        },
+        {
+          "printPage": 170,
+          "pdfPageOneBased": 183,
+          "renderSHA256": "babb2a405e6d22a4bc2b6fe0fb09da649769cee81fae7d81135628ff30c358b0"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 71,
+      "stableID": "地学_1/071",
+      "title": "为什么海洋中有些岛屿会时出时没？",
+      "author": "刘颖",
+      "paperPrint": [
+        170,
+        172
+      ],
+      "physicalPDFPages": [
+        183,
+        184,
+        185
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "3b55717316eed952fc49bb1ac345c4d74456d6f3d6634b5ce2178761f38f9096",
+      "currentBodySHA256": "260cc42d094f93b2ac4c434513ea9cba6504af453bf56f0bce1b7a8e074458b4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 170,
+          "pdfPageOneBased": 183,
+          "renderSHA256": "babb2a405e6d22a4bc2b6fe0fb09da649769cee81fae7d81135628ff30c358b0"
+        },
+        {
+          "printPage": 171,
+          "pdfPageOneBased": 184,
+          "renderSHA256": "17ca211fc36f5ab4bd5531e4ee66f1822643982c03d90628c2ef81e40dac382b"
+        },
+        {
+          "printPage": 172,
+          "pdfPageOneBased": 185,
+          "renderSHA256": "3d397f06444d617550a210de87ca0f47c3ac0c70bbb830a4db157e543d1fc2f9"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 73,
+      "stableID": "地学_1/073",
+      "title": "为什么说海南岛原来是和大陆连在一起的？",
+      "author": "卫杰文",
+      "paperPrint": [
+        175,
+        176
+      ],
+      "physicalPDFPages": [
+        188,
+        189
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "14629b449b2078328af993b53a7858c9114f6a675dc9057ed75c24ce9a5d8076",
+      "currentBodySHA256": "a98c78f62ad5a94d18ea93c2f61b2db0effed28bbaa011742fe26262f1b9b988",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 175,
+          "pdfPageOneBased": 188,
+          "renderSHA256": "d7e112b90478f85f69445a166e82816ba257a32bb59b57f16dd8036d68bf32cf"
+        },
+        {
+          "printPage": 176,
+          "pdfPageOneBased": 189,
+          "renderSHA256": "a2b2094874f25c0489bc29a1b1422de5c014acdefdd73222aeec81f5dc3c9df0"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 80,
+      "stableID": "地学_1/080",
+      "title": "深海里有哪些宝藏？",
+      "author": "张庆麟",
+      "paperPrint": [
+        188,
+        191
+      ],
+      "physicalPDFPages": [
+        201,
+        202,
+        203,
+        204
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "86d664a40b908ec282ae5184347e5dad2e1a90abdd9191c87955300341f66f87",
+      "currentBodySHA256": "b0a67ff151ac3835e1e5a71de4ebedcda91267bd7d4b50be437a7cdb64d131a4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 188,
+          "pdfPageOneBased": 201,
+          "renderSHA256": "40a3bd605e8b042abf987b35a57d48f917050517dbd9e894fc21c61506a94f89"
+        },
+        {
+          "printPage": 189,
+          "pdfPageOneBased": 202,
+          "renderSHA256": "09f109934e9cea79d6d58fcf529adf0c9dd515a5eb2fc8b4b70ff3b42488fef3"
+        },
+        {
+          "printPage": 190,
+          "pdfPageOneBased": 203,
+          "renderSHA256": "c0312552afdccc75acab2d2fe35bdc6d8d24dfcdb2f53b53a88bd01b4e065b4b"
+        },
+        {
+          "printPage": 191,
+          "pdfPageOneBased": 204,
+          "renderSHA256": "fb85ef7e4f31792483f1b0ab6332d58539f2dd351138650280e38481db14c02d"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 81,
+      "stableID": "地学_1/081",
+      "title": "为什么会有地下水，它也能发电吗？",
+      "author": "卫杰文　石工",
+      "paperPrint": [
+        191,
+        194
+      ],
+      "physicalPDFPages": [
+        204,
+        205,
+        206,
+        207
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "79dc7ca0c96979d740cad7f9cab63d035573befc7f85ffd2f647d92184997e58",
+      "currentBodySHA256": "531adc4bd011dd0667c8fe1ca86e4a3ca60cc9488b2625cbb077db5156eeecf4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 191,
+          "pdfPageOneBased": 204,
+          "renderSHA256": "fb85ef7e4f31792483f1b0ab6332d58539f2dd351138650280e38481db14c02d"
+        },
+        {
+          "printPage": 192,
+          "pdfPageOneBased": 205,
+          "renderSHA256": "11b90bfb20f43c28476a85a8c2ff43c5dcaefb83fa486bc1ca4d5e02bb2eba9b"
+        },
+        {
+          "printPage": 193,
+          "pdfPageOneBased": 206,
+          "renderSHA256": "2ac509965c06888bdb37abc8fa6352cf675a11c3d329834a4767d4c163d706a4"
+        },
+        {
+          "printPage": 194,
+          "pdfPageOneBased": 207,
+          "renderSHA256": "045a92c077c62e1836ddc293c039edb4ad8bd7b8ece2ccd7fa4eeb956b737c70"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "notes": "Paper p193 continues electronic paragraph 9 into the opening of paragraph 10, then a genuine new indent begins at 当地下水特别丰富的时候. Existing static figures must retain source identity/order; review position at natural paragraph boundary; no image changes.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "大小不等孔隙",
+          "new": "大小不等的孔隙",
+          "py": "dà xiǎo bù děng de kǒng xì",
+          "paperPrint": 192
+        },
+        {
+          "kind": "merge",
+          "p": 9,
+          "next": 10,
+          "paperPrint": 193
+        },
+        {
+          "kind": "split",
+          "p": 9,
+          "after": [
+            "碘、硫等。"
+          ],
+          "paperPrint": 193
+        }
+      ],
+      "verifiedAfterBodySHA256": "4804a84c3fda4838a14c6eba9b2c7a38954ee4655afe34a60a6fcabaecdec759",
+      "verifiedAfterPinyinSHA256": "67cf437b9aa0a4be9135fe6452e5f0a83db9a3ea63238605aa3aecd30a3f821e",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 10,
+        "10": 10
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 84,
+      "stableID": "地学_1/084",
+      "title": "为什么济南的泉水特别多？",
+      "author": "石工",
+      "paperPrint": [
+        198,
+        200
+      ],
+      "physicalPDFPages": [
+        211,
+        212,
+        213
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "c5412af8ccc8b36d6523f90487b75f6fe9a16ed9c58bc15070480b06b9a880d8",
+      "currentBodySHA256": "c2362cc400ffebbfdf5a527ee203bff96ecfab074ad1ee46900aa2b452bcaaf0",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 198,
+          "pdfPageOneBased": 211,
+          "renderSHA256": "ea6daca15dbaafb1a84127620d05d59d3dac8e983cbcf0881e4de0692ab9f0b5"
+        },
+        {
+          "printPage": 199,
+          "pdfPageOneBased": 212,
+          "renderSHA256": "4b628fdfd4afa039be337ecc6d56409e59d60dd28dbf09bb56cf38d2f97bea41"
+        },
+        {
+          "printPage": 200,
+          "pdfPageOneBased": 213,
+          "renderSHA256": "83d8805cbf6ad2c126622e30072ecb7d586fec5900d155c0f0bf08ded3134a39"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 86,
+      "stableID": "地学_1/086",
+      "title": "虹吸泉为什么会时涨时落？",
+      "author": "冷兆和",
+      "paperPrint": [
+        202,
+        203
+      ],
+      "physicalPDFPages": [
+        215,
+        216
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "7f5312068eebdad15cbe89a5270adc8512dfcc32cf8cb5dfe402907e8d5c4fdd",
+      "currentBodySHA256": "72d8af4be026d3025420bf14e603b464cf44d402dafdd24317222e1428721fd4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 202,
+          "pdfPageOneBased": 215,
+          "renderSHA256": "d72df91246d94a787e26780cda83e05c7f03f9c3e2234a52e4b4834a165843b9"
+        },
+        {
+          "printPage": 203,
+          "pdfPageOneBased": 216,
+          "renderSHA256": "a3a25ad1e870d1fb70e374c7363ff4d167f2a101ff5e02524aa8581bc8cd0c01"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "notes": "Existing original and explanatory modern notes preserved; no publication or expansion of historical practical examples."
+    },
+    {
+      "vol": "地学_1",
+      "id": 95,
+      "stableID": "地学_1/095",
+      "title": "为什么南极的冰比北极的多？",
+      "author": "王仰之",
+      "paperPrint": [
+        219,
+        221
+      ],
+      "physicalPDFPages": [
+        232,
+        233,
+        234
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "1e64e652b325cac067d18d90c466b9999bf8fd8833f5b95ecc048671954f5489",
+      "currentBodySHA256": "e39938a4d5174b3856c090ce56c1266b701606d9150c2dffdf70c596c0863ce4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 219,
+          "pdfPageOneBased": 232,
+          "renderSHA256": "9210a8052d75cab704a9beec505909b7528badd5d72ae853a337b4d3c999107a"
+        },
+        {
+          "printPage": 220,
+          "pdfPageOneBased": 233,
+          "renderSHA256": "a06781a767ff5d54022b1735505a396dca36aaf27911e5c693a98258983fd1c2"
+        },
+        {
+          "printPage": 221,
+          "pdfPageOneBased": 234,
+          "renderSHA256": "283761ce9d11e1a84cdc97ddd7c1aef580499f7bc817b84aa98dc499122fdcde"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work.",
+      "notes": "Historical scientific claims retained as printed, not modern rewritten.",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "状态，冰",
+          "new": "状态的冰",
+          "py": "zhuàng tài de bīng",
+          "paperPrint": 219
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "-56°C而且",
+          "new": "-56°C，而且",
+          "paperPrint": 219
+        }
+      ],
+      "verifiedAfterBodySHA256": "9c50bdc214d0dc96f24fbe644e9061e6dcb53b50db2cb4014b75a4b0986865e0",
+      "verifiedAfterPinyinSHA256": "98291b036e6dcc443293dabe8d2d800fcf9c0621477f3017992e2c0bb93e5147",
+      "paragraphRemap": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 101,
+      "stableID": "地学_1/101",
+      "title": "为什么有的沙丘会“唱歌”？",
+      "author": "石工",
+      "paperPrint": [
+        232,
+        233
+      ],
+      "physicalPDFPages": [
+        245,
+        246
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paragraphCountAfter": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "0e64481efa2061f7c81dd91b864c77f620e517ff6b488bdeece0ea5c6ad62de6",
+      "currentBodySHA256": "8556fabc4edf61d866d30682b7fc9ed8bc0d93b5c764ce75e505ff4d8f72abb9",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 232,
+          "pdfPageOneBased": 245,
+          "renderSHA256": "d18597ae176583a2ba1c4b44f6f9fa369f9740e917d87f98d0d8f70e37df0cf5"
+        },
+        {
+          "printPage": 233,
+          "pdfPageOneBased": 246,
+          "renderSHA256": "1f42e2c89c4cad893331b935546a5cbd2b9e1dfe81c773b2c24ab845b4cbbf4c"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 102,
+      "stableID": "地学_1/102",
+      "title": "沙漠中为什么有绿洲？",
+      "author": "梅安新",
+      "paperPrint": [
+        234,
+        235
+      ],
+      "physicalPDFPages": [
+        247,
+        248
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "9769438ef082032e5888f0bdeb883d220a2b012f108af3255c530501f3786330",
+      "currentBodySHA256": "a3727b4445b18e56ef16fa7b4920e153aa4c11bc5e2ce065de16cde856079f1d",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 234,
+          "pdfPageOneBased": 247,
+          "renderSHA256": "30dff136c22c9e282da9646b8b13500902f21c258643d271fb8d270c80650111"
+        },
+        {
+          "printPage": 235,
+          "pdfPageOneBased": 248,
+          "renderSHA256": "83ae7c83a7074b999e69a0023df877ea962a79da5a22951aefcaa803507d460f"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 103,
+      "stableID": "地学_1/103",
+      "title": "为什么沙漠里有些岩石象蘑菇和古怪的“城堡”？",
+      "author": "刘兴诗",
+      "paperPrint": [
+        235,
+        237
+      ],
+      "physicalPDFPages": [
+        248,
+        249,
+        250
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "ce6064a003d8e600e87edbe615d71162ed39b1ce138492f2429414177cabc886",
+      "currentBodySHA256": "f8b0a787699b5fd32fff8dd3f79c0af6d83b835e90b12cdc489dad7f50eac602",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 235,
+          "pdfPageOneBased": 248,
+          "renderSHA256": "83ae7c83a7074b999e69a0023df877ea962a79da5a22951aefcaa803507d460f"
+        },
+        {
+          "printPage": 236,
+          "pdfPageOneBased": 249,
+          "renderSHA256": "9c11a1ee757711f21ca5350d5fa790a4d07c6cd8f82db93a6f94abb4bf792cce"
+        },
+        {
+          "printPage": 237,
+          "pdfPageOneBased": 250,
+          "renderSHA256": "4247a7f6455c69ec4f76db40f42d963de69bd478e8a0ea46c14a1d6b892ab310"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 106,
+      "stableID": "地学_1/106",
+      "title": "地球上为什么有那么多岩石？",
+      "author": "石工",
+      "paperPrint": [
+        242,
+        245
+      ],
+      "physicalPDFPages": [
+        255,
+        256,
+        257,
+        258
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 13,
+      "paragraphCountAfter": 13,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "87a077d9762607af9a6de6c6a8c3b6cc078bc903d754affa91f6faf721e5508a",
+      "currentBodySHA256": "cb38fa06d979d5286ef8dcb371ced39ea37b1c3c424546332c87d8bc9d598bb6",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 242,
+          "pdfPageOneBased": 255,
+          "renderSHA256": "5b5657601357ba4d0d0064ba9f4d475cdc8e75e0ba444c72f75fad166e2d79a1"
+        },
+        {
+          "printPage": 243,
+          "pdfPageOneBased": 256,
+          "renderSHA256": "d8b3eb787bd5ea9ca8626e4097c1ea1c5e9cb6c2c3689ba3b995873e8a32b1e7"
+        },
+        {
+          "printPage": 244,
+          "pdfPageOneBased": 257,
+          "renderSHA256": "1703edb87f7c00403a15ad55f94650e7833f5719aafac884388c114b94953433"
+        },
+        {
+          "printPage": 245,
+          "pdfPageOneBased": 258,
+          "renderSHA256": "a344f2ccb2f9c97f9239f2ac0e5a45e9171fb891583dff328caf84adc7ed3a54"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    },
+    {
+      "vol": "地学_1",
+      "id": 107,
+      "stableID": "地学_1/107",
+      "title": "地壳里为什么有各种各样的矿物？",
+      "author": "朱觉先",
+      "paperPrint": [
+        245,
+        247
+      ],
+      "physicalPDFPages": [
+        258,
+        259,
+        260
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "8521f99c76755de1bb51875c7a144c375f601dcdff2427ac918c2935c35bcf7a",
+      "currentBodySHA256": "69b0156fdaa84afa8def12b93e6eacf2b12ff5d6a2a6d2e6dd19923c7bb87206",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "rendered_candidate_with_delta",
+      "paperPublicationStateBefore": "B16_49_plus_132_confirmed_online_decision",
+      "paperPageEvidence": [
+        {
+          "printPage": 245,
+          "pdfPageOneBased": 258,
+          "renderSHA256": "a344f2ccb2f9c97f9239f2ac0e5a45e9171fb891583dff328caf84adc7ed3a54"
+        },
+        {
+          "printPage": 246,
+          "pdfPageOneBased": 259,
+          "renderSHA256": "557d3d258e7b501bb7926007512904e5295fd1e7e6c4b2cba7987d99d9f2b296"
+        },
+        {
+          "printPage": 247,
+          "pdfPageOneBased": 260,
+          "renderSHA256": "ef16f92bb6b6bd83da5e816e966899f691c3731b9e5c661bace4905fa4a64bc8"
+        }
+      ],
+      "figureAuditScope": "Paper title/paragraph/figure identity and signature through true topic ending; no new public images or media work."
+    }
+  ]
+}

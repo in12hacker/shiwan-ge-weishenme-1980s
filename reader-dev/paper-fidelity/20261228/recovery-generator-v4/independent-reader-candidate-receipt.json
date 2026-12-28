@@ -1,0 +1,16 @@
+{
+  "state": "independent candidate PASS only; no online claim",
+  "stableIDs": 42,
+  "paths": 56,
+  "oldApprovedRevisions": 33,
+  "netNewStableIDs": 9,
+  "originalParagraphs": 314,
+  "originalPinyin": 30025,
+  "anchoredModernCorrections": 27,
+  "greenSafetyTails": 7,
+  "originalFigureCount": 102,
+  "productionLoaderMountPrintApprovedFigureAnchors": 46,
+  "nativeApproval": "separate, pending at creation",
+  "tests": "independent whole/source replay, static, wholebook, production dynamic/print/TTS and existing guard negative controls passed; non-target data/TOC/sections/search unchanged; all 1918 retained",
+  "machineReplay": "all 56 delta receipt paths exact, independently rerun from this package; 7 unit tests pass"
+}

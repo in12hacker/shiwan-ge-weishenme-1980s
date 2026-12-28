@@ -1,0 +1,569 @@
+{
+  "schema": "B104-independent-paper-scope",
+  "baseline_ref": "ec999beb3ffda5c99979a47ad8142bf9a5b78e1d",
+  "source_data_blobs": {
+    "医学_1": "9f87757b7afa70d71a41e3b1668c63de5b79d6ea",
+    "医学_2": "20a8b48705a680576e989d1ddce335f89deddd35"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v14-B99-101-metadata.json",
+  "scope_ledger_sha256": "404beaa393e0abd979a0cee596ebbfd83ec779060123ee5d55264c4ffcdc9d58",
+  "unique_ids": 20,
+  "whole": 19,
+  "partial": 1,
+  "paper_evidence_records": 44,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 1,
+      "stableId": "医学_1/001",
+      "title": "为什么称大脑是人体的“司令部”？",
+      "printed_range": [
+        1,
+        3
+      ],
+      "data_author": "王月琴",
+      "paper_author_reading": "王月琴",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-001-printed-001.png",
+          "sha256": "5957138407af7bb9120c376bdbe1b08b21720025a6be67c0313543fb7c8cbc59",
+          "pdf_page": 15
+        },
+        {
+          "path": "full-paper-evidence/医学_1-001-printed-002.png",
+          "sha256": "22914a44c94e72a3e2a9569291e0c2045e0c4a8cd1a075c24eb62dd3010c2f1b",
+          "pdf_page": 16
+        },
+        {
+          "path": "full-paper-evidence/医学_1-001-printed-003.png",
+          "sha256": "1e790a20b65bbe4349fa4c74a2a7cc49a27cc026c9d04f5f02e0028e1762b524",
+          "pdf_page": 17
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 2,
+      "stableId": "医学_1/002",
+      "title": "人的脑子为什么能记那么多东西？",
+      "printed_range": [
+        3,
+        4
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-002-printed-003.png",
+          "sha256": "1e790a20b65bbe4349fa4c74a2a7cc49a27cc026c9d04f5f02e0028e1762b524",
+          "pdf_page": 17
+        },
+        {
+          "path": "full-paper-evidence/医学_1-002-printed-004.png",
+          "sha256": "c2e0373e2860c04aaf3f9f53ab77b37dd18f6c20694690bf6d3e57f0742fe903",
+          "pdf_page": 18
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 3,
+      "stableId": "医学_1/003",
+      "title": "为什么老年人对近事记忆不清，对年轻时的事却记得很牢？",
+      "printed_range": [
+        5,
+        6
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "旧印署名首字字形仍需独立确定，不改现有署名",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-003-printed-005.png",
+          "sha256": "510d2ffc55525603829188618ec907fcc563387aebc29219f210453b4d879a24",
+          "pdf_page": 19
+        },
+        {
+          "path": "full-paper-evidence/医学_1-003-printed-006.png",
+          "sha256": "b734eeecc61ed518a6eeb4e64a26f03c2a42967b7699d72b96628f1c209621e2",
+          "pdf_page": 20
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 9,
+      "stableId": "医学_1/009",
+      "title": "为什么疲倦时洗个澡精神就好了？",
+      "printed_range": [
+        13,
+        15
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-009-printed-013.png",
+          "sha256": "cd41ab15fe15ea6a0099c813332390d8dd54a0cc5e5efe35d6ca98541b6562fb",
+          "pdf_page": 27
+        },
+        {
+          "path": "full-paper-evidence/医学_1-009-printed-014.png",
+          "sha256": "18c28eb607afb09ad31a5504e8a14d4ae39307a1a665e7afede2c47585988baa",
+          "pdf_page": 28
+        },
+        {
+          "path": "full-paper-evidence/医学_1-009-printed-015.png",
+          "sha256": "3ccd870452759b2057cb0617f9e91f5aeb827f553786f89e7274bee2a137d4af",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 13,
+      "stableId": "医学_1/013",
+      "title": "为什么有的人会晕车晕船？",
+      "printed_range": [
+        20,
+        21
+      ],
+      "data_author": "倪連",
+      "paper_author_reading": "旧印署名首字字形仍需独立确定，不改现有署名",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-013-printed-020.png",
+          "sha256": "2e9babf276e75268ae08450fcdc25f8b7503d095be7541808bbe23f984db7039",
+          "pdf_page": 34
+        },
+        {
+          "path": "full-paper-evidence/医学_1-013-printed-021.png",
+          "sha256": "11325b8201e9eef2d72a0770a35d03cd2066b2cfab88078d76cae6b192911fd0",
+          "pdf_page": 35
+        }
+      ],
+      "historicalBoundary": "印20–21边界已证，正常平衡感觉与晕动机制范围已核；旧末段含具体既不适用于当代的药物及约束建议，不新转录、不增公开历史措施，不进本批候。旧源全保。"
+    },
+    {
+      "vol": "医学_1",
+      "id": 44,
+      "stableId": "医学_1/044",
+      "title": "老年人的身长为什么比年轻时要矮一些？",
+      "printed_range": [
+        78,
+        79
+      ],
+      "data_author": "王琰、陈中伟",
+      "paper_author_reading": "王琰、陈中伟",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-044-printed-078.png",
+          "sha256": "2e4a76327a15a61f5887bc686d30cb5333c330de31438d81130e47951ef521f7",
+          "pdf_page": 92
+        },
+        {
+          "path": "full-paper-evidence/医学_1-044-printed-079.png",
+          "sha256": "7e170a4e26e5311ae7920fdd3c3eda156cc6f4e6647f23919b5cf1e5ad4b9f01",
+          "pdf_page": 93
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 45,
+      "stableId": "医学_1/045",
+      "title": "为什么女人一般比男人矮些？",
+      "printed_range": [
+        79,
+        80
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-045-printed-079.png",
+          "sha256": "7e170a4e26e5311ae7920fdd3c3eda156cc6f4e6647f23919b5cf1e5ad4b9f01",
+          "pdf_page": 93
+        },
+        {
+          "path": "full-paper-evidence/医学_1-045-printed-080.png",
+          "sha256": "8831218a46a32954ddcb67c9c0cef17d9b43712f089443500a2bdfc5923292b9",
+          "pdf_page": 94
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 74,
+      "stableId": "医学_1/074",
+      "title": "为什么眼泪水是咸的？",
+      "printed_range": [
+        124,
+        125
+      ],
+      "data_author": "倪连",
+      "paper_author_reading": "旧印署名首字字形仍需独立确定，不改现有署名",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-074-printed-124.png",
+          "sha256": "af2c8dd36f72ac793d085365eeed379a1ef475de75fb50b5d665f6e176e0f191",
+          "pdf_page": 138
+        },
+        {
+          "path": "full-paper-evidence/医学_1-074-printed-125.png",
+          "sha256": "d7622a11dede14700caa2aee3695a5f439cf7b0ed104403a298abb785e8668d9",
+          "pdf_page": 139
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 20,
+      "stableId": "医学_2/020",
+      "title": "为什么有些人看东西时会觉得眼前有黑影飞舞？",
+      "printed_range": [
+        30,
+        31
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-020-printed-030.png",
+          "sha256": "5c4a5400063f3ff7aacd70b96576ce93e17b09c2b0fa0cbfcd628a3927c8ce3c",
+          "pdf_page": 44
+        },
+        {
+          "path": "full-paper-evidence/医学_2-020-printed-031.png",
+          "sha256": "98d3b57b36b0d8dc516bf9f1323204d507dfb40148ca823cce1be2f2a9218237",
+          "pdf_page": 45
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 32,
+      "stableId": "医学_2/032",
+      "title": "为什么有的人牙齿不整齐？",
+      "printed_range": [
+        47,
+        50
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-032-printed-047.png",
+          "sha256": "783d0262a73984b3dd3aacf1b5c77b441dd39c2c77aef48fceff7842aee5973f",
+          "pdf_page": 61
+        },
+        {
+          "path": "full-paper-evidence/医学_2-032-printed-048.png",
+          "sha256": "d9b7e2264d3c8cb0a124f4200b5215f438bf3d483d64555ca8713fa073ae28ba",
+          "pdf_page": 62
+        },
+        {
+          "path": "full-paper-evidence/医学_2-032-printed-049.png",
+          "sha256": "d5f90a96e3c7f5119a904dc4e5ece37124b14a43260333fb39f8593475e0883b",
+          "pdf_page": 63
+        },
+        {
+          "path": "full-paper-evidence/医学_2-032-printed-050.png",
+          "sha256": "f4b87d3d086d9385e1833da3f5b33ca68aad683a82bd8d055f3ae96384036d53",
+          "pdf_page": 64
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 35,
+      "stableId": "医学_2/035",
+      "title": "为什么临睡前吃糖果、饼干容易生蛀牙？",
+      "printed_range": [
+        56,
+        57
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-035-printed-056.png",
+          "sha256": "0a800c9a0fb4a22b8691182c566640cd3d4d713ac2c8974bd4c476d7c0894a43",
+          "pdf_page": 70
+        },
+        {
+          "path": "full-paper-evidence/医学_2-035-printed-057.png",
+          "sha256": "733410cebfc44fbda813e5ed187ae68434acd0166e6535779941b61088d3c09a",
+          "pdf_page": 71
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 36,
+      "stableId": "医学_2/036",
+      "title": "为什么晚上也要刷牙？",
+      "printed_range": [
+        57,
+        58
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-036-printed-057.png",
+          "sha256": "733410cebfc44fbda813e5ed187ae68434acd0166e6535779941b61088d3c09a",
+          "pdf_page": 71
+        },
+        {
+          "path": "full-paper-evidence/医学_2-036-printed-058.png",
+          "sha256": "79a70c64b43dbe0c166e8156e29b49a41127b81e2ced14f2090b46f8d3de137a",
+          "pdf_page": 72
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 38,
+      "stableId": "医学_2/038",
+      "title": "为什么有的人吃了冷的、热的东西，牙齿会酸痛？",
+      "printed_range": [
+        60,
+        61
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-038-printed-060.png",
+          "sha256": "2ea51176e3ee893044d29432acd055715e4f22c67700d128eb28fb4b1d2986f2",
+          "pdf_page": 74
+        },
+        {
+          "path": "full-paper-evidence/医学_2-038-printed-061.png",
+          "sha256": "1b1aa5745e1beb9d369f7dce69b2dea03daf93b0876ce4535d7e0c8930b494d3",
+          "pdf_page": 75
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 51,
+      "stableId": "医学_2/051",
+      "title": "为什么有些人皮肤沾了漆会发痒？",
+      "printed_range": [
+        81,
+        82
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": "秦立模",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-051-printed-081.png",
+          "sha256": "0459c575d765647dd2f3bddfa7f0fd7bc9a1c9f0b8d78c4be392dc400ebb99b6",
+          "pdf_page": 95
+        },
+        {
+          "path": "full-paper-evidence/医学_2-051-printed-082.png",
+          "sha256": "9f2e8a43f67e4e0ce45ee865f77b5a01daf9c236aa950eb130fc05f195051dd7",
+          "pdf_page": 96
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 56,
+      "stableId": "医学_2/056",
+      "title": "为什么皮肤病好了以后，有的留有疤痕，有的没有？",
+      "printed_range": [
+        89,
+        90
+      ],
+      "data_author": "秦立模",
+      "paper_author_reading": "秦立模",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-056-printed-089.png",
+          "sha256": "9b7287aeed032c3e60217add3638cfbbb4ba76122a57258d04cf0afcf7207c15",
+          "pdf_page": 103
+        },
+        {
+          "path": "full-paper-evidence/医学_2-056-printed-090.png",
+          "sha256": "d0de790d7856403e5011c667fb8bb55491f60c31276fe431add1a36b0de9bff2",
+          "pdf_page": 104
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 59,
+      "stableId": "医学_2/059",
+      "title": "为什么脚上会长鸡眼？",
+      "printed_range": [
+        95,
+        96
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-059-printed-095.png",
+          "sha256": "08e83df97ad088c6019f9adaf9c62d9666b9e69abe1fa710c518f2fa1ec92c5b",
+          "pdf_page": 109
+        },
+        {
+          "path": "full-paper-evidence/医学_2-059-printed-096.png",
+          "sha256": "7b7a6c9a013c061fdda02e9eb90eec164d434fcf57ceff072424c5ec038c3956",
+          "pdf_page": 110
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 71,
+      "stableId": "医学_2/071",
+      "title": "为什么发高烧前先感到冷？",
+      "printed_range": [
+        116,
+        117
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-071-printed-116.png",
+          "sha256": "3f90c2175e59a396f98ac0835682ad794976108f4d70e6049f431e1526b94797",
+          "pdf_page": 130
+        },
+        {
+          "path": "full-paper-evidence/医学_2-071-printed-117.png",
+          "sha256": "e64f8a5117d01b22d02e2c6826a0e3e77a46776957e8ea844852a6d0b13b4258",
+          "pdf_page": 131
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 80,
+      "stableId": "医学_2/080",
+      "title": "为什么有的人会梦游？",
+      "printed_range": [
+        129,
+        130
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-080-printed-129.png",
+          "sha256": "4d5dcd40858fe47a49a11fedef6cbbe6fa0cf08bddf22adaebe20b042e9a0ee8",
+          "pdf_page": 143
+        },
+        {
+          "path": "full-paper-evidence/医学_2-080-printed-130.png",
+          "sha256": "0cc3289feeb0c8b09221d158a036142fdf79ffb96c6f7199d75c122c8dca14f0",
+          "pdf_page": 144
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 94,
+      "stableId": "医学_2/094",
+      "title": "为什么生黄疸病的人眼白会发黄？",
+      "printed_range": [
+        151,
+        152
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-094-printed-151.png",
+          "sha256": "216dfa5c4e0eca5fc24a45450698dc654e073a12ccb160d60b4e281090ddef7f",
+          "pdf_page": 165
+        },
+        {
+          "path": "full-paper-evidence/医学_2-094-printed-152.png",
+          "sha256": "0ee81c7c90639bfc0437f21f1883d7ab0d372214726a7b85a3b7c66a0e8cf5f0",
+          "pdf_page": 166
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 116,
+      "stableId": "医学_2/116",
+      "title": "为什么老年人容易发生骨折？",
+      "printed_range": [
+        196,
+        197
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-116-printed-196.png",
+          "sha256": "4b88db5cabc19f9937150014850f9d1436e599341540006ba2b9b55b1a164ea2",
+          "pdf_page": 210
+        },
+        {
+          "path": "full-paper-evidence/医学_2-116-printed-197.png",
+          "sha256": "3ed4214d8975ab4e9323ee1fbc6a6c468e588bbce8fc0ce1f983690825cdffa9",
+          "pdf_page": 211
+        }
+      ]
+    }
+  ]
+}

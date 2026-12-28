@@ -1,0 +1,579 @@
+{
+  "schema": "B100-independent-paper-scope",
+  "baseline_ref": "ec999beb3ffda5c99979a47ad8142bf9a5b78e1d",
+  "source_data_blobs": {
+    "医学_1": "9f87757b7afa70d71a41e3b1668c63de5b79d6ea",
+    "医学_2": "20a8b48705a680576e989d1ddce335f89deddd35"
+  },
+  "source_pdfs": {
+    "医学_1": {
+      "filename": "《十万个为什么》医学_1.pdf",
+      "sha256": "52619880f4dd9745b899214e08b7ee6a7a9ebcf841dc8dfd2ce7f56e21a47486"
+    },
+    "医学_2": {
+      "filename": "《十万个为什么》医学_2.pdf",
+      "sha256": "ce4936000f307478f6e108fe04c93360bf9f92d467f5f30b60fcfa7dc0451d74"
+    }
+  },
+  "scope_ledger": "paper-scope-v13-new-metadata.json",
+  "scope_ledger_sha256": "83c7c8184fe5bbcc9dd6f8220909c3cecc00772d685627e32828c51014cbb586",
+  "unique_ids": 20,
+  "whole": 19,
+  "partial": 1,
+  "paper_evidence_records": 46,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "vol": "医学_1",
+      "id": 8,
+      "stableId": "医学_1/008",
+      "title": "为什么乘长途火车容易困倦？",
+      "printed_range": [
+        12,
+        13
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-008-printed-012.png",
+          "sha256": "dc7078c12ad1d18aec7e345ab659d575c61aea2389ec3b03c669082a00ed837d",
+          "pdf_page": 26
+        },
+        {
+          "path": "full-paper-evidence/医学_1-008-printed-013.png",
+          "sha256": "cd41ab15fe15ea6a0099c813332390d8dd54a0cc5e5efe35d6ca98541b6562fb",
+          "pdf_page": 27
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 10,
+      "stableId": "医学_1/010",
+      "title": "为什么有些人看到梅子嘴里就会发酸？",
+      "printed_range": [
+        15,
+        16
+      ],
+      "data_author": "王国忠",
+      "paper_author_reading": "王国忠",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-010-printed-015.png",
+          "sha256": "3ccd870452759b2057cb0617f9e91f5aeb827f553786f89e7274bee2a137d4af",
+          "pdf_page": 29
+        },
+        {
+          "path": "full-paper-evidence/医学_1-010-printed-016.png",
+          "sha256": "ec94ecd02c7f9a05933e84fb5af28024d2aef174b7a892bdc141c47c414d8dda",
+          "pdf_page": 30
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 11,
+      "stableId": "医学_1/011",
+      "title": "为什么人生了气就吃不下饭？",
+      "printed_range": [
+        16,
+        18
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "湜介（维持原数据；首字旧印字形不作新改）",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-011-printed-016.png",
+          "sha256": "ec94ecd02c7f9a05933e84fb5af28024d2aef174b7a892bdc141c47c414d8dda",
+          "pdf_page": 30
+        },
+        {
+          "path": "full-paper-evidence/医学_1-011-printed-017.png",
+          "sha256": "d714bc428d62af9e18da178dddaf883e758eeac3fe8d875ead88b9199c60f8f6",
+          "pdf_page": 31
+        },
+        {
+          "path": "full-paper-evidence/医学_1-011-printed-018.png",
+          "sha256": "ecc2acce0ad45c70a76fd5e0fac0c4283e7101cc4fb76c42e8a669ec72d96ef7",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 17,
+      "stableId": "医学_1/017",
+      "title": "为什么婴儿睡眠时间特别长而老人睡眠时间比较短？",
+      "printed_range": [
+        26,
+        27
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-017-printed-026.png",
+          "sha256": "bbc2c5caf2f00a9b873468416e6b7f32445dd706b04ddb2a10ef80a36e3efdd0",
+          "pdf_page": 40
+        },
+        {
+          "path": "full-paper-evidence/医学_1-017-printed-027.png",
+          "sha256": "f725a9313c00ca6d3c015b61e027e95d256e5cb895baedac7db3b8f2af88fa5a",
+          "pdf_page": 41
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 18,
+      "stableId": "医学_1/018",
+      "title": "为什么有些人睡着了会流口水？",
+      "printed_range": [
+        27,
+        29
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-018-printed-027.png",
+          "sha256": "f725a9313c00ca6d3c015b61e027e95d256e5cb895baedac7db3b8f2af88fa5a",
+          "pdf_page": 41
+        },
+        {
+          "path": "full-paper-evidence/医学_1-018-printed-028.png",
+          "sha256": "1ca9d340a0bbfad8da310c7d3d051fe1ea99faf2d0494ca386814a8b842e6084",
+          "pdf_page": 42
+        },
+        {
+          "path": "full-paper-evidence/医学_1-018-printed-029.png",
+          "sha256": "bb27294d8f4b93df929a2e75daa76f39c62c845e8ec3c4ac8f67d305e257ea54",
+          "pdf_page": 43
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 23,
+      "stableId": "医学_1/023",
+      "title": "午睡有什么好处？",
+      "printed_range": [
+        36,
+        37
+      ],
+      "data_author": "湜介",
+      "paper_author_reading": "湜介（维持原数据；首字旧印字形不作新改）",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-023-printed-036.png",
+          "sha256": "1e9e31e5a9d131e6b7aed81410745484d53f73f1a9bfa118cd926092cc7ab4d8",
+          "pdf_page": 50
+        },
+        {
+          "path": "full-paper-evidence/医学_1-023-printed-037.png",
+          "sha256": "c5fff75b20c48a4f06595a179fdb64875a3ebf0a7f1ea5d8d36aca9accbbb2fe",
+          "pdf_page": 51
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 24,
+      "stableId": "医学_1/024",
+      "title": "热天睡醒时为什么常常满头大汗？",
+      "printed_range": [
+        38,
+        39
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-024-printed-038.png",
+          "sha256": "86f186b494b97d4ff1ff5d3b95d85f000e9fca2b6fa33fe17eda950bd6742cd9",
+          "pdf_page": 52
+        },
+        {
+          "path": "full-paper-evidence/医学_1-024-printed-039.png",
+          "sha256": "33f61dfb7852649430c260de67eb75da77c41fefddf80395c9e6cb394bc0feeb",
+          "pdf_page": 53
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 32,
+      "stableId": "医学_1/032",
+      "title": "为什么人倦了会打呵欠？",
+      "printed_range": [
+        54,
+        55
+      ],
+      "data_author": "刘胜泉",
+      "paper_author_reading": "刘胜泉",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-032-printed-054.png",
+          "sha256": "23e73767ca4172e9e79eacaca0f7cb09b9b610c774d77aad26a85b89a66f4aac",
+          "pdf_page": 68
+        },
+        {
+          "path": "full-paper-evidence/医学_1-032-printed-055.png",
+          "sha256": "ef8408d378ccb68fdcd437197704d31af9369cb285392cdebc229254c7532358",
+          "pdf_page": 69
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 33,
+      "stableId": "医学_1/033",
+      "title": "红细胞有什么功用？",
+      "printed_range": [
+        55,
+        57
+      ],
+      "data_author": "王国忠",
+      "paper_author_reading": "王国忠",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-033-printed-055.png",
+          "sha256": "ef8408d378ccb68fdcd437197704d31af9369cb285392cdebc229254c7532358",
+          "pdf_page": 69
+        },
+        {
+          "path": "full-paper-evidence/医学_1-033-printed-056.png",
+          "sha256": "e13ccc86b55f7b897dfcbb7b84181e8c15672cb167e781e225c224859ccb96e3",
+          "pdf_page": 70
+        },
+        {
+          "path": "full-paper-evidence/医学_1-033-printed-057.png",
+          "sha256": "d2f9f8a3bc9564c0fa7ea144e5eb6ac51428f343adb466048b4fbfafd838ed96",
+          "pdf_page": 71
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 39,
+      "stableId": "医学_1/039",
+      "title": "为什么小孩的心脏比大人跳动得快些？",
+      "printed_range": [
+        68,
+        70
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-039-printed-068.png",
+          "sha256": "20fa2f538d41c822dd4567aee72123b6f5cf28bc7ca9e74ca743ffa15cf97398",
+          "pdf_page": 82
+        },
+        {
+          "path": "full-paper-evidence/医学_1-039-printed-069.png",
+          "sha256": "c31e5e1f52928d6ff640bd71d8dd889d007199a1f091fcb78b9fa7e5e787ffe8",
+          "pdf_page": 83
+        },
+        {
+          "path": "full-paper-evidence/医学_1-039-printed-070.png",
+          "sha256": "4b7dc93b3570aedebfec08dfc45b708515d8abd45c6a5c693f00962e48b874ab",
+          "pdf_page": 84
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 40,
+      "stableId": "医学_1/040",
+      "title": "人一紧张为什么心脏就跳得快？",
+      "printed_range": [
+        70,
+        71
+      ],
+      "data_author": "曹凤岗",
+      "paper_author_reading": "曹凤岗",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-040-printed-070.png",
+          "sha256": "4b7dc93b3570aedebfec08dfc45b708515d8abd45c6a5c693f00962e48b874ab",
+          "pdf_page": 84
+        },
+        {
+          "path": "full-paper-evidence/医学_1-040-printed-071.png",
+          "sha256": "1f9905d3a449271dac85ee75d4f9abfbbc267a18fb28f52362a0ab1a53d5bfa8",
+          "pdf_page": 85
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 41,
+      "stableId": "医学_1/041",
+      "title": "为什么奔跑时心脏会剧烈地跳动？",
+      "printed_range": [
+        72,
+        73
+      ],
+      "data_author": "邓树勋",
+      "paper_author_reading": "邓树勋",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-041-printed-072.png",
+          "sha256": "89ed808deb5e1f9ac4e2303f1da184053f84ffb247ed55758470b36f110298b1",
+          "pdf_page": 86
+        },
+        {
+          "path": "full-paper-evidence/医学_1-041-printed-073.png",
+          "sha256": "49dc519f4d83cce8e9db1e1f77988ce51eaba310e5706bedeac2752605fec4aa",
+          "pdf_page": 87
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 80,
+      "stableId": "医学_1/080",
+      "title": "在阳光下看过东西后，走进光暗的屋子里为什么眼前会一片黑？",
+      "printed_range": [
+        132,
+        133
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-080-printed-132.png",
+          "sha256": "a10d48f0a789f90a4d934ead17c09f1eedd76457e593bfccb490a31e969b690c",
+          "pdf_page": 146
+        },
+        {
+          "path": "full-paper-evidence/医学_1-080-printed-133.png",
+          "sha256": "6b1f8aa3bbc530f7a9fa90e21abd40a5309d11376a1fe981fce6ff6efd81f9a8",
+          "pdf_page": 147
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 89,
+      "stableId": "医学_1/089",
+      "title": "香的东西闻久了为什么反而不觉得香？",
+      "printed_range": [
+        144,
+        145
+      ],
+      "data_author": "余孝基",
+      "paper_author_reading": "余孝基",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-089-printed-144.png",
+          "sha256": "9d69c671f75852ea1d1e56b87a8e3ea7e5f1cb74cf868cd6ef51e347196f540a",
+          "pdf_page": 158
+        },
+        {
+          "path": "full-paper-evidence/医学_1-089-printed-145.png",
+          "sha256": "1c70fcaa245e6ce3d7d0093869142ae13ce7a8bc4dc78fe395701c21f784a752",
+          "pdf_page": 159
+        }
+      ]
+    },
+    {
+      "vol": "医学_1",
+      "id": 134,
+      "stableId": "医学_1/134",
+      "title": "白细胞有什么功用？",
+      "printed_range": [
+        57,
+        59
+      ],
+      "data_author": "王国忠",
+      "paper_author_reading": "王国忠",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_1-134-printed-057.png",
+          "sha256": "d2f9f8a3bc9564c0fa7ea144e5eb6ac51428f343adb466048b4fbfafd838ed96",
+          "pdf_page": 71
+        },
+        {
+          "path": "full-paper-evidence/医学_1-134-printed-058.png",
+          "sha256": "b1ca14892cea49949aee0a2693975a5ca757376359768980588a51769277fc48",
+          "pdf_page": 72
+        },
+        {
+          "path": "full-paper-evidence/医学_1-134-printed-059.png",
+          "sha256": "b781b9fc2270b5bafc6b412402f225cd967b6a846bc0c0eeb9a7af4d9b0a1a4f",
+          "pdf_page": 73
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 7,
+      "stableId": "医学_2/007",
+      "title": "近视、远视、老光和散光的眼睛，为什么要戴眼镜？",
+      "printed_range": [
+        11,
+        12
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-007-printed-011.png",
+          "sha256": "0fa3d3087aa5deae9ff7d051c88c841076be9670d05b8408a2a1a905c936c32b",
+          "pdf_page": 25
+        },
+        {
+          "path": "full-paper-evidence/医学_2-007-printed-012.png",
+          "sha256": "ab9de8660543a1b0183afa109af2a86807a1c30393d4fc92b6d3191734e9e103",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 14,
+      "stableId": "医学_2/014",
+      "title": "为什么有的人眼睛见风要流泪？",
+      "printed_range": [
+        22,
+        23
+      ],
+      "data_author": "杨敬文",
+      "paper_author_reading": "杨敬文",
+      "paper_title_to_signature_reviewed": false,
+      "scopeStatus": "partial_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-014-printed-022.png",
+          "sha256": "d20745559f65dd2044f88e8bcfbc6184f42cacc55c89e6aeae19b28f9d6d632e",
+          "pdf_page": 36
+        },
+        {
+          "path": "full-paper-evidence/医学_2-014-printed-023.png",
+          "sha256": "1bb89866aafdfd322d1ac3d0107e60605d48603ce896e034afd657ea04b6f985",
+          "pdf_page": 37
+        }
+      ],
+      "historicalBoundary": "纸本印22–23题首至署名边界已查；现有公开原文保留既有省略的旧式个人检查动作，不恢复或复述；仅正常原文确证，不纳本批发布。"
+    },
+    {
+      "vol": "医学_2",
+      "id": 30,
+      "stableId": "医学_2/030",
+      "title": "为什么伤风时鼻子不容易通气？",
+      "printed_range": [
+        43,
+        44
+      ],
+      "data_author": "盛丹菁",
+      "paper_author_reading": "盛丹菁",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-030-printed-043.png",
+          "sha256": "88e054034812dd1e8dd9ef0f9b4dd767994bc99292d59b36a9b8e56e2f032893",
+          "pdf_page": 57
+        },
+        {
+          "path": "full-paper-evidence/医学_2-030-printed-044.png",
+          "sha256": "51b448832d4c960abc9949d8bfffd8d79be265ddb4661117b75ad18020b4857a",
+          "pdf_page": 58
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 41,
+      "stableId": "医学_2/041",
+      "title": "为什么有的人牙齿焦黄？",
+      "printed_range": [
+        65,
+        66
+      ],
+      "data_author": "赵明森",
+      "paper_author_reading": "赵明森",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-041-printed-065.png",
+          "sha256": "b604977296b4d5ca5812776350e4f412f2f6e60af2a12255aebbdf8b067f06a5",
+          "pdf_page": 79
+        },
+        {
+          "path": "full-paper-evidence/医学_2-041-printed-066.png",
+          "sha256": "59da049f46d6593ada8012712a58fde933b7af3cdf6bd9a3be54b5fdf3a93669",
+          "pdf_page": 80
+        }
+      ]
+    },
+    {
+      "vol": "医学_2",
+      "id": 55,
+      "stableId": "医学_2/055",
+      "title": "为什么伤口愈合时觉得痒？",
+      "printed_range": [
+        87,
+        89
+      ],
+      "data_author": "李树莱",
+      "paper_author_reading": "李树莱",
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/医学_2-055-printed-087.png",
+          "sha256": "8e986354bfe6323fc7894ec8a750d4dd1c3815f920e8b939d9ff3277ca01cf4c",
+          "pdf_page": 101
+        },
+        {
+          "path": "full-paper-evidence/医学_2-055-printed-088.png",
+          "sha256": "c738969357a03e60c4b2047bad7bc77113e775110237ee4082325a5867a1daac",
+          "pdf_page": 102
+        },
+        {
+          "path": "full-paper-evidence/医学_2-055-printed-089.png",
+          "sha256": "9b7287aeed032c3e60217add3638cfbbb4ba76122a57258d04cf0afcf7207c15",
+          "pdf_page": 103
+        }
+      ]
+    }
+  ]
+}
