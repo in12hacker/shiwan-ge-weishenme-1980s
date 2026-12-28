@@ -83,3 +83,9 @@ body.pinyin-on .body { line-height: 2.5; }
 .article .card, .article .prog { margin-top: 22px; }
 .article .foot { margin-top: 22px; }
 @media print { .article { break-before: page; page-break-before: always; } }
+
+/* Shared reading-card presentation for legacy static exports without a separate kids-answer stylesheet. */
+.kids-answer-block { margin:1.15rem 0; padding:.9rem 1rem; border:1px solid #c6d8c9; border-radius:.75rem; background:#eff6ed; color:#243a2b; font:1rem/1.7 system-ui,sans-serif; }
+.kids-answer-block[hidden] { display:none; }
+.kids-answer-block h2 { margin:0 0 .3rem; font-size:1.1rem; color:#164e39; }
+.kids-answer-block p { margin:0; }
