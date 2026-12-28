@@ -92,12 +92,14 @@
   }
 
   /* ---------- 拼音（逐字对齐） ---------- */
+  function paperHan(ch) { return /[\u3400-\u9fff\uf900-\ufaff\u{20000}-\u{2fa1f}\u{30000}-\u{323af}]/u.test(ch); }
   function rich(text, py, rare) {
     if (!py) return esc(text);
     var syl = py ? py.split(' ') : [], i = 0, out = '';
-    for (var k = 0; k < text.length; k++) {
-      var ch = text[k];
-      if (/[\u3400-\u9fff]/.test(ch)) {
+    var points = Array.from(text);
+    for (var k = 0; k < points.length; k++) {
+      var ch = points[k];
+      if (paperHan(ch)) {
         var rt = syl[i++] || '';
         // 相邻 ruby 之间没有天然断点，补 wbr 保证各引擎都能逐字换行
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
@@ -112,9 +114,11 @@
     var map = {};
     a.paras.forEach(function (t, i) {
       var syl = (a.py[i] || '').split(' '), k = 0;
-      for (var j = 0; j < t.length; j++) {
-        if (/[\u3400-\u9fff]/.test(t[j])) {
-          if (a.rare.indexOf(t[j]) >= 0 && !map[t[j]]) map[t[j]] = syl[k];
+      var points = Array.from(t);
+      for (var j = 0; j < points.length; j++) {
+        var ch = points[j];
+        if (paperHan(ch)) {
+          if (a.rare.indexOf(ch) >= 0 && !map[ch]) map[ch] = syl[k];
           k++;
         }
       }
@@ -300,7 +304,7 @@
     var tokens=(a.py[i]||'').split(/\s+/),at=0;
     return '<p class="paper-original-table" role="table" style="display:table;width:100%;border-collapse:collapse;font-size:.9em;text-indent:0">'+table.rows.map(function(row){
       return '<span role="row" style="display:table-row">'+row.map(function(cell){
-        var n=(cell.match(/[\u3400-\u9fff]/g)||[]).length,py=tokens.slice(at,at+n).join(' ');at+=n;
+        var n=Array.from(cell).filter(paperHan).length,py=tokens.slice(at,at+n).join(' ');at+=n;
         return '<span role="cell" style="display:table-cell;padding:.22em .28em;border-bottom:1px solid #b9c6b9;text-align:left">'+rich(cell,pyOn?py:null)+'</span>';
       }).join(' ')+'</span>';
     }).join('\n')+'</p>';

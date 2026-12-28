@@ -1,0 +1,467 @@
+{
+  "scope": "20 new unknown/no candidate actual visual whole paper; 8 no change, 12 exact decisions; not publication",
+  "sourcePDFs": {
+    "动物_1": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686",
+    "动物_2": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e"
+  },
+  "master": "31ca4ae",
+  "dataModels": {
+    "动物_1": {
+      "sha256": "d8cc5a3561fbd7d79ecedeb1a63e7f22d0cfdd5ccd2b3ca6805b32d9e2e89159",
+      "gitBlob": "d293737c02548c033d4752a7fd6690aa7ef27269"
+    },
+    "动物_2": {
+      "sha256": "6effab9e93908c1da580350389451d49dd2325ad20d57e4558a72fbfdbb7e766",
+      "gitBlob": "ad440aaf2d8d8673d2f14c26783573db1009bd67"
+    }
+  },
+  "records": [
+    {
+      "vol": "动物_1",
+      "id": 26,
+      "stableID": "动物_1/026",
+      "title": "为什么要大量捕捞蟹苗？",
+      "author": "陈亚瞿",
+      "paperPrint": [
+        49,
+        51
+      ],
+      "physicalPDFPages": [
+        63,
+        64,
+        65
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印49河闸图、50蟹生长组图；51下为后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "a72164c6e297147a44150114ee169759563546e301af6f50a014c6fa8adebd8b"
+    },
+    {
+      "vol": "动物_1",
+      "id": 41,
+      "stableID": "动物_1/041",
+      "title": "为什么在土壤里生活的昆虫经不起太阳晒？",
+      "author": "管致和",
+      "paperPrint": [
+        76,
+        77
+      ],
+      "physicalPDFPages": [
+        90,
+        91
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印76昆虫与日晒图；77下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "4ddbcf0b64ac0a14ef27ae761df5fad1f103b23a4181f3964eadd71cd1eee22f"
+    },
+    {
+      "vol": "动物_1",
+      "id": 61,
+      "stableID": "动物_1/061",
+      "title": "为什么五倍子蚜虫是一种益虫？",
+      "author": "张广学",
+      "paperPrint": [
+        108,
+        110
+      ],
+      "physicalPDFPages": [
+        122,
+        123,
+        124
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印108蚜虫双图、109生活史组图；110下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "8023b12118a8b86481aa2a1f10bf79582d60a07ae2dce408aa0f15476343c34c"
+    },
+    {
+      "vol": "动物_1",
+      "id": 66,
+      "stableID": "动物_1/066",
+      "title": "埋葬虫为什么要埋葬小动物？",
+      "author": "杨集昆",
+      "paperPrint": [
+        117,
+        118
+      ],
+      "physicalPDFPages": [
+        131,
+        132
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印117埋葬虫、118死鼠与甲虫图；不改变既有图",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "95d9568229b560e90cae967e3a03da9e91adcba2b31b41cab59588a9a7be440c"
+    },
+    {
+      "vol": "动物_1",
+      "id": 76,
+      "stableID": "动物_1/076",
+      "title": "蚕为什么最爱吃桑叶？",
+      "author": "奚觉民",
+      "paperPrint": [
+        134,
+        135
+      ],
+      "physicalPDFPages": [
+        148,
+        149
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印134下桑叶与蚕图，134上前题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "5307d0501bfdfcabc24967a617745f8b308fb1424f0e8f0e153bdebdf4f353e9"
+    },
+    {
+      "vol": "动物_1",
+      "id": 82,
+      "stableID": "动物_1/082",
+      "title": "被毛虫螫过的皮肤上为什么又痛又痒？",
+      "author": "邓国藩",
+      "paperPrint": [
+        144,
+        144
+      ],
+      "physicalPDFPages": [
+        158
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印144毛虫、历史人物图；既有图不改",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "3196f7bc946e725d126055c23e70e181ddd1a9b9446f2a4c41ab10ce68fa6473"
+    },
+    {
+      "vol": "动物_1",
+      "id": 84,
+      "stableID": "动物_1/084",
+      "title": "苍蝇是怎样传播病菌的？",
+      "author": "邓国藩",
+      "paperPrint": [
+        147,
+        148
+      ],
+      "physicalPDFPages": [
+        161,
+        162
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印148苍蝇与足部放大组合图；147上前题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "77e4f9f16edafc17143fcbc3106bf777ce01b61398bd774180ff2cd7886dac68"
+    },
+    {
+      "vol": "动物_1",
+      "id": 91,
+      "stableID": "动物_1/091",
+      "title": "在秋天，为什么有些马蜂不螫人？",
+      "author": "杨集昆",
+      "paperPrint": [
+        155,
+        157
+      ],
+      "physicalPDFPages": [
+        169,
+        170,
+        171
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印156蜂形及蜂在叶上两图；155上前题、157下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "4ec45a09fdbdbaea03ef01a259d3772543768e706af269755f30386cf903d11b"
+    },
+    {
+      "vol": "动物_1",
+      "id": 96,
+      "stableID": "动物_1/096",
+      "title": "为什么金小蜂能消灭红铃虫？",
+      "author": "张广学",
+      "paperPrint": [
+        163,
+        164
+      ],
+      "physicalPDFPages": [
+        177,
+        178
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印163金小蜂成虫与寄生示意图",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "401c30f7e7513405ff782d6fdd66db5362bcbc796f337f601f9b34578a7ee52d"
+    },
+    {
+      "vol": "动物_1",
+      "id": 100,
+      "stableID": "动物_1/100",
+      "title": "为什么称红蚂蚁为蔗园的“近卫军”？",
+      "author": "王敬东",
+      "paperPrint": [
+        171,
+        172
+      ],
+      "physicalPDFPages": [
+        185,
+        186
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印171蔗螟双图及蚂蚁图",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "9671e8d60c4d221992eaca636949a470a78137c33c1f18cf2413f5160913bb4b"
+    },
+    {
+      "vol": "动物_1",
+      "id": 113,
+      "stableID": "动物_1/113",
+      "title": "为什么夜间用灯能诱鱼群？",
+      "author": "邵沅",
+      "paperPrint": [
+        195,
+        196
+      ],
+      "physicalPDFPages": [
+        209,
+        210
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印196鱼群受灯吸引旧图；197属后题非本题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "63e8df450a3706310efa737dd37ac4158022a1edbd7ff6b5b2b8192faed3e926"
+    },
+    {
+      "vol": "动物_1",
+      "id": 116,
+      "stableID": "动物_1/116",
+      "title": "鱼为什么能浮沉？",
+      "author": "朱国凯",
+      "paperPrint": [
+        200,
+        201
+      ],
+      "physicalPDFPages": [
+        214,
+        215
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印200鱼游水、201浮沉图；200上前题、201下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "415971e4999d2d0d61b1a09a91eb2cbb35b87fb3f4c75c342d0ef48882650b5d"
+    },
+    {
+      "vol": "动物_1",
+      "id": 121,
+      "stableID": "动物_1/121",
+      "title": "为什么被魟螫后会中毒？",
+      "author": "黄正一",
+      "paperPrint": [
+        210,
+        212
+      ],
+      "physicalPDFPages": [
+        224,
+        225,
+        226
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 7,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印211魟图，212下电鳐另题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "bd3c9f53313620bf9274726eb5e462e0ee2994866372d510d8905daa4609aca7"
+    },
+    {
+      "vol": "动物_1",
+      "id": 127,
+      "stableID": "动物_1/127",
+      "title": "网箱养鱼为什么能提高鱼产量？",
+      "author": "邵沅",
+      "paperPrint": [
+        221,
+        222
+      ],
+      "physicalPDFPages": [
+        235,
+        236
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印221网箱鱼类图，223另题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "fc6eaa84a07058d7300a687652392deb437c8c622441f0a8d89363a1385d4b64"
+    },
+    {
+      "vol": "动物_1",
+      "id": 129,
+      "stableID": "动物_1/129",
+      "title": "工厂化养鱼是怎么回事？",
+      "author": "邵沅",
+      "paperPrint": [
+        224,
+        227
+      ],
+      "physicalPDFPages": [
+        238,
+        239,
+        240,
+        241
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印225工厂化鱼池图，224上前题、227下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "8f09534954724c82e2299574fcd8eaf09090b3eef68102bf1197b27e31b5a7f2"
+    },
+    {
+      "vol": "动物_1",
+      "id": 132,
+      "stableID": "动物_1/132",
+      "title": "为什么会有奇形怪状的金鱼？",
+      "author": "邵沅、王世维",
+      "paperPrint": [
+        230,
+        233
+      ],
+      "physicalPDFPages": [
+        244,
+        245,
+        246,
+        247
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 2,
+      "figureEvidence": "印231金鱼品型组图，232金鱼景图；233下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "8170d95d09068c6213d684016c285cbaf2a900d8b10e9adea08481ae687c2a65"
+    },
+    {
+      "vol": "动物_2",
+      "id": 9,
+      "stableID": "动物_2/009",
+      "title": "癞蛤蟆有毒吗？",
+      "author": "童致校",
+      "paperPrint": [
+        15,
+        16
+      ],
+      "physicalPDFPages": [
+        29,
+        30
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 0,
+      "figureEvidence": "印15上前题，16下后题；本题无独立插图",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "16cf742d379da6e9a587779e68a983a2c815cbc6ec231870fa5866958ba7ec96"
+    },
+    {
+      "vol": "动物_2",
+      "id": 25,
+      "stableID": "动物_2/025",
+      "title": "渔民提海龟时，为什么把它翻成四脚朝天？",
+      "author": "黄祝坚",
+      "paperPrint": [
+        45,
+        46
+      ],
+      "physicalPDFPages": [
+        59,
+        60
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 3,
+      "paperStatus": "paper_visual_whole_original_change_candidate",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印46历史海龟沙滩图，47另题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "d6c7cb8203227a2e51f1de5ac11f6b619677e68dc6a2985752e34e69ab176f13"
+    },
+    {
+      "vol": "动物_2",
+      "id": 28,
+      "stableID": "动物_2/028",
+      "title": "为什么说四脚蛇是有益的动物？",
+      "author": "黄正一",
+      "paperPrint": [
+        49,
+        50
+      ],
+      "physicalPDFPages": [
+        63,
+        64
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 1,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印49蜥蜴图，50下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "dd55aff74f0e5c599cae24d12045af7c12b3b9b656fd22976481d5263a1a5fee"
+    },
+    {
+      "vol": "动物_2",
+      "id": 60,
+      "stableID": "动物_2/060",
+      "title": "北京鸭为什么要在一定的时期“填”食？",
+      "author": "王承周",
+      "paperPrint": [
+        101,
+        102
+      ],
+      "physicalPDFPages": [
+        115,
+        116
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "paperFiguresPrinted": 1,
+      "figureEvidence": "印101鸭双图，102下后题",
+      "figureAuditScope": "paper attribution only; current bitmaps not changed",
+      "currentArticleSHA256": "5d59b5c4bb52a17609fb10542fc6d053d40e9cef22722b9aae7b6b9ce6469859"
+    }
+  ]
+}

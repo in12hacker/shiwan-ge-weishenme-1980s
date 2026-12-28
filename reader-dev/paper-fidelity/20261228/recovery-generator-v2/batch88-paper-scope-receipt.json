@@ -1,0 +1,949 @@
+{
+  "scope": "20 genuinely previously unknown/no candidate whole paper; 17 no change, 3 precise candidates; not publication",
+  "evidenceOrigin": "New direct original paper observation, recovered PDFs, not recreated lost old receipt bytes",
+  "sourcePDFs": {
+    "气象_1": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+    "数学_1": "dd570f223e505abda55ce3a1a844ae3cd72ac3192954b41a404cbf4c0490bcf4"
+  },
+  "master": "31ca4ae",
+  "dataModels": {
+    "气象_1": {
+      "sha256": "8385b2c1f2c735661baf937d4e1439934e67db372f05c112a29c49728078e1bb",
+      "gitBlob": "d332ddb8405eaaf167c1e8160dad53a011d9813e"
+    },
+    "数学_1": {
+      "sha256": "ab6d11e10e33a0e646867a31cf586be3fce049c40280de25b8d34dee4ef96031",
+      "gitBlob": "2f057856a9b47c6e75496ce507593718316bdf8b"
+    }
+  },
+  "v10MetadataSHA256": "5dc24b9633e60f7bbe7892ca0c829e3917970290e2320983d93a50a340dfe958",
+  "uniquePrintPages": 61,
+  "reviewedOriginalParagraphs": 198,
+  "records": [
+    {
+      "vol": "气象_1",
+      "id": 138,
+      "stableID": "气象_1/138",
+      "title": "云是怎样形成的？",
+      "author": "许以平",
+      "paperPrint": [
+        106,
+        108
+      ],
+      "physicalPDFPages": [
+        121,
+        122,
+        123
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "6206bc28b7bbd264fb92ca5fcfd9cbb7decf0013097b41e7006848e94a84099d",
+      "currentBodySHA256": "52c0dcc024faa40750dfa6fbe3d26b015ce6010e1a3e33fe21c4e963c4f4d87c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 106,
+          "pdfPageOneBased": 121,
+          "renderSHA256": "d2d9a8b71d4cfaa65860998446dd23943c25340ea931dcf57257a77698822988"
+        },
+        {
+          "printPage": 107,
+          "pdfPageOneBased": 122,
+          "renderSHA256": "b1cdf1b90376ecbb10c20048023f5b956163602f8bb01eeac1e6f0dfdaa08718"
+        },
+        {
+          "printPage": 108,
+          "pdfPageOneBased": 123,
+          "renderSHA256": "90d58890d3c1a044108a4a6dfcaece0f22a8e4f1477f7336ff2cf679b077d73d"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "冷而重空气",
+          "new": "冷而重的空气",
+          "py": "lěng ér zhòng de kōng qì",
+          "paperPrint": 108
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "52c0dcc024faa40750dfa6fbe3d26b015ce6010e1a3e33fe21c4e963c4f4d87c",
+        "afterBodySHA256": "d40157feabe9395357b7339451c7019170d11a087672794ec3941a26b1816911",
+        "beforePinyinSHA256": "875c64bc08e9c7d43a7702c15446ba3523686e1198c9e61a091543fa6cbbf0ca",
+        "afterPinyinSHA256": "f1d04a7af837c569b997b057522291cfae3b18ea400ffbd1abf3a80b6feb3f91",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "气象_1",
+      "id": 139,
+      "stableID": "气象_1/139",
+      "title": "为什么说“天上鲤鱼斑，明日晒谷不用翻”？",
+      "author": "余汝南",
+      "paperPrint": [
+        111,
+        112
+      ],
+      "physicalPDFPages": [
+        126,
+        127
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 2,
+      "paragraphCountAfter": 2,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "a3f69d7ffd36f755755af8e2a20f980591141c9d8f808ca3b519065b31e5c1d0",
+      "currentBodySHA256": "315ecf4117b2dd6e42d17e0e80f6594c550bc64541f46cadab80855e4610976f",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 111,
+          "pdfPageOneBased": 126,
+          "renderSHA256": "69d4feb67e1db246e0b979aea8ed5d70149afc9ccddc3c7aa241f8527b4f2c01"
+        },
+        {
+          "printPage": 112,
+          "pdfPageOneBased": 127,
+          "renderSHA256": "c0f156f01ac4d4bd3e398769891aae49b25505802b0c1014c7dd7ff1466a791d"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 2,
+      "stableID": "数学_1/002",
+      "title": "0的意义是不是表示没有？",
+      "author": "吴亚俊",
+      "paperPrint": [
+        4,
+        5
+      ],
+      "physicalPDFPages": [
+        18,
+        19
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "d8eeccb2d314bc2e7af305bf2bc30fa965c0bbdb226c4865ac658bcdf4936de0",
+      "currentBodySHA256": "487aadc11c59a8e6f82e36fb0c010207646d10837e66d1e8c53d075014c8dd33",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 4,
+          "pdfPageOneBased": 18,
+          "renderSHA256": "afa01454f94c2562e1a696090eee4d3c64489ad58024a93a7448349f09d5e54b"
+        },
+        {
+          "printPage": 5,
+          "pdfPageOneBased": 19,
+          "renderSHA256": "d7e633871302b28bdf7b3ada45ae6fdfc91a36955ec319d0f271726b5f614d3b"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 5,
+      "stableID": "数学_1/005",
+      "title": "为什么时间和角度的单位都用60进位制？",
+      "author": "赵宪初",
+      "paperPrint": [
+        11,
+        13
+      ],
+      "physicalPDFPages": [
+        25,
+        26,
+        27
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "216946fac3f7ef1fbff81affd8ccf95e3901b1140cd8ed246a48aaa478051852",
+      "currentBodySHA256": "571dbf7496be26be8cb05066164ee368223b4c9668ae9244eb2b6201cebafa92",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 11,
+          "pdfPageOneBased": 25,
+          "renderSHA256": "61d8ed07f05d31453bd3f6205708b1ad3e3bee28adcd0750485656afcc6a1d74"
+        },
+        {
+          "printPage": 12,
+          "pdfPageOneBased": 26,
+          "renderSHA256": "ed697c65782085d8aa60788260eaa4acc4e63bccf6f91ef72660b12917c46577"
+        },
+        {
+          "printPage": 13,
+          "pdfPageOneBased": 27,
+          "renderSHA256": "350cbbd162c4d46e35b4d11f2c003236f4927c8706b76d1deb146d9620da6b74"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 8,
+      "stableID": "数学_1/008",
+      "title": "为什么没有最小公约数和最大公倍数？",
+      "author": "赵宪初",
+      "paperPrint": [
+        17,
+        19
+      ],
+      "physicalPDFPages": [
+        31,
+        32,
+        33
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "de0b0ddc8487e0eba8d8ee554a4bfb6c755e04ab872e8ad86881cc5307e5aeb0",
+      "currentBodySHA256": "1afdedbb88cc40ff94ea46f759c753209bc86b25672554dfc8ec0da9eee32684",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 17,
+          "pdfPageOneBased": 31,
+          "renderSHA256": "585c35c0af3ba7e43e83fae216133f1f1337e1ba9bffbc7f76d532ccfec5cb7d"
+        },
+        {
+          "printPage": 18,
+          "pdfPageOneBased": 32,
+          "renderSHA256": "7898aaab4d298ebf45c0bd5b4fcffddbbe5b9c562f01ead1af994fcf5b542ac8"
+        },
+        {
+          "printPage": 19,
+          "pdfPageOneBased": 33,
+          "renderSHA256": "9073d8e36a3292fb05e2a73197f4480ddb3ad24869c1bc9cc32df4c93768b8c1"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 12,
+      "stableID": "数学_1/012",
+      "title": "0.1和0.10是一样的吗？",
+      "author": "赵宪初",
+      "paperPrint": [
+        28,
+        30
+      ],
+      "physicalPDFPages": [
+        42,
+        43,
+        44
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 12,
+      "paragraphCountAfter": 12,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "f6fae65ae93f21eb37221db9b8d33f1b46db793ed52baa1c57fae4a7e6c7296f",
+      "currentBodySHA256": "e0214a78c4e4ec65b11ae1f0269c03242fe9e2b185f2417e60be0e7ab6583219",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 28,
+          "pdfPageOneBased": 42,
+          "renderSHA256": "c2d7caf057dba37bd00987f720af0063419324f502eeb93b1b1cf5d2be90f587"
+        },
+        {
+          "printPage": 29,
+          "pdfPageOneBased": 43,
+          "renderSHA256": "e15311095c9c8c261b94e4f8cb1edc1b5354e43bb8b939c24afe2c20ed92ac79"
+        },
+        {
+          "printPage": 30,
+          "pdfPageOneBased": 44,
+          "renderSHA256": "9109817cf7f02c5a2cd150fe234f05ea438adb2998342cde51d8219d5703ed00"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 17,
+      "stableID": "数学_1/017",
+      "title": "自然数、自然数列、自然数的集合有什么区别？",
+      "author": "赵宪初",
+      "paperPrint": [
+        38,
+        39
+      ],
+      "physicalPDFPages": [
+        52,
+        53
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "4a0d036054e03f0cd5b8c372fbeaf14d7aa58b7d30e82b18ccf9f1f8f0476b3f",
+      "currentBodySHA256": "d05e768a9a2087eee91b099d6f179fd3d6b271a889db1167ae6c8964926e283d",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 38,
+          "pdfPageOneBased": 52,
+          "renderSHA256": "311076eba7b67adc8690565dccdc3d50c64c2468ee958f814e88d62f3ce6f28d"
+        },
+        {
+          "printPage": 39,
+          "pdfPageOneBased": 53,
+          "renderSHA256": "a568187faf578a54fb9056c91c78e7532db00d60127bc949ca75da3bd5a82534"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 18,
+      "stableID": "数学_1/018",
+      "title": "什么叫集合？",
+      "author": "赵宪初",
+      "paperPrint": [
+        40,
+        44
+      ],
+      "physicalPDFPages": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 24,
+      "paragraphCountAfter": 24,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "fee77b7f40f82bb8f48e98f2c041ee15349cdad7bb1567341a6d89e3ed5154e0",
+      "currentBodySHA256": "014bd53d1754555c9fbe16d9f49ec1a083104246ac6f83e3fc133f548f3f20e9",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 40,
+          "pdfPageOneBased": 54,
+          "renderSHA256": "68c053642a02e3ea8c49736f8bca0292d10bc4567cde80e6fdf119da4e12dd78"
+        },
+        {
+          "printPage": 41,
+          "pdfPageOneBased": 55,
+          "renderSHA256": "98064045319770e21f489ffd990d86f662696fa0c940bfc3dfdad1fb36d208fa"
+        },
+        {
+          "printPage": 42,
+          "pdfPageOneBased": 56,
+          "renderSHA256": "62bccbf7fa70427795902fa01889d76ee31062b110eb2a350b1df526e77c8e74"
+        },
+        {
+          "printPage": 43,
+          "pdfPageOneBased": 57,
+          "renderSHA256": "5e35284bb60aee5be7b59809a99d7d9c18e25e8921a9169b7457a64e5047be80"
+        },
+        {
+          "printPage": 44,
+          "pdfPageOneBased": 58,
+          "renderSHA256": "7db3b6aff8d4fa50ce9bc5020139dad1d8c780d49fc50c65716381f070553b56"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 21,
+      "stableID": "数学_1/021",
+      "title": "整数和偶数哪一种个数多？",
+      "author": "赵宪初",
+      "paperPrint": [
+        49,
+        51
+      ],
+      "physicalPDFPages": [
+        63,
+        64,
+        65
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 8,
+      "paragraphCountAfter": 8,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "f47266134563126816ae00aec7f2a4bf2ecd82b18cfaaf3a170da1b3f5535bcf",
+      "currentBodySHA256": "0a408b3ba9c4112605e18e8cec7ffb949a7984ce0c559b40a68d6855e9f84895",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 49,
+          "pdfPageOneBased": 63,
+          "renderSHA256": "6533168f89f5ae322775ef1d4a5ce72ded0648a5a9bfe23575365f335cfda8b2"
+        },
+        {
+          "printPage": 50,
+          "pdfPageOneBased": 64,
+          "renderSHA256": "d53f3efbd57e7d8712b155dce025ebccc07664eaee563e9b139aa05cc8d18845"
+        },
+        {
+          "printPage": 51,
+          "pdfPageOneBased": 65,
+          "renderSHA256": "c1b62938caae3da919fb990c0a0cee9b9726e02d8c20bee69b63983cb1a76667"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 27,
+      "stableID": "数学_1/027",
+      "title": "为什么三个连续奇数一定两两互素？",
+      "author": "姚人杰",
+      "paperPrint": [
+        61,
+        63
+      ],
+      "physicalPDFPages": [
+        75,
+        76,
+        77
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 13,
+      "paragraphCountAfter": 13,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "6c605efe23d2cff8b536b9d627832f6be11e38b4a2077a834a90f0f84b53ab0b",
+      "currentBodySHA256": "669cbfee7fb0da877f9fe1f1538aef18c08a0da20644224f1121dec260957ff3",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 61,
+          "pdfPageOneBased": 75,
+          "renderSHA256": "b484a0c2028b39074da3f3eebe78f4fca31c693952b1a0c98514269c1acb1e6b"
+        },
+        {
+          "printPage": 62,
+          "pdfPageOneBased": 76,
+          "renderSHA256": "3143b559c540fb5e7f0c402d5895b04a82de15bff15b3d24821fa3aecf219bb7"
+        },
+        {
+          "printPage": 63,
+          "pdfPageOneBased": 77,
+          "renderSHA256": "a6d65ec5833daf9da11a59b1d281763b1827e495361a8a3ab48463421690c947"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 44,
+      "stableID": "数学_1/044",
+      "title": "怎样平分8斤油？",
+      "author": "赵宪初",
+      "paperPrint": [
+        113,
+        115
+      ],
+      "physicalPDFPages": [
+        127,
+        128,
+        129
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 27,
+      "paragraphCountAfter": 26,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "38549e9264e3c23a368c148c663c4c5b8b6f56f93884f078cfe37ca2246d3694",
+      "currentBodySHA256": "8cd60797b4936bc3bc7082e63cbfe725f21061d8890a999cf940a2e6746411f2",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 113,
+          "pdfPageOneBased": 127,
+          "renderSHA256": "6a4fb050b94f066fb9af05b860f1df07a169b6deb488792e0f74d2c36c3f7bdb"
+        },
+        {
+          "printPage": 114,
+          "pdfPageOneBased": 128,
+          "renderSHA256": "58fc373fd1b387f16f00c5c9b5d7e8bf62f74c180f5cff91253a28a4d1acdee7"
+        },
+        {
+          "printPage": 115,
+          "pdfPageOneBased": 129,
+          "renderSHA256": "bd0657d3fc3bbd3e50b3e1133fcd047ecc8c9363e8074271295ad781907b5845"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited",
+      "exactChanges": [
+        {
+          "kind": "merge",
+          "p": 16,
+          "next": 17,
+          "paperPrint": 115,
+          "oldFirst": "17+",
+          "oldSecond": "17+17−10−10−10−10−10",
+          "paperJoined": "17+17+17−10−10−10−10−10"
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "8cd60797b4936bc3bc7082e63cbfe725f21061d8890a999cf940a2e6746411f2",
+        "afterBodySHA256": "ccaceacb7a1c7e02b388b7d9ea3cefd9b5d4ae8a793d79a584e4cdabd3aa4fae",
+        "beforePinyinSHA256": "6db3e520ffb871fdd87b6d316ff5a3ab99a1ca5853f03302f7e80baa1265f08a",
+        "afterPinyinSHA256": "fda2556793c1fb7437b1f942d9de194de648fa79b5dfb26062acc218a563f9ac",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "数学_1",
+      "id": 45,
+      "stableID": "数学_1/045",
+      "title": "在81个零件中要找出一个废品，至少称几次？",
+      "author": "姚人杰",
+      "paperPrint": [
+        116,
+        117
+      ],
+      "physicalPDFPages": [
+        130,
+        131
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 5,
+      "paragraphCountAfter": 5,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "4832ff16e9ddec11518dac2f0e2b98f21b4c203bb98e106a60bf1eacdc406367",
+      "currentBodySHA256": "4da5d82d7def392af7dcb05074ebb026750b61366610b820e0e9bdd049afec12",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 116,
+          "pdfPageOneBased": 130,
+          "renderSHA256": "8284299aae85c8f02bdc6a63f944c6183ed8e966c7dadb312b57d89779c69ecc"
+        },
+        {
+          "printPage": 117,
+          "pdfPageOneBased": 131,
+          "renderSHA256": "0473f638e5874c4c0f31977349de458f1562aed9f79f8d0747e56eedaf37b6e9"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 50,
+      "stableID": "数学_1/050",
+      "title": "田忌赛马为什么能得胜？",
+      "author": "路明",
+      "paperPrint": [
+        126,
+        127
+      ],
+      "physicalPDFPages": [
+        140,
+        141
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "58eb92da47854076898de14dc59efb9d6c6c220278bf42b8e29bb7540ad1c5ce",
+      "currentBodySHA256": "b963da436e26915d22fa2caa472f8f7a4c1bafe08dd107bd5c7820758c626866",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 126,
+          "pdfPageOneBased": 140,
+          "renderSHA256": "06f316f353df54abc039e81ea50cb852c4fcf68fd5fe2c806609a50cfe218939"
+        },
+        {
+          "printPage": 127,
+          "pdfPageOneBased": 141,
+          "renderSHA256": "9df5ce59281ed503ed7e8e8d6b522b3596f7105eb24c788aba68d82844fb57fa"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 61,
+      "stableID": "数学_1/061",
+      "title": "你知道七巧板的沿革和最新发展吗？",
+      "author": "谈祥柏",
+      "paperPrint": [
+        154,
+        156
+      ],
+      "physicalPDFPages": [
+        168,
+        169,
+        170
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 10,
+      "paragraphCountAfter": 10,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "0b929c017d2fce680266cbc1d9ee45c74e188a2558ae896e5052031db4563a2f",
+      "currentBodySHA256": "91c3bc694a41ec0d241e04b55fa61b4a67898b7b7faef238b033bb4fbaa1c226",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 154,
+          "pdfPageOneBased": 168,
+          "renderSHA256": "ebe5802147cfe58a6a0f655a8ee560af769ccab29c5448352f0e28fb15c66b70"
+        },
+        {
+          "printPage": 155,
+          "pdfPageOneBased": 169,
+          "renderSHA256": "ac3faa3022c41588ceae1b273262839e4cff3b27ab8ea9ee4950bd41f9490d1d"
+        },
+        {
+          "printPage": 156,
+          "pdfPageOneBased": 170,
+          "renderSHA256": "47c4ffbe3c3a79cb3beeb16b43bc86d2c138d120d8975c89363978050518c7de"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 62,
+      "stableID": "数学_1/062",
+      "title": "纵横图有什么用场？",
+      "author": "谈祥柏",
+      "paperPrint": [
+        156,
+        160
+      ],
+      "physicalPDFPages": [
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 9,
+      "paragraphCountAfter": 9,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "322f589ba0e9fb0f62e2defe0cbc12a951cdd40c9156fed3fe5401ca2139112d",
+      "currentBodySHA256": "23ade34dc7a056bd4f052374155cf644f199f267f58d241f65f4de9c5d1f320e",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 156,
+          "pdfPageOneBased": 170,
+          "renderSHA256": "47c4ffbe3c3a79cb3beeb16b43bc86d2c138d120d8975c89363978050518c7de"
+        },
+        {
+          "printPage": 157,
+          "pdfPageOneBased": 171,
+          "renderSHA256": "7fd9621cc32497704b72aafc55cc6c93191c3119a28a05254da1c6b77d070fe0"
+        },
+        {
+          "printPage": 158,
+          "pdfPageOneBased": 172,
+          "renderSHA256": "8c0644dff1103d0b30c80f3ef96456b5915e31c6cd9541397575245f76bd3eec"
+        },
+        {
+          "printPage": 159,
+          "pdfPageOneBased": 173,
+          "renderSHA256": "6faf1cc6b2fcaa01b33b421aa573a37b6cdfa887c59be638ba57e561f35eb452"
+        },
+        {
+          "printPage": 160,
+          "pdfPageOneBased": 174,
+          "renderSHA256": "5b43f0cc3b647299c8e66e50e88ec95036f2f3e77f6c2a5832a9f264ebf58904"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 66,
+      "stableID": "数学_1/066",
+      "title": "什么是“一笔画”问题？",
+      "author": "金志华",
+      "paperPrint": [
+        169,
+        172
+      ],
+      "physicalPDFPages": [
+        183,
+        184,
+        185,
+        186
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 13,
+      "paragraphCountAfter": 13,
+      "paperStatus": "paper_visual_whole_original_body_exact_OCR_candidate",
+      "currentArticleSHA256": "edc94524c767e50099547ef9e53d039fcfa2358c8b1c60aa2417cf8f24af461a",
+      "currentBodySHA256": "104e2416a59b01e1e58948ba0415931d4ec140f3136ff27c50dd4e38d1b4231d",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 169,
+          "pdfPageOneBased": 183,
+          "renderSHA256": "4d1423a37afe54788545cc3cc396e9881042f4c2df323f887c80075398592ae6"
+        },
+        {
+          "printPage": 170,
+          "pdfPageOneBased": 184,
+          "renderSHA256": "84b9f70fd1586664fa423782be7c9fd2770db3b6eaf8990b2abe974a1318abbb"
+        },
+        {
+          "printPage": 171,
+          "pdfPageOneBased": 185,
+          "renderSHA256": "bfef13fb0ec6656fc363fb9e61875c9a36cbbab21795c47067a6cdf39e4c6c0e"
+        },
+        {
+          "printPage": 172,
+          "pdfPageOneBased": 186,
+          "renderSHA256": "60d83c840f019b506bf7e4ae3339185a20f4c917fa3f273ee72e2344bbd8875c"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited",
+      "exactChanges": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "后页上的各图形",
+          "new": "后页上的图形",
+          "py": "hòu yè shàng de tú xíng",
+          "paperPrint": 169
+        }
+      ],
+      "inMemoryTextAndPinyinCheck": {
+        "firstApply": 1,
+        "secondApply": 0,
+        "beforeBodySHA256": "104e2416a59b01e1e58948ba0415931d4ec140f3136ff27c50dd4e38d1b4231d",
+        "afterBodySHA256": "a25c034fb46fc3c6c01f20cb0c810e197cee9bec658c424bf86cba55f0c5e920",
+        "beforePinyinSHA256": "d48ba55d2d20d675d9ad75c333339a42a8379ef33389d5b987dfa7eb9d3791f2",
+        "afterPinyinSHA256": "2e209a74e8bbcd82e1017c5008ff62f648f766cf87438cbe5aae62c6e4b640e8",
+        "recoveredGeneratorTransformAgrees": true,
+        "allOriginalNonTextScopedFieldsUnchanged": true
+      }
+    },
+    {
+      "vol": "数学_1",
+      "id": 67,
+      "stableID": "数学_1/067",
+      "title": "为什么一个纸圈只有一面？",
+      "author": "赵宪初",
+      "paperPrint": [
+        175,
+        176
+      ],
+      "physicalPDFPages": [
+        189,
+        190
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "eda12cc28a0ea3cd14b14c57d2a01443d23af332caaa50305efd3565e506fbd0",
+      "currentBodySHA256": "4c67bfdd54b75c919cd72264991749972d4377baf30e0e5345dcbd429d5e948c",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 175,
+          "pdfPageOneBased": 189,
+          "renderSHA256": "4df387dc6f1e6f7b1124633b40b617d36d23c61cbf434e5aeb140215c2621550"
+        },
+        {
+          "printPage": 176,
+          "pdfPageOneBased": 190,
+          "renderSHA256": "81c274ab317fed6c512af5b58c5c5a92cb5a01653b347e7bbb2c36d1ecd3906a"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 68,
+      "stableID": "数学_1/068",
+      "title": "什么叫做比例尺？",
+      "author": "赵宪初",
+      "paperPrint": [
+        181,
+        184
+      ],
+      "physicalPDFPages": [
+        195,
+        196,
+        197,
+        198
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 6,
+      "paragraphCountAfter": 6,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "bb172edfb7e39130de0bd305d25a4d69351ddea299616c3dddd67b7703141fc5",
+      "currentBodySHA256": "b105c2b7623c4fa66d3c60eb0ddcd87944a05609d6fc659ca583b0f6d3d0d7a6",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 181,
+          "pdfPageOneBased": 195,
+          "renderSHA256": "d9a1c59d87f88571125e79b575e357d7434c06357f86e29dd85d5b47dc38a215"
+        },
+        {
+          "printPage": 182,
+          "pdfPageOneBased": 196,
+          "renderSHA256": "fca1b1fa5b3288fa46801894542ea2572d0a7cb52dc8adb27a622909805bf792"
+        },
+        {
+          "printPage": 183,
+          "pdfPageOneBased": 197,
+          "renderSHA256": "e855bac8fe4826e605fcab692d7e77b581916f7b68caba9b4ca425cdfee5224e"
+        },
+        {
+          "printPage": 184,
+          "pdfPageOneBased": 198,
+          "renderSHA256": "7f5ad95cb9dd1ed1a460df35ae2ff7651b70b64aa2562deaddb263588f8ea2f5"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 70,
+      "stableID": "数学_1/070",
+      "title": "200米赛跑，外圈的起点为什么比里圈的起点前面得多？",
+      "author": "赵宪初",
+      "paperPrint": [
+        188,
+        190
+      ],
+      "physicalPDFPages": [
+        202,
+        203,
+        204
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 4,
+      "paragraphCountAfter": 4,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "46a12a665f7d4c4e104fdbe339fa3bf35dcee8ae7c1b1baca4c6e919799de250",
+      "currentBodySHA256": "f8c655af51ed2089dbf27c1e2a3833f44ec54005145ab751ee927a33ab5e2ac4",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 188,
+          "pdfPageOneBased": 202,
+          "renderSHA256": "4f8504e1de702c9ef6300bfb182ea5e1d429f1c3429b668f16fb3203426ec3c6"
+        },
+        {
+          "printPage": 189,
+          "pdfPageOneBased": 203,
+          "renderSHA256": "88dcb2f6fe2576400645a3dbaf0c8f76817a53634b2bc3e0e673e5a209aea54c"
+        },
+        {
+          "printPage": 190,
+          "pdfPageOneBased": 204,
+          "renderSHA256": "6906c08b8663a15890f9a309228ab9044460f1ace2cd09017260ac9c940156ee"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited"
+    },
+    {
+      "vol": "数学_1",
+      "id": 71,
+      "stableID": "数学_1/071",
+      "title": "π是怎样算出来的？",
+      "author": "茅以升",
+      "paperPrint": [
+        190,
+        195
+      ],
+      "physicalPDFPages": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "paperTextWholeRead": true,
+      "paragraphCountBefore": 21,
+      "paragraphCountAfter": 21,
+      "paperStatus": "paper_visual_whole_original_body_no_change",
+      "currentArticleSHA256": "408cb5c3bd5aa7e74591edf5c0a82dc8cbb260cf1421cf3d385dfb09e944ebe7",
+      "currentBodySHA256": "c31764f9b2f4ca1a7352bb16bef9f856c961712d5e3654b81edebe00d87aa686",
+      "scopeBefore": "processed_type_unknown",
+      "electronicStatusBefore": "no_exact_electronic_decision_reconstructed",
+      "paperPageEvidence": [
+        {
+          "printPage": 190,
+          "pdfPageOneBased": 204,
+          "renderSHA256": "6906c08b8663a15890f9a309228ab9044460f1ace2cd09017260ac9c940156ee"
+        },
+        {
+          "printPage": 191,
+          "pdfPageOneBased": 205,
+          "renderSHA256": "c7d21715ff55f809b9a166e6ce407d2694be89cad9e9e8926da2eb9c3299c0e5"
+        },
+        {
+          "printPage": 192,
+          "pdfPageOneBased": 206,
+          "renderSHA256": "5c1fc01128ee42ced57ec22cab10184a6388764538bf2a6330c7325a9708fba3"
+        },
+        {
+          "printPage": 193,
+          "pdfPageOneBased": 207,
+          "renderSHA256": "a194064d6b76a99ed02c6c0932d3671771c190feaf40524da29fd7834d9a629e"
+        },
+        {
+          "printPage": 194,
+          "pdfPageOneBased": 208,
+          "renderSHA256": "3381a7e7547f8b6d3ca0682d53fce8249c7b17101373558a919ce019b998c3a8"
+        },
+        {
+          "printPage": 195,
+          "pdfPageOneBased": 209,
+          "renderSHA256": "1ea4da0043f43adcdc0d626c5e3f287c7880369fc294090aef38bef1cdb4973f"
+        }
+      ],
+      "figureAuditScope": "Actual paper identity/attribution; current public images and original registry not fetched or edited",
+      "publicationNote": "Original historical mathematical/historical statements confirmed in the 1980s paper, not rewritten as if they were OCR errors; existing modern notes preserved. Footnote and displayed-equation logical blocks retain complete original content."
+    }
+  ],
+  "candidateCount": 3,
+  "noChangeCount": 17,
+  "existingProtectionAndImagesChanged": false,
+  "productionOrGitWritten": false,
+  "verificationLimit": "Original PDF plus exact recovered master datasets. In-memory text/pinyin replay and recovered generator transform equality checked, no site generation/commit. Existing historical statements not rewritten."
+}

@@ -1,0 +1,607 @@
+{
+  "base": "verified Git 31ca4ae",
+  "source_data_sha256": "8385b2c1f2c735661baf937d4e1439934e67db372f05c112a29c49728078e1bb",
+  "source_pdf_sha256": "6369f7c3766f604a770a9a87c682863d0ab6f34c480b3015edd208e1d7e8bd3b",
+  "production_state": "local_audit_draft_only_no_generator_no_publish",
+  "scope_rows": [
+    {
+      "vol": "气象_1",
+      "id": 1,
+      "stable_id": "气象_1/001",
+      "paperStart": 1,
+      "paperEnd": 4,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "separate_modern_correction_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印1–4，署王鹏飞，当前11段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 1,
+          "pdf_page": 16,
+          "paper_path": "pages/p-016.png",
+          "paper_sha256": "aa3cf9fe5e49d5b64cedd905cb0d769cf8d0859cece2b577f098e04b80c310db"
+        },
+        {
+          "printed": 2,
+          "pdf_page": 17,
+          "paper_path": "pages/p-017.png",
+          "paper_sha256": "602e4f092b631551efe69f7cb5656b187c01076af809ff3724fd651f0b92a0c1"
+        },
+        {
+          "printed": 3,
+          "pdf_page": 18,
+          "paper_path": "pages/p-018.png",
+          "paper_sha256": "0642d2d2a935d1b2d3b6ddf76676835598fcbf2259b8f0cf0da7a47bb95993e1"
+        },
+        {
+          "printed": 4,
+          "pdf_page": 19,
+          "paper_path": "pages/p-019.png",
+          "paper_sha256": "7831363e3e7c74de5c632e49b234f7685ffb91bafce8c26ee97890a55fb60c88"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 2,
+      "stable_id": "气象_1/002",
+      "paperStart": 4,
+      "paperEnd": 6,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印4–6，署叶永烈，当前7段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 4,
+          "pdf_page": 19,
+          "paper_path": "pages/p-019.png",
+          "paper_sha256": "7831363e3e7c74de5c632e49b234f7685ffb91bafce8c26ee97890a55fb60c88"
+        },
+        {
+          "printed": 5,
+          "pdf_page": 20,
+          "paper_path": "pages/p-020.png",
+          "paper_sha256": "4c1f0034825c2475a1e5a4351a9c04a369f92d447f5a703ae58c7e2eec23b126"
+        },
+        {
+          "printed": 6,
+          "pdf_page": 21,
+          "paper_path": "pages/p-021.png",
+          "paper_sha256": "f4f203a6c5ef448f4556e3da42698ebf96b345eb8f1fcbf756b4c81cfe9cbe50"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 3,
+      "stable_id": "气象_1/003",
+      "paperStart": 6,
+      "paperEnd": 7,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印6–7，署邓禾生，当前4段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 6,
+          "pdf_page": 21,
+          "paper_path": "pages/p-021.png",
+          "paper_sha256": "f4f203a6c5ef448f4556e3da42698ebf96b345eb8f1fcbf756b4c81cfe9cbe50"
+        },
+        {
+          "printed": 7,
+          "pdf_page": 22,
+          "paper_path": "pages/p-022.png",
+          "paper_sha256": "7c9c02c2504d1be54ebbbc61803e84a547b6e4b3cd5ed90a7b77f7ec73d66a25"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 4,
+      "stable_id": "气象_1/004",
+      "paperStart": 7,
+      "paperEnd": 8,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印7–8，署许以平，当前6段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 7,
+          "pdf_page": 22,
+          "paper_path": "pages/p-022.png",
+          "paper_sha256": "7c9c02c2504d1be54ebbbc61803e84a547b6e4b3cd5ed90a7b77f7ec73d66a25"
+        },
+        {
+          "printed": 8,
+          "pdf_page": 23,
+          "paper_path": "pages/p-023.png",
+          "paper_sha256": "7dfad48b29392ef3aad887a3d2aae0e12f5fb5627d71b9022928b57f24a9b80a"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 5,
+      "stable_id": "气象_1/005",
+      "paperStart": 9,
+      "paperEnd": 11,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印9–11，署严济远，当前7段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 9,
+          "pdf_page": 24,
+          "paper_path": "pages/p-024.png",
+          "paper_sha256": "3d9d96ca0afbda53c5d23dc7d4d346a31d1629274847904b82d0c3764d04c9d4"
+        },
+        {
+          "printed": 10,
+          "pdf_page": 25,
+          "paper_path": "pages/p-025.png",
+          "paper_sha256": "de4cd61d7d82208cdb12269a9556f37a772a061a79d83d9543c363704295dc9e"
+        },
+        {
+          "printed": 11,
+          "pdf_page": 26,
+          "paper_path": "pages/p-026.png",
+          "paper_sha256": "26b88e23d6fc54990131b0e3b10c3839ffa68f246a1fa39b55a02df74bb063cd"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 6,
+      "stable_id": "气象_1/006",
+      "paperStart": 11,
+      "paperEnd": 13,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "separate_modern_correction_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印11–13，署王鹏飞，当前6段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 11,
+          "pdf_page": 26,
+          "paper_path": "pages/p-026.png",
+          "paper_sha256": "26b88e23d6fc54990131b0e3b10c3839ffa68f246a1fa39b55a02df74bb063cd"
+        },
+        {
+          "printed": 12,
+          "pdf_page": 27,
+          "paper_path": "pages/p-027.png",
+          "paper_sha256": "cf1032cdd6c8a2b924538fe313e479fcaf656094761abd3bf53d9c76c5bc9dcb"
+        },
+        {
+          "printed": 13,
+          "pdf_page": 28,
+          "paper_path": "pages/p-028.png",
+          "paper_sha256": "f04b2a1c7c7681bbba4007f610b484e239f7ab44be6dcf5939ae290573447033"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 7,
+      "stable_id": "气象_1/007",
+      "paperStart": 13,
+      "paperEnd": 15,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印13–15，署许以平，当前7段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 13,
+          "pdf_page": 28,
+          "paper_path": "pages/p-028.png",
+          "paper_sha256": "f04b2a1c7c7681bbba4007f610b484e239f7ab44be6dcf5939ae290573447033"
+        },
+        {
+          "printed": 14,
+          "pdf_page": 29,
+          "paper_path": "pages/p-029.png",
+          "paper_sha256": "431785397bdfd0deb74d60478295d908f0ccdb2baa91a360dbaafcfa53bbb13b"
+        },
+        {
+          "printed": 15,
+          "pdf_page": 30,
+          "paper_path": "pages/p-030.png",
+          "paper_sha256": "6aadef784883eb80069e79c8aecee31bf02d328f3ad03a70bd1838b67e5a3961"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 8,
+      "stable_id": "气象_1/008",
+      "paperStart": 15,
+      "paperEnd": 20,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印15–20，署周淑贞，当前17段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 15,
+          "pdf_page": 30,
+          "paper_path": "pages/p-030.png",
+          "paper_sha256": "6aadef784883eb80069e79c8aecee31bf02d328f3ad03a70bd1838b67e5a3961"
+        },
+        {
+          "printed": 16,
+          "pdf_page": 31,
+          "paper_path": "pages/p-031.png",
+          "paper_sha256": "f9198475c272b0cf20131d8569cf5c032c7ed291bcc110a2761675292d2d2d72"
+        },
+        {
+          "printed": 17,
+          "pdf_page": 32,
+          "paper_path": "pages/p-032.png",
+          "paper_sha256": "8458db27b25450c1244d6e1b10fe200cce02385d0695055c823b0ad835bb80f6"
+        },
+        {
+          "printed": 18,
+          "pdf_page": 33,
+          "paper_path": "pages/p-033.png",
+          "paper_sha256": "b0e6887fb1e28768068c5dc867ab254d35260b43a57c04182e1c9b1e8ce52b3f"
+        },
+        {
+          "printed": 19,
+          "pdf_page": 34,
+          "paper_path": "pages/p-034.png",
+          "paper_sha256": "3526390183f0025e0f297e10f286d4dbf352d52d20dc6253e569e87955a7d183"
+        },
+        {
+          "printed": 20,
+          "pdf_page": 35,
+          "paper_path": "pages/p-035.png",
+          "paper_sha256": "f07944f2d7473e1b0cc8a22362763b5f45d0170239c8304503f8c6475af57139"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 9,
+      "stable_id": "气象_1/009",
+      "paperStart": 20,
+      "paperEnd": 21,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印20–21，署蒋德隆，当前6段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 20,
+          "pdf_page": 35,
+          "paper_path": "pages/p-035.png",
+          "paper_sha256": "f07944f2d7473e1b0cc8a22362763b5f45d0170239c8304503f8c6475af57139"
+        },
+        {
+          "printed": 21,
+          "pdf_page": 36,
+          "paper_path": "pages/p-036.png",
+          "paper_sha256": "5b7f40afd41686d1ff3c3a2d3d8e0c68b29d2c8206f977faf03971893a0905c3"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 10,
+      "stable_id": "气象_1/010",
+      "paperStart": 21,
+      "paperEnd": 23,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印21–23，署束家欣　蒋德隆，当前4段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 21,
+          "pdf_page": 36,
+          "paper_path": "pages/p-036.png",
+          "paper_sha256": "5b7f40afd41686d1ff3c3a2d3d8e0c68b29d2c8206f977faf03971893a0905c3"
+        },
+        {
+          "printed": 22,
+          "pdf_page": 37,
+          "paper_path": "pages/p-037.png",
+          "paper_sha256": "8ad85f5d5b88dc576188a1021fbb9a967592870b4cd2ab825c8e9b932aaca9c8"
+        },
+        {
+          "printed": 23,
+          "pdf_page": 38,
+          "paper_path": "pages/p-038.png",
+          "paper_sha256": "e745cf6e89c1c2dc9a4a167dd80505c57ee72506f9695089f9c9d38405e75179"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 11,
+      "stable_id": "气象_1/011",
+      "paperStart": 24,
+      "paperEnd": 26,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印24–26，署束家欣，当前6段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 24,
+          "pdf_page": 39,
+          "paper_path": "pages/p-039.png",
+          "paper_sha256": "a5fe3530d880749e55ef6fb6021c9ab94b89f446475c50b4a7b2d009ce73e48f"
+        },
+        {
+          "printed": 25,
+          "pdf_page": 40,
+          "paper_path": "pages/p-040.png",
+          "paper_sha256": "094ea1497d7dea07991a40f818ce83fabb3cf071571f4ad9c1e13b20ee9524f4"
+        },
+        {
+          "printed": 26,
+          "pdf_page": 41,
+          "paper_path": "pages/p-041.png",
+          "paper_sha256": "721a16a013a7c311dab7e23432193fde9f449c8f048322c1ff8e577f087f1506"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 13,
+      "stable_id": "气象_1/013",
+      "paperStart": 29,
+      "paperEnd": 30,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印29–30，署奉气，当前4段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 29,
+          "pdf_page": 44,
+          "paper_path": "pages/p-044.png",
+          "paper_sha256": "a25bb488bc65b2bede5da97352c10c4277803269a00c776a029b8bc682dcd4e7"
+        },
+        {
+          "printed": 30,
+          "pdf_page": 45,
+          "paper_path": "pages/p-045.png",
+          "paper_sha256": "e7a92bdfb0de4d8a50f999ccf16b051feeedb5552ce5152c96e95ec86ec94f9f"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 14,
+      "stable_id": "气象_1/014",
+      "paperStart": 31,
+      "paperEnd": 32,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印31–32，署余汝南，当前4段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 31,
+          "pdf_page": 46,
+          "paper_path": "pages/p-046.png",
+          "paper_sha256": "18ca4ccdffa499ab7474095c2a04ac08ffb93ab89052adc16a6f5b54560936b4"
+        },
+        {
+          "printed": 32,
+          "pdf_page": 47,
+          "paper_path": "pages/p-047.png",
+          "paper_sha256": "d0c21b53e17fb368a500037a96d1b40bb02e5cc2a095e1ec597b19d27ffe8ef1"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 15,
+      "stable_id": "气象_1/015",
+      "paperStart": 32,
+      "paperEnd": 33,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印32–33，署严济远，当前5段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 32,
+          "pdf_page": 47,
+          "paper_path": "pages/p-047.png",
+          "paper_sha256": "d0c21b53e17fb368a500037a96d1b40bb02e5cc2a095e1ec597b19d27ffe8ef1"
+        },
+        {
+          "printed": 33,
+          "pdf_page": 48,
+          "paper_path": "pages/p-048.png",
+          "paper_sha256": "5ee50b46ac6cafe679fdcc31cf253c544f26d3bfa3747289b60aa8005d4eb01d"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 16,
+      "stable_id": "气象_1/016",
+      "paperStart": 33,
+      "paperEnd": 35,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印33–35，署林春育，当前5段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 33,
+          "pdf_page": 48,
+          "paper_path": "pages/p-048.png",
+          "paper_sha256": "5ee50b46ac6cafe679fdcc31cf253c544f26d3bfa3747289b60aa8005d4eb01d"
+        },
+        {
+          "printed": 34,
+          "pdf_page": 49,
+          "paper_path": "pages/p-049.png",
+          "paper_sha256": "2addfe3863238e6b500178f9c256c13fbac1a4421e5b872de831f3ec35f12959"
+        },
+        {
+          "printed": 35,
+          "pdf_page": 50,
+          "paper_path": "pages/p-050.png",
+          "paper_sha256": "1838ff0f2a4ff1722f95829d02893cc00a44a82a59c2499b5c43586e1a18d03b"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 17,
+      "stable_id": "气象_1/017",
+      "paperStart": 35,
+      "paperEnd": 37,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印35–37，署徐青山，当前5段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 35,
+          "pdf_page": 50,
+          "paper_path": "pages/p-050.png",
+          "paper_sha256": "1838ff0f2a4ff1722f95829d02893cc00a44a82a59c2499b5c43586e1a18d03b"
+        },
+        {
+          "printed": 36,
+          "pdf_page": 51,
+          "paper_path": "pages/p-051.png",
+          "paper_sha256": "a32b73f657eda3523df1a6ffb9fa9cb0ed26318ee9b796a7e2c23f01f3fecae4"
+        },
+        {
+          "printed": 37,
+          "pdf_page": 52,
+          "paper_path": "pages/p-052.png",
+          "paper_sha256": "5671a1d079bfffc717d662975393ceb6ca6a4385007af436e14680366e70978a"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 18,
+      "stable_id": "气象_1/018",
+      "paperStart": 37,
+      "paperEnd": 39,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印37–39，署林春育，当前5段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 37,
+          "pdf_page": 52,
+          "paper_path": "pages/p-052.png",
+          "paper_sha256": "5671a1d079bfffc717d662975393ceb6ca6a4385007af436e14680366e70978a"
+        },
+        {
+          "printed": 38,
+          "pdf_page": 53,
+          "paper_path": "pages/p-053.png",
+          "paper_sha256": "5c3c79516a9f4122038d5661de181afc2efcf0861a8870369d357b0cdec47f7f"
+        },
+        {
+          "printed": 39,
+          "pdf_page": 54,
+          "paper_path": "pages/p-054.png",
+          "paper_sha256": "872b3079278acae60e487ffc8b4430ef83d30548ede34c747e5bdb7c98f36a88"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 19,
+      "stable_id": "气象_1/019",
+      "paperStart": 39,
+      "paperEnd": 41,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "precise_candidate",
+      "paperObservation": "原纸题首至署名逐行直接目校；印39–41，署林春育，当前8段。有精确纸证差异，见候选。",
+      "pages": [
+        {
+          "printed": 39,
+          "pdf_page": 54,
+          "paper_path": "pages/p-054.png",
+          "paper_sha256": "872b3079278acae60e487ffc8b4430ef83d30548ede34c747e5bdb7c98f36a88"
+        },
+        {
+          "printed": 40,
+          "pdf_page": 55,
+          "paper_path": "pages/p-055.png",
+          "paper_sha256": "9cc206b3c457b31c36053c3575e013db87f6f91650af5a75d3c00cb1f62b33f4"
+        },
+        {
+          "printed": 41,
+          "pdf_page": 56,
+          "paper_path": "pages/p-056.png",
+          "paper_sha256": "0ec01874cdcd50abd17c9390683dadb61a3941100f04559a7b4bf71fec17b1c8"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 20,
+      "stable_id": "气象_1/020",
+      "paperStart": 41,
+      "paperEnd": 42,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印41–42，署严济远，当前5段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 41,
+          "pdf_page": 56,
+          "paper_path": "pages/p-056.png",
+          "paper_sha256": "0ec01874cdcd50abd17c9390683dadb61a3941100f04559a7b4bf71fec17b1c8"
+        },
+        {
+          "printed": 42,
+          "pdf_page": 57,
+          "paper_path": "pages/p-057.png",
+          "paper_sha256": "7ded728ca87ba9a4e07c40e14a0ff390e65562e25f58f8c7bec82e00d96f04a0"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    },
+    {
+      "vol": "气象_1",
+      "id": 21,
+      "stable_id": "气象_1/021",
+      "paperStart": 43,
+      "paperEnd": 44,
+      "paperStatus": "complete_direct_printed_text_verified",
+      "changeStatus": "explicit_no_text_change",
+      "paperObservation": "原纸题首至署名逐行直接目校；印43–44，署严济远，当前5段。未发现确切普通原字差异。",
+      "pages": [
+        {
+          "printed": 43,
+          "pdf_page": 58,
+          "paper_path": "pages/p-058.png",
+          "paper_sha256": "cd8ad9d44dc28016cb3f425b025281884bca2a368f463d163265a852be564128"
+        },
+        {
+          "printed": 44,
+          "pdf_page": 59,
+          "paper_path": "pages/p-059.png",
+          "paper_sha256": "dea6deab62a3e81a7074d2525d455093381d7b918240081f12c54838596d02cc"
+        }
+      ],
+      "figures": "existing figure retention only; no new visual completeness claim"
+    }
+  ],
+  "title_changes_deferred": [],
+  "source_review_required": [],
+  "sourceDecisionSHA256": "2942fe9c8764f4abd204fd96ca3b39de16b1e446e828cb68f3b7c16508f9ad10"
+}

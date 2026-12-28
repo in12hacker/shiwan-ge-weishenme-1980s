@@ -1,0 +1,467 @@
+{
+  "scope": "B85 actual retained original paper images",
+  "sourcePDFs": {
+    "动物_1": {
+      "path": "recovered-book/《十万个为什么》动物_1.pdf",
+      "sha256": "b75baca6c51c9d873afd34ea530447d5fae96b555261b31f87001d0b06f2e686"
+    },
+    "动物_2": {
+      "path": "recovered-book/《十万个为什么》动物_2.pdf",
+      "sha256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e"
+    }
+  },
+  "records": [
+    {
+      "stableID": "动物_1/026",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 49,
+          "physicalPDFPage1Based": 63,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/063.png",
+          "retainedImageSHA256": "001d632433e641d6a9138322e7e483e4ffe3dfe61d863b38bcc6e68c9a8b46f7"
+        },
+        {
+          "printedPage": 50,
+          "physicalPDFPage1Based": 64,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/064.png",
+          "retainedImageSHA256": "7586ff88eee411ce002980d4b91164499fc3782c9b3ba2c5f4d9195052ce47de"
+        },
+        {
+          "printedPage": 51,
+          "physicalPDFPage1Based": 65,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/065.png",
+          "retainedImageSHA256": "f096e94966051cf9c553a579323931a10f72853a53d4c58bb1364e1820181e75"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/041",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 76,
+          "physicalPDFPage1Based": 90,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/090.png",
+          "retainedImageSHA256": "2ad59ba9e5d86aba51cf4e5cd05d0ef1034a03e19deb94caf734838cd23e4cc3"
+        },
+        {
+          "printedPage": 77,
+          "physicalPDFPage1Based": 91,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/091.png",
+          "retainedImageSHA256": "849999a5edb939f67bd48e522679921006f262b6e46c03cd9c6d8ca2f2f198d2"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/061",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 108,
+          "physicalPDFPage1Based": 122,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/122.png",
+          "retainedImageSHA256": "3e3f1f4ed569a9914d9cb23fc95f5850d4c848d16395d39340d0c950182fa98d"
+        },
+        {
+          "printedPage": 109,
+          "physicalPDFPage1Based": 123,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/123.png",
+          "retainedImageSHA256": "009d55c2ad7ffa68b145d74d4186fd15acc5c6ec2670767608a8ee9baa3f8ea2"
+        },
+        {
+          "printedPage": 110,
+          "physicalPDFPage1Based": 124,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/124.png",
+          "retainedImageSHA256": "1d7acdcb4a261029adb47da495d3a2e46978420bebec87c3d1547f5af25ed71d"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/066",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 117,
+          "physicalPDFPage1Based": 131,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/131.png",
+          "retainedImageSHA256": "a587f9ceb9abfbf75d504144bfa61e9f527c22f1903da08e2504b250761d7bc1"
+        },
+        {
+          "printedPage": 118,
+          "physicalPDFPage1Based": 132,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/132.png",
+          "retainedImageSHA256": "36e24fc9895177e2f5c6b56452e7d9df0bee7e657f5ef04e8ecd5f13de4b7fd5"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/076",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 134,
+          "physicalPDFPage1Based": 148,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/148.png",
+          "retainedImageSHA256": "d2fcfc86638c6fcbaa993eeba20d6183f4b1ca51e7fc8dbd191e415b765b7748"
+        },
+        {
+          "printedPage": 135,
+          "physicalPDFPage1Based": 149,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/149.png",
+          "retainedImageSHA256": "e1b29075653d84c01cf2fb8f18c9a0b9ce0c700b67d8f15261a72f1a17f72a37"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/082",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 144,
+          "physicalPDFPage1Based": 158,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/158.png",
+          "retainedImageSHA256": "5a193dd213dc7833c01513ad7d618c94d3ca6d24cb1ed77aa1d82f96e7b6e78f"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/084",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 147,
+          "physicalPDFPage1Based": 161,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/161.png",
+          "retainedImageSHA256": "78f0491337592d83a5c875cd54da67b84fe1ff7c623ea429d6ff6fbce25000b9"
+        },
+        {
+          "printedPage": 148,
+          "physicalPDFPage1Based": 162,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/162.png",
+          "retainedImageSHA256": "bb3b269f47c96865f3dd3ed4dda2c7da9a4e5f17e9acd4a0dac37c6f8c454382"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/091",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 155,
+          "physicalPDFPage1Based": 169,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/169.png",
+          "retainedImageSHA256": "c2c2b4ea73620b8edebed9dcff1a96796d4b3e2819e885797a094ec23d38dd52"
+        },
+        {
+          "printedPage": 156,
+          "physicalPDFPage1Based": 170,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/170.png",
+          "retainedImageSHA256": "754f59c4dbd2af3a7554748abc14b608e546b959b81c39a0ad6f152e914dbeb5"
+        },
+        {
+          "printedPage": 157,
+          "physicalPDFPage1Based": 171,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/171.png",
+          "retainedImageSHA256": "856ca8d883ea16b75a5961304d4f0a6bfb68b43cb37c30cbafecc6bb2592ee5e"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/096",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 163,
+          "physicalPDFPage1Based": 177,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/177.png",
+          "retainedImageSHA256": "9925e48f06a434196b63de143d8384dd4d201fb75e697cdc7dd01cd9bb30f058"
+        },
+        {
+          "printedPage": 164,
+          "physicalPDFPage1Based": 178,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/178.png",
+          "retainedImageSHA256": "28ff74dd71604b27ef187b77e13838536c0a22e3bc5a5738a4d5c445a02e69a6"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/100",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 171,
+          "physicalPDFPage1Based": 185,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/185.png",
+          "retainedImageSHA256": "31b3f4551efb7066fe6e0c816f4c477fda34780790fe2a98093e6519b3ba8aa5"
+        },
+        {
+          "printedPage": 172,
+          "physicalPDFPage1Based": 186,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/186.png",
+          "retainedImageSHA256": "c4444cbb6bdfc686adf5111f73df54ea289e42d75345f58cc894ddb3374ce8e3"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/113",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 195,
+          "physicalPDFPage1Based": 209,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/209.png",
+          "retainedImageSHA256": "a8d1613f3fa2b3dde5bbc704c2a6fb8bd4319c575519db353fe651bf8ae28915"
+        },
+        {
+          "printedPage": 196,
+          "physicalPDFPage1Based": 210,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/210.png",
+          "retainedImageSHA256": "3592770274c301d2519b1f43ccb3d64673e88aad8f4cfed31444aa23f5f8f535"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/116",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 200,
+          "physicalPDFPage1Based": 214,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/214.png",
+          "retainedImageSHA256": "098698495d21b03feb849ba394fa978838cb728b83adc348a61d5dd02b532fd7"
+        },
+        {
+          "printedPage": 201,
+          "physicalPDFPage1Based": 215,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/215.png",
+          "retainedImageSHA256": "de77369381147ccecbb115e6aaeb46aee0dea97f948360c59f639e923baba9f7"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/121",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 210,
+          "physicalPDFPage1Based": 224,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/224.png",
+          "retainedImageSHA256": "47d90e6fb3f38fe37f6e3414174cced006c00d0025f092fe4ba9607ba7112130"
+        },
+        {
+          "printedPage": 211,
+          "physicalPDFPage1Based": 225,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/225.png",
+          "retainedImageSHA256": "096c7df485fc517a0d5655f39ede7823fe5401263058ea2fe8eda7e9fe824194"
+        },
+        {
+          "printedPage": 212,
+          "physicalPDFPage1Based": 226,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/226.png",
+          "retainedImageSHA256": "ae786ee1968142c5cd494ba0b8c78fe0dc692866530d5e61fbe00bc44ab1b470"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/127",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 221,
+          "physicalPDFPage1Based": 235,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/235.png",
+          "retainedImageSHA256": "f1df8db758d42fecbcae93351174f28513f8597dbbd4258de0da4e5dd1103ad9"
+        },
+        {
+          "printedPage": 222,
+          "physicalPDFPage1Based": 236,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/236.png",
+          "retainedImageSHA256": "da60ebcb9f7a65e0efc792967a8381cf9ad329593c8e123ffc6b19b72deff8f4"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/129",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 224,
+          "physicalPDFPage1Based": 238,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/238.png",
+          "retainedImageSHA256": "01a54570d01d9dfa3297ae3e0d6ba4dbf270db5f06c869b13e09ab790c9e811c"
+        },
+        {
+          "printedPage": 225,
+          "physicalPDFPage1Based": 239,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/239.png",
+          "retainedImageSHA256": "72e8c0ad174987a4ccaef21215fc229bcdc39b744b0c2cd23ea8451478c42a8e"
+        },
+        {
+          "printedPage": 226,
+          "physicalPDFPage1Based": 240,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/240.png",
+          "retainedImageSHA256": "1bcdfba035a85d35a6813055104b92e65db2b39375e57699cd27f0b1fab50499"
+        },
+        {
+          "printedPage": 227,
+          "physicalPDFPage1Based": 241,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/241.png",
+          "retainedImageSHA256": "34f18299358c175256a83956e900f133dffcee08a96989335de78e68e534ad64"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_1/132",
+      "vol": "动物_1",
+      "pages": [
+        {
+          "printedPage": 230,
+          "physicalPDFPage1Based": 244,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/244.png",
+          "retainedImageSHA256": "0d852e6c8f173a0a1f9ca251d1558ef7fc0ee503402540eeaa7e41cbf1c534a6"
+        },
+        {
+          "printedPage": 231,
+          "physicalPDFPage1Based": 245,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/245.png",
+          "retainedImageSHA256": "cf81df106266984d93df6d8dabbf772181378ccc175a5aaa63bb77c1efc2145c"
+        },
+        {
+          "printedPage": 232,
+          "physicalPDFPage1Based": 246,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/246.png",
+          "retainedImageSHA256": "77c62a14146b66bdc5268b91e381d18214a6bf7fa93b39ea71627db0527a389f"
+        },
+        {
+          "printedPage": 233,
+          "physicalPDFPage1Based": 247,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_1/247.png",
+          "retainedImageSHA256": "e7d8d0afd8f43dbc85b5b750f9cf51b3cb8acf8db85caf56383d2dd27c12d76e"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/009",
+      "vol": "动物_2",
+      "pages": [
+        {
+          "printedPage": 15,
+          "physicalPDFPage1Based": 29,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/029.png",
+          "retainedImageSHA256": "ba5d5ee09e18b4962ed5309263e5ccafbc4c43700039c31f2dd48bdf88951bb1"
+        },
+        {
+          "printedPage": 16,
+          "physicalPDFPage1Based": 30,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/030.png",
+          "retainedImageSHA256": "40a15e64d6b05e204367980f9f9a62a3d2e054de254017422f558212df0fe8d1"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/025",
+      "vol": "动物_2",
+      "pages": [
+        {
+          "printedPage": 45,
+          "physicalPDFPage1Based": 59,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/059.png",
+          "retainedImageSHA256": "0f71f0996e6d8ded2e0ec5601521a9a71a1b48a580099e9778e215debdbfe498"
+        },
+        {
+          "printedPage": 46,
+          "physicalPDFPage1Based": 60,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/060.png",
+          "retainedImageSHA256": "3d75e6bfc8a52dac076429863e332b0a4749c819a337e0499dabf7f629f273e1"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/028",
+      "vol": "动物_2",
+      "pages": [
+        {
+          "printedPage": 49,
+          "physicalPDFPage1Based": 63,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/063.png",
+          "retainedImageSHA256": "c386b04d9c878b97c9e52900fe8d8a9dd3f08d685dba6bd814cb4b4cfbff23d9"
+        },
+        {
+          "printedPage": 50,
+          "physicalPDFPage1Based": 64,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/064.png",
+          "retainedImageSHA256": "7c82de96ef907be7c47ae85ea636af27543f395b5a02f9ac927bc7334840a500"
+        }
+      ]
+    },
+    {
+      "stableID": "动物_2/060",
+      "vol": "动物_2",
+      "pages": [
+        {
+          "printedPage": 101,
+          "physicalPDFPage1Based": 115,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/115.png",
+          "retainedImageSHA256": "a0215be4d924c216515be835d78971850752f85486964383067b681d3bfc1404"
+        },
+        {
+          "printedPage": 102,
+          "physicalPDFPage1Based": 116,
+          "actualRenderDPI": 80,
+          "retainedImagePath": "recovery-audit/new-paper/batch85/pages/动物_2/116.png",
+          "retainedImageSHA256": "785e36c77a317e562d91fa5963ea88d3b1788c5d53502fa39f877decb2b20be8"
+        }
+      ]
+    }
+  ],
+  "uniqueRetainedArticlePages": 47,
+  "receiptSHA256": "1810b0a235b9cb6761d5d7df4c60dd67ff2aa313bb06b1ee6bc307d8d67020c8",
+  "decisionSHA256": "573f6815e0014419e17e69c8e743af8f5d5a643c4c121c3b687ebd085fcb19c3"
+}

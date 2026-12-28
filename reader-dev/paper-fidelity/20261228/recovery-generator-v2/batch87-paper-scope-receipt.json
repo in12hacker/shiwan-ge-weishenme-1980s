@@ -1,0 +1,682 @@
+{
+  "schema": "B87-independent-paper-scope",
+  "source_pdf": "《十万个为什么》天文_1.pdf",
+  "source_pdf_sha256": "861c1abc0980f0c5d29fe9d128266dc7acab38b0af3f4d4be1b0c556e6b705b0",
+  "source_data_blob": "a366698ebce4016e41e4a7354449962243a79f04",
+  "baseline_ref": "31ca4ae",
+  "scope_ledger": "paper-scope-v10-replayed-metadata.json",
+  "scope_ledger_sha256": "5dc24b9633e60f7bbe7892ca0c829e3917970290e2320983d93a50a340dfe958",
+  "unique_ids": 20,
+  "whole": 18,
+  "partial": 2,
+  "paper_evidence_records": 77,
+  "previous_refused_not_reopened": true,
+  "production": false,
+  "items": [
+    {
+      "stableId": "天文_1/001",
+      "title": "为什么要研究天文学？",
+      "data_author": "谭德同",
+      "paper_author_reading": "谭德同",
+      "printed_range": [
+        1,
+        4
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/001-printed-001.png",
+          "sha256": "e46e1a7ebf724539aba514ca9721ef8b2a4e18a9c09b885132e4d91f5a1b381e",
+          "pdf_page": 15
+        },
+        {
+          "path": "full-paper-evidence/001-printed-002.png",
+          "sha256": "594c17f96636c97aa488e9147ac2b3aa63af22b37ff95999894fe5867ac22371",
+          "pdf_page": 16
+        },
+        {
+          "path": "full-paper-evidence/001-printed-003.png",
+          "sha256": "a815cf7a6c08069d201e95fa7c360d5a27e70516f813cfa8c623a79cf8a4490c",
+          "pdf_page": 17
+        },
+        {
+          "path": "full-paper-evidence/001-printed-004.png",
+          "sha256": "17a12ba6d363e7c52726a373fa482f8c35d46cd02e4f39e1f330e222c5918798",
+          "pdf_page": 18
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/002",
+      "title": "天文和气象有什么不同，又有什么关系？",
+      "data_author": "钱伯辰",
+      "paper_author_reading": "钱伯辰",
+      "printed_range": [
+        5,
+        7
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/002-printed-005.png",
+          "sha256": "10d313d96db13342d31328d8a458fc6d5269071d83879296d6aed82380c58791",
+          "pdf_page": 19
+        },
+        {
+          "path": "full-paper-evidence/002-printed-006.png",
+          "sha256": "7c9f093f935f8671ed356da260db1a29aa6a74be4f56e1cf2e12e9afc91ff57c",
+          "pdf_page": 20
+        },
+        {
+          "path": "full-paper-evidence/002-printed-007.png",
+          "sha256": "0e6b79592eafb9e43425950977c6cad5d30b5a730549766a237d88922fae3098",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/004",
+      "title": "宇宙是什么组成的？",
+      "data_author": "傅承启",
+      "paper_author_reading": "傅承启",
+      "printed_range": [
+        10,
+        14
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/004-printed-010.png",
+          "sha256": "cee2bf7d66d5d97935a84d9cd3ef99204a83598e855a5feb2e7453cbcb95ee8a",
+          "pdf_page": 24
+        },
+        {
+          "path": "full-paper-evidence/004-printed-011.png",
+          "sha256": "47d6132cbe722bee0597b96db95fcfc012de7d9d0e874b5d2e9341da4d8bb6c4",
+          "pdf_page": 25
+        },
+        {
+          "path": "full-paper-evidence/004-printed-012.png",
+          "sha256": "174597874ba4a9abd3fc2ee7a3070df8bc81dcd2324724eac4813e5d5c2c7643",
+          "pdf_page": 26
+        },
+        {
+          "path": "full-paper-evidence/004-printed-013.png",
+          "sha256": "7bdefc6ffcc5cbc959ef2a92f5fbf6d414704045e9296c7202c76d705dfecce7",
+          "pdf_page": 27
+        },
+        {
+          "path": "full-paper-evidence/004-printed-014.png",
+          "sha256": "a4fa33dd4572b70993bb1a8f4df948b4ffae235d44cfdeb2fdb9537c41e249a9",
+          "pdf_page": 28
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/007",
+      "title": "天空中的星座是怎样命名的？",
+      "data_author": "李珩",
+      "paper_author_reading": "李珩",
+      "printed_range": [
+        18,
+        21
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/007-printed-018.png",
+          "sha256": "7427f2d856ebb3992e87fbba412fe041e3545b60183c688bc349b250b712c402",
+          "pdf_page": 32
+        },
+        {
+          "path": "full-paper-evidence/007-printed-019.png",
+          "sha256": "ad8d542b812f9ef9f5302ff6ec76e2e424f99e6238133a04fb2718a843558212",
+          "pdf_page": 33
+        },
+        {
+          "path": "full-paper-evidence/007-printed-020.png",
+          "sha256": "9e1efb5e6403bb3052b4c5b012528d62944163c481fc3d0626850a3ced5a7175",
+          "pdf_page": 34
+        },
+        {
+          "path": "full-paper-evidence/007-printed-021.png",
+          "sha256": "59caed094d746fff6cb88cc7f5eac381e280676c41aaa052feb05832b020a127",
+          "pdf_page": 35
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/016",
+      "title": "为什么我们看到的星星都象缀在一个圆球面上？",
+      "data_author": "秦德昌",
+      "paper_author_reading": "秦德昌",
+      "printed_range": [
+        34,
+        37
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/016-printed-034.png",
+          "sha256": "1607fd7f07a677c9b2b1403420b55b049c116a3ef51bd6f74cec8002bd0a808e",
+          "pdf_page": 48
+        },
+        {
+          "path": "full-paper-evidence/016-printed-035.png",
+          "sha256": "122da28988f42593c64afa0a5f42213259b3f7ded5f8df11e7d800c3daa5b92e",
+          "pdf_page": 49
+        },
+        {
+          "path": "full-paper-evidence/016-printed-036.png",
+          "sha256": "2059f597eea1cd71724f5ba05203bf019091d7835123b445abfdcd0eb242ab7e",
+          "pdf_page": 50
+        },
+        {
+          "path": "full-paper-evidence/016-printed-037.png",
+          "sha256": "3e0a3ab99da39f924a7f4da57566519d01227c377b899433d6f1124abef13cdb",
+          "pdf_page": 51
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/020",
+      "title": "宇宙中来的无线电波告诉了我们些什么？",
+      "data_author": "傅其骏",
+      "paper_author_reading": "傅其骏",
+      "printed_range": [
+        42,
+        46
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/020-printed-042.png",
+          "sha256": "19b71cae28c4918ea22a3c0567ae02885635c1a88169de582b026a0c532cce71",
+          "pdf_page": 56
+        },
+        {
+          "path": "full-paper-evidence/020-printed-043.png",
+          "sha256": "558f74156930f3513b066a2728bf1fdf31c8182336bb1e492d2c894f31e9fef5",
+          "pdf_page": 57
+        },
+        {
+          "path": "full-paper-evidence/020-printed-044.png",
+          "sha256": "42b604de5ce78d7af279a44f58009e663e37f030533ee8d1006912737e85a7bd",
+          "pdf_page": 58
+        },
+        {
+          "path": "full-paper-evidence/020-printed-045.png",
+          "sha256": "c34712bf282da2c646301e6b7be7f14b10850f3ace9077b58e1fd1feedf78750",
+          "pdf_page": 59
+        },
+        {
+          "path": "full-paper-evidence/020-printed-046.png",
+          "sha256": "74a183e7056828c394753695e804d32e0da0dbc1489144cf1cfd6938434e1f25",
+          "pdf_page": 60
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/037",
+      "title": "为什么要用人造卫星进行天文研究？",
+      "data_author": "杨福民",
+      "paper_author_reading": "杨福民",
+      "printed_range": [
+        78,
+        80
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/037-printed-078.png",
+          "sha256": "296453a241f574d7aa8fd84078677bf44390221e3395990dd691f5afe8953b8c",
+          "pdf_page": 92
+        },
+        {
+          "path": "full-paper-evidence/037-printed-079.png",
+          "sha256": "c6e6b1ab24f5971a36bda649e23827d3f97854729ec348907ba16390981dd27b",
+          "pdf_page": 93
+        },
+        {
+          "path": "full-paper-evidence/037-printed-080.png",
+          "sha256": "eec0e463a60428a7af9ec82db7a104ccaaab223bc7efe60588a8fa0d75761912",
+          "pdf_page": 94
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/047",
+      "title": "“阿波罗”登上月球看到些什么？",
+      "data_author": "阎林山",
+      "paper_author_reading": "阎林山",
+      "printed_range": [
+        95,
+        99
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "partial_ordinary_only",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/047-printed-095.png",
+          "sha256": "e6adb3bc93ef8f1f5613f2dd1a43c499e53ac8c9d7f7d0f8094e0543debe52b1",
+          "pdf_page": 109
+        },
+        {
+          "path": "full-paper-evidence/047-printed-096.png",
+          "sha256": "0f0a36f92cd509e2d702410cbf9a1addb781f4b2624817b1c0ba8005e816a2df",
+          "pdf_page": 110
+        },
+        {
+          "path": "full-paper-evidence/047-printed-097.png",
+          "sha256": "7dedbc52ae9552746e52b3c18b185d80a74d89a05f1604488e552ff5b3ce15de",
+          "pdf_page": 111
+        },
+        {
+          "path": "full-paper-evidence/047-printed-098.png",
+          "sha256": "089f85a1194c6765059722eff49097a48b35535d32339b458b5351fd5eeb09fd",
+          "pdf_page": 112
+        },
+        {
+          "path": "full-paper-evidence/047-printed-099.png",
+          "sha256": "988982ec368a7d56a5860e19e88f0aca1a218ac056e0660b7c541cdad5f1de11",
+          "pdf_page": 113
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/075",
+      "title": "我们是怎样知道火星上的情况的？",
+      "data_author": "潘鼐",
+      "paper_author_reading": "潘鼐",
+      "printed_range": [
+        158,
+        162
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/075-printed-158.png",
+          "sha256": "d6d9a6fe84ee2fd61b35b91011c287023935d3b1fd52e5f71b85edf236e438d6",
+          "pdf_page": 172
+        },
+        {
+          "path": "full-paper-evidence/075-printed-159.png",
+          "sha256": "6e464005e97876233ce45e1b144ebbcbe36a4ec88204468820f934b02dbf88d5",
+          "pdf_page": 173
+        },
+        {
+          "path": "full-paper-evidence/075-printed-160.png",
+          "sha256": "36c300633f4391534b9f4d4555e6c45e907e150132bc0cfa2c707ab09cbfa8ae",
+          "pdf_page": 174
+        },
+        {
+          "path": "full-paper-evidence/075-printed-161.png",
+          "sha256": "cb60975c1b4c9577069313f1e8e361030263e2a87968fab088c4bb18b3cffdaa",
+          "pdf_page": 175
+        },
+        {
+          "path": "full-paper-evidence/075-printed-162.png",
+          "sha256": "e4ed1de5de22b8886d61df15802770aacc3b849d4487036785a0a61eba8fa78c",
+          "pdf_page": 176
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/078",
+      "title": "为什么要研究木星和它的卫星系统？",
+      "data_author": "徐时松",
+      "paper_author_reading": "徐时松",
+      "printed_range": [
+        168,
+        171
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/078-printed-168.png",
+          "sha256": "4de188b8767b887ebf1eaea44e68e531a103ba2323a46b69293211165dfb1b4c",
+          "pdf_page": 182
+        },
+        {
+          "path": "full-paper-evidence/078-printed-169.png",
+          "sha256": "86397448dfdba5d744018aad87a9b5eb10b62962d52a517f70df291eb8b9d806",
+          "pdf_page": 183
+        },
+        {
+          "path": "full-paper-evidence/078-printed-170.png",
+          "sha256": "5986cb375543c7ac68c775a44529b64edb04413507e6226e201375fca1e771b3",
+          "pdf_page": 184
+        },
+        {
+          "path": "full-paper-evidence/078-printed-171.png",
+          "sha256": "2c6a8a94eee8e08d5dc60f90940b10aba64124d1092e04e95defa8850ae15a0e",
+          "pdf_page": 185
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/079",
+      "title": "探测木星有什么新发现？",
+      "data_author": "文天",
+      "paper_author_reading": "文天",
+      "printed_range": [
+        171,
+        174
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/079-printed-171.png",
+          "sha256": "2c6a8a94eee8e08d5dc60f90940b10aba64124d1092e04e95defa8850ae15a0e",
+          "pdf_page": 185
+        },
+        {
+          "path": "full-paper-evidence/079-printed-172.png",
+          "sha256": "e3721f3936d4d5e2924bcf9a9c8b2364a44fda2b3326e2a75eebe07aaf1487c1",
+          "pdf_page": 186
+        },
+        {
+          "path": "full-paper-evidence/079-printed-173.png",
+          "sha256": "2e58fb53e708de6fb1c1e0261c77f65d7e14284a6b579b0edc73cb73ff1a45b0",
+          "pdf_page": 187
+        },
+        {
+          "path": "full-paper-evidence/079-printed-174.png",
+          "sha256": "abd17124875fdf729367b5d53bc1e41fde0bc455c4b191395c330b427d598600",
+          "pdf_page": 188
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/081",
+      "title": "航天器发现土星有哪些新貌？",
+      "data_author": "文天",
+      "paper_author_reading": "文天",
+      "printed_range": [
+        176,
+        178
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/081-printed-176.png",
+          "sha256": "ac45955709a05463267fe56f271c1d9ae40722c2d43aa104b35134b90962bdc8",
+          "pdf_page": 190
+        },
+        {
+          "path": "full-paper-evidence/081-printed-177.png",
+          "sha256": "a2749fdddf16b12d9f08580c48f0c918c86ce8fb991ad65880af5ca9e7018d7d",
+          "pdf_page": 191
+        },
+        {
+          "path": "full-paper-evidence/081-printed-178.png",
+          "sha256": "bac45091f123ce47fd7ee4820c7907050223258a24156c3e37fd6851b1a4b18b",
+          "pdf_page": 192
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/096",
+      "title": "怎样知道一块“石头”是不是陨石？",
+      "data_author": "牛灵江",
+      "paper_author_reading": "牛灵江",
+      "printed_range": [
+        215,
+        217
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "partial_ordinary_only",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/096-printed-215.png",
+          "sha256": "cd018cc657e7bb60219b018f79ce246fde6d9795fce12a989e197269c786d285",
+          "pdf_page": 229
+        },
+        {
+          "path": "full-paper-evidence/096-printed-216.png",
+          "sha256": "4236e825d05c668dc0d865473b4dc70832cd62a211fe7c37396e6ebef29668f8",
+          "pdf_page": 230
+        },
+        {
+          "path": "full-paper-evidence/096-printed-217.png",
+          "sha256": "cba2404acafe375ead785aed721ee8da80cd76b2bace0d7ccf287868bddd3262",
+          "pdf_page": 231
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/101",
+      "title": "为什么恒星看上去有光芒？",
+      "data_author": "张翼轸",
+      "paper_author_reading": "张翼轸",
+      "printed_range": [
+        227,
+        228
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/101-printed-227.png",
+          "sha256": "ca870989b843144087ec6c08cc0fe3dd24c1a19bfac4e3c1ead027940593f376",
+          "pdf_page": 241
+        },
+        {
+          "path": "full-paper-evidence/101-printed-228.png",
+          "sha256": "6a0e79f39126b6f961ed173aa19b447cb4b115ddacbc6d1e253df4631ba512cf",
+          "pdf_page": 242
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/103",
+      "title": "怎样测量恒星与我们的距离？",
+      "data_author": "金建敏、钱伯辰",
+      "paper_author_reading": "金建敏、钱伯辰",
+      "printed_range": [
+        229,
+        233
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/103-printed-229.png",
+          "sha256": "da8e9b05ec0d0b75117d68f164c7ee2ff299583ee2efd570ad6d5708b5b25448",
+          "pdf_page": 243
+        },
+        {
+          "path": "full-paper-evidence/103-printed-230.png",
+          "sha256": "dbfd2b09db14d29da2465e7a26ec733f4a02666525fce894eb084c171b9a69fb",
+          "pdf_page": 244
+        },
+        {
+          "path": "full-paper-evidence/103-printed-231.png",
+          "sha256": "bd012cb7de3c24f51f258a31e989e6bc79cb4810a3310d88000d9f934bc8f2d5",
+          "pdf_page": 245
+        },
+        {
+          "path": "full-paper-evidence/103-printed-232.png",
+          "sha256": "9c8787af2cb45cde5bf8df8c427e164c2cfeed28fe37175fc82be5beb81869af",
+          "pdf_page": 246
+        },
+        {
+          "path": "full-paper-evidence/103-printed-233.png",
+          "sha256": "90e743cbaed46cd68ecedffe1e3b766064f0629356557e39ef6659ebcd7dec68",
+          "pdf_page": 247
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/106",
+      "title": "什么是红外星，怎样才能观测到红外星？",
+      "data_author": "邹惠成",
+      "paper_author_reading": "邹惠成",
+      "printed_range": [
+        236,
+        238
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/106-printed-236.png",
+          "sha256": "b52bff1e6c8c023df577830c5953f4976489483e281de50be003b635ac211e32",
+          "pdf_page": 250
+        },
+        {
+          "path": "full-paper-evidence/106-printed-237.png",
+          "sha256": "88a554aaebe0439e52522655f58352fab84ac189f6575a0c470084537310bde3",
+          "pdf_page": 251
+        },
+        {
+          "path": "full-paper-evidence/106-printed-238.png",
+          "sha256": "f829ef21bbf09d79b869163820d3436a3fce997e9a47f8af9df806b0fb9fa9a5",
+          "pdf_page": 252
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/113",
+      "title": "六十年代天文学上的四大发现说明了什么？",
+      "data_author": "谭德同",
+      "paper_author_reading": "谭德同",
+      "printed_range": [
+        251,
+        254
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/113-printed-251.png",
+          "sha256": "96d271ca0f751e857e92d6afa993a28a32032c7f1bc40ffa1b74d434b00667d3",
+          "pdf_page": 265
+        },
+        {
+          "path": "full-paper-evidence/113-printed-252.png",
+          "sha256": "5a690a9e1138927ec8e9f65bc2d5e054a4d8e89eb7ec52fcbbf9bb61ba4c20e0",
+          "pdf_page": 266
+        },
+        {
+          "path": "full-paper-evidence/113-printed-253.png",
+          "sha256": "61da1d0b057b45c33ee071aeb7703818f277e7728d5582cfc59e291d7e731f99",
+          "pdf_page": 267
+        },
+        {
+          "path": "full-paper-evidence/113-printed-254.png",
+          "sha256": "179e4fdbb5eaee29825b0587fa9dce117c6feb376fb8f24a9cfae96068dfc814",
+          "pdf_page": 268
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/115",
+      "title": "宇宙射线是什么东西？",
+      "data_author": "卞德培",
+      "paper_author_reading": "傅德谦",
+      "printed_range": [
+        256,
+        259
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/115-printed-256.png",
+          "sha256": "216fa124acc2db5df59eefa41e3e0eb93c4ff774bf1f0dab69394cb5cc4d7df5",
+          "pdf_page": 270
+        },
+        {
+          "path": "full-paper-evidence/115-printed-257.png",
+          "sha256": "036db70c826edbfffb5ca2b68b932af0a43711ba877fd9affe50614136978135",
+          "pdf_page": 271
+        },
+        {
+          "path": "full-paper-evidence/115-printed-258.png",
+          "sha256": "3f5ba9ea50c58d154e643210b690515674b494d6afb30720e49cfaa8ddd48260",
+          "pdf_page": 272
+        },
+        {
+          "path": "full-paper-evidence/115-printed-259.png",
+          "sha256": "3eda2edf5a6387c1d179b1ce37b58b475bb94f975da0bd920c48841958fe4b38",
+          "pdf_page": 273
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/119",
+      "title": "为什么天文台能够知道准确的时间？",
+      "data_author": "傅承启",
+      "paper_author_reading": "傅承启",
+      "printed_range": [
+        267,
+        270
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/119-printed-267.png",
+          "sha256": "0c165566fcdfd5647590dea579c0011ecf111a8df25055bf12da8daa8bcd96bc",
+          "pdf_page": 281
+        },
+        {
+          "path": "full-paper-evidence/119-printed-268.png",
+          "sha256": "22a00f34e55a1172b8f3e6882ff9f5e1ab3b0809bd03618fdf5f1b89562470fa",
+          "pdf_page": 282
+        },
+        {
+          "path": "full-paper-evidence/119-printed-269.png",
+          "sha256": "106c727413b60c15ab530f96cc6ab4c5c66d01f8dcf399e2d329724862bbd076",
+          "pdf_page": 283
+        },
+        {
+          "path": "full-paper-evidence/119-printed-270.png",
+          "sha256": "ebd0063fe79095818383c90fa04fc1b5e23d4aa61e09877c6343001aaf43af79",
+          "pdf_page": 284
+        }
+      ]
+    },
+    {
+      "stableId": "天文_1/123",
+      "title": "当船西行时，为什么一天比24小时长；东行时，一天却比24小时短？",
+      "data_author": "叶永烈",
+      "paper_author_reading": "叶永烈",
+      "printed_range": [
+        276,
+        278
+      ],
+      "paper_title_to_signature_reviewed": true,
+      "scopeStatus": "whole_paper_verified",
+      "evidence": [
+        {
+          "path": "full-paper-evidence/123-printed-276.png",
+          "sha256": "54c42620877776b4174926ae1d261721644097f2b68217cf7acf3bd3688eca68",
+          "pdf_page": 290
+        },
+        {
+          "path": "full-paper-evidence/123-printed-277.png",
+          "sha256": "a630d9baed4cfe01a06af5e5e8b870baa0c87c19dc9520a22b6d2609978fe7d0",
+          "pdf_page": 291
+        },
+        {
+          "path": "full-paper-evidence/123-printed-278.png",
+          "sha256": "d2011494cf3c46f3d755640d3c6d3f24794d41c76e1d8449edaa1c2bb8aae830",
+          "pdf_page": 292
+        }
+      ]
+    }
+  ]
+}

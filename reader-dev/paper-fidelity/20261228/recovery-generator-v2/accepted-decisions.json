@@ -1,0 +1,1418 @@
+{
+  "state": "new independent full paper scope only, local candidate; no old refused article/partial scope included",
+  "base": "a2fce0e6463ba3741dfa630b4bf7f1a500a42e47",
+  "sources": [
+    {
+      "batch": 85,
+      "decisionSHA256": "5c155738e27f99756165085d2d7b0b61cab1618e92430aa0c927e6c34e158ce8",
+      "receiptSHA256": "1810b0a235b9cb6761d5d7df4c60dd67ff2aa313bb06b1ee6bc307d8d67020c8"
+    },
+    {
+      "batch": 86,
+      "decisionSHA256": "2942fe9c8764f4abd204fd96ca3b39de16b1e446e828cb68f3b7c16508f9ad10",
+      "receiptSHA256": "2942fe9c8764f4abd204fd96ca3b39de16b1e446e828cb68f3b7c16508f9ad10"
+    },
+    {
+      "batch": 87,
+      "decisionSHA256": "a200836ee5dae0d48b09f710a44d307fa6096f5483670f05d63e0aa55e1235fd",
+      "receiptSHA256": "cc73e66f3ef2722d736a804337d1c8191368a5b8b6cedbe559b68bfd3c9584e3"
+    },
+    {
+      "batch": 88,
+      "decisionSHA256": "9825b4611a285cad62bac0daac53f9840ec88f0dc0ca33b73b96c89d80487db1",
+      "receiptSHA256": "2c1f2e5b850a2ade599a0e7a7c898ae880e43aa0a81955ab2183b8665c564936"
+    }
+  ],
+  "items": [
+    {
+      "vol": "动物_1",
+      "id": 66,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "破除重重障碍；把",
+          "new": "破除重重障碍，把"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 76,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 4,
+          "after": [
+            "而能随便吃些其他植物叶子。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 82,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "insert_after",
+          "p": 1,
+          "text": "被毛虫螫过的皮肤上为什么又痛又痒？",
+          "py": "bèi máo chóng shì guò de pí fū shàng wèi shén me yòu tòng yòu yǎng"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 91,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "雌蜂多雄蜂少的象故",
+          "new": "雌蜂多雄蜂少的缘故",
+          "py": "cí fēng duō xióng fēng shǎo de yuán gù"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 100,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "喷药就无效了。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 113,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "鲲鱼",
+          "new": "鳀鱼",
+          "py": "tí yú"
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "（邵沅）",
+          "new": "",
+          "py": ""
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 116,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 3,
+          "after": [
+            "也是它在水内能够迅速浮沉的一股重要力量。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 121,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "捕魟获到的各种鱼",
+          "new": "捕获到的各种鱼",
+          "py": "bǔ huò dào de gè zhǒng yú"
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "突然被的尾刺",
+          "new": "突然被魟的尾刺",
+          "py": "tū rán bèi hóng de wěi cì"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "鯆鱼是一类鱼的总称",
+          "new": "鯆鱼，是一类鱼的总称"
+        },
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "也有人叫它“锅盖鱼”。"
+          ]
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "两侧有条管",
+          "new": "两侧有2条管"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 127,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "title",
+          "old": "网箱养鱼为什么能提高鱼产量？",
+          "new": "网箱养鱼为什么能提高鱼的产量？",
+          "py": "wǎng xiāng yǎng yú wèi shén me néng tí gāo yú de chǎn liàng"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "（邵元）",
+          "new": "",
+          "py": ""
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_1",
+      "id": 129,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "主要的条件有："
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 9,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "癞蛤蟆外形很难看",
+          "new": "癞蛤蟆的外形很难看",
+          "py": "lài há ma de wài xíng hěn nán kàn"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "动物_2",
+      "id": 25,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "第二天早晨再来运龟。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 1,
+      "mode": "paper-layout-and-correction",
+      "changes": [],
+      "corrections": [
+        {
+          "after": 7,
+          "title": "现代科学补注",
+          "text": "目前放射性同位素测年显示，地球年龄约45.4亿年；至少约35亿年前已有微生物生命的证据，陆生植物化石约4.7亿年前才出现。产氧光合作用的微生物早于陆地植物。",
+          "sources": [
+            "https://pubs.usgs.gov/gip/geotime/age.html",
+            "https://naturalhistory.si.edu/education/teaching-resources/life-science/early-life-earth-animal-origins",
+            "https://ocean.si.edu/ocean-life/plankton/every-breath-you-take-thank-ocean"
+          ]
+        },
+        {
+          "after": 8,
+          "title": "现代科学补注",
+          "text": "现代氮循环中，有机氮分解为铵，硝化过程生成亚硝酸盐和硝酸盐，反硝化等过程把含氮化合物转为氮气。氮气化学性质较稳定，但不是通常所称的稀有气体。",
+          "sources": [
+            "https://gml.noaa.gov/outreach/lesson_plans/Nitrogen%20Fixation%20in%20Root%20Nodules.pdf"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 2,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "10~12公里",
+          "new": "10～12公里"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 4,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "会有蓝色的气体",
+          "new": "含有蓝色的气体",
+          "py": "hán yǒu lán sè de qì tǐ"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 5,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "天气演变客观规律",
+          "new": "天气演变的客观规律",
+          "py": "tiān qì yǎn biàn de kè guān guī lǜ"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 6,
+      "mode": "paper-layout-and-correction",
+      "changes": [],
+      "corrections": [
+        {
+          "after": 5,
+          "title": "现代科学补注",
+          "text": "华的彩色环主要由光在大小较均匀的小水滴或冰粒上产生衍射形成，粒子越小，环通常越大。粒子直径不一定恰好等于可见光波长。",
+          "sources": [
+            "https://cloudatlas.wmo.int/en/corona.html"
+          ]
+        }
+      ],
+      "safetyTail": [
+        {
+          "title": "安全提醒",
+          "text": "观察日华时不可直接注视太阳。",
+          "sources": [
+            "https://science.nasa.gov/eclipses/safety/"
+          ]
+        }
+      ]
+    },
+    {
+      "vol": "气象_1",
+      "id": 8,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "渤海南岸蓬莱县",
+          "new": "渤海南岸的蓬莱县",
+          "py": "bó hǎi nán àn de péng lái xiàn"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 10,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "云层底部的反射",
+          "new": "云层低部的反射",
+          "py": "yún céng dī bù de fǎn shè"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 11,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "呈射线状：",
+          "new": "呈射线状；"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "橙红色，有的紫红色：",
+          "new": "橙红色，有的紫红色；"
+        }
+      ],
+      "corrections": [
+        {
+          "after": 5,
+          "title": "现代科学补注",
+          "text": "通常可见的极光色彩主要由受到激发的高层大气氧原子和氮分子等发光产生：绿色常来自氧，氧也可发红光，氮则可发蓝紫色或粉红色。不同高度、粒子能量及气体状态会影响颜色。",
+          "sources": [
+            "https://science.nasa.gov/sun/auroras/"
+          ]
+        }
+      ],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 17,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "4天15小时。",
+          "new": "4天15小时！"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "秋季的时间就短一些，到了冬季",
+          "new": "秋季的时间就短一些。到了冬季"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 18,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "即1个赤道带",
+          "new": "即：1个赤道带"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "气象_1",
+      "id": 19,
+      "mode": "paper-layout-and-correction",
+      "changes": [
+        {
+          "kind": "merge",
+          "p": 6,
+          "next": 7
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "天文_1",
+      "id": 1,
+      "title": "为什么要研究天文学？",
+      "author": "谭德同",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "美丽的日食⋯•",
+          "new": "美丽的日食……"
+        },
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "逐步了解的过程天文学",
+          "new": "逐步了解的过程。天文学"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "潮水的涨落⋯天文工作",
+          "new": "潮水的涨落……天文工作"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "无穷的财富⋯天文学",
+          "new": "无穷的财富……天文学"
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "对于自然认识的精华，如果",
+          "new": "对于自然认识的精华。如果"
+        },
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "发展和应用，由此可见",
+          "new": "发展和应用。由此可见"
+        },
+        {
+          "kind": "split",
+          "p": 1,
+          "after": [
+            "逐步了解的过程。"
+          ]
+        },
+        {
+          "kind": "split",
+          "p": 2,
+          "after": [
+            "潮水的涨落……"
+          ]
+        },
+        {
+          "kind": "split",
+          "p": 5,
+          "after": [
+            "无穷的财富……"
+          ]
+        },
+        {
+          "kind": "split",
+          "p": 6,
+          "after": [
+            "这一条真理了。"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 6,
+          "anchor_sha256": "850ce70043d1ddf73af9eba81a5765d0ce70694cd2d24cbde3764c0c6133cead",
+          "title": "现代科学补注",
+          "text": "可观测宇宙有范围限制，但整体宇宙的范围与几何仍是研究问题。不能据此断言整体有限或无限。",
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2022-march-16-the-observable-universe/"
+          ],
+          "after": 10
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 9,
+      "paper_printed_range": [
+        1,
+        4
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 2,
+      "title": "天文和气象有什么不同，又有什么关系？",
+      "author": "钱伯辰",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "0.8°和1°C",
+          "new": "0.5°和1°C"
+        },
+        {
+          "kind": "split",
+          "p": 5,
+          "after": [
+            "促使雨滴的形成。"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 4,
+          "anchor_sha256": "4cdda8a83841b2ffa25f909dd114132b5f8766af67f779c7cea2a3f9670b8995",
+          "title": "现代科学补注",
+          "text": "太阳活动变化可影响地球气候，历史寒冷期不能只归因于太阳活动；近几十年持续升温主要来自人类排放的温室气体增加，太阳辐射观测不支持用太阳变化解释当前趋势。",
+          "sources": [
+            "https://science.nasa.gov/earth/climate-change/what-is-the-suns-role-in-climate-change/"
+          ],
+          "after": 4
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        5,
+        7
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 4,
+      "title": "宇宙是什么组成的？",
+      "author": "傅承启",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 10,
+          "old": "凝聚成恒星⋯宇宙",
+          "new": "凝聚成恒星……宇宙"
+        },
+        {
+          "kind": "split",
+          "p": 10,
+          "after": [
+            "凝聚成恒星……"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "c53659b050fd08bec805b3673356718b0bcb964198e21607eaf7fcb17e162717",
+          "title": "现代科学补注",
+          "text": "白矮星与中子星是恒星演化留下的致密遗骸；并非每颗中子星都能被我们观测到周期性脉冲。",
+          "sources": [
+            "https://science.nasa.gov/universe/stars/types/"
+          ],
+          "after": 3
+        },
+        {
+          "anchor_original_p": 8,
+          "anchor_sha256": "cb9ebe3d2a10c071ac89edb9fc5d58a69d38a6fddb169fb6ce3ae8ae4312a5f4",
+          "title": "现代科学补注",
+          "text": "现代天文学用“星云”指星际气体及尘埃的云状结构，仙女座则是星系。类星体是极其明亮的活动星系核。",
+          "sources": [
+            "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-are-active-galactic-nuclei/",
+            "https://science.nasa.gov/exoplanets/what-is-the-universe/"
+          ],
+          "after": 8
+        },
+        {
+          "anchor_original_p": 10,
+          "anchor_sha256": "ee13c38ddf87bd9588efce00898d29ead808df6a57875489b31cca6e44ff9c22",
+          "title": "现代科学补注",
+          "text": "可观测宇宙有限，整体宇宙是否无限仍待研究。",
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2022-march-16-the-observable-universe/"
+          ],
+          "after": 11
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "f7dca95b301c0caff47471162cbd4c4e8710fbc4541aa177e6bde29237415c69",
+          "original_note_index": 1,
+          "original_note_text_sha256": "4b93e53b1f32d367735547bb583eb76058ff7c880f32c0dcc4fa7cde8756aa1f",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 2
+        }
+      ],
+      "safetyTail": [],
+      "boundaryEvidence": {
+        "printedPage": 13,
+        "description": "p7/p8在“它们是很稀薄的气壳”处原纸连续，至“极大部分星云”另段。仅证据。"
+      },
+      "source_paragraph_count": 10,
+      "paper_printed_range": [
+        10,
+        14
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 7,
+      "title": "天空中的星座是怎样命名的？",
+      "author": "李珩",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 1,
+          "old": "北斗七星",
+          "new": "北斗星",
+          "py": "běi dǒu xīng"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "在这88个星座中有",
+          "new": "在这88个星座中，有"
+        },
+        {
+          "kind": "split",
+          "p": 5,
+          "after": [
+            "84个星座。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "10062f8814afa48f161b27641a80464860a5b9acb96e07c66d3000e7d8139ae8",
+          "original_note_index": 2,
+          "original_note_text_sha256": "92a930db9f85888e4301c410a814fd9d659128c5e04dc846a49fb704a9b7d386",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 6
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 5,
+      "paper_printed_range": [
+        18,
+        21
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 16,
+      "title": "为什么我们看到的星星都象缀在一个圆球面上？",
+      "author": "秦德昌",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "4.29光年",
+          "new": "4.22光年"
+        },
+        {
+          "kind": "split",
+          "p": 1,
+          "after": [
+            "中心位置上。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 8,
+          "anchor_sha256": "60d235712a189cb40fc1f6bbc05dec92c9459c5992e56fd1fb07719eabfd7b8b",
+          "original_note_index": 2,
+          "original_note_text_sha256": "b486024c51961a26704d52cd5a8791d3e0c527ba0d684ef6a84ad9c962d80268",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 9
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 8,
+      "paper_printed_range": [
+        34,
+        37
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 20,
+      "title": "宇宙中来的无线电波告诉了我们些什么？",
+      "author": "傅其骏",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "这一点已为登月飞行所证实，日冕",
+          "new": "这一点已为登月飞行所证实；日冕"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "温度有几百万度，木星",
+          "new": "温度有几百万度；木星"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "“打雷”现象，一些",
+          "new": "“打雷”现象；一些"
+        },
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "中子星⋯。",
+          "new": "中子星……。"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 4,
+          "anchor_sha256": "ba3055ef7d03a4c230acc65f5b3b8c19a8349d61786cdf7fc8b51276b90a1a50",
+          "title": "现代科学补注",
+          "text": "低温天体也能发出热辐射，波段分布随温度而变；无线电、红外、可见光同属电磁波。2000摄氏度不是发光的一般界线。",
+          "sources": [
+            "https://science.nasa.gov/ems/07_infraredwaves/",
+            "https://science.nasa.gov/ems/01_intro/"
+          ],
+          "after": 4
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 8,
+      "paper_printed_range": [
+        42,
+        46
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 37,
+      "title": "为什么要用人造卫星进行天文研究？",
+      "author": "杨福民",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "建造天文台，到那时候",
+          "new": "建造天文台。到那时候"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 1,
+          "anchor_sha256": "a678480f3fc7aece7f402f124b49a358a784d618972955c6576547065d2e5a83",
+          "title": "现代科学补注",
+          "text": "大气密度随高度渐渐变小，并无一个处处相同的明确外边界；大气吸收某些波段，空间望远镜可以拓展观测范围。",
+          "sources": [
+            "https://science.nasa.gov/ems/01_intro/"
+          ],
+          "after": 1
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "da021a56fbb7adab84a2f247d4596cf9d5409e6e3ed45dd093798eebdd37e3e5",
+          "original_note_index": 1,
+          "original_note_text_sha256": "c4d23293cfff770e92ab35c2f6d9d937273b669a8d0596bed10d0061fc2dade0",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 2
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 2,
+      "paper_printed_range": [
+        78,
+        80
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 75,
+      "title": "我们是怎样知道火星上的情况的？",
+      "author": "潘鼐",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "不存在温度日变化了",
+          "new": "不存在温度的日变化了",
+          "py": "bù cún zài wēn dù de rì biàn huà le"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "它成分几乎",
+          "new": "它的成分几乎",
+          "py": "tā de chéng fèn jī hū"
+        },
+        {
+          "kind": "split",
+          "p": 6,
+          "after": [
+            "日变化了。"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 6,
+          "anchor_sha256": "2aec72819c3b5b1b14f405fca0a7dca80f12df3161119b8e17f31cae8336308a",
+          "title": "现代科学补注",
+          "text": "火星极冠含水冰和二氧化碳冰，季节性二氧化碳霜的变化与永久性水冰不同，极冠并非只有薄薄冰屑。",
+          "sources": [
+            "https://science.nasa.gov/mars/facts/"
+          ],
+          "after": 6
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 6,
+          "anchor_sha256": "2aec72819c3b5b1b14f405fca0a7dca80f12df3161119b8e17f31cae8336308a",
+          "original_note_index": 1,
+          "original_note_text_sha256": "bfccc41cf242a4a25f9978c9b4593d069c1cef5243a04e19af3442ffe1af1425",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 6
+        },
+        {
+          "anchor_original_p": 7,
+          "anchor_sha256": "670f20a4d1acab07b8182861b9e25b20a4a72f5c362513a6ed91b14e6c06fbb3",
+          "original_note_index": 2,
+          "original_note_text_sha256": "6b143d237efa37d914f2371d9d221f22926db3701758aaae8e401c18a6eaa067",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 8
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 8,
+      "paper_printed_range": [
+        158,
+        162
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 78,
+      "title": "为什么要研究木星和它的卫星系统？",
+      "author": "徐时松",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 7,
+          "old": "10000°C温度",
+          "new": "10000°C的温度",
+          "py": "de wēn dù"
+        },
+        {
+          "kind": "replace",
+          "p": 8,
+          "old": "交角为10.8，",
+          "new": "交角为10.8°，"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "4f91ad10809e3d12dd76ee8ec012486db7105fb28d2aa990502b52f071f7d357",
+          "title": "现代科学补注",
+          "text": "大红斑是南半球长期存在的反气旋风暴。哈勃多年观测显示其尺寸和外形不断变化，旧文的“完全没有改变”不是现行结论。",
+          "sources": [
+            "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-jupiters-great-red-spot-is-smaller-than-ever-measured/"
+          ],
+          "after": 5
+        },
+        {
+          "anchor_original_p": 9,
+          "anchor_sha256": "f099173610ced10d5cfd3e4ddc7d27d0c37874f2bb15c4618d8315ee680e843a",
+          "title": "现代科学补注",
+          "text": "太阳系现行分类有八颗行星。木星已确认的卫星数目不断更新；木卫二存在冰下海洋的重要证据。",
+          "sources": [
+            "https://science.nasa.gov/jupiter/",
+            "https://science.nasa.gov/mission/europa-clipper/why-europa-overview/",
+            "https://science.nasa.gov/solar-system/planets/"
+          ],
+          "after": 9
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "4f91ad10809e3d12dd76ee8ec012486db7105fb28d2aa990502b52f071f7d357",
+          "original_note_index": 1,
+          "original_note_text_sha256": "b2c6a290e60d334a9d3a2c747732309f8311b2b9c166039ad5a7bbaea12b13da",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 5
+        },
+        {
+          "anchor_original_p": 9,
+          "anchor_sha256": "f099173610ced10d5cfd3e4ddc7d27d0c37874f2bb15c4618d8315ee680e843a",
+          "original_note_index": 2,
+          "original_note_text_sha256": "7864a1051af0069c75f0d84b3f15e03404cf0625370bf2a01910d11daad71970",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 9
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 10,
+      "paper_printed_range": [
+        168,
+        171
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 79,
+      "title": "探测木星有什么新发现？",
+      "author": "文天",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "历来看到最大极光",
+          "new": "历来看到的最大极光",
+          "py": "lì lái kàn dào de zuì dà jí guāng"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "木星大红斑它象",
+          "new": "它象",
+          "py": "tā xiàng"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "约420米速度",
+          "new": "约420米的速度",
+          "py": "yuē mǐ de sù dù"
+        },
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "温度是-130°。",
+          "new": "温度是-130°C。"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "233e4f3a8d78df283f447222afba4d557e039bd8857110aee2f717b78f07c493",
+          "title": "现代科学补注",
+          "text": "大红斑长期观测显示大小及形态不断变化。旧正文巨大尺度是当时观测，不是恒定值。",
+          "sources": [
+            "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-jupiters-great-red-spot-is-smaller-than-ever-measured/"
+          ],
+          "after": 5
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "31dfd29ccdc3d946751ef2ffb8faa2600d1e459a8554b5cb261f9a399603bbb2",
+          "original_note_index": 1,
+          "original_note_text_sha256": "bc2e95d8bbc9d50c593d675861f5293b7e3af18a8497b0ab573de51b1bb44d9b",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 2
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 10,
+      "paper_printed_range": [
+        171,
+        174
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 81,
+      "title": "航天器发现土星有哪些新貌？",
+      "author": "文天",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "呈可爱淡黄色",
+          "new": "呈可爱的淡黄色",
+          "py": "chéng kě ài de dàn huáng sè"
+        },
+        {
+          "kind": "replace",
+          "p": 2,
+          "old": "由土星伸出光环",
+          "new": "由土星伸出的光环",
+          "py": "yóu tǔ xīng shēn chū de guāng huán"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "鳞茎状身躯",
+          "new": "鳞茎状的身躯",
+          "py": "lín jīng zhuàng de shēn qū"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "8eea2ad17bd4648fd576b679e357e193a5f778ce6e9f69bac903f2e7a7713139",
+          "original_note_index": 1,
+          "original_note_text_sha256": "3986cdf768871be052eeba6c491a7ab4bed665f4552343523d62452292ac73ab",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 3
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 4,
+      "paper_printed_range": [
+        176,
+        178
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 101,
+      "title": "为什么恒星看上去有光芒？",
+      "author": "张翼轸",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "圆圆亮点",
+          "new": "圆圆的亮点",
+          "py": "yuán yuán de liàng diǎn"
+        },
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "人眼的一种毛病",
+          "new": "人眼睛的一种毛病",
+          "py": "rén yǎn jing de yì zhǒng máo bìng"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "bbca406e1510fa7a5e185b13e539764efda48cd2b27deab61762ff028ab456cc",
+          "original_note_index": 1,
+          "original_note_text_sha256": "7fbfbd93c93e1de675909fcad38032b978312daa5b7b1e81bc4e941f41537e06",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 3
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 7,
+      "paper_printed_range": [
+        227,
+        228
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 103,
+      "title": "怎样测量恒星与我们的距离？",
+      "author": "金建敏、钱伯辰",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "上的Pi处",
+          "new": "上的P1处"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "相隔6个月时间内",
+          "new": "相隔6个月的时间内",
+          "py": "xiāng gé gè yuè de shí jiān nèi"
+        },
+        {
+          "kind": "replace",
+          "p": 4,
+          "old": "星星的亮度并",
+          "new": "星星的亮度，并"
+        },
+        {
+          "kind": "split",
+          "p": 5,
+          "after": [
+            "几万颗恒星的距离。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 3,
+          "anchor_sha256": "d3973e9ca8d96b774bf508f7d509ef7da2434f7b01e7d973280e16c19e329c87",
+          "original_note_index": 1,
+          "original_note_text_sha256": "cdd2aa60747414ef5b0e26ff1f1affeedd73d0d3eb9d3cac296fe3335528ec78",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 3
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        229,
+        233
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 106,
+      "title": "什么是红外星，怎样才能观测到红外星？",
+      "author": "邹惠成",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "温度再升高就",
+          "new": "温度再升高，就"
+        },
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "暗淡的红光或",
+          "new": "暗淡的红光，或"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "eb1ee3b68c910e09711160bc126216441d66f760ef2a42ed7da290e37e1e81c9",
+          "title": "现代科学补注",
+          "text": "红外线不是电磁波谱中的空白，而是波长比可见红光更长的一段电磁波；不同波段的光能用于了解不同天体现象。",
+          "sources": [
+            "https://science.nasa.gov/ems/07_infraredwaves/"
+          ],
+          "after": 2
+        }
+      ],
+      "existingNoteAnchors": [],
+      "safetyTail": [],
+      "source_paragraph_count": 6,
+      "paper_printed_range": [
+        236,
+        238
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 113,
+      "title": "六十年代天文学上的四大发现说明了什么？",
+      "author": "谭德同",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 6,
+          "old": "在一定环境下",
+          "new": "在一定的环境下",
+          "py": "zài yí dìng de huán jìng xià"
+        }
+      ],
+      "corrections": [
+        {
+          "anchor_original_p": 2,
+          "anchor_sha256": "84c6afeea18240d61ff6e19dcdc944003dd4bea4d326ddb4c03a4089030501ec",
+          "title": "现代科学补注",
+          "text": "类星体是极其明亮的活动星系核，能量主要来自超大质量黑洞周围聚集的物质。不同类星体的光度、射电性质差异很大。",
+          "sources": [
+            "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-are-active-galactic-nuclei/"
+          ],
+          "after": 2
+        },
+        {
+          "anchor_original_p": 4,
+          "anchor_sha256": "1fedb88663f221ab6b46c6f5c8ea25e7e3b4c8a03fdc3056ebdc76c0de772e69",
+          "title": "现代科学补注",
+          "text": "脉冲星通常是快速旋转、具有强磁场的中子星；辐射束随星体旋转扫过观测方向，形成周期性脉冲。",
+          "sources": [
+            "https://science.nasa.gov/universe/stars/types/"
+          ],
+          "after": 4
+        }
+      ],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 5,
+          "anchor_sha256": "97875366ac32b2c418ba9ca7f4312ebca1a317d71fb2e09b70c04097e46b6820",
+          "original_note_index": 1,
+          "original_note_text_sha256": "5e6823b03ff56f612e2dcbd996ac36b36d4c8bfd0cba6ba35aa6b1de145925f6",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 5
+        }
+      ],
+      "safetyTail": [],
+      "boundaryEvidence": {
+        "printedPage": 252,
+        "description": "“类星体充满了神秘性”原纸连续同段；旧电子独立分段。仅证据。"
+      },
+      "source_paragraph_count": 7,
+      "paper_printed_range": [
+        251,
+        254
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 119,
+      "title": "为什么天文台能够知道准确的时间？",
+      "author": "傅承启",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 13,
+          "old": "这观测到的时间用",
+          "new": "这观测到的时间，用"
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 9,
+          "anchor_sha256": "f9b78dc4a82153468a48f6ed3a4a0f681945fe3066797032297c5a37326db913",
+          "original_note_index": 1,
+          "original_note_text_sha256": "ae474f6f6079fe6bdc8036d568adfe68c8f3ac9f3a84252ddd04620fc7f3f8c6",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 9
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 15,
+      "paper_printed_range": [
+        267,
+        270
+      ]
+    },
+    {
+      "vol": "天文_1",
+      "id": 123,
+      "title": "当船西行时，为什么一天比24小时长；东行时，一天却比24小时短？",
+      "author": "叶永烈",
+      "mode": "paper-full-scope-verified",
+      "changes": [
+        {
+          "kind": "split",
+          "p": 4,
+          "after": [
+            "对居民们说。"
+          ]
+        }
+      ],
+      "corrections": [],
+      "existingNoteAnchors": [
+        {
+          "anchor_original_p": 12,
+          "anchor_sha256": "94be869b0c2fec5f1b9184b34493fd40f73be86a8b06c01ea25b746e3b004465",
+          "original_note_index": 1,
+          "original_note_text_sha256": "5b606d72eec8c45bd1528370f2ccbe6ae185631b00d3995afe42f34f45443ad7",
+          "instruction": "仅位置证，不复制或删除旧卡。",
+          "after": 13
+        }
+      ],
+      "safetyTail": [],
+      "source_paragraph_count": 12,
+      "paper_printed_range": [
+        276,
+        278
+      ]
+    },
+    {
+      "vol": "气象_1",
+      "id": 138,
+      "mode": "paper-precise-OCR",
+      "author": "许以平",
+      "baseArticleGuardSHA256": "6206bc28b7bbd264fb92ca5fcfd9cbb7decf0013097b41e7006848e94a84099d",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 5,
+          "old": "冷而重空气",
+          "new": "冷而重的空气",
+          "py": "lěng ér zhòng de kōng qì",
+          "paperPrint": 108
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 44,
+      "mode": "paper-precise-OCR",
+      "author": "赵宪初",
+      "baseArticleGuardSHA256": "38549e9264e3c23a368c148c663c4c5b8b6f56f93884f078cfe37ca2246d3694",
+      "changes": [
+        {
+          "kind": "merge",
+          "p": 16,
+          "next": 17,
+          "paperPrint": 115,
+          "oldFirst": "17+",
+          "oldSecond": "17+17−10−10−10−10−10",
+          "paperJoined": "17+17+17−10−10−10−10−10"
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    },
+    {
+      "vol": "数学_1",
+      "id": 66,
+      "mode": "paper-precise-OCR",
+      "author": "金志华",
+      "baseArticleGuardSHA256": "edc94524c767e50099547ef9e53d039fcfa2358c8b1c60aa2417cf8f24af461a",
+      "changes": [
+        {
+          "kind": "replace",
+          "p": 3,
+          "old": "后页上的各图形",
+          "new": "后页上的图形",
+          "py": "hòu yè shàng de tú xíng",
+          "paperPrint": 169
+        }
+      ],
+      "corrections": [],
+      "safetyTail": []
+    }
+  ],
+  "note": "B85 two redundant attribution deletions gained an explicit empty pinyin field after original receipt; old original authors remain exact. B87 004/113 residual paper boundary complexities are not silently changed; 115 author uncertainty and 47/96 partial excluded, existing anchor layouts deferred."
+}
