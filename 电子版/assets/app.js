@@ -97,7 +97,7 @@
     var syl = py ? py.split(' ') : [], i = 0, out = '';
     for (var k = 0; k < text.length; k++) {
       var ch = text[k];
-      if (/[\u4e00-\u9fff]/.test(ch)) {
+      if (/[\u3400-\u9fff]/.test(ch)) {
         var rt = syl[i++] || '';
         // 相邻 ruby 之间没有天然断点，补 wbr 保证各引擎都能逐字换行
         out += '<ruby>' + esc(ch) + '<rt>' + esc(rt) + '</rt></ruby><wbr>';
@@ -113,7 +113,7 @@
     a.paras.forEach(function (t, i) {
       var syl = (a.py[i] || '').split(' '), k = 0;
       for (var j = 0; j < t.length; j++) {
-        if (/[\u4e00-\u9fff]/.test(t[j])) {
+        if (/[\u3400-\u9fff]/.test(t[j])) {
           if (a.rare.indexOf(t[j]) >= 0 && !map[t[j]]) map[t[j]] = syl[k];
           k++;
         }
