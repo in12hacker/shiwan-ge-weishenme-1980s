@@ -305,7 +305,8 @@
     var readChanged = readKey !== nextReadKey;
     readKey = nextReadKey;
     var safeNote = a && (a.notes || []).find(function(n){ return n.kind === 'safety' && n.speakOnly; });
-    var safeRead = !!(safeNote || (a && (a.publicArchiveOnly || a.publicSafeView)));
+    var ordinaryReviewed = !!(a && !a.publicArchiveOnly && !a.publicSafeView && window.SWHY_READ && window.SWHY_READ.reviewedOrdinary && window.SWHY_READ.reviewedOrdinary(v,a.n));
+    var safeRead = !!((safeNote && !ordinaryReviewed) || (a && (a.publicArchiveOnly || a.publicSafeView)));
     readText = safeRead ? ((safeNote && safeNote.text) || '本篇只提供安全阅读提醒。') : (a ? [a.title].concat(a.paras, a.originalFootnotes || []).join('\n') : '');
     readLabel = safeRead ? '听安全提示' : '听阅读版';
     var originalSpeech = $('reader-speech').querySelector('button');

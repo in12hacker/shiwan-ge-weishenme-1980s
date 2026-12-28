@@ -20,9 +20,28 @@ function install(root,getText,getLabel){
     window.SWHY_LOCAL_TTS.play(text,{rate:.85,start(){status.textContent='正在朗读';},waiting(){status.textContent='正在查找本机普通话语音…';},cancel(){release('已停止');},end(){release('读完了');},error:release});
   });
 }
-window.SWHY_READ={install,stop};
+// Independently reviewed, ordinary public bodies whose original full-text narration was replaced by a safety-only voice note.
+const reviewedOriginalSpeech = {"医学_1":[12,14,15,16,20,25,29,30,33,35,36,37,50,52,53,54,56,61,62,63,66,69,70,71,81,86,87,99,102,105,106,114,119,124,132,137],"医学_2":[18,19,20,33,40,47,54,63,70,73,88,89,91,106,108,122,124,128],"地学_1":[12,19,57,86,104,109,110,113,116,118],"天文_1":[12,31,54,55,87,96],"物理_2":[29,31,32,79,100,104,109,119],"动物_1":[142],"植物_1":[7,11,18,27,28,39,43,59,69,80,83,84,90,91,98,102,106,108,109,116,118,125,126,130,131,133,134],"植物_2":[4,14,23,33,43,49,84,86,117,118,119,124,144],"化学_1":[7,8,9,15,19,21,22,23,27,28,29,34,36,45,74,93,97,101,102,104,114,120,121,124,132,133],"化学_2":[2,24,46,47,61,62,63,67,74,79,85,104,105,107,108,112,113,115,116],"气象_1":[26,38,54,109]};
+function reviewedOrdinary(volume,number) {
+  const v=String(volume||'').replace(/^《十万个为什么》/,'');
+  const list=reviewedOriginalSpeech[v];
+  return Array.isArray(list) && list.includes(Number(number));
+}
+function staticReviewedOrdinary(article) {
+  if(article.hasAttribute('data-public-archive-only') || article.hasAttribute('data-public-historical-view') || article.hasAttribute('data-public-history-notice'))return false;
+  let path;try{path=decodeURIComponent(location.pathname);}catch(_){return false;}
+  const one=path.match(/\/export\/([^/]+)\/(\d{3})\.html$/);
+  if(one)return reviewedOrdinary(one[1],one[2]);
+  const book=path.match(/\/export\/books\/([^/]+)\.html$/),section=article.closest('section.article[id^="a"]');
+  if(!book||!section)return false;
+  const n=String(section.id).match(/^a(\d{3})$/);
+  return !!n&&reviewedOrdinary(book[1],n[1]);
+}
+window.SWHY_READ={install,stop,reviewedOrdinary};
 function bind(root,article,heading){
   if(!article||!heading||installed.has(root))return;
+  // Clear a stale speech-only override for the verified current ordinary body, including paragraph assist.
+  if(staticReviewedOrdinary(article))article.removeAttribute('data-safe-narration');
   const safe=article.hasAttribute('data-safe-narration')||article.hasAttribute('data-public-archive-only');
   const label=safe?'听安全提示':'听阅读版';
   const button=root.querySelector('button');if(button)button.textContent=label;
