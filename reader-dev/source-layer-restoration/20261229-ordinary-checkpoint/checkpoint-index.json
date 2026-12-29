@@ -1,0 +1,2318 @@
+{
+  "status": "approved independent isolated candidate checkpoint only; no production publication",
+  "sourceSHA256": {
+    "candidate-plan.json": "1c8e80ee926c578314e41cba8744d6921ed8d762aa06da9c40a76cc7e80f79b3",
+    "single-full-exact-insertion-receipt.json": "1decf352325226017248b0397cbc524d68d7dcfba25e1675ab740e32a2b0329f",
+    "final-isolated-freeze-receipt.json": "78dc21a648d8e1030981b86e87d15fe1649bbe30bc0951159761626edfe03dde"
+  },
+  "planSkeleton": {
+    "state": "isolated draft only; no native approval, no actual deployment",
+    "baseMaster": "a9e44faa360be0bd3c5f386476b36c7df8c8f165",
+    "basePages": "c04712bbb26c3d131e6006d55c4bc1666336022b",
+    "baseCondition": "do not release before existing 122 signed chain is actually live and normal independent review/approval",
+    "sourceRegistrySHA256": "83f438b2bcd2513c341b20832e4a7bf076939c5aa82fb0d1de41dcb05327523d",
+    "sourceCardRegistry": {
+      "('concept', 'sense')": {
+        "key": [
+          "concept",
+          "sense"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2014 / 2021</span><b>从「位置细胞」到触觉受体</b> · 感官与神经<br>2014 年诺贝尔生理学或医学奖发现大脑中的位置细胞与网格细胞，解释了「我们怎么知道自己在哪」；2021 年奖发现温度与触觉受体。绿色荧光蛋白（2008 年化学奖）则让神经活动第一次能被直接看见。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2014、2021；诺贝尔化学奖 2008</span></p>",
+        "sha256": "9eed9aa0e6438e27e9bdc8a098846ebfa8681353606562ed2ba07f8981ebb0d6"
+      },
+      "('concept', 'body')": {
+        "key": [
+          "concept",
+          "body"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2005 / 2014 / 2017</span><b>三个改写教科书的发现</b> · 人体与健康<br>2005 年诺贝尔生理学或医学奖确认幽门螺杆菌与胃炎、消化性溃疡有关；2014 年奖授予大脑「位置细胞」与「网格细胞」的发现；2017 年奖解释了昼夜节律的分子机制。这些都在本书出版之后才确立。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2005、2014、2017</span></p>",
+        "sha256": "a2dbece0c29a0e2782145b7811956ff100f384f9e435f7518ae0b25eb1167e80"
+      },
+      "('subject', '医学')": {
+        "key": [
+          "subject",
+          "医学"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2005—2023</span><b>医学这几十年</b><br>幽门螺杆菌（2005）、生物钟（2017）、细胞氧感知（2019）、温度与触觉受体（2021）、mRNA 疫苗（2023）先后获诺贝尔奖；影像、基因检测与靶向治疗已进入日常临床。<br><span class=\"src\">来源：诺贝尔生理学或医学奖</span></p>",
+        "sha256": "55f9457c9772b80bec4ba4027d81b40fc5c85a17266e0ea97a701e0f725e8359"
+      },
+      "('concept', 'heat')": {
+        "key": [
+          "concept",
+          "heat"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2021</span><b>身体里的「温度计」</b> · 热与温度<br>书里用冷热讲物理。今天我们还能讲出分子机制：细胞膜上的 TRPV1、Piezo 等通道把温度与机械刺激变成神经电信号，2021 年诺贝尔生理学或医学奖授予发现温度和触觉感受器的两位科学家。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2021</span></p>",
+        "sha256": "e5ffb245ea4cee9180b6cadd7f257b381a22a83ce6fd31211de9c206a2094787"
+      },
+      "('concept', 'info')": {
+        "key": [
+          "concept",
+          "info"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2024</span><b>机器学习走进科学</b> · 信息与智能<br>2024 年诺贝尔物理学奖授予人工神经网络机器学习的基础性发现与发明，化学奖一半授予蛋白质结构预测。AI 如今已是天文巡天、气象预报、基因组分析和材料筛选的常规工具。<br><span class=\"src\">来源：诺贝尔物理学奖、化学奖 2024</span></p>",
+        "sha256": "ba76adce8b8f1cc34784113bbdbb91ee4987a032d212c09050fc38ec63a61fc0"
+      },
+      "('concept', 'light')": {
+        "key": [
+          "concept",
+          "light"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2014 / 2023</span><b>从蓝光 LED 到阿秒光脉冲</b> · 光与颜色<br>1980 年代还没有高效蓝光 LED，白光照明靠白炽灯和荧光灯。1990 年代初发明的高效蓝光 LED 让节能白光成为现实，获 2014 年诺贝尔物理学奖；2023 年物理学奖又授予产生阿秒光脉冲、用来观察电子运动的方法。<br><span class=\"src\">来源：诺贝尔物理学奖 2014、2023</span></p>",
+        "sha256": "4dc434e5be5e1d591cbd2d3ce78a52f7f35a26b7d859d7147fdefc2b791e5203"
+      },
+      "('concept', 'motion')": {
+        "key": [
+          "concept",
+          "motion"
+        ],
+        "originalHTML": "<p><span class=\"yr\">近年</span><b>看得见每一步的受力</b> · 力与运动<br>现在用高速摄像、微型力传感器和计算机仿真，可以把动物爬、飞、游时每一步的受力与能耗算出来；这些结果又被用来设计仿生机器人、抓附材料和更省能量的推进方式。<br><span class=\"src\">来源：运动生物力学与仿生学</span></p>",
+        "sha256": "c1e7ce271d765f471b6134bc9b010815ab3eb360aef7d6d57d4960247894b60f"
+      },
+      "('concept', 'cell')": {
+        "key": [
+          "concept",
+          "cell"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2020 / 2024</span><b>改写基因、预测蛋白</b> · 生命与细胞<br>2020 年诺贝尔化学奖授予 CRISPR/Cas9 基因编辑方法；2021 年 AlphaFold 开放约 35 万条蛋白质结构预测，2024 年诺贝尔化学奖又表彰蛋白质结构预测与计算设计。今天读「遗传与生长」，已经能在分子层面动手验证了。<br><span class=\"src\">来源：诺贝尔化学奖 2020、2024；EMBL-EBI 2021</span></p>",
+        "sha256": "74cf773969aa909c714efdabd892ba79988828656efa9b1a48ad0997ec371c49"
+      },
+      "('concept', 'sound')": {
+        "key": [
+          "concept",
+          "sound"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2021</span><b>振动怎样变成感觉</b> · 声音与振动<br>今天我们知道，听觉和触觉最终都要靠细胞膜上的机械敏感通道把振动转成电信号；Piezo 通道的发现获 2021 年诺贝尔生理学或医学奖。超声成像、声呐与噪声控制也都建立在这套波动与换能原理上。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2021</span></p>",
+        "sha256": "04712aedf8fb4d2ccd3ce5fb7627527facb06e37e48c3cd1ee2ac63d22af181f"
+      },
+      "('concept', 'molecule')": {
+        "key": [
+          "concept",
+          "molecule"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2022 / 2025</span><b>像搭积木一样造分子</b> · 原子与分子<br>2022 年诺贝尔化学奖授予「点击化学」与生物正交化学，让分子能像搭积木一样可靠拼接；2025 年化学奖授予金属有机框架（MOF）——内部布满可设计孔洞的新材料，可用于气体储存与分离。<br><span class=\"src\">来源：诺贝尔化学奖 2022、2025</span></p>",
+        "sha256": "3dec2ec3c95c3b32d014be1ee55415b0dcbbf87fd8cb701d050e3f348ae9a8e5"
+      },
+      "('concept', 'plant')": {
+        "key": [
+          "concept",
+          "plant"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2017 / 2020</span><b>看清光合作用的分子机器</b> · 植物生理<br>冷冻电镜（2017 年诺贝尔化学奖）让科学家解析出光合复合体等大分子的高分辨率结构；基因编辑（2020 年诺贝尔化学奖）则让改良作物光合效率、抗逆性成为可验证的实验，而不再只靠杂交选育。<br><span class=\"src\">来源：诺贝尔化学奖 2017、2020</span></p>",
+        "sha256": "16ec204f9439005eb88ac88a6b1a23b1c4dcc6e02f7ae342c38bdb135b1ff5c1"
+      },
+      "('concept', 'tech')": {
+        "key": [
+          "concept",
+          "tech"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2022</span><b>从电子器件到量子信息</b> · 技术与工程<br>2022 年诺贝尔物理学奖授予纠缠光子实验、确立贝尔不等式被违反并开创量子信息科学；2023 年量子点获化学奖。当年只讲「机器怎样工作」的书，今天已能接上量子通信、量子计算与纳米材料。<br><span class=\"src\">来源：诺贝尔物理学奖 2022；诺贝尔化学奖 2023</span></p>",
+        "sha256": "b4a112d001fb9b2624703da405f5b3985708df507552282f3197cfc189203173"
+      },
+      "('concept', 'gas')": {
+        "key": [
+          "concept",
+          "gas"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2019</span><b>细胞怎样感知氧气</b> · 气体与液体<br>这本书讲气体怎样进出身体。今天我们已经知道细胞里还有一套「氧气感应器」：缺氧时 HIF 蛋白会启动一系列基因，帮助身体适应低氧。2019 年诺贝尔生理学或医学奖正是授予发现「细胞如何感知和适应氧气供应」的三位科学家。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2019</span></p>",
+        "sha256": "de31f663084aa09f7d89a78dbb026bc7a190d35004cc6751549a4b95c64085d1"
+      },
+      "('concept', 'math')": {
+        "key": [
+          "concept",
+          "math"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2024</span><b>计算机成为数学新工具</b> · 数学与逻辑<br>2016 年 AlphaGo 战胜围棋世界冠军；2024 年诺贝尔物理学奖授予使人工神经网络机器学习成为可能的基础发现与发明，同年化学奖表彰蛋白质结构预测。今天大量数学与科学问题要靠算法和算力协同解决。<br><span class=\"src\">来源：诺贝尔物理学奖、化学奖 2024</span></p>",
+        "sha256": "d5c262705c2a01d8633e5afa5b773a21c6b80e1dfccfd0043dad8cf99d54f24c"
+      },
+      "('concept', 'water')": {
+        "key": [
+          "concept",
+          "water"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2003</span><b>细胞膜上的「水通道」</b> · 水与流体<br>2003 年诺贝尔化学奖授予水通道与离子通道的发现：水分子进出细胞靠专门的通道蛋白，而不是简单「渗过去」。这把书里关于渗透、呼吸和循环的描述，补上了分子层面的机制。<br><span class=\"src\">来源：诺贝尔化学奖 2003</span></p>",
+        "sha256": "f1a3e84bd6480010346e3ff84e19bccf158a0effaa7c85425fe306e73490de9a"
+      },
+      "('concept', 'biomat')": {
+        "key": [
+          "concept",
+          "biomat"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2017</span><b>看见生物材料的纳米结构</b> · 仿生与结构<br>2017 年诺贝尔化学奖授予冷冻电镜技术，让溶液中的生物大分子能被高分辨率成像。今天用冷冻电镜、同步辐射与原子力显微镜，能看清贝壳、蛛丝、甲壳的层级结构，并据此设计轻质高强的仿生材料。<br><span class=\"src\">来源：诺贝尔化学奖 2017</span></p>",
+        "sha256": "1dc9ba87e7cd0e5f2b56fb8e522615da18d62d9386fa7112717fdc121b34e9dc"
+      },
+      "('concept', 'energy')": {
+        "key": [
+          "concept",
+          "energy"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2019 / 2023</span><b>储能与纳米材料</b> · 能源与材料<br>2019 年诺贝尔化学奖表彰锂离子电池，2023 年化学奖表彰量子点的发现与合成（量子点已用于显示与太阳能电池研究）。能源转换与储能材料，是本书出版后发展最快的领域之一。<br><span class=\"src\">来源：诺贝尔化学奖 2019、2023</span></p>",
+        "sha256": "f9c5205e6447337c568abe2132d0730a6fe01823c708b9063331637dca5c344d"
+      },
+      "('concept', 'astro')": {
+        "key": [
+          "concept",
+          "astro"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2015—2022</span><b>引力波、黑洞照片与新望远镜</b> · 天文与宇宙<br>2015 年 9 月 LIGO 首次直接探测到双黑洞合并的引力波（2016 年宣布）；2019 年事件视界望远镜公布首张黑洞图像；2022 年 7 月韦布空间望远镜公布首批全彩图像。中国嫦娥五号 2020 年带回 1731 克月壤，祝融号 2021 年着陆火星。<br><span class=\"src\">来源：LIGO/EHT/NASA；国家航天局</span></p>",
+        "sha256": "b2b1842fda30e0409ea97d3ca1ac1a2c4039d04e432bf953eec4d4ae45fbb573"
+      },
+      "('concept', 'weather')": {
+        "key": [
+          "concept",
+          "weather"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2021</span><b>天气预报为什么越来越准</b> · 天气与气候<br>2021 年诺贝尔物理学奖一半授予「地球气候的物理建模、量化变率并可靠预测全球变暖」。如今数值天气预报同化卫星、雷达与地面观测，用超级计算机求解大气方程，还能对单次极端天气做归因分析。<br><span class=\"src\">来源：诺贝尔物理学奖 2021；IPCC AR6</span></p>",
+        "sha256": "087e16c6ed2d43e9f06c3902fdb1f061ed7c6b11fd2ba033e5758d1c19b1a7ca"
+      },
+      "('concept', 'microbe')": {
+        "key": [
+          "concept",
+          "microbe"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2020 / 2023</span><b>从灭活疫苗到 mRNA 疫苗</b> · 微生物与免疫<br>2020 年 mRNA 疫苗首次大规模使用；2023 年诺贝尔生理学或医学奖授予核苷碱基修饰研究，正是让 mRNA 能安全进入细胞、不引发过度炎症的关键。分子检测（PCR、测序）也让病原体识别从几天缩短到几小时。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2023；WHO/CDC 2020</span></p>",
+        "sha256": "6f983a62287e11aedfd2d23dd17a03d2040b01a234af6982572e52e35b12eb1f"
+      },
+      "('concept', 'earth')": {
+        "key": [
+          "concept",
+          "earth"
+        ],
+        "originalHTML": "<p><span class=\"yr\">近年</span><b>给地球做「CT」</b> · 地球与地质<br>今天用地震波层析成像给地球内部做「CT」，用卫星测地与 GPS 直接测量板块每年几厘米的移动；深海钻探与载人深潜让万米海底成为可实地取样的现场，地震预警也能在波到达前争取几秒到几十秒。<br><span class=\"src\">来源：现代地球物理观测</span></p>",
+        "sha256": "c96248d3fcb1e9f1558e9d98ce6acd6460b02aa8e41e2fb2dbafb25d0b6419ac"
+      },
+      "('concept', 'agri')": {
+        "key": [
+          "concept",
+          "agri"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2020</span><b>从杂交到基因编辑</b> · 农业与育种<br>本书成书时，杂交育种是主角。今天基因组选择能把育种周期大幅缩短，CRISPR 基因编辑（2020 年诺贝尔化学奖）可精准改动单个基因，抗病、耐旱与品质改良都能在分子层面设计并接受安全评价。<br><span class=\"src\">来源：诺贝尔化学奖 2020</span></p>",
+        "sha256": "f7132abdd3a9047bc5f406263ff0e2baef40c004a2fd59fa36b2e81c1659dc26"
+      },
+      "('subject', '化学')": {
+        "key": [
+          "subject",
+          "化学"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2019—2025</span><b>化学这几十年</b><br>从 2019 年锂离子电池、2020 年基因编辑，到 2022 年点击化学、2023 年量子点、2025 年金属有机框架，化学越来越像一门可以「按功能设计分子与材料」的学科。<br><span class=\"src\">来源：诺贝尔化学奖</span></p>",
+        "sha256": "1f3be299642b35e6c7f6b889fbcbbc4502348d5bddbfd778aa98991627a78b1c"
+      },
+      "('concept', 'em')": {
+        "key": [
+          "concept",
+          "em"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2019</span><b>可充电的口袋</b> · 电与磁<br>1980 年代的电池还很笨重。锂离子电池在 1990 年代走向商用，2019 年诺贝尔化学奖授予它的三位研发者；今天的手机、电动汽车和心脏起搏器都离不开高能量密度、可反复充电的电池。<br><span class=\"src\">来源：诺贝尔化学奖 2019</span></p>",
+        "sha256": "cf86321538ab6bd2013b287929714d536e51bdce0fb4903f573d7abad5c5e972"
+      },
+      "('concept', 'defense')": {
+        "key": [
+          "concept",
+          "defense"
+        ],
+        "originalHTML": "<p><span class=\"yr\">近年</span><b>毒液成了药物库</b> · 毒物与防御<br>质谱与基因组测序让科学家能一次读出动物毒液里的成百上千种分子；许多毒素被改造成研究工具或药物（例如从蛇毒肽研究发展出的 ACE 抑制剂类降压药）。「有毒」不再只是要躲开的现象，也是可利用的分子资源。<br><span class=\"src\">来源：毒素组学与药物研发</span></p>",
+        "sha256": "98f94227e5cd82b53cbb49dfff62e4cf35df9adb2b2263e30e0437af18d20dbe"
+      },
+      "('concept', 'animal')": {
+        "key": [
+          "concept",
+          "animal"
+        ],
+        "originalHTML": "<p><span class=\"yr\">近年</span><b>给动物装上「记录仪」</b> · 动物行为<br>现在用卫星追踪器、微型生物记录仪、红外相机和环境 DNA，可以连续记录动物迁徙路线、体温与心跳；结合基因组学，能解释冬眠、再生、变色和群体行为背后的基因与生理机制，而不只是靠外形推测。<br><span class=\"src\">来源：动物生态学与基因组学</span></p>",
+        "sha256": "66142fee4467a2ee118e8616184798625a1a46f975134c72ac6509c7dde17767"
+      },
+      "('concept', 'evolution')": {
+        "key": [
+          "concept",
+          "evolution"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2022</span><b>用古 DNA 读出亲缘关系</b> · 进化与分类<br>1980 年代主要靠外形和化石给生物分类。今天可以测序古 DNA 与全基因组来画「生命之树」；2022 年诺贝尔生理学或医学奖授予已灭绝古人类基因组与人类演化的发现，证实古人与现代人曾有过基因交流。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2022</span></p>",
+        "sha256": "f998edfcdb5832d37dd113312f3b00288f22e21f637bda300b2e53934be45645"
+      },
+      "('subject', '动物')": {
+        "key": [
+          "subject",
+          "动物"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2022</span><b>动物学这几十年</b><br>古 DNA 测序、卫星追踪、红外相机与环境 DNA，让动物分类、迁徙、冬眠和群体行为从「观察推测」变成「可测量、可验证」的分子与数据科学；2022 年诺贝尔生理学或医学奖就授予古基因组与人类演化研究。<br><span class=\"src\">来源：诺贝尔生理学或医学奖 2022</span></p>",
+        "sha256": "7e3686500c40d48fdc1f7ea2a1ceb3676c1377bd35382f7e4c971d6dcc22cdfe"
+      },
+      "('concept', 'eco')": {
+        "key": [
+          "concept",
+          "eco"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2021</span><b>把气候与生态放进模型</b> · 生态与环境<br>IPCC 第六次评估报告（2021）判断，人类活动「极可能」是 20 世纪中叶以来全球变暖的主要原因；同年诺贝尔物理学奖表彰地球气候的物理建模与全球变暖的可靠预测。今天的生态保护已能用卫星遥感与长期观测数据评估。<br><span class=\"src\">来源：IPCC AR6 2021；诺贝尔物理学奖 2021</span></p>",
+        "sha256": "0f3505163e2be85bb36df4fb4189666ab477799ecac53d177a32a7de09a2f6e4"
+      },
+      "('subject', '数学')": {
+        "key": [
+          "subject",
+          "数学"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2024</span><b>数学与计算这几十年</b><br>计算机证明、大规模数值模拟与机器学习（2024 年诺贝尔物理学奖）改变了数学与科学的工作方式，许多过去只能纸上推演的问题现在可以计算、可以验证。<br><span class=\"src\">来源：诺贝尔物理学奖 2024</span></p>",
+        "sha256": "b3b8b31d01691e0bf6a6bf5a5b6694a7939dd69770cfc47a654fe7e4a738e77e"
+      },
+      "('subject', '植物')": {
+        "key": [
+          "subject",
+          "植物"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2017—2020</span><b>植物科学这几十年</b><br>基因组测序、基因编辑与活体成像，让光合效率、开花、抗逆等机制可被直接观测和定向改良；2017 年冷冻电镜与 2020 年 CRISPR 分别获得诺贝尔化学奖。<br><span class=\"src\">来源：诺贝尔化学奖</span></p>",
+        "sha256": "b25a3bbc8531c6853351ecce9d0ed47314c65be1e6bb7558436504f3aaa64c61"
+      },
+      "('subject', '地学')": {
+        "key": [
+          "subject",
+          "地学"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2021</span><b>地球科学这几十年</b><br>卫星测地、地震波层析成像和深海探测，使板块运动、地球内部结构与深海环境成为可实时观测的对象；2021 年诺贝尔物理学奖还表彰了气候系统建模。<br><span class=\"src\">来源：诺贝尔物理学奖 2021</span></p>",
+        "sha256": "f75efe2d323f32b39168fc3a2f2880aacd8093783b5ec9be9fd56eeb45c1a9a4"
+      },
+      "('subject', '天文')": {
+        "key": [
+          "subject",
+          "天文"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2015—2022</span><b>天文学这几十年</b><br>系外行星、引力波、黑洞成像与韦布空间望远镜（2022 年首批图像）接连改写教科书；中国嫦娥五号 2020 年带回月壤，祝融号 2021 年着陆火星。<br><span class=\"src\">来源：NASA / LIGO / EHT / 国家航天局</span></p>",
+        "sha256": "dce39e91facc1f38e6ad2dbf06205e09b63f24eeb1f0c8681fb7c2c10719af29"
+      },
+      "('subject', '物理')": {
+        "key": [
+          "subject",
+          "物理"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2012—2023</span><b>物理学这几十年</b><br>2012 年希格斯玻色子被发现，2015 年首次直接探测到引力波，2022 年量子纠缠实验获诺贝尔物理学奖；阿秒光脉冲（2023）让观察电子运动成为现实。<br><span class=\"src\">来源：诺贝尔物理学奖</span></p>",
+        "sha256": "c81dd7b1c68ead1abeb6624434445caeaaf7ae1b4b518bcca06b1a81e724f6c1"
+      },
+      "('subject', '气象')": {
+        "key": [
+          "subject",
+          "气象"
+        ],
+        "originalHTML": "<p><span class=\"yr\">2021</span><b>大气科学这几十年</b><br>数值预报、卫星遥感与超级计算机让预报时效大幅延长；IPCC 第六次评估报告（2021）确认人类活动是全球变暖的主要原因。<br><span class=\"src\">来源：IPCC AR6</span></p>",
+        "sha256": "27c0b4cf7b9d3c90f7b3e4de7a06d1fec380537e1beac3c29cc2f291d79eb987"
+      }
+    },
+    "candidates": [],
+    "held": [
+      {
+        "vol": "医学_1",
+        "id": 15,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 25,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 30,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 35,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 37,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 46,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 47,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 48,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 52,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 53,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 61,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 67,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 70,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 71,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 73,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 75,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 85,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 87,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 90,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 94,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 99,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 102,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 104,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 106,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 108,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 115,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 116,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 128,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_1",
+        "id": 133,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_1",
+        "id": 134,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_1",
+        "id": 135,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_1",
+        "id": 136,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_1",
+        "id": 137,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "化学_1",
+        "id": 136,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_2",
+        "id": 3,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_2",
+        "id": 12,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_2",
+        "id": 70,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_2",
+        "id": 89,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_2",
+        "id": 110,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_2",
+        "id": 127,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_2",
+        "id": 133,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_2",
+        "id": 142,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_2",
+        "id": 143,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_2",
+        "id": 144,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_2",
+        "id": 145,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "化学_2",
+        "id": 121,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_1",
+        "id": 6,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_1",
+        "id": 34,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_1",
+        "id": 53,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_1",
+        "id": 54,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_1",
+        "id": 56,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "动物_1",
+        "id": 87,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 95,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 98,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 101,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 114,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 115,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 117,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "动物_1",
+        "id": 142,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_1",
+        "id": 143,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "动物_1",
+        "id": 144,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 2,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 8,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 9,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 11,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 19,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 22,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 33,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 37,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 63,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 65,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 72,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 84,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 104,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 106,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 108,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 120,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "医学_2",
+        "id": 121,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 122,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 123,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 124,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 125,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 126,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 127,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "医学_2",
+        "id": 128,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 120,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 121,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 122,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 123,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 124,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 125,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 126,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 127,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 128,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 129,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 130,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 131,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 132,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 133,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 134,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "数学_1",
+        "id": 135,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 115,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_1",
+        "id": 122,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_1",
+        "id": 124,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_1",
+        "id": 127,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_1",
+        "id": 130,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_1",
+        "id": 131,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_1",
+        "id": 138,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 139,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 140,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 141,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 142,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 143,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 144,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 145,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 146,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 147,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 148,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 149,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 150,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 151,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 152,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_1",
+        "id": 153,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "地学_1",
+        "id": 108,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "地学_1",
+        "id": 109,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "地学_1",
+        "id": 110,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "地学_1",
+        "id": 113,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "地学_1",
+        "id": 120,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "地学_1",
+        "id": 121,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "地学_1",
+        "id": 122,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "地学_1",
+        "id": 123,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "地学_1",
+        "id": 124,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "地学_1",
+        "id": 125,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "天文_1",
+        "id": 18,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "天文_1",
+        "id": 46,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 70,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 72,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 107,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 108,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 109,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 111,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 112,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 120,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 122,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 125,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 126,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 127,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 129,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 130,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "天文_1",
+        "id": 137,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_2",
+        "id": 1,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 3,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 9,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 15,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 16,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 17,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 22,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 24,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 27,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 33,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 38,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 41,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 46,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 49,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 50,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 51,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 52,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 53,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 55,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 57,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 58,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 59,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 61,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 62,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 64,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 70,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 71,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 76,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 78,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 79,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 84,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 86,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 89,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 92,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 94,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 95,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 98,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 102,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 103,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 104,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 105,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 107,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_2",
+        "id": 113,
+        "reason": "original concept references and adult subject fallback already retained"
+      },
+      {
+        "vol": "物理_2",
+        "id": 114,
+        "reason": "original concept references and adult subject fallback already retained"
+      },
+      {
+        "vol": "物理_2",
+        "id": 123,
+        "reason": "original concept references and adult subject fallback already retained"
+      },
+      {
+        "vol": "物理_2",
+        "id": 124,
+        "reason": "original concept references and adult subject fallback already retained"
+      },
+      {
+        "vol": "物理_2",
+        "id": 125,
+        "reason": "original concept references and adult subject fallback already retained"
+      },
+      {
+        "vol": "物理_2",
+        "id": 129,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_2",
+        "id": 130,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_2",
+        "id": 131,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_2",
+        "id": 132,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_2",
+        "id": 133,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 12,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 51,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 54,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 77,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 94,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 97,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 102,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 107,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 108,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 109,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 110,
+        "reason": "original concept references and adult subject fallback already retained"
+      },
+      {
+        "vol": "物理_1",
+        "id": 111,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 117,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 118,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "物理_1",
+        "id": 121,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 122,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 123,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 124,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 125,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 126,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 127,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "物理_1",
+        "id": 128,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 5,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 8,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 9,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 11,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 14,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 17,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 18,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 19,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 24,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 29,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 30,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 31,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 32,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 122,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 126,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 128,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 129,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 130,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 131,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 135,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 136,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 137,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 139,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 141,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 144,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "植物_2",
+        "id": 145,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 146,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 147,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 148,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 149,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 150,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 151,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 152,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "植物_2",
+        "id": 153,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "气象_1",
+        "id": 45,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 46,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 47,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 50,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 52,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 55,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 58,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 62,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 64,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 84,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 85,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 86,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 95,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "气象_1",
+        "id": 96,
+        "reason": "69 previous native rejection, unchanged"
+      },
+      {
+        "vol": "气象_1",
+        "id": 120,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "气象_1",
+        "id": 129,
+        "reason": "122 pending signed current chain, no overlap in this batch"
+      },
+      {
+        "vol": "气象_1",
+        "id": 138,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "气象_1",
+        "id": 139,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "气象_1",
+        "id": 140,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "气象_1",
+        "id": 141,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "气象_1",
+        "id": 142,
+        "reason": "89 recovered current stable ID not present in original source data"
+      },
+      {
+        "vol": "气象_1",
+        "id": 143,
+        "reason": "89 recovered current stable ID not present in original source data"
+      }
+    ],
+    "filesDataWholeBookPlusGuardedPrint": [
+      {
+        "path": "电子版/data/vols/医学_1.js",
+        "baseBlob": "7f71b8a2878c74f7efa6fc03c007d0e08bc733a1",
+        "baseSHA256": "d10061afbb3f0cc8cd5853ce23d9b034330e3bb498449bc0151321ca091c6ac0",
+        "candidateBlob": "f8275cff5f9a458cd91bd35ceebbbe3f200327aa",
+        "candidateSHA256": "0c16c9486b316b07ab05130b40925ef95346703c1f69ff74dac489aad52164a7"
+      },
+      {
+        "path": "电子版/export/books/医学_1.html",
+        "baseBlob": "93310beae5634ed87eefb078cf4ddaa6d944d7d3",
+        "baseSHA256": "0b2023b1834011d4fb31246405fab34bfacc849da75d499c9bd20cb6c3dcdfa9",
+        "candidateBlob": "11f4a356cdae4e1ef8251eb539c9d04d8ac2230b",
+        "candidateSHA256": "cf377c5839a840ba5236e5194933f2114f2877db6848c6da80249f2d9fdaa610"
+      },
+      {
+        "path": "电子版/data/vols/化学_1.js",
+        "baseBlob": "e7a5d1d1f13254eb6fdde319ff0297a08487941b",
+        "baseSHA256": "721a1233c1f042419549f6e421984b6ebcac765313c338555827ac5137e1000c",
+        "candidateBlob": "ebbeb50deed8964371e2d945fd324e389a5c36f7",
+        "candidateSHA256": "00c4cb7054f0198386b248614ea1f9caf2097c8540c124162691da5cb07ec7c8"
+      },
+      {
+        "path": "电子版/export/books/化学_1.html",
+        "baseBlob": "83be4f90531dc4b5fcc6efce4561228d15153570",
+        "baseSHA256": "7f0f953af680b70c39c046ef23bcd7a72a714636d475013ce741018185b3e89f",
+        "candidateBlob": "d9ba42fa3d051142db0723e8a7ff2e14b2126d54",
+        "candidateSHA256": "9db6966ffc8b55e3eb2c625527953dbd222c1fe64387f69de69fae1beef1a663"
+      },
+      {
+        "path": "电子版/data/vols/动物_2.js",
+        "baseBlob": "50a4b23f3505c1cdae86e9af1d09e566ddf8add5",
+        "baseSHA256": "3cb3f0badea38d85061ce8ef22302ee29927b8d642e97ff7ba8fbb24e857d26c",
+        "candidateBlob": "d649b1ee6ac8f7c30d9e9e435b98c32f8aadbf0e",
+        "candidateSHA256": "ee5a6fe7178b68bd6f9190a4d69494d05cd74af4bf34376343fd7687b3a9efb0"
+      },
+      {
+        "path": "电子版/export/books/动物_2.html",
+        "baseBlob": "ef70dd15d84bde868a09f03829ed5c8248c37c0a",
+        "baseSHA256": "426ee5aea87257c240ae7a7e04ac15d905cc1b6afba6d0ece3e88351822dc9e2",
+        "candidateBlob": "7b39c719b219a9d30a2773abf9d6ced148a4f6be",
+        "candidateSHA256": "241778fd34cb9805ed97813f5c822f49a048610b7c7e30a3d9ec553b3d45cd2b"
+      },
+      {
+        "path": "电子版/data/vols/化学_2.js",
+        "baseBlob": "9f4f174e203001a1de3cfbd5c3ef9c01c41ff457",
+        "baseSHA256": "6fdb9b496ca7a141782a2e55d8ef3a082430a70b27bcd030b475017b30b2680b",
+        "candidateBlob": "2f96c61c14b7baf0b2237f8674df2b07f9cebed2",
+        "candidateSHA256": "23f540446fc3e4e3f33e061c344dad890ba985fb985b6f99c35be340554737e3"
+      },
+      {
+        "path": "电子版/export/books/化学_2.html",
+        "baseBlob": "a1c6bfb32da49f12511c628df9c0bd7ad472ba6b",
+        "baseSHA256": "a00947e76d65d2b61760de0458f10965ff8ff6c9a78808f2fb85802e6fac2ff5",
+        "candidateBlob": "884cd131b49643555ab1e5846744ceeb118a9a73",
+        "candidateSHA256": "849bf914e3c63ef56581d923cecf54560b34e83fc0f9b7b0a4c5feb80ed74137"
+      },
+      {
+        "path": "电子版/data/vols/动物_1.js",
+        "baseBlob": "cfbd71189837ffed6bb06ccb87a8b319eeec40a1",
+        "baseSHA256": "85acfaf34b4a9338f584f13c1fee77c4f0231c8cad6cd9d5883f65712a70ec90",
+        "candidateBlob": "29b50bb5dbc23da204bb90544b16686d770d68d1",
+        "candidateSHA256": "6f1a80106ef07a66baeefc805adf81c40d395bf83363c3ac8d01daa4c230b139"
+      },
+      {
+        "path": "电子版/export/books/动物_1.html",
+        "baseBlob": "553a0e582cdbc534caadd832373a1578a4aebdd5",
+        "baseSHA256": "f8ff230d4870eb286d48ec306fd7287b3b18c8a6182599266c965ba6917f0a2a",
+        "candidateBlob": "d48fc11a39cc0d7db1e25c76e818b0b2fac002b4",
+        "candidateSHA256": "f8cba9917c0e5389d1aef1561a49adb0b1cd0106e8b93d4d9d6ffe2135467d34"
+      },
+      {
+        "path": "电子版/data/vols/医学_2.js",
+        "baseBlob": "6cebb4413875d2e0509eea65a71a999820e2a2b3",
+        "baseSHA256": "cf3e311e6afdca6aa75775e6e1035785099c2821fab756473fa92e64a6363c80",
+        "candidateBlob": "9d6362a03411cd6882d651ed3102c8cb842f08b8",
+        "candidateSHA256": "83edeecb0ce2356dfcf565ac6912b44ccaa2c64d2e039368affb65228792fd1d"
+      },
+      {
+        "path": "电子版/export/books/医学_2.html",
+        "baseBlob": "30480c2df3aa6397c88fb1a9f04477256a66a00a",
+        "baseSHA256": "4f68d31768e2106b23a8e8f078907ce937a3cac362dd6f206f149bdc65511b9d",
+        "candidateBlob": "24b5c90578591b15b71c9f166201751304d25b70",
+        "candidateSHA256": "1969d78cb2a2870a9cb0242d7ceb4ac19140063300ae8834c7c7884abe73bae6"
+      },
+      {
+        "path": "电子版/data/vols/数学_1.js",
+        "baseBlob": "10970767d134237d428bdd4de3f9960900881636",
+        "baseSHA256": "ff48feee794d5fe56858c992d70bcd953260f9a6ad03a52f7e6280b4f4192774",
+        "candidateBlob": "8cae7113466c0d8413738ac3cf1ddff77fe702f6",
+        "candidateSHA256": "0ea33c62a9ebba5589223dfabac1b66c31756efbf741b312a0ead71755222241"
+      },
+      {
+        "path": "电子版/export/books/数学_1.html",
+        "baseBlob": "eb7c789ddff84d4dd6a8219b95882f6c6b6ba91a",
+        "baseSHA256": "daf657d039ee9664f808ac29208482d853ddc78ee65ea347819ce5718062ebc2",
+        "candidateBlob": "26df38853bb2e67197cea20a44e3c1b0e40f65c6",
+        "candidateSHA256": "f13e310d326e3a21ec0139dbf29919718f2b32ee583383d58d28bf60740a0494"
+      },
+      {
+        "path": "电子版/data/vols/植物_1.js",
+        "baseBlob": "4eae29eb1b6dbfc4074ef0785900662346a82441",
+        "baseSHA256": "57288e39844a882883189ed2039b9d0ea10a272bc906b042022c6457112cb664",
+        "candidateBlob": "1b88795e76cd8f6d8ffdb58a005a98d78d13f45e",
+        "candidateSHA256": "78e7be892d56dd6b615eb11172eaf82908f33710e65f1300dd73dda3413b4b36"
+      },
+      {
+        "path": "电子版/export/books/植物_1.html",
+        "baseBlob": "3e89877d70cfab4f1582bf98adf396e406039ad2",
+        "baseSHA256": "bc758f241dea6362895ae54016f4c9a46bd0fe27b43b2e16643b54625a9e934a",
+        "candidateBlob": "947510f339ae3a1042d40f8b7823d4636be804b8",
+        "candidateSHA256": "6b00d29b3e718611a41a625d1098bd70f4a561e21e734e623348b99fbead2b1b"
+      },
+      {
+        "path": "电子版/data/vols/地学_1.js",
+        "baseBlob": "f221059a161d2af296ca5ba49b157953860aac69",
+        "baseSHA256": "15ac6243273a8aa7ac680f89486e0df8cb25319bb38f77a013200dffc8339af1",
+        "candidateBlob": "5b748949daf1ab94ebb320743bf07bbd1575a2ab",
+        "candidateSHA256": "01b09dc1d2879b52e181cd2ac94498ccbf41153b91ceb221b917c9f2bd400937"
+      },
+      {
+        "path": "电子版/export/books/地学_1.html",
+        "baseBlob": "e5f7e088af0617d831f7b93383715685de35f167",
+        "baseSHA256": "b4eff22bd636caf8d19605e36ece7ce0ac8442a2070b603080fc001f76e25fe3",
+        "candidateBlob": "286b1a91eb5d9b7003878738776e07b059146a6a",
+        "candidateSHA256": "530bcf476461c6e0a19d19038fef79ca1694bf5ef3ca63cd51706801eade7c4c"
+      },
+      {
+        "path": "电子版/data/vols/天文_1.js",
+        "baseBlob": "1b49ebb6f5444f55dfefe9a2c839032ed570af10",
+        "baseSHA256": "7c54e71d076974ee2096c8fc825ac1024bfa01bb9c482e0105ec2264549b5cff",
+        "candidateBlob": "87209d4f7b953ecf9544adb74256b1e2a09ad6d6",
+        "candidateSHA256": "41e22482a944ae27faaf3c1362b1c670f51b71d20230b92e09825f2944e17885"
+      },
+      {
+        "path": "电子版/export/books/天文_1.html",
+        "baseBlob": "60d05b90a7027b0b66fe8c73860c94f840f40e48",
+        "baseSHA256": "7d872f42b659b1ad5aa2b6a0c1a5b26501ab1da5d85e4e548fcba4d0c3812439",
+        "candidateBlob": "3e5500c2c7f490cc31b6884f0cdbe54eb0b61af7",
+        "candidateSHA256": "589f7cb59ecabd598d8bf4988a2965e86a46ce1a4cc7650f6467912fd33af581"
+      },
+      {
+        "path": "电子版/data/vols/物理_2.js",
+        "baseBlob": "fe97b9882d1d87ba0bfcdbbc3ca79830821ea8a8",
+        "baseSHA256": "2747688e31cbffffcfed70f21c57be32d719ed0dab03cc9cfd4642180f172fe0",
+        "candidateBlob": "73cf23892eb0e74684d8be709016ba0d0faccc1f",
+        "candidateSHA256": "6eba01a806e084a6a5058b2a4af9310a04ba5ce7075f93830f424fc602e24116"
+      },
+      {
+        "path": "电子版/export/books/物理_2.html",
+        "baseBlob": "658d8f404c101952ad2245c9f08d81f4dd399ed3",
+        "baseSHA256": "7412f7296305f0f0ef83ae35404c7fdb9bb8c9f84c06f42ff2c5775428b40776",
+        "candidateBlob": "aa73b2e8976352a218423524c6f086ff0dbba3c7",
+        "candidateSHA256": "a701002ce44e33aa206e224571bc34996adbe1c1bc6037c28eaef0eb19479597"
+      },
+      {
+        "path": "电子版/data/vols/物理_1.js",
+        "baseBlob": "a2ac10c644c0bfda41c2468ee9b9cd34a27d61af",
+        "baseSHA256": "59eadb425c4afbb5a5bc0ead9476a4c5a67d73193c202303e77b3d393b34a96d",
+        "candidateBlob": "8958f96769c0b83f01c5d90aad7bc6fc2793dc9f",
+        "candidateSHA256": "1a93a3ff7d27d2bfe194dcc005ab351930cf82076eb911764b23dc3e23b4ea95"
+      },
+      {
+        "path": "电子版/export/books/物理_1.html",
+        "baseBlob": "aa3bf6fd6cee9f30a2ae2204accd16c1bf4c8aee",
+        "baseSHA256": "7eb1d19ee0ec070d01688718b16713926f2c5e700a8bc038d4c881358dcab7ce",
+        "candidateBlob": "4cc6b64adbf3aa250f02e0f97aec6fd3d8be1868",
+        "candidateSHA256": "66f9fbe7b594ffd5537f9e0bbb863f6044a566c93043eac377772f973dc89432"
+      },
+      {
+        "path": "电子版/data/vols/植物_2.js",
+        "baseBlob": "aaec9c0fa718d9693160b721134df20e096b180c",
+        "baseSHA256": "99cd58527f3a37b60b66e2155c05d41c6d7ee8b0ff50a31348ac55a8ba435e1e",
+        "candidateBlob": "bb8b9f5b3c069f36cc3de0097689ecf38c55180b",
+        "candidateSHA256": "e35eeb4eb5d44b861568603fa87607257e8037cfffdb8c6998edfee8cc236535"
+      },
+      {
+        "path": "电子版/export/books/植物_2.html",
+        "baseBlob": "0498f18f046088d0ebdd81e3c1c874501cdde881",
+        "baseSHA256": "f9f5822be9d7a6aba3cd624cd0f94aca6357eab64cc43df60b18a9953e7022ba",
+        "candidateBlob": "72f6c68314279e12328206524d27f1b24fe64dd2",
+        "candidateSHA256": "8bcba70c496e0b93453b0ce28b1f2212382646b71d93b34503838dab7ad7cc68"
+      },
+      {
+        "path": "电子版/data/vols/气象_1.js",
+        "baseBlob": "3fa6223a1ba80b8af33a16d366199921e23c7596",
+        "baseSHA256": "a68bc702c676cc3d7f9c939008aee80f5b0e5e52d43d5d3ba0deeae6dcd6389c",
+        "candidateBlob": "e0353a802514f41d9f5d6c2d17314abb78310f63",
+        "candidateSHA256": "34fd95edafc087984613e16aa743021143d609eee51b28b165997a338fd8b647"
+      },
+      {
+        "path": "电子版/export/books/气象_1.html",
+        "baseBlob": "e6a3696c490a567f7ed71bd55b2567c543074d42",
+        "baseSHA256": "a8997ee39b4a518686f935a2381a83961c51a501ff8aaff8276dd7e45d5f1ec8",
+        "candidateBlob": "64e9e4dd185eab48d7218263cf7ebd872493944e",
+        "candidateSHA256": "74e4ec79236813e310deaa0d98482d556a3f25859a8db166993fef8770c6fd02"
+      },
+      {
+        "path": "电子版/assets/app.js",
+        "baseBlob": "924042eb9a2e30daaf0f0b729c0b63fdcb3375c5",
+        "baseSHA256": "f0dce63c2b70e40018b6dc146b8c50eda9c83207535a78a5e339e145dcc9807e",
+        "candidateBlob": "e8ff028c8e65277d74b492b3b955e2c88b2ed0fa",
+        "candidateSHA256": "74c8d7599ec385e1bbec89eab0335d305f2032b578a6ca31451cbd64e362b8b4",
+        "exactInversePrintOnly": true
+      }
+    ],
+    "scope": {
+      "articleCandidates": 1638,
+      "held": 280,
+      "old69untouched": 68,
+      "pending122untouched": 117,
+      "actualProtectedUntouched": 0,
+      "restoredConceptReferences": 3162,
+      "subjectFallbackRestorations": 1631,
+      "bookInsertedCards": 4800
+    },
+    "noOriginalBodyPinyinImagesOrProtectionEdits": true,
+    "staticStatus": "Each candidate has exact final base single blob and source card keys; materialization with apply_single.py required before native approval. No claim all single pages already materialized."
+  },
+  "freezeSkeleton": {
+    "status": "isolated complete; pending independent final verification and prior official deployment; no refs changed",
+    "baseMaster": "a9e44faa360be0bd3c5f386476b36c7df8c8f165",
+    "basePages": "c04712bbb26c3d131e6006d55c4bc1666336022b",
+    "candidatePlanSHA256": "1c8e80ee926c578314e41cba8744d6921ed8d762aa06da9c40a76cc7e80f79b3",
+    "staticFullReceiptSHA256": "1decf352325226017248b0397cbc524d68d7dcfba25e1675ab740e32a2b0329f",
+    "stableIDs": 1638,
+    "held": 280,
+    "individualSinglePaths": 1638,
+    "aggregateAndRendererPaths": 29,
+    "uniquePaths": 1667,
+    "staticCardsInserted": 4800,
+    "staticCardsAlreadyPresent": 0,
+    "wholeBookCardsInserted": 4800,
+    "sourceRegistrySHA256": "83f438b2bcd2513c341b20832e4a7bf076939c5aa82fb0d1de41dcb05327523d",
+    "oldSourceNotesRetainedRatherThanNewScientificReliabilityReview": true,
+    "oldTextPinyinFiguresProtectionUnchanged": true,
+    "paths": []
+  },
+  "sharedPaths": [
+    [
+      1638,
+      {
+        "path": "电子版/data/vols/医学_1.js",
+        "beforeSHA256": "d10061afbb3f0cc8cd5853ce23d9b034330e3bb498449bc0151321ca091c6ac0",
+        "afterSHA256": "0c16c9486b316b07ab05130b40925ef95346703c1f69ff74dac489aad52164a7",
+        "beforeGitBlob": "7f71b8a2878c74f7efa6fc03c007d0e08bc733a1",
+        "afterGitBlob": "f8275cff5f9a458cd91bd35ceebbbe3f200327aa"
+      }
+    ],
+    [
+      1639,
+      {
+        "path": "电子版/export/books/医学_1.html",
+        "beforeSHA256": "0b2023b1834011d4fb31246405fab34bfacc849da75d499c9bd20cb6c3dcdfa9",
+        "afterSHA256": "cf377c5839a840ba5236e5194933f2114f2877db6848c6da80249f2d9fdaa610",
+        "beforeGitBlob": "93310beae5634ed87eefb078cf4ddaa6d944d7d3",
+        "afterGitBlob": "11f4a356cdae4e1ef8251eb539c9d04d8ac2230b"
+      }
+    ],
+    [
+      1640,
+      {
+        "path": "电子版/data/vols/化学_1.js",
+        "beforeSHA256": "721a1233c1f042419549f6e421984b6ebcac765313c338555827ac5137e1000c",
+        "afterSHA256": "00c4cb7054f0198386b248614ea1f9caf2097c8540c124162691da5cb07ec7c8",
+        "beforeGitBlob": "e7a5d1d1f13254eb6fdde319ff0297a08487941b",
+        "afterGitBlob": "ebbeb50deed8964371e2d945fd324e389a5c36f7"
+      }
+    ],
+    [
+      1641,
+      {
+        "path": "电子版/export/books/化学_1.html",
+        "beforeSHA256": "7f0f953af680b70c39c046ef23bcd7a72a714636d475013ce741018185b3e89f",
+        "afterSHA256": "9db6966ffc8b55e3eb2c625527953dbd222c1fe64387f69de69fae1beef1a663",
+        "beforeGitBlob": "83be4f90531dc4b5fcc6efce4561228d15153570",
+        "afterGitBlob": "d9ba42fa3d051142db0723e8a7ff2e14b2126d54"
+      }
+    ],
+    [
+      1642,
+      {
+        "path": "电子版/data/vols/动物_2.js",
+        "beforeSHA256": "3cb3f0badea38d85061ce8ef22302ee29927b8d642e97ff7ba8fbb24e857d26c",
+        "afterSHA256": "ee5a6fe7178b68bd6f9190a4d69494d05cd74af4bf34376343fd7687b3a9efb0",
+        "beforeGitBlob": "50a4b23f3505c1cdae86e9af1d09e566ddf8add5",
+        "afterGitBlob": "d649b1ee6ac8f7c30d9e9e435b98c32f8aadbf0e"
+      }
+    ],
+    [
+      1643,
+      {
+        "path": "电子版/export/books/动物_2.html",
+        "beforeSHA256": "426ee5aea87257c240ae7a7e04ac15d905cc1b6afba6d0ece3e88351822dc9e2",
+        "afterSHA256": "241778fd34cb9805ed97813f5c822f49a048610b7c7e30a3d9ec553b3d45cd2b",
+        "beforeGitBlob": "ef70dd15d84bde868a09f03829ed5c8248c37c0a",
+        "afterGitBlob": "7b39c719b219a9d30a2773abf9d6ced148a4f6be"
+      }
+    ],
+    [
+      1644,
+      {
+        "path": "电子版/data/vols/化学_2.js",
+        "beforeSHA256": "6fdb9b496ca7a141782a2e55d8ef3a082430a70b27bcd030b475017b30b2680b",
+        "afterSHA256": "23f540446fc3e4e3f33e061c344dad890ba985fb985b6f99c35be340554737e3",
+        "beforeGitBlob": "9f4f174e203001a1de3cfbd5c3ef9c01c41ff457",
+        "afterGitBlob": "2f96c61c14b7baf0b2237f8674df2b07f9cebed2"
+      }
+    ],
+    [
+      1645,
+      {
+        "path": "电子版/export/books/化学_2.html",
+        "beforeSHA256": "a00947e76d65d2b61760de0458f10965ff8ff6c9a78808f2fb85802e6fac2ff5",
+        "afterSHA256": "849bf914e3c63ef56581d923cecf54560b34e83fc0f9b7b0a4c5feb80ed74137",
+        "beforeGitBlob": "a1c6bfb32da49f12511c628df9c0bd7ad472ba6b",
+        "afterGitBlob": "884cd131b49643555ab1e5846744ceeb118a9a73"
+      }
+    ],
+    [
+      1646,
+      {
+        "path": "电子版/data/vols/动物_1.js",
+        "beforeSHA256": "85acfaf34b4a9338f584f13c1fee77c4f0231c8cad6cd9d5883f65712a70ec90",
+        "afterSHA256": "6f1a80106ef07a66baeefc805adf81c40d395bf83363c3ac8d01daa4c230b139",
+        "beforeGitBlob": "cfbd71189837ffed6bb06ccb87a8b319eeec40a1",
+        "afterGitBlob": "29b50bb5dbc23da204bb90544b16686d770d68d1"
+      }
+    ],
+    [
+      1647,
+      {
+        "path": "电子版/export/books/动物_1.html",
+        "beforeSHA256": "f8ff230d4870eb286d48ec306fd7287b3b18c8a6182599266c965ba6917f0a2a",
+        "afterSHA256": "f8cba9917c0e5389d1aef1561a49adb0b1cd0106e8b93d4d9d6ffe2135467d34",
+        "beforeGitBlob": "553a0e582cdbc534caadd832373a1578a4aebdd5",
+        "afterGitBlob": "d48fc11a39cc0d7db1e25c76e818b0b2fac002b4"
+      }
+    ],
+    [
+      1648,
+      {
+        "path": "电子版/data/vols/医学_2.js",
+        "beforeSHA256": "cf3e311e6afdca6aa75775e6e1035785099c2821fab756473fa92e64a6363c80",
+        "afterSHA256": "83edeecb0ce2356dfcf565ac6912b44ccaa2c64d2e039368affb65228792fd1d",
+        "beforeGitBlob": "6cebb4413875d2e0509eea65a71a999820e2a2b3",
+        "afterGitBlob": "9d6362a03411cd6882d651ed3102c8cb842f08b8"
+      }
+    ],
+    [
+      1649,
+      {
+        "path": "电子版/export/books/医学_2.html",
+        "beforeSHA256": "4f68d31768e2106b23a8e8f078907ce937a3cac362dd6f206f149bdc65511b9d",
+        "afterSHA256": "1969d78cb2a2870a9cb0242d7ceb4ac19140063300ae8834c7c7884abe73bae6",
+        "beforeGitBlob": "30480c2df3aa6397c88fb1a9f04477256a66a00a",
+        "afterGitBlob": "24b5c90578591b15b71c9f166201751304d25b70"
+      }
+    ],
+    [
+      1650,
+      {
+        "path": "电子版/data/vols/数学_1.js",
+        "beforeSHA256": "ff48feee794d5fe56858c992d70bcd953260f9a6ad03a52f7e6280b4f4192774",
+        "afterSHA256": "0ea33c62a9ebba5589223dfabac1b66c31756efbf741b312a0ead71755222241",
+        "beforeGitBlob": "10970767d134237d428bdd4de3f9960900881636",
+        "afterGitBlob": "8cae7113466c0d8413738ac3cf1ddff77fe702f6"
+      }
+    ],
+    [
+      1651,
+      {
+        "path": "电子版/export/books/数学_1.html",
+        "beforeSHA256": "daf657d039ee9664f808ac29208482d853ddc78ee65ea347819ce5718062ebc2",
+        "afterSHA256": "f13e310d326e3a21ec0139dbf29919718f2b32ee583383d58d28bf60740a0494",
+        "beforeGitBlob": "eb7c789ddff84d4dd6a8219b95882f6c6b6ba91a",
+        "afterGitBlob": "26df38853bb2e67197cea20a44e3c1b0e40f65c6"
+      }
+    ],
+    [
+      1652,
+      {
+        "path": "电子版/data/vols/植物_1.js",
+        "beforeSHA256": "57288e39844a882883189ed2039b9d0ea10a272bc906b042022c6457112cb664",
+        "afterSHA256": "78e7be892d56dd6b615eb11172eaf82908f33710e65f1300dd73dda3413b4b36",
+        "beforeGitBlob": "4eae29eb1b6dbfc4074ef0785900662346a82441",
+        "afterGitBlob": "1b88795e76cd8f6d8ffdb58a005a98d78d13f45e"
+      }
+    ],
+    [
+      1653,
+      {
+        "path": "电子版/export/books/植物_1.html",
+        "beforeSHA256": "bc758f241dea6362895ae54016f4c9a46bd0fe27b43b2e16643b54625a9e934a",
+        "afterSHA256": "6b00d29b3e718611a41a625d1098bd70f4a561e21e734e623348b99fbead2b1b",
+        "beforeGitBlob": "3e89877d70cfab4f1582bf98adf396e406039ad2",
+        "afterGitBlob": "947510f339ae3a1042d40f8b7823d4636be804b8"
+      }
+    ],
+    [
+      1654,
+      {
+        "path": "电子版/data/vols/地学_1.js",
+        "beforeSHA256": "15ac6243273a8aa7ac680f89486e0df8cb25319bb38f77a013200dffc8339af1",
+        "afterSHA256": "01b09dc1d2879b52e181cd2ac94498ccbf41153b91ceb221b917c9f2bd400937",
+        "beforeGitBlob": "f221059a161d2af296ca5ba49b157953860aac69",
+        "afterGitBlob": "5b748949daf1ab94ebb320743bf07bbd1575a2ab"
+      }
+    ],
+    [
+      1655,
+      {
+        "path": "电子版/export/books/地学_1.html",
+        "beforeSHA256": "b4eff22bd636caf8d19605e36ece7ce0ac8442a2070b603080fc001f76e25fe3",
+        "afterSHA256": "530bcf476461c6e0a19d19038fef79ca1694bf5ef3ca63cd51706801eade7c4c",
+        "beforeGitBlob": "e5f7e088af0617d831f7b93383715685de35f167",
+        "afterGitBlob": "286b1a91eb5d9b7003878738776e07b059146a6a"
+      }
+    ],
+    [
+      1656,
+      {
+        "path": "电子版/data/vols/天文_1.js",
+        "beforeSHA256": "7c54e71d076974ee2096c8fc825ac1024bfa01bb9c482e0105ec2264549b5cff",
+        "afterSHA256": "41e22482a944ae27faaf3c1362b1c670f51b71d20230b92e09825f2944e17885",
+        "beforeGitBlob": "1b49ebb6f5444f55dfefe9a2c839032ed570af10",
+        "afterGitBlob": "87209d4f7b953ecf9544adb74256b1e2a09ad6d6"
+      }
+    ],
+    [
+      1657,
+      {
+        "path": "电子版/export/books/天文_1.html",
+        "beforeSHA256": "7d872f42b659b1ad5aa2b6a0c1a5b26501ab1da5d85e4e548fcba4d0c3812439",
+        "afterSHA256": "589f7cb59ecabd598d8bf4988a2965e86a46ce1a4cc7650f6467912fd33af581",
+        "beforeGitBlob": "60d05b90a7027b0b66fe8c73860c94f840f40e48",
+        "afterGitBlob": "3e5500c2c7f490cc31b6884f0cdbe54eb0b61af7"
+      }
+    ],
+    [
+      1658,
+      {
+        "path": "电子版/data/vols/物理_2.js",
+        "beforeSHA256": "2747688e31cbffffcfed70f21c57be32d719ed0dab03cc9cfd4642180f172fe0",
+        "afterSHA256": "6eba01a806e084a6a5058b2a4af9310a04ba5ce7075f93830f424fc602e24116",
+        "beforeGitBlob": "fe97b9882d1d87ba0bfcdbbc3ca79830821ea8a8",
+        "afterGitBlob": "73cf23892eb0e74684d8be709016ba0d0faccc1f"
+      }
+    ],
+    [
+      1659,
+      {
+        "path": "电子版/export/books/物理_2.html",
+        "beforeSHA256": "7412f7296305f0f0ef83ae35404c7fdb9bb8c9f84c06f42ff2c5775428b40776",
+        "afterSHA256": "a701002ce44e33aa206e224571bc34996adbe1c1bc6037c28eaef0eb19479597",
+        "beforeGitBlob": "658d8f404c101952ad2245c9f08d81f4dd399ed3",
+        "afterGitBlob": "aa73b2e8976352a218423524c6f086ff0dbba3c7"
+      }
+    ],
+    [
+      1660,
+      {
+        "path": "电子版/data/vols/物理_1.js",
+        "beforeSHA256": "59eadb425c4afbb5a5bc0ead9476a4c5a67d73193c202303e77b3d393b34a96d",
+        "afterSHA256": "1a93a3ff7d27d2bfe194dcc005ab351930cf82076eb911764b23dc3e23b4ea95",
+        "beforeGitBlob": "a2ac10c644c0bfda41c2468ee9b9cd34a27d61af",
+        "afterGitBlob": "8958f96769c0b83f01c5d90aad7bc6fc2793dc9f"
+      }
+    ],
+    [
+      1661,
+      {
+        "path": "电子版/export/books/物理_1.html",
+        "beforeSHA256": "7eb1d19ee0ec070d01688718b16713926f2c5e700a8bc038d4c881358dcab7ce",
+        "afterSHA256": "66f9fbe7b594ffd5537f9e0bbb863f6044a566c93043eac377772f973dc89432",
+        "beforeGitBlob": "aa3bf6fd6cee9f30a2ae2204accd16c1bf4c8aee",
+        "afterGitBlob": "4cc6b64adbf3aa250f02e0f97aec6fd3d8be1868"
+      }
+    ],
+    [
+      1662,
+      {
+        "path": "电子版/data/vols/植物_2.js",
+        "beforeSHA256": "99cd58527f3a37b60b66e2155c05d41c6d7ee8b0ff50a31348ac55a8ba435e1e",
+        "afterSHA256": "e35eeb4eb5d44b861568603fa87607257e8037cfffdb8c6998edfee8cc236535",
+        "beforeGitBlob": "aaec9c0fa718d9693160b721134df20e096b180c",
+        "afterGitBlob": "bb8b9f5b3c069f36cc3de0097689ecf38c55180b"
+      }
+    ],
+    [
+      1663,
+      {
+        "path": "电子版/export/books/植物_2.html",
+        "beforeSHA256": "f9f5822be9d7a6aba3cd624cd0f94aca6357eab64cc43df60b18a9953e7022ba",
+        "afterSHA256": "8bcba70c496e0b93453b0ce28b1f2212382646b71d93b34503838dab7ad7cc68",
+        "beforeGitBlob": "0498f18f046088d0ebdd81e3c1c874501cdde881",
+        "afterGitBlob": "72f6c68314279e12328206524d27f1b24fe64dd2"
+      }
+    ],
+    [
+      1664,
+      {
+        "path": "电子版/data/vols/气象_1.js",
+        "beforeSHA256": "a68bc702c676cc3d7f9c939008aee80f5b0e5e52d43d5d3ba0deeae6dcd6389c",
+        "afterSHA256": "34fd95edafc087984613e16aa743021143d609eee51b28b165997a338fd8b647",
+        "beforeGitBlob": "3fa6223a1ba80b8af33a16d366199921e23c7596",
+        "afterGitBlob": "e0353a802514f41d9f5d6c2d17314abb78310f63"
+      }
+    ],
+    [
+      1665,
+      {
+        "path": "电子版/export/books/气象_1.html",
+        "beforeSHA256": "a8997ee39b4a518686f935a2381a83961c51a501ff8aaff8276dd7e45d5f1ec8",
+        "afterSHA256": "74e4ec79236813e310deaa0d98482d556a3f25859a8db166993fef8770c6fd02",
+        "beforeGitBlob": "e6a3696c490a567f7ed71bd55b2567c543074d42",
+        "afterGitBlob": "64e9e4dd185eab48d7218263cf7ebd872493944e"
+      }
+    ],
+    [
+      1666,
+      {
+        "path": "电子版/assets/app.js",
+        "beforeSHA256": "f0dce63c2b70e40018b6dc146b8c50eda9c83207535a78a5e339e145dcc9807e",
+        "afterSHA256": "74c8d7599ec385e1bbec89eab0335d305f2032b578a6ca31451cbd64e362b8b4",
+        "beforeGitBlob": "924042eb9a2e30daaf0f0b729c0b63fdcb3375c5",
+        "afterGitBlob": "e8ff028c8e65277d74b492b3b955e2c88b2ed0fa"
+      }
+    ]
+  ],
+  "shards": [
+    {
+      "name": "动物_1-guards-and-receipts.json",
+      "sha256": "aeb35e0fe0ddf64f75d026087fdb91b991678e947e70393648cdcfd2db34eb9a",
+      "candidateCount": 129
+    },
+    {
+      "name": "动物_2-guards-and-receipts.json",
+      "sha256": "76db6b4e0dd42fdcc49b47ff71008a890998b3f02a7d586b4d78b102724a5fb7",
+      "candidateCount": 134
+    },
+    {
+      "name": "化学_1-guards-and-receipts.json",
+      "sha256": "377222ecb18524d1e5004c280509f04c36f163aeeb19ec10136e194eb49248fb",
+      "candidateCount": 135
+    },
+    {
+      "name": "化学_2-guards-and-receipts.json",
+      "sha256": "03026ad5bb4a3153af68ecc1792e49afb8b8a53ece33695129baf977070a07eb",
+      "candidateCount": 120
+    },
+    {
+      "name": "医学_1-guards-and-receipts.json",
+      "sha256": "891c97db1f3784aa491c1fc76906f1d42a0ddb0eaf803be90821b50ed6232649",
+      "candidateCount": 104
+    },
+    {
+      "name": "医学_2-guards-and-receipts.json",
+      "sha256": "eb2e9d1f91ad3cc531c17f4d0f3ce59fd75f15ab9dc245486784908a51454ed2",
+      "candidateCount": 104
+    },
+    {
+      "name": "地学_1-guards-and-receipts.json",
+      "sha256": "b3e6d64b3e6efc410a39eb108c8e1e34276a53aba2832814006f27f604d60d89",
+      "candidateCount": 115
+    },
+    {
+      "name": "天文_1-guards-and-receipts.json",
+      "sha256": "f0cb532799f95e70c7748951584f0af53439754098a038ffade0f53031743c53",
+      "candidateCount": 120
+    },
+    {
+      "name": "数学_1-guards-and-receipts.json",
+      "sha256": "a219d0c214c13be47a0c67f8f443e53049cc942696b30ccb759c16169bd0f231",
+      "candidateCount": 119
+    },
+    {
+      "name": "植物_1-guards-and-receipts.json",
+      "sha256": "a6ae0819ba783640e65b06cfdc80da3153013464414d63560ca230837963eca4",
+      "candidateCount": 131
+    },
+    {
+      "name": "植物_2-guards-and-receipts.json",
+      "sha256": "e5067dad31d492b80c94ad17f9f18b2304c1ce67a89ce5bf474a25b2ef9401f6",
+      "candidateCount": 119
+    },
+    {
+      "name": "气象_1-guards-and-receipts.json",
+      "sha256": "ad0fdf413a480f5ee4357d232a85328b4443d9f9ac48eb3ddff84e2e63749b5d",
+      "candidateCount": 121
+    },
+    {
+      "name": "物理_1-guards-and-receipts.json",
+      "sha256": "2ff0b24ca417e5e191500139a553ab50cc5755a3e5da20ebe2ed27b4d3ea556c",
+      "candidateCount": 106
+    },
+    {
+      "name": "物理_2-guards-and-receipts.json",
+      "sha256": "8000a54e20886bc762bd646db9d60048bee9f895b9416e5ea53f86ba4d594fa1",
+      "candidateCount": 81
+    }
+  ],
+  "independentFinalAcceptance": {
+    "singlePages": 1638,
+    "uniquePaths": 1667,
+    "originalCardsStaticAndWholeEach": 4800,
+    "originalConceptCards": 3162,
+    "subjectCards": 1638,
+    "originalBodyPinyinOldImagesAndOtherBytesUnchanged": true,
+    "sourceAndFinalFrozenGitTreesVerified": true,
+    "old69AndPrior122Overlap": 0,
+    "fourHistoricalFigureSeparateCandidate": {
+      "paths": 13,
+      "staticViews": 8,
+      "newHistoricalFigures": 4,
+      "newModernCoverage": 0,
+      "receiptSHA256": "c5abdc9c2f50f81dbf158261b49101ae023d7a1166db472368cd8d0a4f3ada8e"
+    }
+  }
+}

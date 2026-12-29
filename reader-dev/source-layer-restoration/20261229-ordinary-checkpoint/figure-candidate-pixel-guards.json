@@ -1,0 +1,89 @@
+[
+  {
+    "vol": "动物_2",
+    "sourceOldID": 111,
+    "correctStableID": 111,
+    "printedPage": 182,
+    "rectPDFPoints": [
+      49.0,
+      100.0,
+      388.0,
+      315.0
+    ],
+    "physicalPDFPage": 196,
+    "pixelOperation": "original PDF 2x raster, crop",
+    "outsideMask": null,
+    "nativeSize": [
+      678,
+      430
+    ],
+    "sha256": "b9b82bfb9a8d7a4bc6f80dcb6d83bd3a91c86c1d5aaa4dd9d48f0171515b6cea",
+    "asset": "动物_2-111-p182-original-paper.png"
+  },
+  {
+    "vol": "地学_1",
+    "sourceOldID": 80,
+    "correctStableID": 80,
+    "printedPage": 190,
+    "rectPDFPoints": [
+      56.0,
+      135.0,
+      306.0,
+      683.0
+    ],
+    "physicalPDFPage": 203,
+    "pixelOperation": "original PDF 2x raster, rectangular crop, alpha clipping exclusively outside L-shaped original graphic",
+    "outsideMask": {
+      "pixelCoordinates": "x>=309 and y<818: transparent outside source graphic; no retained RGB changes",
+      "sourceRawCropSHA256": "9a69e4a1b7b79a8e3071ab763b409f52c6d4a2287187a4fe9c0e3a1430fe2715"
+    },
+    "nativeSize": [
+      500,
+      1096
+    ],
+    "sha256": "f5601169a2c25ee7c4ff152a73937aecbbe384d914f98d6001e4a42d1d386f15",
+    "asset": "地学_1-080-p190-original-paper.png"
+  },
+  {
+    "vol": "植物_1",
+    "sourceOldID": 97,
+    "correctStableID": 96,
+    "printedPage": 221,
+    "rectPDFPoints": [
+      364,
+      86,
+      650,
+      395
+    ],
+    "physicalPDFPage": 236,
+    "pixelOperation": "original PDF 2x raster, crop",
+    "outsideMask": null,
+    "nativeSize": [
+      572,
+      618
+    ],
+    "sha256": "6ecb0e70b5e9ed228c7b94f1e28a702919b36aa0f290c93825623afc1d77692a",
+    "asset": "植物_1-096-p221-original-paper.png"
+  },
+  {
+    "vol": "植物_1",
+    "sourceOldID": 99,
+    "correctStableID": 98,
+    "printedPage": 224,
+    "rectPDFPoints": [
+      68,
+      78,
+      267,
+      300
+    ],
+    "physicalPDFPage": 239,
+    "pixelOperation": "original PDF 2x raster, crop",
+    "outsideMask": null,
+    "nativeSize": [
+      398,
+      444
+    ],
+    "sha256": "cea02ad834a885b1e1ed6182e3f8bf031a3463344dc3cbfc229969ded07dc9bd",
+    "asset": "植物_1-098-p224-original-paper.png"
+  }
+]

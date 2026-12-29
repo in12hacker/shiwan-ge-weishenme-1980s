@@ -1,0 +1,288 @@
+{
+  "status": "isolated figure candidate; not approved or deployed",
+  "baseOrdinaryProgressCandidatePlanSHA256": "1c8e80ee926c578314e41cba8744d6921ed8d762aa06da9c40a76cc7e80f79b3",
+  "figureCandidatePlanSHA256": "d8d600c1ea43f8e723d689b41a7db63409bfd5df6bf66f2f1ec44d76113c5fa3",
+  "paths": [
+    {
+      "path": "电子版/data/vols/动物_2.js",
+      "beforeSHA256": "ee5a6fe7178b68bd6f9190a4d69494d05cd74af4bf34376343fd7687b3a9efb0",
+      "afterSHA256": "35f8f6a0941672773aa86a9c46d7d26159266a874be0ab90496e1343b3b400ce",
+      "beforeGitBlob": "d649b1ee6ac8f7c30d9e9e435b98c32f8aadbf0e",
+      "afterGitBlob": "ca05c7bd97fc90cd501bd2986b8c8f3f34ea03ea"
+    },
+    {
+      "path": "电子版/export/动物_2/111.html",
+      "beforeSHA256": "fe32b5e799d6f90c8dd71a7632f9ca55e9706d6db3efd51f58a6010a608805b0",
+      "afterSHA256": "512c2a016ba6913e274f2efcdc8778c0db8ef569079f60e7b7dc92e940c489d9",
+      "beforeGitBlob": "5b190f422cdba09dd7ed4da713acf63793ff2d4f",
+      "afterGitBlob": "5235c5a1b2aeb8007e25ca0eed9d500e390d66cf"
+    },
+    {
+      "path": "电子版/export/地学_1/080.html",
+      "beforeSHA256": "0eded798d0bc636ba3dbd6069537eca5a05c4cca0f65a4c6a840804146d63f07",
+      "afterSHA256": "45a12381fc66cde523dc2c56826b6cf6d026f8bd6d1d6a77ca973f6865e1af7a",
+      "beforeGitBlob": "ce74de6367468f219b8229c324a88b65dcedfd89",
+      "afterGitBlob": "f2fbc5663b976c081209bc3c384e04d558d524de"
+    },
+    {
+      "path": "电子版/export/植物_1/096.html",
+      "beforeSHA256": "74141b23962c1f2ed9bf90ea0f802b5645ef9d2ffda500ec92e75f8ae2ab34d7",
+      "afterSHA256": "65ad7c82101828c5ed07537a5daaa146df94103b8e974d3cacc85de2f64f4146",
+      "beforeGitBlob": "19e0d6e1dc5fa2730c81d902e3ffc8cc20b9c0fc",
+      "afterGitBlob": "c19d6afee7269bf1f27775555579e4af155bf678"
+    },
+    {
+      "path": "电子版/export/植物_1/098.html",
+      "beforeSHA256": "21f0dff10bfcfa082e1b95ff998db67146b00d55b154737c2a487c25793b1d7d",
+      "afterSHA256": "91110e5995eb5896859d3e1a5d5ef5d31c6d27f255325684ff6502fa6c2e607f",
+      "beforeGitBlob": "bb1113841949511acfb0ed4827480e093cf83861",
+      "afterGitBlob": "fa302c60228e982ce89a7b6f705e251d55d97b7d"
+    },
+    {
+      "path": "电子版/export/books/动物_2.html",
+      "beforeSHA256": "241778fd34cb9805ed97813f5c822f49a048610b7c7e30a3d9ec553b3d45cd2b",
+      "afterSHA256": "80434c60bc4bd941b66732b48f85a898dfee3778b377cf92ff5cd25469e6e4a5",
+      "beforeGitBlob": "7b39c719b219a9d30a2773abf9d6ced148a4f6be",
+      "afterGitBlob": "5bfa6e4dc7c6d6baff77f64535df9252e1ce07f6"
+    },
+    {
+      "path": "电子版/export/books/地学_1.html",
+      "beforeSHA256": "530bcf476461c6e0a19d19038fef79ca1694bf5ef3ca63cd51706801eade7c4c",
+      "afterSHA256": "056b7d727c163bd95bedbd876b3d10f64544139b690d6a94a7887d1e724658f0",
+      "beforeGitBlob": "286b1a91eb5d9b7003878738776e07b059146a6a",
+      "afterGitBlob": "422fff8b83784056ecb7329dda5f47f834d704ad"
+    },
+    {
+      "path": "电子版/export/books/植物_1.html",
+      "beforeSHA256": "6b00d29b3e718611a41a625d1098bd70f4a561e21e734e623348b99fbead2b1b",
+      "afterSHA256": "77d64be9e3a324b6b2ad06ae24519ccc045adf92615422b8cd72164cd3d74628",
+      "beforeGitBlob": "947510f339ae3a1042d40f8b7823d4636be804b8",
+      "afterGitBlob": "8dd475d332f3bce748770a2ad4685b4fd5ebe75e"
+    },
+    {
+      "path": "电子版/assets/illus/动物_2/p182_original-porcupine-leopard-paper-archive.png",
+      "beforeSHA256": null,
+      "beforeGitBlob": null,
+      "afterSHA256": "b9b82bfb9a8d7a4bc6f80dcb6d83bd3a91c86c1d5aaa4dd9d48f0171515b6cea",
+      "afterGitBlob": "304f8520808f57bf8ca25e7098d64faaba6ae4aa"
+    },
+    {
+      "path": "电子版/assets/illus/地学_1/p190_original-deep-sea-nodules-paper-archive.png",
+      "beforeSHA256": null,
+      "beforeGitBlob": null,
+      "afterSHA256": "f5601169a2c25ee7c4ff152a73937aecbbe384d914f98d6001e4a42d1d386f15",
+      "afterGitBlob": "8eb3e06abf96f91d4a6ec9d7bac53303347fbcdb"
+    },
+    {
+      "path": "电子版/assets/illus/植物_1/p221_original-ginseng-root-paper-archive.png",
+      "beforeSHA256": null,
+      "beforeGitBlob": null,
+      "afterSHA256": "6ecb0e70b5e9ed228c7b94f1e28a702919b36aa0f290c93825623afc1d77692a",
+      "afterGitBlob": "382526db7471613b4c94e2a8849ae16fd19547a8"
+    },
+    {
+      "path": "电子版/assets/illus/植物_1/p224_original-mint-packaging-paper-archive.png",
+      "beforeSHA256": null,
+      "beforeGitBlob": null,
+      "afterSHA256": "cea02ad834a885b1e1ed6182e3f8bf031a3463344dc3cbfc229969ded07dc9bd",
+      "afterGitBlob": "01d9583720376fa39ce7c682be36a73ad49d76b3"
+    },
+    {
+      "path": "电子版/data/illus.js",
+      "beforeGitBlob": "b3d97fd546def9db66643d89ab2e08bdd6db61e0",
+      "afterSHA256": "4db1e7c52ee230d1d81c95f644bc5d2eb163629e1365e98bf9cb4a1f3236b4d9",
+      "afterGitBlob": "0bbc9dee11af55953e893364506a6ec704e375c7"
+    }
+  ],
+  "views": [
+    {
+      "view": "single",
+      "id": 111,
+      "vol": "动物_2",
+      "beforeSHA256": "fe32b5e799d6f90c8dd71a7632f9ca55e9706d6db3efd51f58a6010a608805b0",
+      "afterSHA256": "512c2a016ba6913e274f2efcdc8778c0db8ef569079f60e7b7dc92e940c489d9",
+      "oldFigures": 2,
+      "newFigures": 3,
+      "oldRuby": 568,
+      "newRuby": 568,
+      "newFigureSHA256": "1bc3fb5664e1cb4335b287db044cc92ba7e15f7f06baf00b1fc88c8083543899",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "cf4a895058c009c09276e2f619f33d683b5a3cd393b4bc7d19de95ef5e2fa79f",
+          "afterSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "beforeChars": 328,
+          "afterChars": 0
+        },
+        {
+          "beforeSHA256": "2f61a67c11214a5ea9e605fadba93083c462fe914dd54464097c7172cc230a2b",
+          "afterSHA256": "024a8e9076ca8c191970c5007728f7fe45cae0fc094f52115bf35c358619925c",
+          "beforeChars": 4917,
+          "afterChars": 5438
+        },
+        {
+          "beforeSHA256": "d1ebfd0b2edffcd509d2d21ecd09ccb518c678e489e89f0451a2ee2f1e5d0b16",
+          "afterSHA256": "aac844fc2d55c61c22447de74e9605a561a0efaf7badf09d6251eb605f39d801",
+          "beforeChars": 151,
+          "afterChars": 350
+        }
+      ]
+    },
+    {
+      "view": "single",
+      "id": 80,
+      "vol": "地学_1",
+      "beforeSHA256": "0eded798d0bc636ba3dbd6069537eca5a05c4cca0f65a4c6a840804146d63f07",
+      "afterSHA256": "45a12381fc66cde523dc2c56826b6cf6d026f8bd6d1d6a77ca973f6865e1af7a",
+      "oldFigures": 2,
+      "newFigures": 3,
+      "oldRuby": 889,
+      "newRuby": 889,
+      "newFigureSHA256": "cd4b40904d6f50273510196b34d35d932e906263ee4dbf9ef96fbcf706d39fd2",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "352056db38f0afc6bdf13f564eea08522085c4d4726ef66dbe141506d05b4f12",
+          "afterSHA256": "c8eb169fc08e1a98220cc5d0c0656867b8ac0830693b728eb0313f94d52ddca8",
+          "beforeChars": 151,
+          "afterChars": 345
+        }
+      ]
+    },
+    {
+      "view": "single",
+      "id": 96,
+      "vol": "植物_1",
+      "beforeSHA256": "74141b23962c1f2ed9bf90ea0f802b5645ef9d2ffda500ec92e75f8ae2ab34d7",
+      "afterSHA256": "65ad7c82101828c5ed07537a5daaa146df94103b8e974d3cacc85de2f64f4146",
+      "oldFigures": 3,
+      "newFigures": 4,
+      "oldRuby": 559,
+      "newRuby": 559,
+      "newFigureSHA256": "cf7eb2a2c38d7900cb5e39601ccfa877be9dbfa342b347712169ce6e0184afca",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "bcc18ebdb388867920b1819f11c5d6626515ead852e07a4783f24bb866050691",
+          "afterSHA256": "5f361a7e7dd9aa866a2b5cb6cc8e00484ac576c5a99b69ffb32302be575f7457",
+          "beforeChars": 258,
+          "afterChars": 438
+        }
+      ]
+    },
+    {
+      "view": "single",
+      "id": 98,
+      "vol": "植物_1",
+      "beforeSHA256": "21f0dff10bfcfa082e1b95ff998db67146b00d55b154737c2a487c25793b1d7d",
+      "afterSHA256": "91110e5995eb5896859d3e1a5d5ef5d31c6d27f255325684ff6502fa6c2e607f",
+      "oldFigures": 2,
+      "newFigures": 3,
+      "oldRuby": 544,
+      "newRuby": 544,
+      "newFigureSHA256": "17a40e3e6519e7bf9d04a569dbd8311afe10486bc584a0b533265574716122e4",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "020b5a0228d917cad771133ed166da08c87a04375bfe395be543d43a4bdbd2d0",
+          "afterSHA256": "56317b80d098fa9a7377c2bec864ad0341175cde85a83517a226a87ce064e52c",
+          "beforeChars": 42,
+          "afterChars": 268
+        }
+      ]
+    },
+    {
+      "view": "book",
+      "id": 111,
+      "vol": "动物_2",
+      "beforeSHA256": "8bdf6eb14efc80d28a5c54e97778b1fc613370d23a0298bd9d25d366c70e8c24",
+      "afterSHA256": "00ef45447e4320c74b98b7f0aadef50f82b3c5daf21b3992ed96b7290b0b3ee2",
+      "oldFigures": 2,
+      "newFigures": 3,
+      "oldRuby": 568,
+      "newRuby": 568,
+      "newFigureSHA256": "1bc3fb5664e1cb4335b287db044cc92ba7e15f7f06baf00b1fc88c8083543899",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "cf4a895058c009c09276e2f619f33d683b5a3cd393b4bc7d19de95ef5e2fa79f",
+          "afterSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "beforeChars": 328,
+          "afterChars": 0
+        },
+        {
+          "beforeSHA256": "2f61a67c11214a5ea9e605fadba93083c462fe914dd54464097c7172cc230a2b",
+          "afterSHA256": "024a8e9076ca8c191970c5007728f7fe45cae0fc094f52115bf35c358619925c",
+          "beforeChars": 4917,
+          "afterChars": 5438
+        },
+        {
+          "beforeSHA256": "d1ebfd0b2edffcd509d2d21ecd09ccb518c678e489e89f0451a2ee2f1e5d0b16",
+          "afterSHA256": "aac844fc2d55c61c22447de74e9605a561a0efaf7badf09d6251eb605f39d801",
+          "beforeChars": 151,
+          "afterChars": 350
+        }
+      ]
+    },
+    {
+      "view": "book",
+      "id": 80,
+      "vol": "地学_1",
+      "beforeSHA256": "149b0f2dcb31eeed94c9a603921d61a1dab8603e1f9dbcd4f6fc8340769712ff",
+      "afterSHA256": "955bf81aeb579bb7ab7ae86956e9dedfa186a3adafaa79bae6392a6c2e27cb16",
+      "oldFigures": 2,
+      "newFigures": 3,
+      "oldRuby": 889,
+      "newRuby": 889,
+      "newFigureSHA256": "cd4b40904d6f50273510196b34d35d932e906263ee4dbf9ef96fbcf706d39fd2",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "352056db38f0afc6bdf13f564eea08522085c4d4726ef66dbe141506d05b4f12",
+          "afterSHA256": "c8eb169fc08e1a98220cc5d0c0656867b8ac0830693b728eb0313f94d52ddca8",
+          "beforeChars": 151,
+          "afterChars": 345
+        }
+      ]
+    },
+    {
+      "view": "book",
+      "id": 96,
+      "vol": "植物_1",
+      "beforeSHA256": "6f32bb352c9d73955d0c385f5c622303114d18e098c9c0a65ef1d9ba1b513f1a",
+      "afterSHA256": "afb3002eba8a0dea6f10f1b0d4274a633e2bd1e46031e526c3654565779428d1",
+      "oldFigures": 3,
+      "newFigures": 4,
+      "oldRuby": 559,
+      "newRuby": 559,
+      "newFigureSHA256": "cf7eb2a2c38d7900cb5e39601ccfa877be9dbfa342b347712169ce6e0184afca",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "bcc18ebdb388867920b1819f11c5d6626515ead852e07a4783f24bb866050691",
+          "afterSHA256": "5f361a7e7dd9aa866a2b5cb6cc8e00484ac576c5a99b69ffb32302be575f7457",
+          "beforeChars": 258,
+          "afterChars": 438
+        }
+      ]
+    },
+    {
+      "view": "book",
+      "id": 98,
+      "vol": "植物_1",
+      "beforeSHA256": "d833610289d402c82f15d5fd05f733d1ca71e5731e595e11f9db80128f1ae671",
+      "afterSHA256": "42b572110bd6325d2db68cf0f045b7c939471badad8aaa074deff78937c1f9c2",
+      "oldFigures": 2,
+      "newFigures": 3,
+      "oldRuby": 544,
+      "newRuby": 544,
+      "newFigureSHA256": "17a40e3e6519e7bf9d04a569dbd8311afe10486bc584a0b533265574716122e4",
+      "exactLocalEdits": [
+        {
+          "beforeSHA256": "020b5a0228d917cad771133ed166da08c87a04375bfe395be543d43a4bdbd2d0",
+          "afterSHA256": "56317b80d098fa9a7377c2bec864ad0341175cde85a83517a226a87ce064e52c",
+          "beforeChars": 42,
+          "afterChars": 268
+        }
+      ]
+    }
+  ],
+  "allExistingImagesAndRubyRetained": true,
+  "newPaperArchiveImages": 4,
+  "newModernImageCoverage": 0,
+  "existingModernNoteMovedOnce": true,
+  "publish": false
+}

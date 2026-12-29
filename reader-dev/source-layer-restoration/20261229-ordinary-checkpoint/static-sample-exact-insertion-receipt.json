@@ -1,0 +1,418 @@
+[
+  {
+    "volume": "物理_2",
+    "id": 126,
+    "path": "电子版/export/物理_2/126.html",
+    "beforeSHA256": "0d18316b381c55afbb6427ed2e8f6a9b6e388dd46b975427f7f0cef3b9c17726",
+    "afterSHA256": "f9ba7918b2ee5625e0101d76ef6dd607ffff8b815617b29771cab378d820355a",
+    "beforeGitBlob": "56994e859c1dc6fb034c81d4942b25a780e2549c",
+    "afterGitBlob": "43e2fc6a9af6f846b7fc8842c0730fc194967cad",
+    "inserted": [
+      [
+        "concept",
+        "molecule"
+      ],
+      [
+        "concept",
+        "body"
+      ],
+      [
+        "subject",
+        "物理"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 3687,
+    "insertTextSHA256": "6d6b65466f978952c4a2afe707a4ccd3b4ac1aaff9875ab78e07a2a3f293e566"
+  },
+  {
+    "volume": "动物_1",
+    "id": 1,
+    "path": "电子版/export/动物_1/001.html",
+    "beforeSHA256": "dc4dd187dcb69d9fd40d8c9e0489297bb39ea08bc5cd16bf74273337250b485a",
+    "afterSHA256": "d599e10d0072d2517604a07317bdb8b1aca7ed806a9bef710c9ef992f5d97fbb",
+    "beforeGitBlob": "f308dd42d1cb7dcc6a0c6b104a448118846cc0b6",
+    "afterGitBlob": "167bdd3264e99b9bd82568e2f2dde165158b4113",
+    "inserted": [
+      [
+        "concept",
+        "evolution"
+      ],
+      [
+        "concept",
+        "animal"
+      ],
+      [
+        "subject",
+        "动物"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 43265,
+    "insertTextSHA256": "7f7118b895be66bba3aa6e926829559a9a45bc5117916fcb3260bf4eb86cad3f"
+  },
+  {
+    "volume": "动物_2",
+    "id": 1,
+    "path": "电子版/export/动物_2/001.html",
+    "beforeSHA256": "1113bd3aff039b14871b95037f74716ac2ac0fc07b69fa3e745cf3939f740920",
+    "afterSHA256": "0bd595d164dc7039ffad10f18084787cdfa0d90e120e356797582da9954bba95",
+    "beforeGitBlob": "ef594b7f497e8ade327c0e0c290c5f3b5c05fafa",
+    "afterGitBlob": "119e402d6d0c3a1077c5c8b9bd1e254cddfab863",
+    "inserted": [
+      [
+        "concept",
+        "evolution"
+      ],
+      [
+        "concept",
+        "animal"
+      ],
+      [
+        "subject",
+        "动物"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 37041,
+    "insertTextSHA256": "7f7118b895be66bba3aa6e926829559a9a45bc5117916fcb3260bf4eb86cad3f"
+  },
+  {
+    "volume": "化学_1",
+    "id": 1,
+    "path": "电子版/export/化学_1/001.html",
+    "beforeSHA256": "81d100fca99681719af934a34d93ee741720831192eab08ff84a10ec47e34419",
+    "afterSHA256": "58242a474d073524e7472ed1cf9a09cde52fa50962acb660c27277afb28c2f1f",
+    "beforeGitBlob": "ee5888eada7e80d110b26cfa7d651a8f171e052a",
+    "afterGitBlob": "26489e7b1d90d8d9fdea6af8c56aa10f2aedf39e",
+    "inserted": [
+      [
+        "concept",
+        "molecule"
+      ],
+      [
+        "concept",
+        "sound"
+      ],
+      [
+        "subject",
+        "化学"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 18229,
+    "insertTextSHA256": "593d97664ddd98585d00f0972f36b6eace750daf6471db8b800a5686d327e632"
+  },
+  {
+    "volume": "化学_2",
+    "id": 1,
+    "path": "电子版/export/化学_2/001.html",
+    "beforeSHA256": "fb4e38edf51cea4c8ec25906b8e645d704ea2e16357568735ae2e4f528efcc00",
+    "afterSHA256": "038b60864de337463abd4b485225fb7127f1543a61c52254f255e73a6f3c2503",
+    "beforeGitBlob": "45f9f962a79fba4d4513843d2b44a943f8c48aab",
+    "afterGitBlob": "6fcc28010020589096182bb0134c71d4e7d9d3df",
+    "inserted": [
+      [
+        "concept",
+        "energy"
+      ],
+      [
+        "concept",
+        "tech"
+      ],
+      [
+        "subject",
+        "化学"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 45101,
+    "insertTextSHA256": "44d0633d742f3748e667ef26d1f65c5d7ac862876944973b9111274dc58f8542"
+  },
+  {
+    "volume": "医学_1",
+    "id": 1,
+    "path": "电子版/export/医学_1/001.html",
+    "beforeSHA256": "72dd96ebe3ad93431eac2f664b4d0f0c6a8a84484b6f98594494abecd7700e6e",
+    "afterSHA256": "b957d643c62239dddcfefd70ee17baba004fd99db2cbad1d4e005096d6255ccb",
+    "beforeGitBlob": "92e9d0945c9ca73df2e50c5faa1e2f2962d2926a",
+    "afterGitBlob": "0a00a57e7e58cebbbf3987cab244387c6ce13494",
+    "inserted": [
+      [
+        "concept",
+        "sense"
+      ],
+      [
+        "concept",
+        "body"
+      ],
+      [
+        "subject",
+        "医学"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 35782,
+    "insertTextSHA256": "bd0c4c0da7621505af2184e793ce16ff0e5049a134841d9205f9d63b0458f8e5"
+  },
+  {
+    "volume": "医学_2",
+    "id": 1,
+    "path": "电子版/export/医学_2/001.html",
+    "beforeSHA256": "9f14c39cb7303dbf71fd6f795adb5796f9d66c6714d7ffe435ad1ba6ab2eb153",
+    "afterSHA256": "9dc1b68f7766490680b10e7864d31d9be4d906b036a006b98e7041f377b8a073",
+    "beforeGitBlob": "10a138bab6b228cda230344a6d4b3b56a85d93c7",
+    "afterGitBlob": "56d7940122c5d3ec2475363edf1416083c109b1d",
+    "inserted": [
+      [
+        "concept",
+        "light"
+      ],
+      [
+        "concept",
+        "sound"
+      ],
+      [
+        "subject",
+        "医学"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 26153,
+    "insertTextSHA256": "983144d9236624a037e9008e68fb0eb832a462a62ab2b100c5c017c5d33843ef"
+  },
+  {
+    "volume": "地学_1",
+    "id": 1,
+    "path": "电子版/export/地学_1/001.html",
+    "beforeSHA256": "efd0bf8d1e7c76850942f32d19acb42e847dd035421c84d5e9348c0ffcab19ed",
+    "afterSHA256": "df0d3600f1e4c2fffa4f6bb75f5f5c674f5a564eac0232712319d456c01724fe",
+    "beforeGitBlob": "83590a58ed4c32a74dab2834b7d3eecf914e98c9",
+    "afterGitBlob": "6e63e168ea17882ff9925c3d2cd0a2638e6b4683",
+    "inserted": [
+      [
+        "concept",
+        "earth"
+      ],
+      [
+        "concept",
+        "molecule"
+      ],
+      [
+        "subject",
+        "地学"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 31718,
+    "insertTextSHA256": "b8a37b23bed19c64b6065f2c11dbb716150d8f52d5155f6becffc0bb2ce8819d"
+  },
+  {
+    "volume": "天文_1",
+    "id": 1,
+    "path": "电子版/export/天文_1/001.html",
+    "beforeSHA256": "dc5f1d83f5fd1abf51eaad34d228bbf0adc199d468d4a784e74a8c6507f72d56",
+    "afterSHA256": "7dcd05926a23f206179460226050d944e171a85f3c20ed941295478f98c269dd",
+    "beforeGitBlob": "b9a763f50d3cb13974742b7a981ec1fd8e95a5d2",
+    "afterGitBlob": "c946fe6b6faab37408003eb3e88c4112fc1694f5",
+    "inserted": [
+      [
+        "concept",
+        "astro"
+      ],
+      [
+        "concept",
+        "earth"
+      ],
+      [
+        "subject",
+        "天文"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 51307,
+    "insertTextSHA256": "54423e015ab9f62f5f6a26c4fe37205e19245283b26f63a2621132a19c342452"
+  },
+  {
+    "volume": "数学_1",
+    "id": 1,
+    "path": "电子版/export/数学_1/001.html",
+    "beforeSHA256": "de1d7d0acb1fbd6644896244cdc1171c681f21ed0addb7dfc68574350117f336",
+    "afterSHA256": "a8cf833d7b8576dbbf0cfb9ce2b44da238a84bcfe405861bfe1f015ba9af70c9",
+    "beforeGitBlob": "a7d09ce861109c1e6182d4964b2dc2617970b29b",
+    "afterGitBlob": "87f8a2502641e9a2a25a88c8ab6015540e06d85e",
+    "inserted": [
+      [
+        "concept",
+        "math"
+      ],
+      [
+        "subject",
+        "数学"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 36491,
+    "insertTextSHA256": "e94caffe4ec44b7555d3f9f87709c78321e4fedc5038f5b6feaa71d4d02c1050"
+  },
+  {
+    "volume": "植物_1",
+    "id": 1,
+    "path": "电子版/export/植物_1/001.html",
+    "beforeSHA256": "1b4fb0d94c0b56d5c35b9d4154bbf5e757e7225ce87d5565fcecae8d3e41f4fb",
+    "afterSHA256": "3611f314d36e4fee669224fe24c71bbf7b61c073b4e2bed149edeb0fd3e42772",
+    "beforeGitBlob": "b6f710eefd97a741034bfb9313372f69e0243e26",
+    "afterGitBlob": "eb32ec10419dbdff14c01c1003152b81a349a9a7",
+    "inserted": [
+      [
+        "concept",
+        "cell"
+      ],
+      [
+        "concept",
+        "animal"
+      ],
+      [
+        "subject",
+        "植物"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 34158,
+    "insertTextSHA256": "a1d703d893045183cd96bf879d7287c8adfbc30ffdc4d9facd6dd49c0e02085b"
+  },
+  {
+    "volume": "植物_2",
+    "id": 1,
+    "path": "电子版/export/植物_2/001.html",
+    "beforeSHA256": "e07d07690ad44bb2683dc4a21840ad8fedb244924be2325c883d6f4300b421f1",
+    "afterSHA256": "240bc1ba5aeda406c76b3b4a140513b546f689823bbff7aa4f0db7b3446b8944",
+    "beforeGitBlob": "38767b0a1822903e978f02e5cd947251c797cdd1",
+    "afterGitBlob": "f72b61bcc4335899d19e18bb243ddae1a428505f",
+    "inserted": [
+      [
+        "concept",
+        "agri"
+      ],
+      [
+        "concept",
+        "cell"
+      ],
+      [
+        "subject",
+        "植物"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 21742,
+    "insertTextSHA256": "46e3e4045111527c1e078c3151560b7c22f840ea3c6c388a22a7c1f6987ba5ba"
+  },
+  {
+    "volume": "气象_1",
+    "id": 1,
+    "path": "电子版/export/气象_1/001.html",
+    "beforeSHA256": "9786d644d976f6440ec3947aa8caed885c6cdae245b60d5fbc2fcc1bc9654d59",
+    "afterSHA256": "04ab8378f1024563fc27fa728d16550b17514dcc474f776d5aefc88b1bb7851f",
+    "beforeGitBlob": "2ae7d9f0d9e160604fcee6347f54d07308e4cce8",
+    "afterGitBlob": "91cc64c15107db821097e1206cec78179e3cc15f",
+    "inserted": [
+      [
+        "concept",
+        "earth"
+      ],
+      [
+        "concept",
+        "gas"
+      ],
+      [
+        "subject",
+        "气象"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 41951,
+    "insertTextSHA256": "7e68fa5c884a4131716e3f4c3277d96a433cfc28665bec0a0ea260fdb7134ff2"
+  },
+  {
+    "volume": "物理_1",
+    "id": 1,
+    "path": "电子版/export/物理_1/001.html",
+    "beforeSHA256": "b4fdfb35814ab8cffe2df581cf24983cadb68c795d67762c33350b8baee8ff38",
+    "afterSHA256": "cd71f1dd98bfb4817605799b7b387c545c717909e8c8a272882f5adc764e8617",
+    "beforeGitBlob": "ab14373eff2f8bf2408e08cd31c335bebb9b5ce4",
+    "afterGitBlob": "b365575420391495b3b9fd0a298c9c1ac6e8df48",
+    "inserted": [
+      [
+        "concept",
+        "motion"
+      ],
+      [
+        "concept",
+        "earth"
+      ],
+      [
+        "subject",
+        "物理"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 20798,
+    "insertTextSHA256": "c80ee75a3d37526131bc2f0e8e867db07c13e7112dd6c478451764f4abf7b9c8"
+  },
+  {
+    "volume": "物理_2",
+    "id": 2,
+    "path": "电子版/export/物理_2/002.html",
+    "beforeSHA256": "755148eb3d98813c69c10cd8546df355eed8b7036d756d94984cd04b841ae84f",
+    "afterSHA256": "7991c63d3705d4468b9012dfc5660e0fef48574f18da00a6456dde876f2d676e",
+    "beforeGitBlob": "af810852ea9bb8b1daa3aa060fbe644e82979585",
+    "afterGitBlob": "8fd8431be117188aedbcb9d264fb4b8dd780a5ae",
+    "inserted": [
+      [
+        "concept",
+        "energy"
+      ],
+      [
+        "concept",
+        "heat"
+      ],
+      [
+        "subject",
+        "物理"
+      ]
+    ],
+    "alreadyPresent": [],
+    "inverseExact": true,
+    "oldImageMarkupAndRubyUnchanged": true,
+    "insertCharOffset": 12271,
+    "insertTextSHA256": "8d2eecb6ae86798323db771e7fa16e645c4c8a21a41d18f3c3da084c3961617d"
+  }
+]

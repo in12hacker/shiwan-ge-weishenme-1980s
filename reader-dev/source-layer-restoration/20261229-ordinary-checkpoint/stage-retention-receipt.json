@@ -1,0 +1,32 @@
+{
+  "state": "isolated draft, awaiting independent reader review and normal future approval; no refs",
+  "planSHA256": "1c8e80ee926c578314e41cba8744d6921ed8d762aa06da9c40a76cc7e80f79b3",
+  "sourceAuditSHA256": "cef8c03608a75c2903540420f14ff207e0bf6f5fde05f18722c4075150804e2a",
+  "scope": {
+    "articleCandidates": 1638,
+    "held": 280,
+    "old69untouched": 68,
+    "pending122untouched": 117,
+    "actualProtectedUntouched": 0,
+    "restoredConceptReferences": 3162,
+    "subjectFallbackRestorations": 1631,
+    "bookInsertedCards": 4800
+  },
+  "verifiedSets": {
+    "candidateUniqueIDs": 1638,
+    "oldDeniedAll69NotIncluded": 69,
+    "pendingSignedAll122NotIncluded": 122,
+    "overlap": 0
+  },
+  "readyDataWholeAndPrintFiles": 29,
+  "actualStaticMaterialized": 15,
+  "remainingStaticToMaterializeBeforeApproval": 1623,
+  "staticReceiptSHA256": "d2155494a6f98078c6012cc7cd81e5e7a0600165fc4c257b5060afc497623ce4",
+  "scripts": {
+    "whole-original-layer-audit.py": "2b2766adf747ebf74d550dc01b191bad096778a0489316306321b5ae624d3065",
+    "progress-evidence-audit.py": "1bd3839b7c400151d0e7205e3853c4b191436e4de373ecbbf08bbf4eea991d2e",
+    "ordinary-progress-stage.py": "03326eaf4f0a547748e29b55bb3ed8895a036c074c1c132aeb371c74e8b862d6",
+    "apply_single.py": "36d8e4553f9f3c983c20cf7fac064826ef3064d59dbf3dcaa1a11374ee3e6baa"
+  },
+  "condition": "base exact final a9e/c047 only after old chain actual success, source ordinary registry 35 records only, old body and original assets unchanged. Materialize remaining exact guarded singles and independent four-endpoint review before native authorization."
+}

@@ -1,0 +1,1044 @@
+{
+  "status": "read-only original layer difference audit; exact character/hash measurements, not a conclusion of full paper fidelity",
+  "upstreamSource": "live upstream exact Git f30 ancestor",
+  "liveSource": "live fork exact Git 785ca",
+  "refs": {
+    "upstream": "f30cff6ffc1b07bced870e3d8c35ce23da5547e1",
+    "live": "785ca47229b416080734481506ba190873df27bd",
+    "master": "53ea300a604789bced3f58d0f4989f26cc040cf5",
+    "middle": "e298a0df8deb7e36445ccb76dfa7588abf693b28",
+    "final": "a9e44faa360be0bd3c5f386476b36c7df8c8f165"
+  },
+  "scopeTotals": {
+    "scope": {
+      "whole_explicit": 1717,
+      "processed_type_unknown": 26,
+      "partial_explicit": 175
+    },
+    "electronic": {
+      "explicit_paper_no_change_no_candidate": 439,
+      "rendered_candidate_with_delta": 1188,
+      "decision_prepared_not_rendered_or_no_delta": 36,
+      "no_exact_electronic_decision_reconstructed": 211,
+      "draft_only_pending_candidate": 44
+    },
+    "publication": {
+      "not_in_these_confirmed_paper_batches": 689,
+      "B16_49_plus_132_confirmed_online_decision": 888,
+      "B112_new_independent_candidate_pending_generation": 1,
+      "B72_76_confirmed_online_decision": 25,
+      "B61_66_confirmed_online_decision": 31,
+      "B85_88_confirmed_online_decision": 43,
+      "B56_60_confirmed_online_decision": 19,
+      "B77_80_native_rejected_bundle_unpublished": 38,
+      "B68_71_confirmed_online_decision": 22,
+      "B81_84_confirmed_online_decision": 35,
+      "B50_55_confirmed_online_decision": 33,
+      "B94_97_confirmed_online_decision": 9,
+      "B83_partial_scope_no_public_candidate": 3,
+      "B89_93_confirmed_online_decision": 20,
+      "B87_partial_scope_no_public_candidate": 2,
+      "B91_existing_safe_pinyin_gap_deferred": 1,
+      "B83_existing_anchor_and_safety_only_deferred": 1,
+      "B34_31_rejected_unpublished": 31,
+      "B118_124_new_independent_candidate_pending_generation": 3,
+      "B99_105_confirmed_online_decision": 13,
+      "B127_new_independent_candidate_pending_generation": 1,
+      "B109_new_independent_candidate_pending_generation": 7,
+      "B129_new_independent_candidate_pending_generation": 1,
+      "B116_new_independent_candidate_pending_generation": 2
+    },
+    "durableV5Whole": 717,
+    "reconstructedReportedWhole": 229,
+    "newFreshWhole": 771,
+    "newFreshPartial": 66,
+    "explicitNoChange": 439,
+    "newNoFurtherDifferenceExistingCandidate": 53,
+    "pendingPriorApprovedRevisions": 33,
+    "pendingPriorApprovedRevisionsB99_101": 15,
+    "reconstructedReportedPartial": 11
+  },
+  "currentStableIDCount": 1918,
+  "sourceStableIDCount": 1829,
+  "bodyClasses": {
+    "exact_original_paragraphs": 621,
+    "layout_boundary_only": 171,
+    "short_textual_variants_OCR_candidate_not_inferred": 654,
+    "punctuation_or_spacing_only": 113,
+    "substantive_deletion_replacement_or_relocation": 203,
+    "substantive_insertion_or_restoration": 67,
+    "recovered_stableID_absent_in_upstream_data": 89
+  },
+  "scopeByBodyClass": {
+    "exact_original_paragraphs": {
+      "whole_explicit": 562,
+      "processed_type_unknown": 7,
+      "partial_explicit": 52
+    },
+    "layout_boundary_only": {
+      "whole_explicit": 165,
+      "partial_explicit": 6
+    },
+    "short_textual_variants_OCR_candidate_not_inferred": {
+      "whole_explicit": 627,
+      "partial_explicit": 23,
+      "processed_type_unknown": 4
+    },
+    "punctuation_or_spacing_only": {
+      "whole_explicit": 112,
+      "partial_explicit": 1
+    },
+    "substantive_deletion_replacement_or_relocation": {
+      "whole_explicit": 110,
+      "partial_explicit": 80,
+      "processed_type_unknown": 13
+    },
+    "substantive_insertion_or_restoration": {
+      "whole_explicit": 60,
+      "processed_type_unknown": 1,
+      "partial_explicit": 6
+    },
+    "recovered_stableID_absent_in_upstream_data": {
+      "partial_explicit": 7,
+      "whole_explicit": 81,
+      "processed_type_unknown": 1
+    }
+  },
+  "pendingSignedIDs": 122,
+  "priorNativeRejectedIDs": 69,
+  "unresolvedPaperIDs": 26,
+  "pendingSignedRepresented": 122,
+  "actuallyFrozenFinalBodyChangedVsLive": 97,
+  "mappingReviewRequired": 0,
+  "exactRelocationIDCount": 10,
+  "noteCounts": {
+    "progress": {
+      "articlesWithSourceRecords": 1829,
+      "articlesWithRecordLossOrReplacement": 1823,
+      "sourceRecords": 3537,
+      "exactRetained": 12,
+      "oldExactMissingOrReplaced": 3525,
+      "newExactRecords": 0
+    },
+    "topicProgress": {
+      "articlesWithSourceRecords": 0,
+      "articlesWithRecordLossOrReplacement": 0,
+      "sourceRecords": 0,
+      "exactRetained": 0,
+      "oldExactMissingOrReplaced": 0,
+      "newExactRecords": 0
+    },
+    "notes": {
+      "articlesWithSourceRecords": 0,
+      "articlesWithRecordLossOrReplacement": 0,
+      "sourceRecords": 0,
+      "exactRetained": 0,
+      "oldExactMissingOrReplaced": 0,
+      "newExactRecords": 2786
+    },
+    "paperCorrections": {
+      "articlesWithSourceRecords": 0,
+      "articlesWithRecordLossOrReplacement": 0,
+      "sourceRecords": 0,
+      "exactRetained": 0,
+      "oldExactMissingOrReplaced": 0,
+      "newExactRecords": 808
+    },
+    "paperSafetyTail": {
+      "articlesWithSourceRecords": 0,
+      "articlesWithRecordLossOrReplacement": 0,
+      "sourceRecords": 0,
+      "exactRetained": 0,
+      "oldExactMissingOrReplaced": 0,
+      "newExactRecords": 216
+    }
+  },
+  "figureAndLayout": {
+    "matchedSourceAndCurrentBookSections": 1829,
+    "withSourceFigureRefs": 1245,
+    "withOldRefsMissingSamePath": 843,
+    "sourceFigureRefs": 1892,
+    "sourceFigureRefsRetainedExactPath": 692,
+    "oldFigureRefsNotReferencedExactPath": 1200,
+    "missingReferenceButSameBlobAssetRetained": 1138,
+    "sourceProgressHeading": 1829,
+    "sourceHeadingAbsentLive": 7
+  },
+  "fileEvidence": [
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/动物_2.js",
+      "bytes": 797478,
+      "sha256": "1791c99c6374b44555b95602352346874e6edba4851bfc767dc43b163d6fd9c6",
+      "gitBlob": "aa285a8e46d2421c0062986efed7fa442c80089e",
+      "expectedGitBlob": "aa285a8e46d2421c0062986efed7fa442c80089e"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/动物_2.html",
+      "bytes": 3219638,
+      "sha256": "3297ffc98e594159629b39d82f5c0fda61dfada73cfbfbe973391afa2dc27713",
+      "gitBlob": "ed08364cd277da8f3e277651660572764f034ac1",
+      "expectedGitBlob": "ed08364cd277da8f3e277651660572764f034ac1"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/动物_2.js",
+      "bytes": 924587,
+      "sha256": "074897b97f787f7e7efff37c9bf0cf2879bd108e521d7fdf290a04ab0a1b0666",
+      "gitBlob": "9f4d45304c8a365e500051e52297f4d17e04486f",
+      "expectedGitBlob": "9f4d45304c8a365e500051e52297f4d17e04486f"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/动物_2.html",
+      "bytes": 3479159,
+      "sha256": "2b6bd4844d5d706638e4ed5df347da0b6d094bc4622dec8218206e3d2075e4fc",
+      "gitBlob": "9d650664f5bfa6bebe529ba8d423fdb81e9d549b",
+      "expectedGitBlob": "9d650664f5bfa6bebe529ba8d423fdb81e9d549b"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/动物_1.js",
+      "bytes": 843906,
+      "sha256": "5bef663a66239cc8501556dc429e571b968100a91aac3d5b874cd0e765f24a6c",
+      "gitBlob": "ac04f9b29c757246df8b17eb5f57eb71108491d7",
+      "expectedGitBlob": "ac04f9b29c757246df8b17eb5f57eb71108491d7"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/动物_1.html",
+      "bytes": 3392085,
+      "sha256": "95a8ed3af62c4d02bfe2b1896a6ef012c3037123738fed92bebdf704915662ec",
+      "gitBlob": "9def60a4f1ff6f0374f4e0141549f2cfa43abd97",
+      "expectedGitBlob": "9def60a4f1ff6f0374f4e0141549f2cfa43abd97"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/动物_1.js",
+      "bytes": 951616,
+      "sha256": "e400aecb74ec499b5b6ac971e4b337dfbd9c3667479102b36e498106c097b0ba",
+      "gitBlob": "fb7b5638364125837a810a0af1baded08c02bbcd",
+      "expectedGitBlob": "fb7b5638364125837a810a0af1baded08c02bbcd"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/动物_1.html",
+      "bytes": 3634438,
+      "sha256": "7fcb548a16bfbc61f7ba065b9e7b62f4ee5cb2b2068b73acbd33004217d4ca4b",
+      "gitBlob": "d4be8d915e2e3fff5f7636a7d878a755a669cf59",
+      "expectedGitBlob": "d4be8d915e2e3fff5f7636a7d878a755a669cf59"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/医学_2.js",
+      "bytes": 756080,
+      "sha256": "5a9262d54e0ccce1b3c9d0e135b594b61edef1d1ec32f86b61ae48a82461aab6",
+      "gitBlob": "113119c132f2227e5ca8aaa430cd453d2f2ccbdf",
+      "expectedGitBlob": "113119c132f2227e5ca8aaa430cd453d2f2ccbdf"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/医学_2.html",
+      "bytes": 3034924,
+      "sha256": "bcae255c1fcaf3e78370d77d4f5553062bce8807ef51d878a85999b3825490fe",
+      "gitBlob": "9c8a3dc9c40b181cea167c5f6c0469518c5c9d77",
+      "expectedGitBlob": "9c8a3dc9c40b181cea167c5f6c0469518c5c9d77"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/医学_2.js",
+      "bytes": 925018,
+      "sha256": "f5b44e620210f621a48d5fe866e55584b6982161649380cf41039b23e4c3ad3b",
+      "gitBlob": "59cfa8d27ca90a730c3993feb27263e26a30a3bf",
+      "expectedGitBlob": "59cfa8d27ca90a730c3993feb27263e26a30a3bf"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/医学_2.html",
+      "bytes": 3029274,
+      "sha256": "a5d59f8fdadfea93d8ce20d0bbbc31c29013dc69f1888646453bbb6b2e97f807",
+      "gitBlob": "d24c0f4b5fed8dba8d3ab8d4d41ba3b221a0bb56",
+      "expectedGitBlob": "d24c0f4b5fed8dba8d3ab8d4d41ba3b221a0bb56"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/医学_1.js",
+      "bytes": 764748,
+      "sha256": "768137893dc47bc1b31ade0ccedd4f529865e89e0830e81be052fc09d23457d1",
+      "gitBlob": "f4fcfef32a569ce4406036caa1d321e49079697b",
+      "expectedGitBlob": "f4fcfef32a569ce4406036caa1d321e49079697b"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/医学_1.html",
+      "bytes": 3049029,
+      "sha256": "68541fe2fe5ccbf88e2a93b81f4308d60e947f731f11c2b57bb9eac866403412",
+      "gitBlob": "b3a6bbb8383daae471ca32476c153022c74a092a",
+      "expectedGitBlob": "b3a6bbb8383daae471ca32476c153022c74a092a"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/医学_1.js",
+      "bytes": 908273,
+      "sha256": "9264458a21eb5de10d7c7e244409348f26530d83969306c58dc7c7edb01365c4",
+      "gitBlob": "9ac4201f85f47ea88ec0c0d5f11a526e0d0c5cbe",
+      "expectedGitBlob": "9ac4201f85f47ea88ec0c0d5f11a526e0d0c5cbe"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/医学_1.html",
+      "bytes": 3225269,
+      "sha256": "1bd0802602eb07e5e0384d6bff2eb88fc08bd54aca1b2bd4c4e64cbc2a5b61d5",
+      "gitBlob": "6a1a20d0a60886f5d31e6c65517f1ee7ba59750d",
+      "expectedGitBlob": "6a1a20d0a60886f5d31e6c65517f1ee7ba59750d"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/化学_2.js",
+      "bytes": 801878,
+      "sha256": "1405b70c91b54212c36f949d22b98f4aab8dcadbffa5bbbc163bdb143d933c1d",
+      "gitBlob": "57901719b9faf7fbfbea82228e627bdb2ce79d5d",
+      "expectedGitBlob": "57901719b9faf7fbfbea82228e627bdb2ce79d5d"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/化学_2.html",
+      "bytes": 3170906,
+      "sha256": "efbf6db0a530330d160510da2f4dbeea49649578d5c8f255faa51d3314d1d1a2",
+      "gitBlob": "5cbb03433ef2212648e0db4d9a652494fc30d508",
+      "expectedGitBlob": "5cbb03433ef2212648e0db4d9a652494fc30d508"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/化学_2.js",
+      "bytes": 892138,
+      "sha256": "6fdb9b496ca7a141782a2e55d8ef3a082430a70b27bcd030b475017b30b2680b",
+      "gitBlob": "9f4f174e203001a1de3cfbd5c3ef9c01c41ff457",
+      "expectedGitBlob": "9f4f174e203001a1de3cfbd5c3ef9c01c41ff457"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/化学_2.html",
+      "bytes": 3303896,
+      "sha256": "a00947e76d65d2b61760de0458f10965ff8ff6c9a78808f2fb85802e6fac2ff5",
+      "gitBlob": "a1c6bfb32da49f12511c628df9c0bd7ad472ba6b",
+      "expectedGitBlob": "a1c6bfb32da49f12511c628df9c0bd7ad472ba6b"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/化学_1.js",
+      "bytes": 902893,
+      "sha256": "71e488e560e42062409e41fdca6237cfd0dfebe5cd267ce778ea14115b99aa1f",
+      "gitBlob": "169a32b2bb6438ad17269b8dd58de2fe4b83926a",
+      "expectedGitBlob": "169a32b2bb6438ad17269b8dd58de2fe4b83926a"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/化学_1.html",
+      "bytes": 3577904,
+      "sha256": "8fa795290eecea453c996d7cead2f8f573e148d1057e96e5dbb9be8eca9bfcb1",
+      "gitBlob": "5ea2e8e9fb13cd2b230f4ce117a5893a079f4ed8",
+      "expectedGitBlob": "5ea2e8e9fb13cd2b230f4ce117a5893a079f4ed8"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/化学_1.js",
+      "bytes": 1018535,
+      "sha256": "721a1233c1f042419549f6e421984b6ebcac765313c338555827ac5137e1000c",
+      "gitBlob": "e7a5d1d1f13254eb6fdde319ff0297a08487941b",
+      "expectedGitBlob": "e7a5d1d1f13254eb6fdde319ff0297a08487941b"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/化学_1.html",
+      "bytes": 3729817,
+      "sha256": "7f0f953af680b70c39c046ef23bcd7a72a714636d475013ce741018185b3e89f",
+      "gitBlob": "83be4f90531dc4b5fcc6efce4561228d15153570",
+      "expectedGitBlob": "83be4f90531dc4b5fcc6efce4561228d15153570"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/地学_1.js",
+      "bytes": 928857,
+      "sha256": "5fb3d6350cdef57c6701f86f1a1efdde934e4e3eebc3bd859c3ffa2205aba989",
+      "gitBlob": "a1d9971e361d1394a40d8de4954f6b9814aaf5fd",
+      "expectedGitBlob": "a1d9971e361d1394a40d8de4954f6b9814aaf5fd"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/地学_1.html",
+      "bytes": 3716800,
+      "sha256": "445365221e43c301c8f1d299d8ff1807de53e00776a80bfcb51a44df0c7eef30",
+      "gitBlob": "fb81c73a6c2d3ace8f293cf309f2c0657709f05a",
+      "expectedGitBlob": "fb81c73a6c2d3ace8f293cf309f2c0657709f05a"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/地学_1.js",
+      "bytes": 1012387,
+      "sha256": "e8eb4a6635a0665e43e676dfd36ad9a10de49deb2d7e8ec517d89314c99e869c",
+      "gitBlob": "b2fcccec4fef6ced52005fff4f58176973b390b3",
+      "expectedGitBlob": "b2fcccec4fef6ced52005fff4f58176973b390b3"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/地学_1.html",
+      "bytes": 3886387,
+      "sha256": "07e8b8f4d6bfc09b2ed9c98acacee35c20dc469ca605053f61c76d1f2122be2e",
+      "gitBlob": "9447fd42029a4900e1b891c57c90c532f37ff6cf",
+      "expectedGitBlob": "9447fd42029a4900e1b891c57c90c532f37ff6cf"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/气象_1.js",
+      "bytes": 888388,
+      "sha256": "5255af524e5ee01f2dddeef389b6613eaf46ad9935c45d5237d545ed0bd15b44",
+      "gitBlob": "7fba6a08db60a821de11e0ceff651f4a2dad8184",
+      "expectedGitBlob": "7fba6a08db60a821de11e0ceff651f4a2dad8184"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/气象_1.html",
+      "bytes": 3519350,
+      "sha256": "ee66cf49410943ceb590ce6cccd533b8c1189e205e3471e8aafc968b6754321e",
+      "gitBlob": "86ed83b7b4f4363fc5a763a4d9c2cf76462d5acd",
+      "expectedGitBlob": "86ed83b7b4f4363fc5a763a4d9c2cf76462d5acd"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/气象_1.js",
+      "bytes": 924021,
+      "sha256": "f470f29cf75c2ebf7c3ce98fac3d16d0208df494ddaa1ef3dfdfe7465ef7a4d0",
+      "gitBlob": "8465131469e95a0a7dbd27c416104c52e6332e94",
+      "expectedGitBlob": "8465131469e95a0a7dbd27c416104c52e6332e94"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/气象_1.html",
+      "bytes": 3592400,
+      "sha256": "8c1fee05bb8e5865bd3f28ad26b4b72908e3601bb7c4cc3c332e8d2bf84b4897",
+      "gitBlob": "1cbef69d1f14f9adc2cf97b7bb703eb56392e65d",
+      "expectedGitBlob": "1cbef69d1f14f9adc2cf97b7bb703eb56392e65d"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/物理_1.js",
+      "bytes": 748078,
+      "sha256": "28bfc5a3226d1af594a0527517330db5a88fc66ca4f5fc866582c838e036055b",
+      "gitBlob": "428caa2faf30ddb8fe628b10f634fa12d492c9ed",
+      "expectedGitBlob": "428caa2faf30ddb8fe628b10f634fa12d492c9ed"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/物理_1.html",
+      "bytes": 2956916,
+      "sha256": "1271e5c72155c2dad730f23dfba3bd3e5080e16c8581920d85b38b79ab7b4e5d",
+      "gitBlob": "65dab820da6eb8d7ea76ce769b5244880a66b624",
+      "expectedGitBlob": "65dab820da6eb8d7ea76ce769b5244880a66b624"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/物理_1.js",
+      "bytes": 805913,
+      "sha256": "1119d67bd200cb8961a492cf997af2a97565e0bb093ebc1263e7d462f1031ea1",
+      "gitBlob": "2b6817d464affcc4b3e36191b1da331281a28b63",
+      "expectedGitBlob": "2b6817d464affcc4b3e36191b1da331281a28b63"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/物理_1.html",
+      "bytes": 3071925,
+      "sha256": "62349d2545c579f973be275702340a3d99f12f270bd846048adf7b5d4ccb5fd8",
+      "gitBlob": "1211fbb430e66db95596f7173eaf16c6352387f1",
+      "expectedGitBlob": "1211fbb430e66db95596f7173eaf16c6352387f1"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/物理_2.js",
+      "bytes": 765045,
+      "sha256": "dae71f198120c62fca12e57cf64032f997c1ebea8d5493206589d08fa1b69e0b",
+      "gitBlob": "9a48353f33dca3fed02c0a74d372dbe73d727ff7",
+      "expectedGitBlob": "9a48353f33dca3fed02c0a74d372dbe73d727ff7"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/物理_2.html",
+      "bytes": 3034578,
+      "sha256": "5f100fe5b143ca78320037d7bfed9b06112652bb5e7e73287bad2d509bf3782e",
+      "gitBlob": "4285edbe36934dcf81b432f152943eff45854983",
+      "expectedGitBlob": "4285edbe36934dcf81b432f152943eff45854983"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/物理_2.js",
+      "bytes": 792811,
+      "sha256": "7f90df0eccd8ecd2e09d5152071c082272f7fe5012af2cb95990863ce62de88a",
+      "gitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2",
+      "expectedGitBlob": "74c301dafb43da5d2d56c81d7843fecf02f0eea2"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/物理_2.html",
+      "bytes": 3003390,
+      "sha256": "1a5ba79bfac5cbaa496c2633ad038201f9d6d8b1234eb255c3a8ece6a3072357",
+      "gitBlob": "f4d9aaceea182098626e20b7b98f9d1d7b48ef81",
+      "expectedGitBlob": "f4d9aaceea182098626e20b7b98f9d1d7b48ef81"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/植物_2.js",
+      "bytes": 953145,
+      "sha256": "572f66bcd36c4fa3cf00113f5e047c90706b9267cb392eed2c33a3730f2d3165",
+      "gitBlob": "ab5f09d35daaa0c6e01010e7258da2cf4a4be192",
+      "expectedGitBlob": "ab5f09d35daaa0c6e01010e7258da2cf4a4be192"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/植物_2.html",
+      "bytes": 3803093,
+      "sha256": "5da1304d42983f9d3810e6adacc8c7824c3ce909d7c5a0d2a173d5f78f303194",
+      "gitBlob": "4db8f9acca7f6ce5f849ef4cd8e008196f0aa368",
+      "expectedGitBlob": "4db8f9acca7f6ce5f849ef4cd8e008196f0aa368"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/植物_2.js",
+      "bytes": 997337,
+      "sha256": "99cd58527f3a37b60b66e2155c05d41c6d7ee8b0ff50a31348ac55a8ba435e1e",
+      "gitBlob": "aaec9c0fa718d9693160b721134df20e096b180c",
+      "expectedGitBlob": "aaec9c0fa718d9693160b721134df20e096b180c"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/植物_2.html",
+      "bytes": 3810140,
+      "sha256": "f9f5822be9d7a6aba3cd624cd0f94aca6357eab64cc43df60b18a9953e7022ba",
+      "gitBlob": "0498f18f046088d0ebdd81e3c1c874501cdde881",
+      "expectedGitBlob": "0498f18f046088d0ebdd81e3c1c874501cdde881"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/数学_1.js",
+      "bytes": 872267,
+      "sha256": "53a425d7f2dd848c48ca40626e97213155d5f7dc1b9622543f1730b9c45ae99a",
+      "gitBlob": "efb5117c295675069ea614178ab8e580d7b3387b",
+      "expectedGitBlob": "efb5117c295675069ea614178ab8e580d7b3387b"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/数学_1.html",
+      "bytes": 3418517,
+      "sha256": "ae26833ab2649bc9829756ef311a37db49af8d85f0c5bb406367689ff3919474",
+      "gitBlob": "196f32dd137d7e7ecdf818d46dadebe6f27a62d5",
+      "expectedGitBlob": "196f32dd137d7e7ecdf818d46dadebe6f27a62d5"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/数学_1.js",
+      "bytes": 1008111,
+      "sha256": "ff48feee794d5fe56858c992d70bcd953260f9a6ad03a52f7e6280b4f4192774",
+      "gitBlob": "10970767d134237d428bdd4de3f9960900881636",
+      "expectedGitBlob": "10970767d134237d428bdd4de3f9960900881636"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/数学_1.html",
+      "bytes": 3791280,
+      "sha256": "daf657d039ee9664f808ac29208482d853ddc78ee65ea347819ce5718062ebc2",
+      "gitBlob": "eb7c789ddff84d4dd6a8219b95882f6c6b6ba91a",
+      "expectedGitBlob": "eb7c789ddff84d4dd6a8219b95882f6c6b6ba91a"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/植物_1.js",
+      "bytes": 1033805,
+      "sha256": "d73ea7952fef78a56af955afcde01991ec6af3c7e8fcf469d24c9d0ea96e9fd7",
+      "gitBlob": "16923e3cfc6d879ea9278f7afc0f2cf59dcd3eac",
+      "expectedGitBlob": "16923e3cfc6d879ea9278f7afc0f2cf59dcd3eac"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/植物_1.html",
+      "bytes": 4157534,
+      "sha256": "fb08b2fbe4d86e02006afcacb37f4dd8b873d5078bdaf8e9ff15137232e60c57",
+      "gitBlob": "4aaa36a10e480977c0b186a833a302304ff664d9",
+      "expectedGitBlob": "4aaa36a10e480977c0b186a833a302304ff664d9"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/植物_1.js",
+      "bytes": 1112302,
+      "sha256": "57288e39844a882883189ed2039b9d0ea10a272bc906b042022c6457112cb664",
+      "gitBlob": "4eae29eb1b6dbfc4074ef0785900662346a82441",
+      "expectedGitBlob": "4eae29eb1b6dbfc4074ef0785900662346a82441"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/植物_1.html",
+      "bytes": 4414645,
+      "sha256": "bc758f241dea6362895ae54016f4c9a46bd0fe27b43b2e16643b54625a9e934a",
+      "gitBlob": "3e89877d70cfab4f1582bf98adf396e406039ad2",
+      "expectedGitBlob": "3e89877d70cfab4f1582bf98adf396e406039ad2"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/data/vols/天文_1.js",
+      "bytes": 1042833,
+      "sha256": "af8b3d803890ccba3dabdb6848be51baa0580946083d1e7180af645c4ac8612c",
+      "gitBlob": "33e4d39e74f7c2ebbab5384a3fc1131f9d7cf070",
+      "expectedGitBlob": "33e4d39e74f7c2ebbab5384a3fc1131f9d7cf070"
+    },
+    {
+      "edge": "upstream",
+      "path": "电子版/export/books/天文_1.html",
+      "bytes": 4150203,
+      "sha256": "451f63dfac10c291010cdf9e7d51803f4342b5848dea4a6651952c67742d8acc",
+      "gitBlob": "3b32c8997ef992a05676c4baec603b59b9a6c801",
+      "expectedGitBlob": "3b32c8997ef992a05676c4baec603b59b9a6c801"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/data/vols/天文_1.js",
+      "bytes": 1171565,
+      "sha256": "510dc2c17946d1e634e042eafafce8292afb6968f2438225d8f7aae92c46c3b1",
+      "gitBlob": "1173bb9070b8da71bf27e87cd08ebc5dc1c7f734",
+      "expectedGitBlob": "1173bb9070b8da71bf27e87cd08ebc5dc1c7f734"
+    },
+    {
+      "edge": "live",
+      "path": "电子版/export/books/天文_1.html",
+      "bytes": 4255396,
+      "sha256": "5af6c490c57f315a9ab399c5004bb9eb6986914bd4c987a14fcd7737eac489cc",
+      "gitBlob": "eef3fcffb86c59c28a2a515108d5b8d58d10bf46",
+      "expectedGitBlob": "eef3fcffb86c59c28a2a515108d5b8d58d10bf46"
+    }
+  ],
+  "classificationCaution": "All literal edits are separately recorded by length, offsets and hashes. Short textual changes are OCR-shaped, not necessarily OCR or exact-paper verified. ScopeStatus is prior paper coverage; it cannot prove every upstream-to-current difference. Substantive contiguous source losses/replacements require individual ordinary-content reinspection, except weapon-specific restricted portions and old native rejections remain untouched. Exact relocation flags are candidate evidence of source split, not an automatic restoration. Figure references from whole-book sections, not 1918 single DOMs.",
+  "deepEvidence": {
+    "registryExactBothSitesSHA256": "83f438b2bcd2513c341b20832e4a7bf076939c5aa82fb0d1de41dcb05327523d",
+    "originalConceptCardsContent": {
+      "no_exact_reference_or_note_text_found": 3525,
+      "reference_retained": 12
+    },
+    "sourceSubjectFallbackContent": {
+      "no_exact_reference_or_note_text_found": 1816,
+      "reference_retained": 13
+    },
+    "articles": {
+      "has_no_exact_concept_card": 1823,
+      "all_source_concept_cards_reference_or_exact_text_retained": 6
+    },
+    "directPaperEvidenceByBodyClass": {
+      "short_textual_variants_OCR_candidate_not_inferred": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 498,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 156
+      },
+      "substantive_deletion_replacement_or_relocation": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 187,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 16
+      },
+      "layout_boundary_only": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 136,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 35
+      },
+      "exact_original_paragraphs": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 553,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 68
+      },
+      "recovered_stableID_absent_in_upstream_data": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 75,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 14
+      },
+      "punctuation_or_spacing_only": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 93,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 20
+      },
+      "substantive_insertion_or_restoration": {
+        "prior_scope_only_not_exact_bound_in_this_audit": 57,
+        "current_body_exact_bound_to_direct_source_receipt_or_verified_paper_candidate": 10
+      }
+    },
+    "oldSourceFigureBlobDisposition": {
+      "sameRefAndBlob": 692,
+      "missingRefAssetStillSamePath": 1138,
+      "sourceBlobAbsentFromLiveGitTree": 62
+    },
+    "missingOldFigureBlobUniqueIDs": 52,
+    "missingOldFigureAssets": [
+      {
+        "vol": "化学_1",
+        "id": 24,
+        "sourceBlob": "66fde0b3ad7d49e90eb933e20a8e22cb75280edf",
+        "sourcePath": "电子版/assets/illus/化学_1/p058_0.jpg"
+      },
+      {
+        "vol": "医学_1",
+        "id": 91,
+        "sourceBlob": "3d77bd82c74eb72f74d82da4e4e3394bc5b36810",
+        "sourcePath": "电子版/assets/illus/医学_1/p147_0.jpg"
+      },
+      {
+        "vol": "医学_1",
+        "id": 92,
+        "sourceBlob": "d73add5804df0b44f0eea843ceab69a3b2586235",
+        "sourcePath": "电子版/assets/illus/医学_1/p149_0.jpg"
+      },
+      {
+        "vol": "医学_1",
+        "id": 110,
+        "sourceBlob": "cb9860d5bfbb33e69c86f9c41bf9ee313b7f8554",
+        "sourcePath": "电子版/assets/illus/医学_1/p178_0.jpg"
+      },
+      {
+        "vol": "医学_1",
+        "id": 125,
+        "sourceBlob": "aa27e084bd37ec1da714051c847559187591f49a",
+        "sourcePath": "电子版/assets/illus/医学_1/p199_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 4,
+        "sourceBlob": "5dca6f99b1e9b4185f9c883b779189bdbe4945f6",
+        "sourcePath": "电子版/assets/illus/医学_2/p006_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 4,
+        "sourceBlob": "59d0efa2000279d5528e468f0a0945fade5b1790",
+        "sourcePath": "电子版/assets/illus/医学_2/p006_1.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 4,
+        "sourceBlob": "14a58e79142b1ff3b11e5ceef1afea7586609b6b",
+        "sourcePath": "电子版/assets/illus/医学_2/p007_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 4,
+        "sourceBlob": "4cbd63a46d250cc44aa78c2ab02b126c3909a6fe",
+        "sourcePath": "电子版/assets/illus/医学_2/p007_1.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 8,
+        "sourceBlob": "d7e021c4d2f4c99a0d90943dc62866aa08f38bd8",
+        "sourcePath": "电子版/assets/illus/医学_2/p014_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 13,
+        "sourceBlob": "1505499b61a73cba81b2a7f879d1ee0ec46321a5",
+        "sourcePath": "电子版/assets/illus/医学_2/p021_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 15,
+        "sourceBlob": "c36e64fa25483d2b682e8376563c6f4d2352f86e",
+        "sourcePath": "电子版/assets/illus/医学_2/p024_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 17,
+        "sourceBlob": "59563328712bd05603a087c9708940ec3d51d4ba",
+        "sourcePath": "电子版/assets/illus/医学_2/p026_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 18,
+        "sourceBlob": "76615cb508fcd8f68dd3896e7a87f662fad83580",
+        "sourcePath": "电子版/assets/illus/医学_2/p028_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 23,
+        "sourceBlob": "0ad63be11b8904ecc3d79c0c55175e975970ec9e",
+        "sourcePath": "电子版/assets/illus/医学_2/p034_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 25,
+        "sourceBlob": "b32ebc858900ab134c8aca1f0a8c9a134849ead6",
+        "sourcePath": "电子版/assets/illus/医学_2/p037_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 31,
+        "sourceBlob": "0d3b7ed8590931082aac09a20f092c12476cc6e4",
+        "sourcePath": "电子版/assets/illus/医学_2/p046_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 93,
+        "sourceBlob": "decb241fe27423f436bbd9a7158b2412a9598205",
+        "sourcePath": "电子版/assets/illus/医学_2/p150_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 98,
+        "sourceBlob": "a9d0f35895a78d1209cdfe143966aaf28c0fddac",
+        "sourcePath": "电子版/assets/illus/医学_2/p158_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 99,
+        "sourceBlob": "705f92d132d28ce27c8b079ce567c0dac065b571",
+        "sourcePath": "电子版/assets/illus/医学_2/p160_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 99,
+        "sourceBlob": "573ee7e93e0c9276a936db742aec8133735d3ef2",
+        "sourcePath": "电子版/assets/illus/医学_2/p160_1.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 110,
+        "sourceBlob": "d32c6c51ca75da11e2c637e2000e2fdd6e41c925",
+        "sourcePath": "电子版/assets/illus/医学_2/p181_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 111,
+        "sourceBlob": "89087e3f9927498666eb3cc17f190567cba4a10b",
+        "sourcePath": "电子版/assets/illus/医学_2/p184_0.jpg"
+      },
+      {
+        "vol": "医学_2",
+        "id": 119,
+        "sourceBlob": "9df3f893ff3539b6d5ac10b9a3bed998c9241b23",
+        "sourcePath": "电子版/assets/illus/医学_2/p203_0.jpg"
+      },
+      {
+        "vol": "地学_1",
+        "id": 35,
+        "sourceBlob": "fc27184f2bdd7809db339c4a32bf1d4ca1352683",
+        "sourcePath": "电子版/assets/illus/地学_1/p081_0.jpg"
+      },
+      {
+        "vol": "地学_1",
+        "id": 35,
+        "sourceBlob": "f95ccee8f392795669865a902942a0a03538ed99",
+        "sourcePath": "电子版/assets/illus/地学_1/p082_0.jpg"
+      },
+      {
+        "vol": "地学_1",
+        "id": 35,
+        "sourceBlob": "e85348b5eaba3434d163d763fb90a217118d5598",
+        "sourcePath": "电子版/assets/illus/地学_1/p082_1.jpg"
+      },
+      {
+        "vol": "天文_1",
+        "id": 12,
+        "sourceBlob": "fa1770375bbd3d4b2fef61336edc85bec3e3e1c5",
+        "sourcePath": "电子版/assets/illus/天文_1/p028_0.jpg"
+      },
+      {
+        "vol": "天文_1",
+        "id": 56,
+        "sourceBlob": "a459505bf7009c5447451c571eb3824f9c4216b7",
+        "sourcePath": "电子版/assets/illus/天文_1/p116_1.jpg"
+      },
+      {
+        "vol": "天文_1",
+        "id": 61,
+        "sourceBlob": "c20b517fd98d62733b61ded4734f1de888669581",
+        "sourcePath": "电子版/assets/illus/天文_1/p130_0.jpg"
+      },
+      {
+        "vol": "天文_1",
+        "id": 62,
+        "sourceBlob": "d1fa49a9cc9fd60e7b39652ac2c0e1b4972b3a9a",
+        "sourcePath": "电子版/assets/illus/天文_1/p133_1.jpg"
+      },
+      {
+        "vol": "天文_1",
+        "id": 97,
+        "sourceBlob": "8401fda9bf90fba7a21c28fbab47f6094bf4fb66",
+        "sourcePath": "电子版/assets/illus/天文_1/p219_0.jpg"
+      },
+      {
+        "vol": "天文_1",
+        "id": 97,
+        "sourceBlob": "6398b033e3798dfd90928b1d2047628773a6aa93",
+        "sourcePath": "电子版/assets/illus/天文_1/p219_1.jpg"
+      },
+      {
+        "vol": "数学_1",
+        "id": 99,
+        "sourceBlob": "fc651029a52967ab392122ad93c03ff284e3b9fe",
+        "sourcePath": "电子版/assets/illus/数学_1/p254_0.jpg"
+      },
+      {
+        "vol": "植物_1",
+        "id": 28,
+        "sourceBlob": "d74e8e4b6454b9bf470ac33438d6c03aa50a3fc5",
+        "sourcePath": "电子版/assets/illus/植物_1/p057_0.jpg"
+      },
+      {
+        "vol": "植物_2",
+        "id": 8,
+        "sourceBlob": "d04b08d296872ae0c2efb4cc6ffb8e0c7f540ccc",
+        "sourcePath": "电子版/assets/illus/植物_2/p016_1.jpg"
+      },
+      {
+        "vol": "植物_2",
+        "id": 30,
+        "sourceBlob": "c5356d8a22700dbf87638ab6cd9c28bb438df26a",
+        "sourcePath": "电子版/assets/illus/植物_2/p059_0.jpg"
+      },
+      {
+        "vol": "植物_2",
+        "id": 43,
+        "sourceBlob": "ae61fe811d074fdcded2449a88f7a6489c50d611",
+        "sourcePath": "电子版/assets/illus/植物_2/p082_0.jpg"
+      },
+      {
+        "vol": "植物_2",
+        "id": 60,
+        "sourceBlob": "72414b1452c3ef97e47ae7e2c18d4ed13d9aaa13",
+        "sourcePath": "电子版/assets/illus/植物_2/p115_0.jpg"
+      },
+      {
+        "vol": "植物_2",
+        "id": 133,
+        "sourceBlob": "b3d95d504f2a2b2d60a0d00b24f69353f10c11df",
+        "sourcePath": "电子版/assets/illus/植物_2/p250_0.jpg"
+      },
+      {
+        "vol": "气象_1",
+        "id": 89,
+        "sourceBlob": "0f73b2d613be43033b3348c8d8f4c5eee30648a0",
+        "sourcePath": "电子版/assets/illus/气象_1/p169_0.jpg"
+      },
+      {
+        "vol": "气象_1",
+        "id": 128,
+        "sourceBlob": "f3d8eb65436df909fac8de0a0f6c3f6c61d78f67",
+        "sourcePath": "电子版/assets/illus/气象_1/p247_0.jpg"
+      },
+      {
+        "vol": "气象_1",
+        "id": 132,
+        "sourceBlob": "49ba164abd886ff3a0d1b7ee2e168bad62afbb44",
+        "sourcePath": "电子版/assets/illus/气象_1/p254_0.jpg"
+      },
+      {
+        "vol": "气象_1",
+        "id": 133,
+        "sourceBlob": "e9c9d9df2bde16417cf8b25ca05cacede396f08a",
+        "sourcePath": "电子版/assets/illus/气象_1/p256_0.jpg"
+      },
+      {
+        "vol": "气象_1",
+        "id": 136,
+        "sourceBlob": "2fd01131d2f2dac1360caf01cbfb36cf7a4a3f64",
+        "sourcePath": "电子版/assets/illus/气象_1/p262_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 12,
+        "sourceBlob": "cc4d11bff9e772d1cb1a83904cf6b990908a9694",
+        "sourcePath": "电子版/assets/illus/物理_1/p023_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 21,
+        "sourceBlob": "26f8eed2865dc69e599e69dff7c43861dcd7a1a7",
+        "sourcePath": "电子版/assets/illus/物理_1/p038_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 33,
+        "sourceBlob": "1984f3816ab9f374cfd3b2921a48fa8bdbf6f56a",
+        "sourcePath": "电子版/assets/illus/物理_1/p056_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 36,
+        "sourceBlob": "0743691f576a5dd0be6507c27d8d31cfaf60fb73",
+        "sourcePath": "电子版/assets/illus/物理_1/p062_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 36,
+        "sourceBlob": "8fb315fd6e89c27afe082f055c8a6850a0dae6e8",
+        "sourcePath": "电子版/assets/illus/物理_1/p062_1.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 54,
+        "sourceBlob": "e741ae208a44a3fa2ae462f7aa1d03b37302abf5",
+        "sourcePath": "电子版/assets/illus/物理_1/p093_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 61,
+        "sourceBlob": "3e8a801f5eaf919f75a91989bb3005fa55f15ab4",
+        "sourcePath": "电子版/assets/illus/物理_1/p106_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 62,
+        "sourceBlob": "58fa415fe272bf78ed8678968b73fc8a599b3a5c",
+        "sourcePath": "电子版/assets/illus/物理_1/p107_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 62,
+        "sourceBlob": "7aee2fcbb6f91b396dea574ac0cccd4d1de1c809",
+        "sourcePath": "电子版/assets/illus/物理_1/p109_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 65,
+        "sourceBlob": "aa0b731a00b8abd4b1d72a870b836aa3e2d2813d",
+        "sourcePath": "电子版/assets/illus/物理_1/p114_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 69,
+        "sourceBlob": "367d5e9303982ca6a8d4f87245bc2e046a0087a5",
+        "sourcePath": "电子版/assets/illus/物理_1/p122_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 82,
+        "sourceBlob": "2af0df03467720b3db09b0463bb92d04e6dfa88c",
+        "sourcePath": "电子版/assets/illus/物理_1/p158_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 82,
+        "sourceBlob": "e7072e1cf27a6f4556d8a30209ad2e93437c09b7",
+        "sourcePath": "电子版/assets/illus/物理_1/p158_1.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 83,
+        "sourceBlob": "90d606e628d1648dc1097d6f3253b35943175850",
+        "sourcePath": "电子版/assets/illus/物理_1/p160_0.jpg"
+      },
+      {
+        "vol": "物理_1",
+        "id": 84,
+        "sourceBlob": "c7ba9e72666468502ac4b8138dd6386e522dec07",
+        "sourcePath": "电子版/assets/illus/物理_1/p162_0.jpg"
+      },
+      {
+        "vol": "物理_2",
+        "id": 126,
+        "sourceBlob": "b300576b5283725b24c1d336fc4c2812adc34f1b",
+        "sourcePath": "电子版/assets/illus/物理_2/p221_0.jpg"
+      },
+      {
+        "vol": "物理_2",
+        "id": 127,
+        "sourceBlob": "d601e7ab37c9c68e5209a557c23894ffb513dae7",
+        "sourcePath": "电子版/assets/illus/物理_2/p222_0.jpg"
+      }
+    ],
+    "qualification": "Exact literal source card text search, not semantic equivalence. A missing reference and no exact text does not prove no paraphrase; source card fidelity must be restored where ordinary and permitted. Direct-current-body evidence bound only when a specific artifact matches current fingerprint; other prior full paper reports remain coverage, not per-edit proof."
+  }
+}

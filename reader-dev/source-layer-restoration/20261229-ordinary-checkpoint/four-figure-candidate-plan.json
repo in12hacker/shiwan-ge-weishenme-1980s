@@ -1,0 +1,234 @@
+{
+  "status": "isolated four ordinary original paper figure candidate; no Git refs/product mutation, independent review needed",
+  "baseFinalMaster": "a9e44faa360be0bd3c5f386476b36c7df8c8f165",
+  "baseRegistryGitBlob": "b3d97fd546def9db66643d89ab2e08bdd6db61e0",
+  "candidateRegistryGitBlob": "0bbc9dee11af55953e893364506a6ec704e375c7",
+  "candidateRegistrySHA256": "4db1e7c52ee230d1d81c95f644bc5d2eb163629e1365e98bf9cb4a1f3236b4d9",
+  "items": [
+    {
+      "vol": "动物_2",
+      "id": 111,
+      "sourceWrongStableID": 111,
+      "originalSourceAssetPath": "电子版/assets/illus/动物_2/p182_0.jpg",
+      "originalSourceAssetGitBlob": "60923138c69ba97362e35d0f9b3593b8b94ea1dd",
+      "originalSourcePDFSHA256": "65b6a553174c1a10f21702bef24394cbd93f7dcaead242f256264c1faea6000e",
+      "paperPrintedPage": 182,
+      "paperPhysicalPDFPage": 196,
+      "sourceRasterCrop": {
+        "vol": "动物_2",
+        "sourceOldID": 111,
+        "correctStableID": 111,
+        "printedPage": 182,
+        "rectPDFPoints": [
+          49.0,
+          100.0,
+          388.0,
+          315.0
+        ],
+        "physicalPDFPage": 196,
+        "pixelOperation": "original PDF 2x raster, crop",
+        "outsideMask": null,
+        "nativeSize": [
+          678,
+          430
+        ],
+        "sha256": "b9b82bfb9a8d7a4bc6f80dcb6d83bd3a91c86c1d5aaa4dd9d48f0171515b6cea",
+        "asset": "动物_2-111-p182-original-paper.png"
+      },
+      "newArchiveAsset": "电子版/assets/illus/动物_2/p182_original-porcupine-leopard-paper-archive.png",
+      "newArchiveAssetGitBlob": "304f8520808f57bf8ca25e7098d64faaba6ae4aa",
+      "newArchiveAssetSHA256": "b9b82bfb9a8d7a4bc6f80dcb6d83bd3a91c86c1d5aaa4dd9d48f0171515b6cea",
+      "originalRegistryArraySHA256": "adbe9ac353f6af602eb6afc980db2abab05c377836f7be5be05c62b81d23ced1",
+      "candidateRegistryEntry": {
+        "src": "assets/illus/动物_2/p182_original-porcupine-leopard-paper-archive.png",
+        "page": 182,
+        "caption": "原书印182历史插画：豪猪与天敌。该历史画面不是棘刺可以主动射出的科学证据，请见对应现代补注。",
+        "reviewedCaption": true
+      },
+      "existingRegistryAllRetained": true,
+      "baseArticleAfterOrdinaryProgressDraftSHA256": "e2467c97f9ad1d8caabf4f9b3014b6ac5969a9990cb007ff6d4c9997f450656f",
+      "originalParaAndPinyinUnchanged": true,
+      "anchorAfterOriginalParagraph": 3,
+      "anchorTextSHA256": "e1e6a56c004478506cc40c91913c6e1a0c256c599279221cfeb5a8b33ba896d0",
+      "existingBodySHA256": "bc3aa3ec9753f46cb8f99ad9c473578aaf8c929cab717e1798d17e2acc708658",
+      "existingPinyinSHA256": "6c340de1d8c25dc297cacdb560fd9b6a485da1a0cd51f19bc1b80920b93cc4a1",
+      "existingNotesSHA256": "bc8f8bed359b69aa304720c4611494ad61e5892304ad5272224980e51d8fa0f8",
+      "modernCorrectionMove": {
+        "oldNoteSHA256": "8bb01b2e017261a53be9ee241ec9d8084b6ccb23b1eebcbb8f838f063e2e6513",
+        "oldNoteTitle": "本题的现代科学研究",
+        "exactOriginalTextPreserved": true,
+        "oldSourcesPreserved": true,
+        "additionalAuthority": "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/the-point-of-porcupines",
+        "after": 3,
+        "candidateRecord": {
+          "year": "2026",
+          "kind": "progress",
+          "title": "本题的现代科学研究",
+          "text": "2026年史密森尼国家动物园再次核实北美豪猪的常见误会：它们不能射出棘刺。这是北美物种的自然史记录；不同豪猪的棘刺长短和分布不必相同。",
+          "sources": [
+            "https://nationalzoo.si.edu/animals/news/11-fascinating-facts-about-north-american-porcupines",
+            "https://www.londonzoo.org/whats-here/animals/cape-porcupine",
+            "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/the-point-of-porcupines"
+          ],
+          "after": 3
+        },
+        "newArticleSHA256": "6f1cab843ff36387ef8f1dc0be3145422f305c36edd14363e5f91d069020c312",
+        "duplicateOldNoteRemovedOnlyOnce": true
+      }
+    },
+    {
+      "vol": "地学_1",
+      "id": 80,
+      "sourceWrongStableID": 80,
+      "originalSourceAssetPath": "电子版/assets/illus/地学_1/p190_0.jpg",
+      "originalSourceAssetGitBlob": "a15c5e2cb5ad55f2609873872bcd7bcb66cc5231",
+      "originalSourcePDFSHA256": "81f24db5be5fc8d6378c2a37aa074d981569feba267cd50cd3e7e6fd00962548",
+      "paperPrintedPage": 190,
+      "paperPhysicalPDFPage": 203,
+      "sourceRasterCrop": {
+        "vol": "地学_1",
+        "sourceOldID": 80,
+        "correctStableID": 80,
+        "printedPage": 190,
+        "rectPDFPoints": [
+          56.0,
+          135.0,
+          306.0,
+          683.0
+        ],
+        "physicalPDFPage": 203,
+        "pixelOperation": "original PDF 2x raster, rectangular crop, alpha clipping exclusively outside L-shaped original graphic",
+        "outsideMask": {
+          "pixelCoordinates": "x>=309 and y<818: transparent outside source graphic; no retained RGB changes",
+          "sourceRawCropSHA256": "9a69e4a1b7b79a8e3071ab763b409f52c6d4a2287187a4fe9c0e3a1430fe2715"
+        },
+        "nativeSize": [
+          500,
+          1096
+        ],
+        "sha256": "f5601169a2c25ee7c4ff152a73937aecbbe384d914f98d6001e4a42d1d386f15",
+        "asset": "地学_1-080-p190-original-paper.png"
+      },
+      "newArchiveAsset": "电子版/assets/illus/地学_1/p190_original-deep-sea-nodules-paper-archive.png",
+      "newArchiveAssetGitBlob": "8eb3e06abf96f91d4a6ec9d7bac53303347fbcdb",
+      "newArchiveAssetSHA256": "f5601169a2c25ee7c4ff152a73937aecbbe384d914f98d6001e4a42d1d386f15",
+      "originalRegistryArraySHA256": "ca38af230dc183b61dfb241f0b703b5e6f424697bcf4136f0e7a1c41cf13f831",
+      "candidateRegistryEntry": {
+        "src": "assets/illus/地学_1/p190_original-deep-sea-nodules-paper-archive.png",
+        "page": 190,
+        "caption": "原书印190历史插图：深海锰结核与当时的采掘设备。保留原图和原页，不作为当代工程方案。",
+        "reviewedCaption": true
+      },
+      "existingRegistryAllRetained": true,
+      "baseArticleAfterOrdinaryProgressDraftSHA256": "819f0880e95f077b94f7de2d5ffd935e252e87bab0a5d5fa82541d01994d399b",
+      "originalParaAndPinyinUnchanged": true,
+      "anchorAfterOriginalParagraph": 5,
+      "anchorTextSHA256": "f5b4a4c42290a86c2696ff7a75a870eb380d5476d339c7d969c9eef425869762",
+      "existingBodySHA256": "b0a67ff151ac3835e1e5a71de4ebedcda91267bd7d4b50be437a7cdb64d131a4",
+      "existingPinyinSHA256": "23e01dbbf01447af155c939c6fede258a309f1878ecd689c2f8b843ba5d58253",
+      "existingNotesSHA256": "427a92224b428d2d6c1ac35a30b3a6a4744437b267da1cd6599b37a3e37da2dd"
+    },
+    {
+      "vol": "植物_1",
+      "id": 96,
+      "sourceWrongStableID": 97,
+      "originalSourceAssetPath": "电子版/assets/illus/植物_1/p221_0.jpg",
+      "originalSourceAssetGitBlob": "5458a80c7f0c5686bd9058cc7464b1f371f8b23d",
+      "originalSourcePDFSHA256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+      "paperPrintedPage": 221,
+      "paperPhysicalPDFPage": 236,
+      "sourceRasterCrop": {
+        "vol": "植物_1",
+        "sourceOldID": 97,
+        "correctStableID": 96,
+        "printedPage": 221,
+        "rectPDFPoints": [
+          364,
+          86,
+          650,
+          395
+        ],
+        "physicalPDFPage": 236,
+        "pixelOperation": "original PDF 2x raster, crop",
+        "outsideMask": null,
+        "nativeSize": [
+          572,
+          618
+        ],
+        "sha256": "6ecb0e70b5e9ed228c7b94f1e28a702919b36aa0f290c93825623afc1d77692a",
+        "asset": "植物_1-096-p221-original-paper.png"
+      },
+      "newArchiveAsset": "电子版/assets/illus/植物_1/p221_original-ginseng-root-paper-archive.png",
+      "newArchiveAssetGitBlob": "382526db7471613b4c94e2a8849ae16fd19547a8",
+      "newArchiveAssetSHA256": "6ecb0e70b5e9ed228c7b94f1e28a702919b36aa0f290c93825623afc1d77692a",
+      "originalRegistryArraySHA256": "8a5476422387e09f5e84d9eec0c0634c3cdcf1553fb4342d73813205bbffe2fd",
+      "candidateRegistryEntry": {
+        "src": "assets/illus/植物_1/p221_original-ginseng-root-paper-archive.png",
+        "page": 221,
+        "caption": "原书印221历史形态插画：园参和野参；原图不是野外辨识或药用证明。",
+        "reviewedCaption": true
+      },
+      "existingRegistryAllRetained": true,
+      "baseArticleAfterOrdinaryProgressDraftSHA256": "5161d91f6c43daa471b29ce6946b1a3e4eb11fbf3e711d5d9cf929cf302dd6bf",
+      "originalParaAndPinyinUnchanged": true,
+      "anchorAfterOriginalParagraph": 2,
+      "anchorTextSHA256": "00d90860bcffd9a610c78a860b02345fe2ce54deb0dcb28b8071fa7a776a17b3",
+      "existingBodySHA256": "63a6eac6d73346979e913fc1e6d65deb48f1b1961249ae93ff0af1f1c7e42cd8",
+      "existingPinyinSHA256": "fae548f54814f24a7123bed03ab46af56520fccf965b4ed54a5332591913963e",
+      "existingNotesSHA256": "42ebec7f2572240f45483274c477d8af5ee963e7207e435303fb7d7d275f63f6"
+    },
+    {
+      "vol": "植物_1",
+      "id": 98,
+      "sourceWrongStableID": 99,
+      "originalSourceAssetPath": "电子版/assets/illus/植物_1/p224_0.jpg",
+      "originalSourceAssetGitBlob": "421c7a6698c589a2e781363a2381041b6ecbd465",
+      "originalSourcePDFSHA256": "23d5882c55f8b20bf431cb400990a69b8d52eee8dcceb6d5af8c320a0ca33708",
+      "paperPrintedPage": 224,
+      "paperPhysicalPDFPage": 239,
+      "sourceRasterCrop": {
+        "vol": "植物_1",
+        "sourceOldID": 99,
+        "correctStableID": 98,
+        "printedPage": 224,
+        "rectPDFPoints": [
+          68,
+          78,
+          267,
+          300
+        ],
+        "physicalPDFPage": 239,
+        "pixelOperation": "original PDF 2x raster, crop",
+        "outsideMask": null,
+        "nativeSize": [
+          398,
+          444
+        ],
+        "sha256": "cea02ad834a885b1e1ed6182e3f8bf031a3463344dc3cbfc229969ded07dc9bd",
+        "asset": "植物_1-098-p224-original-paper.png"
+      },
+      "newArchiveAsset": "电子版/assets/illus/植物_1/p224_original-mint-packaging-paper-archive.png",
+      "newArchiveAssetGitBlob": "01d9583720376fa39ce7c682be36a73ad49d76b3",
+      "newArchiveAssetSHA256": "cea02ad834a885b1e1ed6182e3f8bf031a3463344dc3cbfc229969ded07dc9bd",
+      "originalRegistryArraySHA256": "81dee48c83fc56bed0d62fc1d6ce0f4ce074c321f4f3348724202d76be7be60d",
+      "candidateRegistryEntry": {
+        "src": "assets/illus/植物_1/p224_original-mint-packaging-paper-archive.png",
+        "page": 224,
+        "caption": "原书印224薄荷相关旧商品包装插画，仅作历史资料，不是用药建议。",
+        "reviewedCaption": true
+      },
+      "existingRegistryAllRetained": true,
+      "baseArticleAfterOrdinaryProgressDraftSHA256": "a3857761c781944d41240bc242fc514b8d713c5a7a0d0080da3ae2498759ba8d",
+      "originalParaAndPinyinUnchanged": true,
+      "anchorAfterOriginalParagraph": 5,
+      "anchorTextSHA256": "545cdacc3f13f5850fa25be9d02be46541f1083c57a557328aac9585d64843bd",
+      "existingBodySHA256": "f8415ced13496ca2c075d609e1cd78dc41a2f8fbc4725b0a433370a5c17c3474",
+      "existingPinyinSHA256": "3083be58fc815136f0f4b25671f4bf4af8bc85f8e7c620305a89d90340e56254",
+      "existingNotesSHA256": "519debbe44ad49419e4f13ae316e5c443bce6b0105e06308097301bc3d678e63"
+    }
+  ],
+  "figureAssetCount": 4,
+  "oldSourceFilesRetainedCount": 4,
+  "newRegistryEntriesAppendOnly": true,
+  "acceptedUse": "ordinary prior paper illustration, no reconstruction or redraw. Full source crop evidence, old source asset unchanged. Rebind after old publication and ordinary progress gate; generate static single/whole HTML by adding original figure only, all old markup/source images unchanged. Verify registry dynamic and print actual figure order, exact source page, caption and adjacent modern correction at original p3 for animal. All four source old assets preserved. Parent-approved preparation only, normal native approval and independent review before actual deployment."
+}
